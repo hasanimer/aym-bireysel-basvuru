@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2024/64496",
+ "karar_dosyasi": "kararlar/2026/2024-64496.md",
+ "kaynak_sha256": "3a8b37891c0a25efbdee00e79d62207bfcc54b36d7f61632d0c6f7768a65444c",
+ "karar_tarihi": "2026-04-09",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Belirtilen karar metnine dayanarak hazırlanan yanıt aşağıda sunulmuştur:\n\n### Başvuru No\nBaşvuru numarası 2024/64496'dır. [1]\n\n### Karar Tarihi\nKarar tarihi 9/4/2026'dır. [1, 2]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **Birinci Bölüm** tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; taşınmaza kamulaştırma yapılmadan el atılması ve kamulaştırmasız el atma karşılığında hükmedilen tazminatın enflasyon karşısında değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiği iddialarıdır. [1]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan anayasal ve yasal maddeler şunlardır:\n*   **Anayasa Maddeleri:** Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri. [2, 3]\n*   **Kanun Maddeleri:** \n    *   2942 sayılı Kamulaştırma Kanunu.\n    *   6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası ile 50. ve 66. maddeleri.\n    *   2577 sayılı İdari Yargılama Usulü Kanunu'nun 26. maddesi. [3, 2, 4]\n    *   Anayasa Mahkemesi İçtüzüğü'nün 84. maddesi. [4]\n\n### Sonuç\nAnayasa Mahkemesi tarafından verilen hüküm ve sonuçlar şunlardır:\n*   Başvuru yaptıktan sonra vefat eden başvurucu Sami Şişman yönünden başvurunun **işlemden kaldırılmasına**,\n*   Diğer başvurucular yönünden; kamulaştırmasız el atma ve hükmedilen tazminatların değer kaybına uğratılması nedenleriyle mülkiyet hakkının ihlal edildiğine ilişkin iddiaların **kabul edilebilir olduğuna**,\n*   Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının hem kamulaştırmasız el atma hem de tazminatların değer kaybına uğratılması nedenleriyle **ihlal edildiğine**,\n*   Kamulaştırmasız el atma karşılığında hükmedilen tazminatların değer kaybına uğratılması nedeniyle oluşan ihlalin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** kararın bir örneğinin ilgili mercilere gönderilmesine,\n*   Başvuruculara belirlenen miktarlarda **manevi tazminat ile yargılama giderlerinin (harç ve vekâlet ücreti) ödenmesine**, diğer tazminat taleplerinin ise reddine oybirliğiyle karar verilmiştir. [2, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

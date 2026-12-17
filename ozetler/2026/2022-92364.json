@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/92364",
+ "karar_dosyasi": "kararlar/2026/2022-92364.md",
+ "kaynak_sha256": "2c0d59df4902cd5645c7adbac830bcf076649573c3c533a289608ce5536060c0",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; idari para cezasının iptal edilmesi talebiyle sulh ceza hâkimliğine yapılan başvuruda, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların (ihracat bedelinin tümünün süresinden önce yurda getirildiğine dair sunulan döviz alım belgeleri ile ihracat kabul belgesinin) karşılanmaması ve bu belgeler incelenmeden karar verilmesidir. [2, 3, 5, 6]\n\n### Sonuç\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [4]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [4]\n* Diğer ihlal iddialarının **incelenmesine gerek olmadığına** oybirliğiyle karar verilmiştir. [4]\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İstanbul Anadolu 3. Sulh Ceza Hâkimliğine (2022/3564 D.İş) **gönderilmesine** oybirliğiyle karar verilmiştir. [4]\n* Başvurucunun tazminat talebinin **reddine** oybirliğiyle karar verilmiştir. [4]\n* Toplam 40.664,10 TL yargılama giderinin (664,10 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya **ödenmesine** ve gecikme halinde yasal **faiz uygulanmasına** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36, 148 ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 20/2/1930 tarihli ve 1567 sayılı Türk Parasının Kıymetini Koruma Hakkında Kanun'un 3. maddesinin üçüncü fıkrası. [4, 5, 6, 3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1, 2]\n\n### Başvuru No\n2022/92364. [1]\n\n### Karar Tarihi\n7/1/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c6",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

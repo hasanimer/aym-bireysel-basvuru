@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2024/6088",
+ "karar_dosyasi": "kararlar/2026/2024-6088.md",
+ "kaynak_sha256": "356a1d2fa133c0d287e22247295cb0b73b1494c1950c3c9b9f1467090f407f39",
+ "karar_tarihi": "2026-10-06",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2024/6088. [1]\n\n### Karar Tarihi\n6/10/2026. [1]\n\n### Uyuşmazlık Konusu\nBaşvuru; ceza infaz kurumunda bulunan başvurucunun haftalık yayımlanan \"Oksijen\" gazetesine abonelik talebinin reddine yönelik karara konu yargılamanın uzun süre sonuçlandırılmaması ve bu süreçte talep ettiği gazeteye ulaşamaması nedeniyle ifade özgürlüğü ile bağlantılı olarak etkili başvuru hakkının; yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1, 3, 4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 26. maddesi (İfade özgürlüğü). [2, 3]\n* Anayasa'nın 40. maddesi (Etkili başvuru hakkı).\n* 5275 sayılı Kanun’un 62. maddesinin 4. fıkrası.\n* 6384 sayılı Kanun'un geçici 2. maddesi. [2, 3, 1]\n\n### Sonuç\n* İfade özgürlüğü ile bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğü ile bağlantılı olarak Anayasa'nın 40. maddesinde teminat altına alınan etkili başvuru hakkının **ihlal edildiğine**,\n* Başvurucuya net **30.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

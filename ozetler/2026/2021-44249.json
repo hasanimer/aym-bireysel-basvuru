@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2021/44249",
+ "karar_dosyasi": "kararlar/2026/2021-44249.md",
+ "kaynak_sha256": "fb135d4c8d2cbccc57936dcb8eb795c57c692173fc3abdbba8dfdcc20443e9aa",
+ "karar_tarihi": "2026-02-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık konusu\nBaşvuru, yargılamanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nBaşvurunun başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** ve yargılama giderlerinin başvurucuların üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan maddeler\nKarar metninde, 12/3/2024 tarihli ve 7499 sayılı Kanun'la 9/1/2013 tarihli ve 6384 sayılı Tazminat Komisyonunun Görevleri ile Çalışma Usul ve Esasları Hakkında Kanun'a eklenen **5/A maddesi** ile anılan Kanun'un **geçici 3. maddesine** dayanılmıştır. [1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2021/44249. [1]\n\n### Karar tarihi\n11/2/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2021/40640",
+ "karar_dosyasi": "kararlar/2026/2021-40640.md",
+ "kaynak_sha256": "9afcb0df14832545f9f46afcfa30bf09f20c5c446255c7b660e6bee86bc2caa3",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\nKesinleşmiş infaz hâkimliği kararlarına rağmen mahpusa hastalığına uygun beslenmesi için önerilen diyet listesine göre yeterli ve uygun besin verilmemesi ve bu konudaki şikâyetin infaz hâkimliğince titiz bir incelemeye tabi tutulmaması nedeniyle kötü muamele yasağının ihlal edildiği iddiasıdır. [1]\n\n**Sonuç**\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [8]\n* Anayasa'nın 17. maddesinde güvence altına alınan kötü muamele yasağının usul boyutunun **ihlal edildiğine** oybirliğiyle karar verilmiştir. [8]\n* Anayasa'nın 17. maddesinde güvence altına alınan kötü muamele yasağının maddi boyutunun **ihlal edilmediğine** oybirliğiyle karar verilmiştir. [8]\n* Başvurucuya net **75.000 TL manevi tazminat ödenmesine** oybirliğiyle karar verilmiştir. [8]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 15. maddesi\n* Anayasa'nın 17. maddesi\n* 4675 sayılı İnfaz Hâkimliği Kanunu'nun 4. maddesi\n* 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 72. maddesi\n* Hükümlü ve Tutuklular ile Ceza İnfaz Kurumları Personelinin İaşe Yönetmeliği'nin 4., 5. ve 9. maddeleri [2, 8, 9, 3, 4, 5]\n\n**Bölüm/Genel Kurul**\nİkinci Bölüm. [1]\n\n**Başvuru No**\n2021/40640. [1]\n\n**Karar Tarihi**\n18/6/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c6",
+  "c5",
+  "c3",
+  "c4",
+  "c2",
+  "c9",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

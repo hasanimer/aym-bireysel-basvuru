@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2024/37800",
+ "karar_dosyasi": "kararlar/2026/2024-37800.md",
+ "kaynak_sha256": "30c28d487fdde93192f6631555deb4e4cf49dedb7b6ed45052e7aed5a12adce8",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıt aşağıda başlıklar halinde yer almaktadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kamulaştırma işlemlerine ilişkin tebligatın usulsüz yapılması, kamulaştırma bedelinin düşük belirlenmesi ve bu bedelin enflasyon karşısında değer kaybına uğratılması nedenleriyle mülkiyet hakkının ihlal edildiği iddialarıdır. [1]\n\n### Sonuç\n* Usulsüz tebligat yapılması dolayısıyla mülkiyet hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Kamulaştırma bedelinin düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Kamulaştırma bedelinin değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Kamulaştırma bedelinin değer kaybına uğratılması nedeniyle mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Yusufeli Asliye Hukuk Mahkemesine **gönderilmesine**,\n* Başvurucuların tazminat talebinin **reddine**,\n* Toplam 43.518,70 TL yargılama giderinin başvuruculara müştereken **ödenmesine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 35. maddesi, 46. maddesi, 148. maddesi ve 153. maddesi. [3, 2]\n* **Kanun Maddeleri:** 6216 sayılı Kanun'un 45. maddesinin (2) numaralı fıkrası, 50. maddesi ve 66. maddesi. [3, 2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2024/37800**. [1]\n\n### Karar Tarihi\n**10/2/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

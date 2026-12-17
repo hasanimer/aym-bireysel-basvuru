@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2023/75921",
+ "karar_dosyasi": "kararlar/2026/2023-75921.md",
+ "kaynak_sha256": "710883b22708465898f7dba2de9f79ac9b0223f21f8d0ab197dab858032aec8a",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru; işçilik alacağının ödenmesine karar verilmesi talebiyle açılan davanın dava şartı yokluğu gerekçesiyle reddedilmesi nedeniyle mahkemeye erişim hakkının, bir kısım alacak kalemlerinin reddedilmesi nedeniyle mülkiyet hakkının ve yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirmeler neticesinde oybirliğiyle şu kararlar verilmiştir:\n* Başvurucunun adli yardım talebinin kabulüne,\n* Zamlı ücret alacağı ve yemek yardımı alacağı yönünden mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Hafta tatili ücreti ve fazla çalışma ücreti yönünden mülkiyet hakkının ihlal edildiğine ilişkin iddianın konu bakımından yetkisizlik nedeniyle kabul edilemez olduğuna,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının ihlal edildiğine,\n* Diğer ihlal iddiasının incelenmesine gerek olmadığına,\n* Kararın bir örneğinin mahkemeye erişim hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Siirt İş Mahkemesine (E.2021/533, K.2022/1) gönderilmesine,\n* Başvurucunun tazminat talebinin reddine,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine,\n* Ödemenin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme olması halinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [3, 7, 5, 4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 35. maddesi, 36. maddesi, 148. ve 153. maddeleri. [4, 8, 3, 5]\n* **Kanun Maddeleri:** \n  * 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 107. maddesi.\n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 9/1/2013 tarihli ve 6384 sayılı Tazminat Komisyonunun Görevleri ile Çalışma Usul ve Esasları Hakkında Kanun.\n  * 2/3/2024 tarihli ve 7499 sayılı Kanun. [2, 3, 4]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/75921. [1]\n\n### Karar Tarihi\n3/3/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c8",
+  "c7",
+  "c5",
+  "c3",
+  "c4",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

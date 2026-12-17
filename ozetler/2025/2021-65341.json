@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2021/65341",
+ "karar_dosyasi": "kararlar/2025/2021-65341.md",
+ "kaynak_sha256": "cebafe0c2625c51c3460c49b6e0d916048bebdc1be5865fed89d90df112e4a74",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kamulaştırma bedelinin enflasyon karşısında değer kaybına uğraması nedeniyle mülkiyet hakkının ihlal edildiği iddiası ile yargılamanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği ve mahkeme kararlarının icra edilmediği iddialarına ilişkindir. [1] Başvurucular, kamulaştırma bedelinin karar kesinleşene kadar vadeli hesapta tutulması nedeniyle bedelde yaşanan değer kayıplarından şikâyetçi olmuşlardır. [3]\n\n### Sonuç\n*   Başvuruların **birleştirilmesine**,\n*   Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n*   Mahkeme kararının icra edilmemesine ve makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddiaların başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n*   Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n*   Mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere kararın bir örneğinin ilgili mercilere **gönderilmesine**,\n*   Başvurucuların tazminat taleplerinin **reddine**,\n*   Belirlenen başvuru harçları ve vekâlet ücretinin başvuruculara **ödenmesine**,\n*   Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2, 4]\n\n### Dayanılan Maddeler\n*   Anayasa'nın 35. maddesi (Mülkiyet hakkı),\n*   Anayasa'nın 148. ve 153. maddeleri,\n*   30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri,\n*   4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesinin sekizinci fıkrasının dördüncü cümlesi,\n*   9/1/2013 tarihli ve 6384 sayılı Kanun'un geçici 2. maddesi (28/3/2023 tarihli ve 7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik). [2, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/65341** (Beyhan Çelik ve Diğerleri Başvurusu). [1]\n\n### Karar Tarihi\n**24/12/2025**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/89439",
+ "karar_dosyasi": "kararlar/2026/2023-89439.md",
+ "kaynak_sha256": "8612ff6f3885ce1e2137d4280810571e64609b5c5f843b04e85885d00850fd1c",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [2]\n\n### Başvuru no\n2023/89439. [2]\n\n### Karar tarihi\n10/2/2026. [2, 3]\n\n### Uyuşmazlık konusu\nBaşvurunun konusu; tutuklama tedbirinin hukuki olmaması ve tutuklamaya etkin şekilde itiraz edilememesi nedenleriyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Dayanılan maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 19. maddesinin üçüncü fıkrası ve 19. maddesinin sekizinci fıkrası. [3, 5]\n* **Kanun Maddeleri:** 5271 sayılı Ceza Muhakemesi Kanunu'nun 100. maddesi, 101. maddesi ve 141. maddesi. [6, 9, 10, 5]\n\n### Sonuç\n* Tutuklamanın hukuki olmaması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Tutuklamaya etkin şekilde itiraz edilememesi dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Tutuklamanın hukuki olmaması dolayısıyla Anayasa'nın 19. maddesinin üçüncü fıkrası bağlamında kişi hürriyeti ve güvenliği hakkının **ihlal edildiğine**,\n* Başvurucuya net **100.000 TL manevi tazminat ödenmesine**, maddi tazminat dahil diğer tazminat taleplerinin reddine,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine oybirliğiyle karar verilmiştir. [3, 5]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c10",
+  "c5",
+  "c9",
+  "c6",
+  "c3",
+  "c4",
+  "c7",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

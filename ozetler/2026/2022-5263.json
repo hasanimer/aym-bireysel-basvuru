@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/5263",
+ "karar_dosyasi": "kararlar/2026/2022-5263.md",
+ "kaynak_sha256": "b09aafe508478bd0d30e19fc62fa02c59cd9bf668e8701fc883ec71890a8b73e",
+ "karar_tarihi": "2026-01-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun ikametgâhına bırakılan çantanın bırakılma nedeni (başvurucunun ikametgâhını uyuşturucu madde ticaretinde depo olarak kullanmak ya da ikametgâha bir süreliğine eşya bırakılması ricası) ve bırakılan çanta ile poşetlerin içindekilerden başvurucunun haberdar olup olmadığına ilişkindir. [6] Başvurucu; esaslı iddia ve savunmaların kararda karşılanmaması nedeniyle gerekçeli karar hakkının, masumiyet karinesinin ve hakkaniyete uygun yargılanma hakkının ihlal edildiğini ileri sürmüştür. [2, 3, 4]\n\n### Sonuç\nAnayasa Mahkemesi oybirliğiyle şu kararları vermiştir:\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Masumiyet karinesinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar vermiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanunu'nun 188. maddesinin (3) ve (5) numaralı fıkraları [4, 8]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/5263. [1]\n\n### Karar Tarihi\n6/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c8",
+  "c6",
+  "c5",
+  "c7",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

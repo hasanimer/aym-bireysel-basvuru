@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/26169",
+ "karar_dosyasi": "kararlar/2026/2021-26169.md",
+ "kaynak_sha256": "1e6c9999b7e65a51adf94d71c8658c2f7d1f050db2de48ec382c06bb024b1398",
+ "karar_tarihi": "2026-09-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru, mülke ulaşılamamasından kaynaklanan zararın tazmini için yapılan idari başvurunun süresinde görülmemesi nedeniyle mülkiyet hakkıyla bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu, terör olayları nedeniyle 1990'lı yıllarda terk etmek zorunda kaldığı köyündeki mal varlığına ulaşamadığı ve yararlanamadığı gerekçesiyle oluşan zararlarının tazmini talebiyle yaptığı başvurunun zımnen reddine ilişkin işlemin iptali istemiyle dava açmıştır. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [2]\n* Başvurucunun bireysel başvuru tarihinden sonra vefat etmesi ve mirasçılarının başvuruyu devam ettirme yönünde bir bildirimde bulunmaması nedeniyle başvurunun **işlemden kaldırılmasına** karar verilmiştir. [1, 2]\n* Başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası. [2]\n* Anayasa Mahkemesi İçtüzüğü'nün 84. maddesi.\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 26. maddesi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası.\n* 17/7/2004 tarihli ve 5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun. [2, 1]\n\n*(Not: Karar metninde başvurucunun iddiaları kapsamında mülkiyet hakkı ve etkili başvuru hakkı terimleri geçmekle birlikte, doğrudan dayanılan bir Anayasa madde numarası metinde yer almamaktadır). [1]*\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2021/26169. [1]\n\n### Karar tarihi\n3/9/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

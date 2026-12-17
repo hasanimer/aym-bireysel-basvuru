@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2020/26457",
+ "karar_dosyasi": "kararlar/2026/2020-26457.md",
+ "kaynak_sha256": "cb4c4d2bca32bb1d5a3d87399165cf1468be18db5843b5d0444e7a8930cd95cd",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Uyuşmazlık Konusu**\n* Senede dayalı alacağın tahsili amacıyla başlatılan icra takibinde, satışı yapılan taşınmazların katma değer vergisi (KDV) oranının düzeltilmesi talebinin İcra Müdürlüğünce reddedilmesi üzerine yapılan şikâyet başvurusunun, İcra Mahkemesi tarafından süre aşımı gerekçesiyle reddedilmesi ve bu nedenle mahkemeye erişim hakkının ihlal edildiği iddiasıdır. [1]\n\n**Sonuç**\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Diğer ihlal iddiasının (mülkiyet hakkı) **incelenmesine gerek olmadığına** oybirliğiyle karar verilmiştir. [2, 3]\n* Kararın bir örneğinin, mahkemeye erişim hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Bingöl İcra Hukuk Mahkemesine (E.2020/47, K.2020/36) **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n* Başvurucunun tazminat talebinin **reddine** oybirliğiyle karar verilmiştir. [2]\n* Toplam 40.446,90 TL yargılama giderinin (446,90 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya **ödenmesine** ve gecikme durumunda yasal **faiz uygulanmasına** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanunu'nun 16. maddesi. [2, 1, 3]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2020/26457. [1]\n\n**Karar Tarihi**\n* 5/5/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

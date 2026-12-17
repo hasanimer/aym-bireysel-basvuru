@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/55131",
+ "karar_dosyasi": "kararlar/2026/2021-55131.md",
+ "kaynak_sha256": "96bb04b39f5f487a09b06167de81f14781693546520057f1f43d281a55c95bbb",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Belirtilen karar metni doğrultusunda uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; başvurucunun kapalı görüşlerinin teknik araçlarla dinlenerek kaydedilmesi nedeniyle haberleşme hürriyeti ile özel hayata ve aile hayatına saygı hakkının ihlal edildiği iddialarına ve hakkındaki mahkûmiyet hükmü kesinleşmemesine rağmen yargı mercilerinin kararlarında kendisinden \"hükümlü\" olarak bahsetmesi nedeniyle masumiyet karinesinin ihlal edildiği iddialarına ilişkindir. [1, 3, 5]\n\n### Sonuç\n* Özel hayata ve aile hayatına saygı hakkı ile haberleşme hürriyetinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 20. ve 22. maddelerinde güvence altına alınan bu hakların **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Masumiyet karinesinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'ın 36. maddesi ile 38. maddesinin dördüncü fıkrasında güvence altına alınan masumiyet karinesinin **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Başvurucuya net **50.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine karar verilmiştir. [2]\n* 5.064,40 TL yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [2]\n* Kararın bir örneğinin bilgi için Kayseri 1. İnfaz Hâkimliğine, Kayseri 1. Ağır Ceza Mahkemesine ve Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 20., 22., 36. maddeleri ile 38. maddesinin dördüncü fıkrası. [2]\n* **Kanun ve Yönetmelik Maddeleri:** 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 83. maddesi (özellikle dördüncü fıkrası) ile Hükümlü ve Tutukluların Ziyaret Edilmeleri Hakkında Yönetmelik'in 5. maddesi. [1, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi İkinci Bölüm. [1]\n\n### Başvuru No\n2021/55131. [1]\n\n### Karar Tarihi\n5/5/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

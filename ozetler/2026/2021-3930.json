@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/3930",
+ "karar_dosyasi": "kararlar/2026/2021-3930.md",
+ "kaynak_sha256": "48d8067c7a0401d6acfaf681a382d62db6de16fb0895ebde692e0e78373a4c59",
+ "karar_tarihi": "2026-04-09",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucuların murisine ait olan ve Esenboğa Havalimanı sınırları içinde kalan taşınmaza kamulaştırma bedeli ödenmeksizin fiilen el konulduğu iddiasıyla açılan kamulaştırmasız el atmaya dayalı tapu iptali ve tazminat davasının, 221 sayılı Kanun uyarınca taşınmazın kamulaştırılmış sayılması ve iki yıllık hak düşürücü sürenin dolduğu gerekçesiyle reddedilmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasıdır. [3, 5]\n\n### Sonuç\n* Başvurucuların mülkiyet hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [4]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [4]\n* Kararın bir örneğinin, mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere Çubuk 1. Asliye Hukuk Mahkemesine (E.2014/256, K.2017/427) **gönderilmesine** oybirliğiyle karar verilmiştir. [4]\n* Başvurucuların tazminat taleplerinin **reddine** oybirliğiyle karar verilmiştir. [4]\n* Toplam 40.487,60 TL yargılama giderinin (487,60 TL harç ve 40.000 TL vekâlet ücreti) başvuruculara **müştereken ödenmesine** ve ödemede gecikme olması halinde yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [4]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri. [4, 5]\n* **Kanun Maddeleri:** 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri ile 221 sayılı Kanun'un 4. maddesi. [2, 4]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/3930. [1]\n\n### Karar Tarihi\n9/4/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c5",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

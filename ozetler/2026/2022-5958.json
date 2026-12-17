@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/5958",
+ "karar_dosyasi": "kararlar/2026/2022-5958.md",
+ "kaynak_sha256": "861eb487f11fc86e5fd38fd4f89ed0036b3078be296c9755f8ab02cd1c2a6f09",
+ "karar_tarihi": "2026-10-06",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, koronavirüs (COVID-19) salgınına yönelik tedbirler kapsamında ceza infaz kurumundaki açık ve kapalı görüşlerin (ziyaretlerin) kısıtlanması ve sınırlandırılması nedeniyle başvurucunun aile hayatına saygı hakkının ihlal edildiği iddiasına ilişkindir. [1, 2]\n\n### Sonuç\n* Başvurucunun aile hayatına saygı hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3]\n* Anayasa'nın 20. maddesinde güvence altına alınan aile hayatına saygı hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3]\n* Başvurucuya net **50.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin bilgi için Kilis İnfaz Hâkimliğine, Kilis Ağır Ceza Mahkemesine ve Adalet Bakanlığına gönderilmesine karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi (kanunilik ölçütü) ve Anayasa'nın 20. maddesi (aile hayatına saygı hakkı). [2, 3]\n* **Kanun Maddeleri:** 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 83. maddesi. [3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2022/5958**. [1]\n\n### Karar Tarihi\n**6/10/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

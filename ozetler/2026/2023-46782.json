@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/46782",
+ "karar_dosyasi": "kararlar/2026/2023-46782.md",
+ "kaynak_sha256": "67cd7b1421174d1b4d408c6c836c67e06126c5d67c18385ade53bd87d04a0cf3",
+ "karar_tarihi": "2026-10-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; başvurucunun, karar sonucunu etkileyecek nitelikteki esaslı iddialarının kararda karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **İHLAL EDİLMEDİĞİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi.\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun (CMK) 135, 140 ve 217. maddeleri.\n* 5237 sayılı Türk Ceza Kanunu'nun (TCK) 53, 158/1-e, 168/2 ve 314/1. maddeleri. [4, 9, 3, 10, 6, 7]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/46782**. [1]\n\n### Karar Tarihi\n**14/10/2026**. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c8",
+  "c33",
+  "c4",
+  "c17",
+  "c7",
+  "c32",
+  "c31",
+  "c13"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

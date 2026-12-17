@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2021/45380",
+ "karar_dosyasi": "kararlar/2026/2021-45380.md",
+ "kaynak_sha256": "2f0087f7a0a7ccbed5bf7443b20c2529a206e48e07a3176227e273e92cade786",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\n* Başvurucuların taşınmazları üzerine konulan ihtiyati tedbir veya ihtiyati haciz gibi geçici hukuki koruma tedbirlerinin uzun sürmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiası. [1]\n* Yargılamanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddiası. [3]\n\n### Sonuç\n* Başvuruların birleştirilmesine,\n* 2021/61638 numaralı başvuru yönünden başvurucular Hediye Hatun Sevim ve Osman Usta'nın adli yardım taleplerinin kabulüne,\n* Başvurucular Hediye Hatun Sevim ve Sümeyye Kübra İlter yönünden mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna ve mülkiyet hakkının ihlal edildiğine,\n* Başvurucu Osman Usta yönünden mülkiyet hakkının ihlal edildiğine ilişkin iddianın konu bakımından yetkisizlik nedeniyle kabul edilemez olduğuna,\n* 2021/45380 numaralı başvuru yönünden makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna,\n* Başvurucular Hediye Hatun Sevim ve Sümeyye Kübra İlter'e net 90.000 TL manevi tazminatın müştereken ödenmesine, maddi tazminat dâhil diğer tazminat taleplerinin reddine,\n* Belirlenen yargılama giderlerinin ödenmesine ve kararın ilgili mahkemeler ile Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [4, 2, 3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi (Mülkiyet hakkı).\n* 6384 sayılı Avrupa İnsan Hakları Mahkemesine Yapılmış Bazı Başvuruların Tazminat Ödenmek Suretiyle Çözümüne Dair Kanun'un geçici 2. maddesi (7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik). [2, 4, 3]\n\n### Bölüm/Genel Kurul\n* İkinci Bölüm. [1]\n\n### Başvuru No\n* 2021/45380 (2021/45810 ve 2021/61638 numaralı başvurular ile birleştirilmiştir). [1, 2]\n\n### Karar Tarihi\n* 7/1/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

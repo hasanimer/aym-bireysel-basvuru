@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2023/82474",
+ "karar_dosyasi": "kararlar/2026/2023-82474.md",
+ "kaynak_sha256": "071ea22a035d5ee720889e3be1fbdebf0be829fb2a4d9f205767c6d7c92e061b",
+ "karar_tarihi": "2026-09-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Ceza infaz kurumunda bulunan başvurucuya kargo yoluyla gelen iki adet kitabın \"müstehcen ifadeler içerdiği\" gerekçesiyle kendisine verilmemesi ve bu karara karşı yaptığı şikâyeti reddeden infaz hâkiminin, ret kararına karşı yapılan itirazı inceleyen Ağır Ceza Mahkemesi heyetinde de görev almasıdır. [1, 3, 4]\n\n**Sonuç**\n* Başvurucunun adil yargılanma hakkı kapsamındaki tarafsız mahkemede yargılanma hakkının ihlal edildiğine oybirliğiyle karar verilmiştir. [3, 6]\n* Başvurucunun ifade özgürlüğünün ihlal edildiğine oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin, ihlallerin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Batman İnfaz Hâkimliğine gönderilmesine karar verilmiştir. [3]\n* Başvurucuya net 20.000 TL manevi tazminat ödenmesine, maddi tazminat talebinin ise reddine karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 26. maddesi (İfade özgürlüğü)\n* Anayasa'nın 36. maddesi (Adil yargılanma hakkı / Tarafsız mahkemede yargılanma hakkı)\n* Anayasa'nın 138, 139, 140, 148 ve 153. maddeleri\n* 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 3. ve 62. maddeleri (özellikle 62/3. maddesi)\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri [2, 3, 4, 6, 1]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2023/82474. [1]\n\n**Karar Tarihi**\n* 3/9/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c7",
+  "c2",
+  "c5",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/16901",
+ "karar_dosyasi": "kararlar/2026/2022-16901.md",
+ "kaynak_sha256": "3b35147f3b5bb3b199828a3d4de6c8a2c2e438e415eeef3c0c9409aa500bfdba",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; tapu iptal ve tescil, bunun mümkün olmaması halinde ise tazminat talebiyle açılan davada, kararın sonucunu değiştirebilecek nitelikteki esaslı iddianın karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [4]\n\n### Sonuç\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Diğer ihlal iddialarının (silahların eşitliği, çelişmeli yargılama ilkeleri ve mülkiyet hakkı) **incelenmesine gerek olmadığına** oybirliğiyle karar verilmiştir. [2, 6]\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Gebze 3. Asliye Hukuk Mahkemesine (E.2016/315, K.2019/240) gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n* Toplam **40.664,10 TL** yargılama giderinin (664,10 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine, ödemede gecikme olması halinde yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 36. Maddesi** (Adil yargılanma hakkı kapsamındaki gerekçeli karar hakkı)\n* **Anayasa'nın 148. ve 153. [2, 5, 6] Maddeleri**\n* **30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. [6] Maddeleri**\n* **442 sayılı Kanun'un 44. [6] Maddesinin 3. Bendi**\n* **6100 sayılı Hukuk Muhakemeleri Kanunu'nun 200/1 ve 203. [3] Maddeleri** [3, 6]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2022/16901**. [1]\n\n### Karar Tarihi\n**10/2/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c3",
+  "c2",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/11796",
+ "karar_dosyasi": "kararlar/2026/2023-11796.md",
+ "kaynak_sha256": "a01f81a897f4c00d821581bedce19cf8e8439b56080306f30c9b7b9a49fbbb98",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun ikametinde yapılan arama neticesinde elde edilen delillerin (hint keneviri bitkilerinin) hukuka aykırı şekilde elde edildiği ve bu delillerin mahkûmiyete esas alınması nedeniyle hakkaniyete uygun yargılanma hakkı ile adil yargılanma hakkının farklı güvencelerinin ihlal edildiği iddialarıdır. [3, 4, 6]\n\n### Sonuç\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki hakkaniyete uygun yargılanma hakkının **İHLAL EDİLMEDİĞİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [3, 9]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 38. maddesi\n* 12/6/1933 tarihli ve 2313 sayılı Uyuşturucu Maddelerin Murakabesi Hakkında Kanun (Özellikle 23/5 maddesinin ikinci fıkrası)\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 119. maddesinin (4) numaralı fıkrası, 280/1-d maddesi ve 289. maddesi [3, 9, 6, 4, 7, 8]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [2]\n\n### Başvuru No\n**2023/11796**. [2]\n\n### Karar Tarihi\n**21/7/2026**. [2, 3]",
+ "kaynak_parcalar": [
+  "c5",
+  "c1",
+  "c10",
+  "c2",
+  "c3",
+  "c6",
+  "c4",
+  "c8",
+  "c9",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

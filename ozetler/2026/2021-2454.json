@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/2454",
+ "karar_dosyasi": "kararlar/2026/2021-2454.md",
+ "kaynak_sha256": "6f769daa227f121ccf49abe19001a49854c1f848b0995932f42146ecbd5b820e",
+ "karar_tarihi": "2026-04-09",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Başvurunun Konusu\nBaşvuru, kamulaştırmasız el atmaya dayalı tazminat davasının kısmen reddedilmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [3]\n\n### İhlal İddiaları\nBaşvurucular, yargılamada 1956 yılından önce el atılan kısım yönünden hesaplama yapılmamasının mülkiyet haklarını ihlal ettiğini ileri sürmüşlerdir. [5]\n\n### Hüküm ve Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki kararlar verilmiştir:\n* Başvurucular Nevin Yıldırım, Nermin Koçak, Bekir Yılmaz ve Mehpare Koçak yönünden başvurunun **işlemden kaldırılmasına**,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın diğer başvurucular yönünden **kabul edilebilir olduğuna**,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının diğer başvurucular yönünden **ihlal edildiğine**,\n* Kararın bir örneğinin mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Gölbaşı (Ankara) 2. [2] Asliye Hukuk Mahkemesine (E.2019/188, K.2019/281) **gönderilmesine**,\n* Diğer başvurucuların tazminat taleplerinin **reddine**,\n* Toplam 40.487,60 TL yargılama giderinin (487,60 TL harç ve 40.000 TL vekâlet ücreti) diğer başvuruculara **müştereken ödenmesine**,\n* Ödemelerin kararın tebliğini takiben diğer başvurucuların Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme olması hâlinde yasal **faiz uygulanmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [2]\n\n### Dayanılan Anayasa ve Kanun Maddeleri\n* **Anayasa Maddeleri:** Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri. [2, 4]\n* **Kanun Maddeleri:** \n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası ile 50. ve 66. maddeleri.\n  * 2577 sayılı İdari Yargılama Usulü Kanunu’nun 26. maddesi.\n  * 221 sayılı Amme Hükmi Şahısları veya Müesseseleri Tarafından Fiilen Amme Hizmetlerine Tahsis Edilmiş Gayrimenkuller Hakkında Kanun. [4, 5]\n  * Anayasa Mahkemesi İçtüzüğü'nün 84. maddesi. [5]\n\n### Bölüm / Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru Numarası\n2021/2454. [1]\n\n### Karar Tarihi\n9/4/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

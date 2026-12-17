@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2024/64089",
+ "karar_dosyasi": "kararlar/2026/2024-64089.md",
+ "kaynak_sha256": "84859dc9296817c192fddd42206277c25a37c717324dd42c8e74f6fae95a6f85",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun mahsup talebinin reddedilmesi nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir. [3] Başvurucu, 5275 sayılı Kanun'a eklenen geçici 5. madde uyarınca, koşullu salıverilmenin geri alınması kararının kaldırılmasıyla hukuki dayanağı ortadan kalkan 1995-2019 yılları arasındaki infaz sürelerinin (bakiye 23 yıl 354 gün) diğer cezalarından mahsup edilmesi gerektiğini ileri sürmüştür. [2, 4, 5]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde oybirliğiyle şu kararlar verilmiştir:\n* Başvurucunun kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna**,\n* Anayasa'nın 19. maddesinde güvence altına alınan kişi hürriyeti ve güvenliği hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Edirne 2. [6] İnfaz Hâkimliğine **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* Belirlenen yargılama giderinin başvurucuya **ödenmesine** karar verilmiştir. [6]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan anayasal ve yasal maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 19. maddesi (Kişi hürriyeti ve güvenliği hakkı), Anayasa'nın 38. maddesi (Suçta ve cezada kanunilik ilkesi), Anayasa'nın 148. ve 153. maddeleri. [4, 6]\n* **Kanun Maddeleri:** 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un geçici 5. maddesi, 5237 sayılı Türk Ceza Kanunu'nun 7. maddesinin (3) numaralı fıkrası ve 63. maddesi, 6216 sayılı Kanun'un 50. ve 66. maddeleri. [2, 3, 5, 4, 6]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2024/64089. [1]\n\n### Karar Tarihi\n10/2/2026. [1, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c4",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

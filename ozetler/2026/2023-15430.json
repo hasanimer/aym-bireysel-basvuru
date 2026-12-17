@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2023/15430",
+ "karar_dosyasi": "kararlar/2026/2023-15430.md",
+ "kaynak_sha256": "9fe4cc6332fb798b5ef59a5aa4da6c61ef1b74ac5dec5ede5d41387d0a8f9647",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; toplu iş sözleşmesi (TİS) kapsamında günlük brüt ücrette düşüş meydana gelmesi nedeniyle sendika hakkının ihlal edildiği iddiası ile yargılamanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1] Başvurucuların murisleri, 4857 sayılı Kanun'un 62. maddesine aykırı olarak TİS kapsamında kök ücretlerinde azaltma yapıldığını ve bu durumun hak ihlali oluşturduğunu ileri sürmüşlerdir. [5, 6]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle;\n* Sendika hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucular üzerinde **bırakılmasına** karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın \"Toplu iş sözleşmesi ve toplu sözleşme hakkı\" başlıklı 53. maddesi ile \"Sendika kurma hakkı\" başlıklı 51. maddesi. [5]\n* **Kanun Maddeleri:** 22/5/2003 tarihli ve 4857 sayılı İş Kanunu'nun 62. maddesi ile 9/1/2013 tarihli ve 6384 sayılı Kanun'un geçici 2. maddesi (28/3/2023 tarihli ve 7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik kapsamında). [6, 3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [2]\n\n### Başvuru No\n2023/15430. [2]\n\n### Karar Tarihi\n21/7/2026. [2]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c6",
+  "c4",
+  "c5",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

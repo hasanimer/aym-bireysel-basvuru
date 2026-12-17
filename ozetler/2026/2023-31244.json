@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2023/31244",
+ "karar_dosyasi": "kararlar/2026/2023-31244.md",
+ "kaynak_sha256": "51a3fd45b97c960120a08da3afc3f35e3e7f98242d32a3e782f228703fc1f184",
+ "karar_tarihi": "2026-07-02",
+ "birim": "Genel Kurul",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; terör örgütüne üye olma suçundan verilen mahkûmiyet kararında, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [1, 5]\n\n### Sonuç\n* Başvurunun süre aşımı nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** Kenan YAŞAR'ın karşıoyu ve OYÇOKLUĞUYLA karar verilmiştir. [5]\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 47. maddesinin (5) numaralı fıkrası. [3, 5, 6, 4]\n* Anayasa Mahkemesi İçtüzüğü'ünün 64. maddesinin (1) numaralı fıkrası. [4]\n\n### Bölüm/Genel Kurul\nGenel Kurul. [1]\n\n### Başvuru No\n2023/31244. [1]\n\n### Karar Tarihi\n2/7/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c6",
+  "c2",
+  "c5",
+  "c7",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

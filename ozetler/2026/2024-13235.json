@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2024/13235",
+ "karar_dosyasi": "kararlar/2026/2024-13235.md",
+ "kaynak_sha256": "fcda7baa9097477c00850c85e9cb3212e2c9294a35ce56d2165d824282328cef",
+ "karar_tarihi": "2026-02-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kamulaştırma bedelinin düşük hesaplanması, bu bedelin enflasyon karşısında değer kaybına uğraması ve yargılamanın uzun sürmesi nedenleriyle mülkiyet hakkı ile adil yargılanma hakkının ihlal edildiği iddialarıdır. [1] Ayrıca başvuru tarihinden önce vefat eden bir başvurucu adına vekalet ilişkisi sona ermiş avukat tarafından başvuru yapılması da uyuşmazlık kapsamında değerlendirilmiştir. [3]\n\n### Sonuç\n* **Başvurucu Ayşe Kıran yönünden:** Başvuru tarihinden önce vefat etmiş olması nedeniyle, adına yapılan başvurunun başvuru hakkının kötüye kullanılması gerekçesiyle **reddine** karar verilmiştir. [3, 5] Bu kapsamda başvurucu vekili Avukat Mustafa Kemal Turan'ın 2.000 TL disiplin para cezası ile cezalandırılmasına hükmedilmiştir. [3, 5]\n* **Diğer başvurucular yönünden:**\n  * Kamulaştırma bedelinin düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasının açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [4, 5]\n  * Kamulaştırma bedelinin değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiği iddiasının **kabul edilebilir olduğuna** ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2, 5]\n  * Makul sürede yargılanma hakkının ihlal edildiği iddiasının başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [2, 5]\n  * İhlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere kararın bir örneğinin ilgili mahkemelere **gönderilmesine**, tazminat taleplerinin ise **reddine** karar verilmiştir. [2, 5]\n  * Diğer başvurucular lehine 40.000 TL vekâlet ücretinden oluşan yargılama giderinin müştereken ödenmesine hükmedilmiştir. [5]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** 13. madde, 35. madde, 46. madde, 148. madde ve 153. madde. [4, 2, 5]\n* **Kanun ve İçtüzük Maddeleri:** \n  * 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50., 51. ve 66. maddeleri. [2, 3, 5]\n  * Anayasa Mahkemesi İçtüzüğü'nün 83. maddesi.\n  * 6384 sayılı Kanun'un 5/A maddesi ve geçici 3. maddesi. [3, 5, 2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2024/13235. [1]\n\n### Karar Tarihi\n11/2/2026. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

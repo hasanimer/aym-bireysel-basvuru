@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2025/11427",
+ "karar_dosyasi": "kararlar/2026/2025-11427.md",
+ "kaynak_sha256": "d0f2f6d0a2e06a54db8cad047c458e9b105e04111abdb93ae42686f6b37388a2",
+ "karar_tarihi": "2026-10-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Başvuru No\nBaşvuru numarası 2025/11427'dir. [1]\n\n### Karar Tarihi\nKarar tarihi 14/10/2026'dır. [1, 2]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi Birinci Bölümü tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; haksız yakalama, gözaltı ve konutu terk etmeme adli kontrol tedbiri işlemlerinden doğan maddi ve manevi zararın tazmini istemiyle açılan davada yeterli tazminata hükmedilmemesi nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasıdır. [3]\n\n### İhlal İddiaları\nBaşvurucu;\n* Hukuka aykırı yakalama, gözaltı ve konutu terk etmeme adli kontrol tedbiri nedeniyle hükmedilen tazminatın yetersiz olması sebebiyle kişi hürriyeti ve güvenliği hakkının,\n* Serbest meslek makbuzu sunarak avukatlık ücretini talep etmesine rağmen bu talebinin reddedilmesi nedeniyle hakkaniyete uygun yargılanma hakkının,\n* Tazminat dava dilekçesi ve istinaf dilekçesinde dava sonucunu değiştirecek esaslı iddialarda bulunmasına rağmen bunların dikkate alınmaması sebebiyle gerekçeli karar hakkının,\n* Yurt dışına çıkış yasağı adli kontrol tedbirine dayalı tazminat talebinin değerlendirilmemesi nedeniyle adil yargılanma hakkının ihlal edildiğini ileri sürmüştür. [8, 6]\n\n### Dayanılan Maddeler\n* Anayasa'nın 19. maddesi (üçüncü fıkrasıyla bağlantılı olarak dokuzuncu fıkrası),\n* Anayasa'nın 148. ve 153. maddeleri,\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 109. maddesinin (6) numaralı fıkrası ile 141. maddesi,\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri,\n* 1136 sayılı Avukatlık Kanunu'nun 164. maddesi. [2, 5, 6, 4, 7, 10]\n\n### Sonuç\nAnayasa Mahkemesi Birinci Bölümü tarafından oybirliğiyle şu kararlar verilmiştir:\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Diğer ihlal iddiasının (yurt dışına çıkış yasağı adli kontrol tedbirine dayalı adil yargılanma hakkı ihlali iddiası) kabul edilemez olduğuna,\n* Anayasa'nın 19. maddesinin -üçüncü fıkrasıyla bağlantılı olarak- dokuzuncu fıkrasının ihlal edildiğine,\n* Kararın bir örneğinin, kişi hürriyeti ve güvenliği hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Şanlıurfa 3. [2, 8, 6] Ağır Ceza Mahkemesine (E.2024/452, K.2024/582) gönderilmesine,\n* Başvurucunun tazminat talebinin reddine,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c13",
+  "c2",
+  "c10",
+  "c8",
+  "c12",
+  "c11",
+  "c7",
+  "c9",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

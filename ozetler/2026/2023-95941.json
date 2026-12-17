@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2023/95941",
+ "karar_dosyasi": "kararlar/2026/2023-95941.md",
+ "kaynak_sha256": "8f8dc1732c841343ba34b2a4e8946b7c56f120e93db9baccddba076564795ff3",
+ "karar_tarihi": "2026-09-15",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; ceza infaz kurumunda bulunan başvurucunun abone olduğu günlük gazetelerin akşam saatlerinde teslim edilmesi, hafta sonu gazetelerinin ise toplu olarak hafta başında verilmesi şeklindeki uygulamalara yönelik şikâyetlerinin infaz hâkimliğince değerlendirilmemesi nedeniyle ifade özgürlüğü ile bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasıdır. [1, 3] Ayrıca, başvurucunun tutuklu olmasına rağmen itiraz merciinin kararında hükümlü olarak gösterilmesi nedeniyle masumiyet karinesinin ihlal edildiği iddiası da uyuşmazlık kapsamındadır. [1, 4]\n\n### Sonuç\n* Masumiyet karinesinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle karar verilmiştir. [2, 4]\n* İfade özgürlüğü ile bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle karar verilmiştir. [2, 3]\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğü ile bağlantılı olarak Anayasa'nın 40. maddesinde teminat altına alınan etkili başvuru hakkının **İHLAL EDİLDİĞİNE** oybirliğiyle karar verilmiştir. [2, 4]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Erzurum 1. İnfaz Hâkimliğine (E.2023/4864, K.2023/5325) **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [2]\n* Başvurucuya net **20.000 TL manevi tazminat ÖDENMESİNE**, maddi tazminat dâhil diğer tazminat taleplerinin **REDDİNE** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 26. Maddesi** (İfade özgürlüğü)\n* **Anayasa'nın 40. [2, 4] Maddesi** (Etkili başvuru hakkı)\n* **Anayasa'nın 148. ve 153. [2, 3, 4] Maddeleri**\n* **6216 sayılı Kanun'un 50. ve 66. [2] Maddeleri** (Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun)\n* **5275 sayılı Kanun** (Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun) [2, 4]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/95941. [1]\n\n### Karar Tarihi\n15/9/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

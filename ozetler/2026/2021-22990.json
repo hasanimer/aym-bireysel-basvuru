@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2021/22990",
+ "karar_dosyasi": "kararlar/2026/2021-22990.md",
+ "kaynak_sha256": "37c2b2c708827c4d8f8d61af19d4c6ac915f60224f3bc552876b2610b6f21dc7",
+ "karar_tarihi": "2026-06-30",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler başlıklar halinde aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık, başvurucunun eşinin geçirdiği kalp krizi sonucu vefat etmesi olayında, ölüm ile görevin neden ve etkisi arasında doğrudan bağlantı bulunup bulunmadığı, bu doğrultuda başvurucunun eşinin vazife malulü sayılması gerekip gerekmediği ve yargılama sürecinde bu durumun tespiti için bilirkişi incelemesi yaptırılmaması nedeniyle silahların eşitliği ilkesinin ihlal edilip edilmediği hususlarına ilişkindir. [1, 3, 4]\n\n### Sonuç\n* Silahların eşitliği ilkesinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki silahların eşitliği ilkesinin **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Diğer ihlal iddialarının (mülkiyet hakkı ve eşitlik ilkesi) **incelenmesine gerek olmadığına** oybirliğiyle karar verilmiştir. [2, 4]\n* Kararın bir örneğinin, silahların eşitliği ilkesinin ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** Ankara Bölge İdare Mahkemesi 11. İdari Dava Dairesine iletilmek üzere Ankara 12. İdare Mahkemesine gönderilmesine oybirliğiyle karar verilmiştir. [2]\n* Başvurucunun tazminat talebinin **reddine** oybirliğiyle karar verilmiştir. [2]\n* Toplam 40.487,60 TL yargılama giderinin başvurucuya **ödenmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın **36.**, **148.** ve **153.** maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un **50.** ve **66.** maddeleri.\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu. [2, 4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/22990**. [1]\n\n### Karar Tarihi\n**30/6/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/1116",
+ "karar_dosyasi": "kararlar/2026/2021-1116.md",
+ "kaynak_sha256": "9d039185ca13ffda4ddb56336db37622180240344ecd4638f88151f31e775554",
+ "karar_tarihi": "2026-02-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2021/1116. [1]\n\n### Karar tarihi\n18/2/2026. [1, 2]\n\n### Uyuşmazlık konusu\nBaşvuru; pilot olarak görev yapmaktayken yükümlülük süresini tamamlayarak Türk Silahlı Kuvvetlerinden (TSK) istifa eden başvurucuların, 15 Temmuz darbe girişimi sonrasında görevine geri çağrılması akabinde zorunlu görev süresinin ikinci defa uzatılması nedeniyle özel hayata saygı hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Dayanılan maddeler\n* Anayasa'nın 13. maddesi\n* Anayasa'nın 20. maddesi\n* 926 sayılı Türk Silâhlı Kuvvetleri Personel Kanunu'nun 113. maddesinin birinci fıkrasının (d) bendi ile ek geçici 98. maddesi\n* 694 sayılı Olağanüstü Hal Kapsamında Bazı Düzenlemeler Yapılması Hakkında Kanun Hükmünde Kararname'nin 37. maddesi\n* 7078 sayılı Kanun'un 35. maddesi\n* 7166 sayılı Sosyal Hizmetler Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 6. maddesi\n* 7517 sayılı Türk Silâhlı Kuvvetleri Personel Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 16. maddesi [2, 3, 1, 5]\n\n### Sonuç\n* Başvuruların **BİRLEŞTİRİLMESİNE**,\n* Özel hayata saygı hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa'nın 20. maddesinde güvence altına alınan özel hayata saygı hakkının **İHLAL EDİLMEDİĞİNE**,\n* Yargılama giderlerinin başvurucular üzerinde **BIRAKILMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c3",
+  "c2",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

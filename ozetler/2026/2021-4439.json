@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2021/4439",
+ "karar_dosyasi": "kararlar/2026/2021-4439.md",
+ "kaynak_sha256": "0ad10b1511c5785f0c96ef08942a8cc629a650a0e83df1281c1cc6e8cec2ff4d",
+ "karar_tarihi": "2026-09-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; başvurucuya ait aracın muhafaza yükümlülüğü (yediemin sıfatıyla) getirilerek teslim edilmesi nedeniyle fiilen kullanılamaması, tasarruf yetkisinin kısıtlanması ve bu duruma neden olan yargılamaların uzun sürmesi gerekçeleriyle mülkiyet hakkı ile makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [3, 5]\n\n### Sonuç\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın, bireysel başvuru tarihinden sonra yaşanan ve başvurunun değerlendirilmesini etkileyecek nitelikteki önemli gelişmeler hakkında (aracın mülkiyetinin başvurucuya iade edilmesi ve muhafaza yükümlülüğünün son bulması) Anayasa Mahkemesine bilgi verilmemesi nedeniyle **başvuru hakkının kötüye kullanılması gerekçesiyle REDDİNE**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın, Tazminat Komisyonuna başvuru yolu tüketilmeden yapılması nedeniyle **başvuru yollarının tüketilmemesi gerekçesiyle KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına**,\n* Başvurucu aleyhine disiplin para cezasına hükmedilmesine **gerek olmadığına** oybirliğiyle karar verilmiştir. [2, 4]\n\n### Dayanılan Maddeler\n* **Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun (6216 Sayılı Kanun):** 51. madde. [4, 5]\n* **Anayasa Mahkemesi İçtüzüğü:** 83. madde. [4, 5]\n* **Ceza Muhakemesi Kanunu (5271 Sayılı Kanun):** 128. madde ve 132. maddesinin (5) numaralı fıkrası. [3, 6]\n* **Türk Ceza Kanunu (5237 Sayılı Kanun):** 289. madde. [3]\n* **Avrupa İnsan Hakları Mahkemesine Yapılmış Bazı Başvuruların Tazminat Ödenmek Suretiyle Çözümüne Dair Kanun (6384 Sayılı Kanun):** Geçici 2. madde (7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik uyarınca). [4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/4439**. [1]\n\n### Karar Tarihi\n**22/9/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c2",
+  "c5",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

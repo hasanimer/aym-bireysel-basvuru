@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/48717",
+ "karar_dosyasi": "kararlar/2026/2021-48717.md",
+ "kaynak_sha256": "870c878c8d8dce47bc0eaf5277e6fd5faa6e9a4651e7036e9e53252e5e051979",
+ "karar_tarihi": "2026-04-21",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda sunulmuştur:\n\n### Başvuru No\nBaşvuru numarası 2021/48717'dir. [1]\n\n### Karar Tarihi\nKarar tarihi 28/1/2026'dır. [1]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi Birinci Bölümü tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nBaşvurucuların rütbelerinin geri alınmasına dair işlemlerin iptali talebiyle açtıkları davaların reddedilmesi ve yargılamaların uzun sürmesidir. [1] Başvurucuların FETÖ/PDY ile iltisak ve irtibatlarının olduğu gerekçesiyle rütbelerinin geri alınması uyuşmazlığın temelini oluşturmaktadır. [1, 4]\n\n### Başvurunun Konusu ve İhlal İddiaları\n* **Özel Hayata Saygı Hakkı:** Başvurucular, rütbelerinin geri alınması işleminin nedenlerinin kendilerine bildirilmediğini, savunma yapamadıklarını, iltisak ve irtibat değerlendirmelerinin kriterlerini bilmediklerini ve bu işlemler nedeniyle yaşamlarının etkilendiğini belirterek özel hayata saygı hakkının ihlal edildiğini ileri sürmüşlerdir. [1, 4]\n* **Makul Sürede Yargılanma Hakkı:** Yargılamanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddia edilmiştir. [1, 3]\n* **Diğer İddialar:** Başvurucular ayrıca adil yargılanma hakkı, mülkiyet hakkı ve masumiyet karinesi gibi anayasal haklarının da ihlal edildiğini ileri sürmüşlerdir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 20. maddesi (özel hayata saygı hakkı), Anayasa'nın 13. maddesi (hak ve özgürlüklerin sınırlanması ve güvence rejimi), Anayasa'nın 15. maddesi (olağanüstü hâl dönemi), Anayasa'nın 148. ve 153. maddeleri. [2, 4, 5]\n* **Kanun ve KHK Maddeleri:** 375 sayılı KHK'nın geçici 35. maddesinin (D) fıkrası, 6216 sayılı Kanun'un 50. ve 66. maddeleri, 6384 sayılı Kanun ve bu kanunda değişiklik yapan 7499 sayılı Kanun. [1, 4, 5, 3]\n\n### Sonuç\n* **Birleştirme:** Başvuruların birleştirilmesine ve ekli listede belirtilen başvuruların 2023/3592 numaralı başvuru ile birleştirilmesine karar verilmiştir. [1, 2, 3]\n* **Gizlilik Talebi:** Kamuya açık belgelerde kimliğin gizli tutulması taleplerinin kabulüne karar verilmiştir. [1, 2]\n* **Makul Sürede Yargılanma Hakkı:** Başvuru yollarının (Tazminat Komisyonu) tüketilmemiş olması nedeniyle bu iddianın kabul edilemez olduğuna karar verilmiştir. [2, 3]\n* **Özel Hayata Saygı Hakkı:** Bu hakkın ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna ve Anayasa'nın 20. maddesinde güvence altına alınan özel hayata saygı hakkının ihlal edildiğine oybirliğiyle karar verilmiştir. [2, 5]\n* **Yeniden Yargılama:** İhlalin sonuçlarının ortadan kaldırılması için kararın bir örneğinin yeniden yargılama yapılmak üzere ilgili mahkemelere gönderilmesine karar verilmiştir. [2, 5]\n* **Tazminat Talepleri:** Yeniden yargılama yapılmasının yeterli bir giderim sağlayacağı anlaşıldığından başvurucuların tazminat taleplerinin reddine karar verilmiştir. [2, 5]\n* **Yargılama Giderleri:** Adli yardım taleplerinin kabulüne, harçların ve vekâlet ücretlerinin başvuruculara ödenmesine karar verilmiştir. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

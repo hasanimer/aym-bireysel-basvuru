@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2021/6840",
+ "karar_dosyasi": "kararlar/2026/2021-6840.md",
+ "kaynak_sha256": "8b64db53d124ef9197e2c3bca0144ff8b01b541113e4e0df5b113e9fe1ba1429",
+ "karar_tarihi": "2026-09-16",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru, mahpusun telefonla görüşme hakkının sınırlandırılması nedeniyle aile hayatına saygı hakkının ve haberleşme hürriyetinin ihlal edildiği iddialarına ilişkindir. [3]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [2]\n* Aile hayatına saygı hakkının ve haberleşme hürriyetinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** karar verilmiştir.\n* 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası uyarınca, tahsil edilmesi mağduriyete neden olacağından başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası.\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un 66. maddesi. [2, 5]\n* Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik'in 74. maddesi (özellikle 74. maddesinin 1. ve 2. fıkraları ile 2. fıkrasının \"o\" bendi). [3, 5]\n* Anayasa'nın 19. maddesi. [5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/6840**. [1]\n\n### Karar Tarihi\n**16/9/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c2",
+  "c4",
+  "c3",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

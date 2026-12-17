@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/29502",
+ "karar_dosyasi": "kararlar/2026/2021-29502.md",
+ "kaynak_sha256": "5531a9a9cc10ddebdbf9179142d3ad36c5952b0b77557fb33a55dca07d475e0e",
+ "karar_tarihi": "2026-07-01",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kolluk görevlilerince başvurucuya fiziksel ve sözlü şiddet uygulanması ve bu olay hakkında etkili bir ceza soruşturması yürütülmemesi nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [2, 3]\n\n### Sonuç\nKötü muamele yasağının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** ve yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n*   Anayasa'nın 15. maddesi\n*   Anayasa'nın 17. maddesi (özellikle birinci ve üçüncü fıkraları) [3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/29502. [1]\n\n### Karar Tarihi\n1/7/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c5",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

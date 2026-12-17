@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2023/15184",
+ "karar_dosyasi": "kararlar/2026/2023-15184.md",
+ "kaynak_sha256": "aae55d4850027659aaad815b3bb3338e5737a8abfc03a5c2dc765ae600bb40c9",
+ "karar_tarihi": "2026-02-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kamulaştırmasız el atma, kamulaştırmasız el atma tazminatının düşük belirlenmesi, tazminatın enflasyon karşısında değer kaybına uğraması, aleyhe yargılama giderine hükmedilmesi ve yargılamanın uzun sürmesi nedenleriyle mülkiyet hakkının ve adil yargılanma hakkının ihlal edildiği iddialarıdır. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Kamulaştırmasız el atma nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kamulaştırmasız el atma tazminatının düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Kamulaştırmasız el atma karşılığında hükmedilen tazminatın değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Aleyhe yargılama giderine hükmedilmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Kamulaştırmasız el atma karşılığında hükmedilen tazminatın değer kaybına uğratılması ve aleyhe yargılama giderine hükmedilmesi nedenleriyle mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere kararın ilgili mahkemelere **gönderilmesine**,\n* Başvurucuya net **50.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine,\n* Toplam **41.480,40 TL yargılama giderinin başvurucuya ödenmesine** oybirliğiyle karar verilmiştir. [3, 4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri. [2, 3, 4]\n* **Kanun Maddeleri:** \n  * 4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu.\n  * 9/1/2013 tarihli ve 6384 sayılı Tazminat Komisyonunun Görevleri ile Çalışma Usul ve Esasları Hakkında Kanun'un 5/A maddesi ve geçici 3. maddesi.\n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4, 2, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/15184. [1]\n\n### Karar Tarihi\n11/2/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c4",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

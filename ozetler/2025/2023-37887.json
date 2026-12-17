@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2023/37887",
+ "karar_dosyasi": "kararlar/2025/2023-37887.md",
+ "kaynak_sha256": "960542b03cdff8976a3edea4a317fc5612e4cacbc7a34a23a1172d60daa42cbe",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvurunun konusu, taşınmaza kamulaştırmasız el atılması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından aşağıdaki kararlar verilmiştir:\n* Başvurucunun adli yardım talebinin kabulüne,\n* Kamulaştırmasız el atma nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine,\n* Başvurucuya net 34.000 TL manevi tazminat ödenmesine, fazlaya ilişkin taleplerin reddine,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine,\n* Ödemelerin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına; ödemede gecikme olması hâlinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan maddeler\nKararda dayanılan maddeler şunlardır:\n* Anayasa'nın 13., 35. ve 46. maddeleri,\n* 4/11/1983 tarihli ve 2942 sayılı Kanun. [1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2023/37887. [1]\n\n### Karar tarihi\n24/12/2025. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

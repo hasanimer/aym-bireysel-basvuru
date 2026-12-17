@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2023/5433",
+ "karar_dosyasi": "kararlar/2026/2023-5433.md",
+ "kaynak_sha256": "437be52aece5687b6d98b5ba38c8b3948829265bc1e2b7db3b04c5d003729281",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan bilgiler aşağıda başlıklar halinde yer almaktadır:\n\n**Uyuşmazlık konusu**\n* Başvuru, istinaf başvuru süresinin gerekçesi açıklanmayan kararın tefhim edildiği tarihten başlatılarak hükmün kesinleştirilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu ayrıca, gerekçesi açıklanmamış kısa kararın tefhiminden itibaren istinaf süresinin başlatılıp kararın kesinleştirilmesi ve bu durumun tavzihi ile kesinleştirme şerhinin kaldırılması talebinin reddedilmesi nedeniyle mahkemeye erişim hakkı ve gerekçeli karar hakkının ihlal edildiğini ileri sürmüştür. [3]\n\n**Sonuç**\n* Başvurunun başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** ve yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [4]\n\n**Dayanılan maddeler**\n* Anayasa'nın 148. maddesinin üçüncü fıkrası.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 45. maddesinin (2) numaralı fıkrası.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 344. ve 346. maddeleri.\n* 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanunu'nun 363. ve 365. maddeleri. [2, 1]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru no**\n* 2023/5433. [1]\n\n**Karar tarihi**\n* 7/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

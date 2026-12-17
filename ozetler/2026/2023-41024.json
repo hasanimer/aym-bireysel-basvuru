@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/41024",
+ "karar_dosyasi": "kararlar/2026/2023-41024.md",
+ "kaynak_sha256": "02ce86b7f7c54103f4e6652a1df07c1fd9e6cd5a08e8c6270c61c0cf6f9a7990",
+ "karar_tarihi": "2026-06-30",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvurunun konusu; tutuklama tedbirinin hukuki olmaması, tutukluluğa itiraz incelemesinde alınan savcılık görüşünün bildirilmemesi nedeniyle kişi hürriyeti ve güvenliği hakkının, daha önce yargılamasına başlanan eylemlerle ilgili olarak yeniden soruşturma açılması nedeniyle de aynı fiil nedeniyle yeniden yargılanmama veya cezalandırılmama ilkesinin ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki hüküm kurulmuştur:\n* Kamuya açık belgelerde başvurucunun kimliğinin gizli tutulması talebinin **kabulüne**,\n* Tutuklamanın hukuki olmaması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Tutukluluğa itiraz incelemesinde alınan savcılık görüşünün bildirilmemesi dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Aynı fiil nedeniyle yeniden yargılanmama veya cezalandırılmama ilkesinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13. maddesi\n* Anayasa'nın 19. maddesi\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 100. maddesi\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 108. maddesi\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası [4, 7, 9, 8, 10, 5]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [2]\n\n### Başvuru No\n2023/41024. [2]\n\n### Karar Tarihi\n30/6/2026. [2, 5]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c8",
+  "c10",
+  "c14",
+  "c13",
+  "c9",
+  "c11",
+  "c12",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

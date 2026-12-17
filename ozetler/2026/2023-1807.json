@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2023/1807",
+ "karar_dosyasi": "kararlar/2026/2023-1807.md",
+ "kaynak_sha256": "31bac8f790e80404ed012a79c152338015f405b46099880596f4315acf34b88c",
+ "karar_tarihi": "2026-09-15",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; kişilik haklarını ihlal ettiği ileri sürülen internet içeriklerine erişimin engellenmesi ve/veya içeriğin çıkarılması yönündeki taleplerin reddedilmesi nedeniyle şeref ve itibar hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki hüküm kurulmuştur:\n* Başvuruların birleştirilmesine,\n* Şeref ve itibar hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 17. maddesiyle bağlantılı olarak Anayasa'nın 40. maddesinde güvence altına alınan etkili başvuru hakkının ihlal edildiğine,\n* Devam eden ihlallerin sonlandırılması için başvuruculara genel hukuk mahkemelerinde dava açma yolunun gösterilmesine,\n* Başvuruculara ekli listenin (F) sütununda gösterildiği şekliyle manevi tazminat ödenmesine, tazminata ilişkin diğer taleplerin reddine,\n* Ekli listenin (E) ve (G) sütunlarında gösterilen harç ve vekâlet ücretinden oluşan yargılama giderlerinin başvuruculara ödenmesine,\n* Ödemelerin kararın tebliğini takiben Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme olması hâlinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesi\n* Anayasa'nın 40. maddesi\n* 5651 sayılı İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun'un 9. maddesi [2, 6, 1, 3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/1807. [1]\n\n### Karar Tarihi\n15/9/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c2",
+  "c6",
+  "c3",
+  "c5",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

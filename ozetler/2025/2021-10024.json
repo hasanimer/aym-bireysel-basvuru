@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/10024",
+ "karar_dosyasi": "kararlar/2025/2021-10024.md",
+ "kaynak_sha256": "58c67a7c0095392523db239dc9ad1afe608b0d062e0903eb569b9948f0cdab98",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n**Başvuru No**\n* 2021/10024. [1]\n\n**Karar Tarihi**\n* 23/12/2025. [1, 2]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Uyuşmazlık Konusu**\n* Başvurucuların yakınlarının ölümüyle sonuçlanan terör saldırısında idarenin gerekli önlemleri almayarak yaşamı koruma yükümlülüğünü ihlal ettiği iddiası,\n* Açılan tam yargı davasında idarenin ağır hizmet kusurunu gösteren tespitlere rağmen İdare Mahkemesinin uyuşmazlığı sosyal risk kapsamında ele alması,\n* Hatay Valiliğine yöneltilen maddi tazminat talebinin süre aşımı gerekçesiyle reddedilmesi ve bu durumun mahkemeye erişim hakkını ihlal ettiği iddiası,\n* Tam yargı davasının uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddiası. [7, 3, 4, 10]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13. maddesi,\n* Anayasa'nın 17. maddesi (Yaşam hakkı),\n* Anayasa'nın 36. maddesi (Adil yargılanma hakkı / Mahkemeye erişim hakkı),\n* Anayasa'nın 148. ve 153. maddeleri,\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri,\n* 6384 sayılı Kanun'un geçici 2. maddesi. [4, 2, 9, 10]\n\n**Sonuç**\n* Yaşam hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının usul boyutunun **ihlal edildiğine**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Hatay İdare Mahkemesine (E.2014/1781, K.2015/763) **gönderilmesine**,\n* Başvurucuların tazminat taleplerinin **reddine**,\n* Toplam 40.487,60 TL yargılama giderinin başvuruculara **müştereken ödenmesine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2, 5, 3, 10, 9]",
+ "kaynak_parcalar": [
+  "c1",
+  "c12",
+  "c8",
+  "c9",
+  "c6",
+  "c4",
+  "c5",
+  "c10",
+  "c7",
+  "c11"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

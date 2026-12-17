@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2020/38668",
+ "karar_dosyasi": "kararlar/2026/2020-38668.md",
+ "kaynak_sha256": "05f1e9483437f7522c3dd3434023cc2ce307509c7684a9e18b5802f227b45dd2",
+ "karar_tarihi": "2026-05-20",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Uyuşmazlık konusu**\nEnerji nakil hattı geçirilmek suretiyle kamulaştırmasız el atılan taşınmaza ilişkin olarak açılan tazminat davasında, ağaç bedelinin düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasıdır. [3]\n\n**Sonuç**\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [4]\n* Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [4]\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Van Bölge Adliye Mahkemesi 1. Hukuk Dairesine iletilmesi için Bahçesaray Asliye Hukuk Mahkemesine **gönderilmesine** oybirliğiyle karar verilmiştir. [4]\n* Diğer ihlal iddiasının (aleyhe vekâlet ücretine yönelik iddianın) incelenmesine gerek olmadığına karar verilmiştir. [4]\n* Başvurucuların tazminat taleplerinin **reddine** karar verilmiştir. [4]\n* Toplam 40.446,90 TL yargılama giderinin başvuruculara müştereken ödenmesine karar verilmiştir. [4]\n\n**Dayanılan maddeler**\n* Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4, 5]\n\n**Bölüm/Genel Kurul**\nBirinci Bölüm. [1]\n\n**Başvuru no**\n2020/38668. [1]\n\n**Karar tarihi**\n20/5/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c6",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

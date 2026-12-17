@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2022/96328",
+ "karar_dosyasi": "kararlar/2026/2022-96328.md",
+ "kaynak_sha256": "f6873a852c5ec15a69cb5eebc0f6bed6dc2aafeeaf7e7b0de4673bb09fefe2bb",
+ "karar_tarihi": "2026-05-20",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nMaden sahası arama ruhsatı ihalesinin başvurucu üzerinde bırakılması sonrasında, keyfî ve subjektif değerlendirmelerle ihalenin uygun bulunmaması kararı nedeniyle açılan iptal davasında adil yargılanma hakkının ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Diğer ihlal iddialarının başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına**,\n* Kararın **oybirliğiyle** verilmesine hükmedilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 2., 5., 10., 13., 17., 36. ve 148. maddeleri. [4, 5, 6]\n* **Kanun ve Diğer Mevzuat Maddeleri:** 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi, Maden Sahaları İhale Yönetmeliği'nin 21. ve 22. maddeleri ile 2018/8 sayılı Cumhurbaşkanlığı Genelgesi. [9, 6]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/96328**. [1]\n\n### Karar Tarihi\n**20/5/2026**. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c9",
+  "c4",
+  "c6",
+  "c7",
+  "c2",
+  "c3",
+  "c8",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

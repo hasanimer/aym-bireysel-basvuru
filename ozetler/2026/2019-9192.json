@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2019/9192",
+ "karar_dosyasi": "kararlar/2026/2019-9192.md",
+ "kaynak_sha256": "facb7f8147dcc9cc27c375c9c6111dce859b2c43f0edb6dfcd7bba91f966765a",
+ "karar_tarihi": "2026-09-15",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucuların terör örgütüne üye olma suçundan verilen mahkûmiyet kararlarında, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların (özellikle ByLock programının örgütsel iletişimi sağlamak amacıyla kullanılıp kullanılmadığına ve bu kullanımın gizliliği sağlamak için haberleşme amacıyla gerçekleştirildiğinin ortaya konulmadığına yönelik itirazların) karşılanmaması nedeniyle gerekçeli karar hakkının ve adil yargılanma hakkının ihlal edildiği iddiaları ile başkaca temel hak ve özgürlüklerin ihlal edildiği iddialarına ilişkindir. [1, 4]\n\n### Sonuç\nMahkeme tarafından aşağıdaki şekilde hüküm kurulmuştur:\n* Başvuruların birleştirilmesine,\n* Talepte bulunan başvurucuların adli yardım taleplerinin kabulüne,\n* Kamuya açık belgelerde talepte bulunan başvurucunun kimliğinin gizli tutulması talebinin kabulüne,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın oy çokluğuyla kabul edilebilir olduğuna,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle oy birliğiyle kabul edilemez olduğuna,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının oy çokluğuyla ihlal edildiğine,\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mahkemelere gönderilmesine,\n* Başvurucuların tazminat taleplerinin reddine,\n* Vekille temsil edilen başvuruculara belirlenen vekâlet ücretleri ile harçların ödenmesine, ödemelerin Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına ve gecikme halinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2, 4]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan Anayasa ve kanun maddeleri şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi, 148. maddesi ve 153. maddesi. [2, 4, 3]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 46., 48., 50. ve 66. maddeleri. [2, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2019/9192**. [1, 4]\n\n### Karar Tarihi\n**15/9/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

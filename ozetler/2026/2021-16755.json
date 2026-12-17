@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/16755",
+ "karar_dosyasi": "kararlar/2026/2021-16755.md",
+ "kaynak_sha256": "860b850c28fad4f5d51a41cf2517a4351eb327ee89fcf0e66bf2fb26204e4ad0",
+ "karar_tarihi": "2026-02-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık, kesinleşmiş bir mahkeme (iptal) kararının idari makamlarca (Millî Eğitim Bakanlığı) uygulanmaması nedeniyle başvurucunun kararın icrası hakkının ihlal edildiği iddiasına ilişkindir. [3, 4, 7] Başvurucu, şube müdürü olarak görev yapmakta iken katıldığı maarif müfettişliği yazılı sınavı ve mülakatı sonrasında başarısız sayılmasına ilişkin işlemlerin mahkeme kararlarıyla iptal edilmesine rağmen, idarenin usulüne uygun bir yönetmelik çıkarıp yeniden mülakat düzenlemeyerek keyfî şekilde eylemsiz kaldığını ve kendisini müfettişlik kadrosuna atamadığını ileri sürmüştür. [6, 7, 8]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde oybirliğiyle şu kararlar verilmiştir:\n* Kararın icrası hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki kararın icrası hakkının **ihlal edildiğine**,\n* Yargı kararının en kısa sürede icra edilmesi (başvurucuya usulüne uygun çıkarılmış bir yönetmeliğe dayanılarak yeniden düzenlenecek bir mülakata girme hakkı sağlanması) için kararın bir örneğinin Millî Eğitim Bakanlığına **gönderilmesine**,\n* Başvurucuya net **50.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer (maddi tazminat) taleplerin **reddine**,\n* 487,60 TL harç ve 40.000 TL vekalet ücretinden oluşan toplam **40.487,60 TL yargılama giderinin başvurucuya ödenmesine**,\n* Ödemelerin, Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına; gecikme hâlinde yasal **faiz uygulanmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [2, 4]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 36. Maddesi** (Hak arama özgürlüğü ve adil yargılanma hakkı kapsamında kararın icrası hakkı)\n* **Anayasa'nın 125. [2, 5, 7, 10] Maddesi**\n* **Anayasa'nın 138. [7, 10] Maddesi**\n* **6216 sayılı Kanun'un 50. [5, 7] Maddesinin (1) Numaralı Fıkrası**\n* **652 sayılı KHK'nın Geçici 12. [4] Maddesi** [3, 7, 8]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/16755. [1]\n\n### Karar Tarihi\n11/2/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c12",
+  "c2",
+  "c11",
+  "c7",
+  "c5",
+  "c6",
+  "c4",
+  "c10",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

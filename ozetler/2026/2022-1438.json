@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/1438",
+ "karar_dosyasi": "kararlar/2026/2022-1438.md",
+ "kaynak_sha256": "16e92a792e50161ba0ceda6440db9134ec6eb92bb13443f61e697640d8c74ea9",
+ "karar_tarihi": "2026-03-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvuru No\nBaşvuru numarası 2022/1438'dir. [1]\n\n### Karar Tarihi\nKarar tarihi 11/3/2026'dır. [1, 4]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi Birinci Bölüm tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nBaşvuru; başvurucunun gözaltında tutulduğu sırada kolluk görevlileri tarafından darbedilmesi ve bu olay hakkında etkili bir soruşturma yürütülmemesi nedeniyle kötü muamele yasağının ihlal edildiği iddiası ile yasak usullerle elde edilen belgelerin ceza davasında hükme esas alınacak olması nedeniyle adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [2, 10]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 17. Maddesi:** Kötü muamele yasağının maddi ve usul boyutlarının ihlali kapsamında dayanılmıştır. [4, 6, 10]\n* **Anayasa'nın 5. Maddesi:** Devletin temel amaç ve görevleri kapsamında, Anayasa'nın 17. maddesiyle birlikte yorumlanarak etkili soruşturma yükümlülüğü çerçevesinde dayanılmıştır. [7, 8]\n* **Anayasa'nın 148. ve 153. Maddeleri:** İhlal kararının sonuçlarının ortadan kaldırılması ve giderim süreci kapsamında dayanılmıştır. [3]\n* **6216 Sayılı Kanun'un 50. ve 66. Maddeleri:** Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun kapsamında, ihlalin sonuçlarının giderilmesi ve yeniden soruşturma yapılması amacıyla dayanılmıştır. [3]\n\n### Sonuç\n* **Adli Yardım Talebi:** Kabul edilmiştir. [4, 6]\n* **Adil Yargılanma Hakkının İhlali İddiası:** Olağan başvuru yollarının (ceza davasının temyiz aşamasında olması nedeniyle) tüketilmemiş olması gerekçesiyle kabul edilemez bulunmuştur. [4, 10]\n* **Kötü Muamele Yasağının İhlali İddiası:** Kabul edilebilir bulunmuştur. [4, 6]\n* **Kötü Muamele Yasağının İhlali Kararı:** Anayasa'nın 17. maddesinde güvence altına alınan kötü muamele yasağının maddi ve usul boyutlarının ihlal edildiğine oybirliğiyle karar verilmiştir. [4]\n* **Yeniden Soruşturma:** Kötü muamele yasağı ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden soruşturma yapılmak üzere kararın bir örneğinin Küçükçekmece Cumhuriyet Başsavcılığına (Sor. No: 2021/27133) gönderilmesine karar verilmiştir. [4]\n* **Tazminat ve Giderler:** Başvurucuya net 40.000 TL manevi tazminat ile 40.000 TL vekâlet ücretinden oluşan yargılama giderinin ödenmesine hükmedilmiştir. [4]\n* **Bildirim:** Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c12",
+  "c13",
+  "c9",
+  "c7",
+  "c16",
+  "c10",
+  "c17",
+  "c11"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

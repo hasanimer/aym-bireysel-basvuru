@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/91649",
+ "karar_dosyasi": "kararlar/2026/2022-91649.md",
+ "kaynak_sha256": "eee214651a921296a825547c7bcc71e819fbfd1eea7a9789bdc52fb3804fe726",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun katıldığı bir protesto toplantısında elindeki taşı kolluk görevlilerine doğru atarak yaralayıcı madde kullandığı gerekçesiyle \"toplantıya silahla katılma\" suçundan mahkûm edilmesi nedeniyle toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiği iddiası ile istinaf incelemesinin duruşmasız olarak dosya üzerinden yapılması nedeniyle duruşmada hazır bulunma hakkının ihlal edildiği iddialarına ilişkindir. [1, 4, 5, 7]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oy birliğiyle alınan kararda:\n* Başvurucunun toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiğine ilişkin iddiasının açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Başvurucunun duruşmada hazır bulunma hakkının ihlal edildiğine ilişkin iddiasının açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa'nın ilgili maddeleri:** 34. madde (Toplantı ve gösteri yürüyüşü düzenleme hakkı), 36. madde (Adil yargılanma hakkı) ve 141. madde (Yargılamanın açık ve duruşmalı yapılması ilkesi). [7, 4]\n* **Kanun maddeleri:** 6/10/1983 tarihli ve 2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu’nun 32. maddesinin birinci fıkrası ile 33. maddesinin birinci fıkrasının (a) bendi. [6, 7]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [2]\n\n### Başvuru No\n**2022/91649**. [2]\n\n### Karar Tarihi\n**22/7/2026**. [2, 4]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c4",
+  "c8",
+  "c6",
+  "c3",
+  "c5",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

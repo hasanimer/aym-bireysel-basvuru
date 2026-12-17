@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/48227",
+ "karar_dosyasi": "kararlar/2026/2021-48227.md",
+ "kaynak_sha256": "2175b5a6f2e2edf52a25f2d87c03b25d429578bac5f426a9bdbdd2c8b9a1b431",
+ "karar_tarihi": "2026-04-21",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; helikopter kazası neticesinde meydana gelen ölüm olayına ilişkin yürütülen soruşturmanın etkili olmaması nedeniyle yaşam hakkının usul boyutunun ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından verilen hüküm ve sonuçlar şu şekildedir:\n* E. Havacılık A.Ş. ile K. Havacılık A.Ş.nin yetkilileri yönünden başvurunun incelenmesinin sürdürülmesini haklı kılan bir neden görülmemesi nedeniyle **DÜŞMESİNE**,\n* Meteoroloji Genel Müdürlüğü ile Devlet Hava Meydanları İşletmesi Genel Müdürlüğü ve Sivil Havacılık Genel Müdürlüğü personeli yönünden başvurunun başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* E. [4] İnşaat A.Ş.nin yetkilileri yönünden başvurunun incelenmesinin sürdürülmesini haklı kılan bir neden görülmemesi nedeniyle **DÜŞMESİNE**,\n* Yargılama giderlerinin başvurucular üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan Anayasa ve kanun maddeleri şunlardır:\n* **Anayasa'nın 5. Maddesi** (\"Devletin temel amaç ve görevleri\")\n* **Anayasa'nın 17. [5] Maddesi** (\"Kişinin dokunulmazlığı, maddi ve manevi varlığı\" - birinci fıkrası)\n* **6216 Sayılı Kanun'un 50. [5] Maddesi** (Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un \"Kararlar\" başlıklı maddesinin 5 numaralı fıkrası)\n* **Anayasa Mahkemesi İçtüzüğü'nün 80. [5] Maddesi** (\"Düşme kararı\" başlıklı maddesinin 1 ve 2 numaralı fıkraları)\n* **2920 Sayılı Türk Sivil Havacılık Kanunu** (Özellikle 100. maddesi ve ilgili diğer hükümleri) [5, 6, 7, 10]\n\n### Bölüm/Genel Kurul\nBaşvuru, Anayasa Mahkemesi **Birinci Bölüm** tarafından incelenmiş ve karara bağlanmıştır. [1]\n\n### Başvuru No\nBaşvuru numarası **2021/48227**'dir. [1]\n\n### Karar Tarihi\nKarar tarihi **21/4/2026**'dır. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c10",
+  "c13",
+  "c14",
+  "c11",
+  "c9",
+  "c5",
+  "c12",
+  "c3",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

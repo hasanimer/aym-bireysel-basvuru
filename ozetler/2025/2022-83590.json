@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/83590",
+ "karar_dosyasi": "kararlar/2025/2022-83590.md",
+ "kaynak_sha256": "07ca4872398162dd6a21a6313b0d198381331328f56aa43106cf567802f6f11d",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurucu hakkında, kandaki alkol miktarını belirleyen cihazı (alkolmetreyi) kullanmayı kabul etmediği gerekçesiyle idari para cezası verilmesi ve sürücü belgesine iki yıl süreyle el konulması üzerine yapılan itirazların reddedilmesidir. [3, 5] Başvuru; kararın sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının, delillerin hatalı değerlendirilmesi nedeniyle de hakkaniyete uygun yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [5]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **KABULÜNE**,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [2, 4, 7]\n\n### Dayanılan Maddeler\n* Türkiye Cumhuriyeti Anayasası'nın 36. maddesi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası.\n* 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu'nun 48. maddesinin dokuzuncu fıkrası.\n* 5326 sayılı Kabahatler Kanunu'nun 28/8-a maddesi. [6, 7, 2, 5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/83590**. [1]\n\n### Karar Tarihi\n**24/12/2025**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c3",
+  "c4",
+  "c2",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

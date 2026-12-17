@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2021/46193",
+ "karar_dosyasi": "kararlar/2026/2021-46193.md",
+ "kaynak_sha256": "c4c348f5c898f4aae4a133b1d6a250d9bc681bff3b41da0d7eeb77394ae5b043",
+ "karar_tarihi": "2026-05-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\n\nUyuşmazlık konusu, Ankara Tren Garı önünde gerçekleşen canlı bomba saldırısı sonucu meydana gelen ölüm olayından doğan zararların tazmini talebiyle açılan tam yargı davasında, hükmedilen manevi tazminat miktarının yetersiz bulunması ve davanın kısmen reddedilmesi nedeniyle adil yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [1, 3, 7, 8]\n\n**Sonuç**\n\nAnayasa Mahkemesi, adil yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** ve yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar vermiştir. [4]\n\n**Dayanılan Maddeler**\n\nMetinde başvurucunun adil yargılanma hakkının ihlal edildiği iddiasına ve Anayasa Mahkemesi tarafından yapılan değerlendirmelere yer verilmiş olmakla birlikte, kararın dayandırıldığı spesifik bir Anayasa veya kanun madde numarasına doğrudan yer verilmemiştir. [1, 7, 2, 3, 4, 5, 6, 8, 9] Karar gerekçesinde yalnızca 5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun'a atıfta bulunulmuştur. [3]\n\n**Bölüm/Genel Kurul**\n\nİkinci Bölüm. [2]\n\n**Başvuru No**\n\n2021/46193. [2]\n\n**Karar Tarihi**\n\n18/5/2026. [2, 4]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c6",
+  "c9",
+  "c3",
+  "c5",
+  "c8",
+  "c4",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

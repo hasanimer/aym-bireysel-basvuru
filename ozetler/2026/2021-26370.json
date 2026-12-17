@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/26370",
+ "karar_dosyasi": "kararlar/2026/2021-26370.md",
+ "kaynak_sha256": "e2cbcadddcb0a53aeb2e6ff55eb8f0515b2c76ba41eae800bb4812f091da11a9",
+ "karar_tarihi": "2026-01-29",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık konusu**\n* Başvuru, tam yargı davasının süresinde açılmadığı gerekçesiyle reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucular, yakınlarının sokağa çıkma yasağı sürecindeki olaylarda hayatını kaybetmesi nedeniyle uğradıkları maddi ve manevi zararların tazmini istemiyle dava açmış; ancak bu dava dilekçe ret kararı sonrası yenileme dilekçesinin süresinde verilmediği gerekçesiyle süre aşımından reddedilmiştir. [1] Başvurucular, dilekçe ret kararının tebliğ edildiği vekilin adresine yapılan tebligatın usulsüz olduğunu ve dosyada bildirilen diğer vekilin adresine tebligat yapılması gerektiğini ileri sürerek mahkemeye erişim hakkı ile gerekçeli karar hakkının ihlal edildiğini iddia etmiştir. [2]\n\n**Sonuç**\n* Kamuya açık belgelerde başvurucuların kimliğinin gizli tutulması talebinin KABULÜNE,\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle KABUL EDİLEMEZ OLDUĞUNA,\n* Yargılama giderlerinin başvurucular üzerinde BIRAKILMASINA OYBİRLİĞİYLE karar verilmiştir. [3]\n\n**Dayanılan maddeler**\n* Anayasa'nın 13. maddesi,\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 3., 14. ve 15. maddeleri,\n* 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu'nun 11. ve 21. maddeleri. [2, 1, 3]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru no**\n* 2021/26370. [1]\n\n**Karar tarihi**\n* 29/1/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

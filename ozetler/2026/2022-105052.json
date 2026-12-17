@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2022/105052",
+ "karar_dosyasi": "kararlar/2026/2022-105052.md",
+ "kaynak_sha256": "9bf14a4e8cefe96885d823eda95a06a887b5e176dcc1461e76f88b83b50bafd1",
+ "karar_tarihi": "2026-04-08",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru, adli yardım talebinin reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin geçici olarak kabulüne karar verilmiştir. [2]\n* Başvurunun süre aşımı nedeniyle **kabul edilemez** olduğuna karar verilmiştir. [2]\n* Adli yardım talebinin kabulü ile geçici olarak muaf tutulan 664,10 TL harçtan ibaret yargılama giderinin başvurucudan tahsiline oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (1) numaralı fıkrası ve 344. maddesi.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 47. maddesinin (5) numaralı fıkrası. [1, 2]\n* Anayasa Mahkemesi İçtüzüğü'nün 64. maddesinin (1) numaralı fıkrası. [2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/105052. [1]\n\n### Karar Tarihi\n8/4/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

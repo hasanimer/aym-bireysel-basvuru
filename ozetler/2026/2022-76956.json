@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/76956",
+ "karar_dosyasi": "kararlar/2026/2022-76956.md",
+ "kaynak_sha256": "6b11e88f5f97bc5ff988f6d7558be129fa588269a2d99d248eaf21628a00d758",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; emniyet hizmetleri sınıfından genel idare hizmetleri sınıfına atama yapılması sonucunda, bedeli ödenen silahların (Canik TP-9 marka zatî demirbaş silahı ve Browning marka şahsi silah) iade edilmemesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nBaşvurunun, ihlalin ve sonuçlarının ortadan kalkmış olması nedeniyle **DÜŞMESİNE** ve yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [2, 3]\n\n### Dayanılan Maddeler\n*   **Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun:** 6216 sayılı Kanun'un 48. maddesinin (5) numaralı fıkrası. [3]\n*   **Anayasa Mahkemesi İçtüzüğü:** İçtüzük'ün 80. maddesinin (1) numaralı fıkrasının (c) bendi ile (2) numaralı fıkrası. [3]\n*   **Diğer Kanun ve KHK Hükümleri:** 697 sayılı Olağanüstü Hal Kapsamında Bazı Tedbirler Alınması Hakkında Kanun Hükmünde Kararname ve Olağanüstü Hal İşlemleri İnceleme Komisyonu Kurulması Hakkında Kanun Hükmünde Kararnamenin Değiştirilerek Kabul Edilmesine Dair Kanun'un 10/A maddesinin (6) numaralı fıkrası. [1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/76956. [1]\n\n### Karar Tarihi\n17/6/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

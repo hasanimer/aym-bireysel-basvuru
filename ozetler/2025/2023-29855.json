@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2023/29855",
+ "karar_dosyasi": "kararlar/2025/2023-29855.md",
+ "kaynak_sha256": "41d571792f67e3b010686ee88d1c4c13cdf582bf434b41ab00fd89d78bcae72e",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru, kamu kurumlarından olan alacağın değer kaybına uğratılması veya uğratılarak ödenmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucu Ali Ayyıldız yönünden başvurunun **işlemden kaldırılmasına**,\n* Diğer başvurucular yönünden mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Samsun 2. [2, 3] Asliye Hukuk Mahkemesine (E.2021/689, K.2022/439) **gönderilmesine**,\n* Başvurucuların tazminat talebinin **reddine**,\n* Toplam 41.480,40 TL yargılama giderinin başvuruculara **müştereken ödenmesine**,\n* Ödemelerin Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme olması hâlinde yasal faiz **uygulanmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 35. [2, 3], 148. ve 153. maddeleri. [2]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası, 50. ve 66. maddeleri; 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'un 26. maddesi. [3, 2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/29855. [1]\n\n### Karar Tarihi\n23/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

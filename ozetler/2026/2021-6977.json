@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/6977",
+ "karar_dosyasi": "kararlar/2026/2021-6977.md",
+ "kaynak_sha256": "4ce1c74e2cbe5cff02e054124e3a6675048646a2314b644fefde93c7f5777660",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru, ödeme emirlerinin iptali için açılan davada davanın açılmamış sayılmasına karar verilmesi nedeniyle mahkemeye erişim hakkının ve mülkiyet hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n**Sonuç**\n* Adli yardım talebinin GEÇİCİ OLARAK KABULÜNE,\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın KABUL EDİLEBİLİR OLDUĞUNA,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle KABUL EDİLEMEZ OLDUĞUNA,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının İHLAL EDİLMEDİĞİNE,\n* Adli yardım talebinin kabulü ile geçici olarak muaf tutulan 487,60 TL harçtan ibaret yargılama giderinin başvurucudan TAHSİLİNE,\n* Kararın bir örneğinin Adalet Bakanlığına GÖNDERİLMESİNE OYBİRLİĞİYLE karar verilmiştir. [5]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13. ve 36. maddeleri,\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 139., 149., 150., 320., 335. ve 339. maddeleri. [4, 6, 2, 3, 5, 8, 9, 10]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/6977. [1]\n\n**Karar Tarihi**\n* 5/5/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c3",
+  "c6",
+  "c11",
+  "c7",
+  "c8",
+  "c10",
+  "c9",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

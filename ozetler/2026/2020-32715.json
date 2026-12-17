@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2020/32715",
+ "karar_dosyasi": "kararlar/2026/2020-32715.md",
+ "kaynak_sha256": "fc20e9e55c17133f4fa3033e354b7fdc704ba18cc0f1a8646f56cf1799a2f9dd",
+ "karar_tarihi": "2026-03-04",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Sunulan karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde belirtilmiştir:\n\n### Başvuru No\nBaşvuru numarası 2020/32715'tir. [1]\n\n### Karar Tarihi\nKarar tarihi 4/3/2026'dır. [1, 2, 3]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi Birinci Bölüm tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kötü muameleye maruz kalma riski bulunan ülkeye sınır dışı etme kararı verilmesi nedeniyle kötü muamele yasağının, idari gözetim altında tutmanın hukuki olmaması nedeniyle kişi hürriyeti ve güvenliği hakkının, sınır dışı etme davasında bazı usul güvencelerine aykırı davranılması nedeniyle de adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan maddeler şunlardır:\n* **Anayasa'nın 15. maddesi** (Temel hak ve hürriyetlerin kullanılmasının durdurulması),\n* **Anayasa'nın 17. maddesinin üçüncü fıkrası** (Kötü muamele yasağı),\n* **6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası** (Adli yardım ve yargılama giderlerinden muafiyet),\n* **6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu’nun 54. maddesinin (1) numaralı fıkrasının (b) ve (d) bentleri** ile **57. maddesi**,\n* **Anayasa Mahkemesi İçtüzüğü’nün 73. maddesi**. [4, 3, 5, 6, 1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki hüküm kurulmuştur:\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Başvurucunun kimliğinin niteliği gereği **resen gizli tutulmasına**,\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**, ancak Anayasa'nın 17. maddesinin üçüncü fıkrasında güvence altına alınan kötü muamele yasağının **ihlal edilmediğine**,\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Adil yargılanma hakkının ihlal edildiğine ilişkin iddianın konu bakımından yetkisizlik nedeniyle **kabul edilemez olduğuna**,\n* Sınır dışı etme işlemine ilişkin verilen tedbir kararının **sonlandırılmasına**,\n* Kararın birer örneğinin İçişleri Bakanlığı Göç İdaresi Başkanlığına ve Adalet Bakanlığına **gönderilmesine**,\n* Adli yardımı kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar verilmiştir. [3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c7",
+  "c4",
+  "c6",
+  "c2",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

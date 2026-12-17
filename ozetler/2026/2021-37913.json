@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/37913",
+ "karar_dosyasi": "kararlar/2026/2021-37913.md",
+ "kaynak_sha256": "6ffbcb28a07590a7554efb74a331390d206c9543ae3a293f04cc192ddec0d001",
+ "karar_tarihi": "2026-01-28",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; infaz hâkimliğine yapılan şikâyetin esasa girilmeden reddedilmesi nedeniyle masumiyet karinesi ile bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu, hakkında henüz kesinleşmiş bir mahkûmiyet kararı bulunmadığı hâlde nakil talebinin reddine ilişkin kararın ekindeki bilgi formunda \"aktif örgüt üyesi\" ifadesinin kullanılması nedeniyle masumiyet karinesinin ihlal edildiğini ileri sürmüş; bu duruma karşı İnfaz Hâkimliğine yaptığı şikâyetin ise esasa girilmeden reddedilmesi nedeniyle haklarının ihlal edildiğini belirtmiştir. [3, 5, 7]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde oybirliğiyle şu kararlar verilmiştir:\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Masumiyet karinesi ile bağlantılı etkili başvuru hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 36. ve 38. maddelerinde güvence altına alınan masumiyet karinesi ile bağlantılı olarak Anayasa’nın 40. maddesinde güvence altına alınan etkili başvuru hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin ihlal sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Tekirdağ 2. [2] İnfaz Hâkimliğine (E.2021/1634, K.2021/2120) **gönderilmesine**,\n* Başvurucunun tazminat taleplerinin **reddine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\nKararda dayanılan anayasal ve yasal maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (Hak arama hürriyeti), 38. maddesi (Masumiyet karinesi) ve 40. maddesi (Temel hak ve hürriyetlerin korunması / Etkili başvuru hakkı). [2, 7]\n* **Kanun Maddeleri:** 4675 sayılı İnfaz Hâkimliği Kanunu'nun 1., 4., 5. ve 6. maddeleri; 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 8. maddesi; 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4, 5, 10, 8]\n\n### Bölüm/Genel Kurul\nBaşvuru, Anayasa Mahkemesi **Birinci Bölüm** tarafından incelenmiş ve karara bağlanmıştır. [1]\n\n### Başvuru No\nBaşvuru numarası **2021/37913**'tür. [1]\n\n### Karar Tarihi\nKarar tarihi **28/1/2026**'dır. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c11",
+  "c5",
+  "c9",
+  "c2",
+  "c8",
+  "c6",
+  "c10",
+  "c7",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

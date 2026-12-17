@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2023/2942",
+ "karar_dosyasi": "kararlar/2026/2023-2942.md",
+ "kaynak_sha256": "17e3e3911c87a803c4f6e3999477af193163a0d053674fd29cae9ef038777514",
+ "karar_tarihi": "2026-07-01",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvurunun konusu; kamulaştırma bedelinin düşük belirlenmesi, kamulaştırma bedelinin tespiti ve tescil davasında hükmedilen bedelin değer kaybına uğratılması nedenleriyle mülkiyet hakkının ihlal edildiği iddiasıdır. [1] Ayrıca, birleştirilen 2024/3374 numaralı bireysel başvuru kapsamında makul sürede yargılanma hakkının ihlal edildiği iddiası da uyuşmazlık konusunu oluşturmaktadır. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Başvuruların birleştirilmesine,\n* Kamulaştırma bedelinin düşük belirlendiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Kamulaştırma bedelinin değer kaybına uğradığına ilişkin iddianın **kabul edilebilir olduğuna**,\n* 2024/3374 numaralı bireysel başvurudaki makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Kamulaştırma bedelinin değer kaybına uğratılması nedeniyle Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması için **yenien yargılama yapılmak üzere** ilgili mercilere gönderilmesine,\n* Başvurucuların tazminat taleplerinin **reddine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 9/1/2013 tarihli ve 6384 sayılı Tazminat Komisyonunun Görevleri ile Çalışma Usul ve Esasları Hakkında Kanun. [2, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/2942 (2023/11339 ve 2024/3374 numaralı başvurular ile birleştirilmiştir). [1, 2]\n\n### Karar Tarihi\n1/7/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c4",
+  "c2",
+  "c3",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

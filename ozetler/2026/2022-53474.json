@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/53474",
+ "karar_dosyasi": "kararlar/2026/2022-53474.md",
+ "kaynak_sha256": "43766014e769f7bbe6ac6b65f1755d092c0f9de556902350026777fdbc1c671e",
+ "karar_tarihi": "2026-03-04",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; terör örgütüne üye olma suçundan verilen mahkûmiyet kararlarında, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların (özellikle ByLock programının örgütsel iletişimi sağlamak amacıyla kullanıldığına dair delillere ve değerlendirmelere yönelik itirazların) karşılanmaması nedeniyle gerekçeli karar hakkının ve Anayasa'da güvence altına alınan diğer hak ve özgürlüklerin ihlal edildiği iddialarıdır. [1, 4]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Adli yardım ve kamuya açık belgelerde kimliklerin gizlenmesi taleplerinin **kabulüne**,\n* Anayasa'nın 36. maddesinde düzenlenen adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin, gerekçeli karar hakkı ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** ilgili mahkemelere gönderilmesine,\n* Başvurucuların tazminat taleplerinin **reddine**,\n* Belirlenen vekâlet ücretleri ile harçların başvuruculara ödenmesine ve gecikme durumunda yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [2, 4, 3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (adil yargılanma / gerekçeli karar hakkı), Anayasa'nın 38. maddesi (suçta ve cezada kanunilik ilkesi), Anayasa'nın 148. ve 153. maddeleri. [2, 4, 3]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/53474. [1]\n\n### Karar Tarihi\n4/3/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

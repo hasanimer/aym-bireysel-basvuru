@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/53271",
+ "karar_dosyasi": "kararlar/2025/2023-53271.md",
+ "kaynak_sha256": "b35c934e3942c60138acabfa6dcf90a821e488eaddfdfb36c2d8bf778c43f118",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\n\nUyuşmazlık; yolcu taşımacılığı faaliyeti kapsamında verilen geçici çalışma izin belgeleri ile güzergâh izin belgelerinin yenilenmemesi, M serisi plakaların seriden plakaya dönüştürülerek tescil kayıtlarının silinmesi ve bu işlemlere karşı açılan iptal davalarının reddedilmesi neticesinde mülkiyet hakkı ile hakkaniyete uygun yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1, 7]\n\n**Sonuç**\n\nAnayasa Mahkemesi 23/12/2025 tarihinde oybirliğiyle şu kararları vermiştir:\n* Başvuruların konu yönünden hukuki irtibat nedeniyle birleştirilmesine,\n* Başvurucu Hasan Ertürk'ün adli yardım talebinin kabulüne,\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle kabul edilemez olduğuna,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın konu bakımından yetkisizlik nedeniyle kabul edilemez olduğuna,\n* Adli yardım talebi kabul edilen başvurucuların yargılama giderlerini ödemekten tamamen muaf tutulmasına karar vermiştir. [1, 4]\n\n**Dayanılan Maddeler**\n\n* **Anayasa Maddeleri:** Anayasa'nın 35. maddesi (Mülkiyet hakkı) ve Anayasa'nın 148. maddesinin dördüncü fıkrası. [4, 5, 3]\n* **Kanun Maddeleri:** 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası, 3/7/2005 tarihli ve 5393 sayılı Belediye Kanunu'nun 15. maddesinin birinci fıkrasının (f) bendi, 10/7/2004 tarihli ve 5216 sayılı Büyükşehir Belediyesi Kanunu'nun ek 2. maddesi ve 2886 sayılı Devlet İhale Kanunu'nun 1. ve 2. maddeleri. [4, 8, 9, 10]\n\n**Bölüm/Genel Kurul**\n\nİkinci Bölüm. [1]\n\n**Başvuru No**\n\n2023/53271 (Bu başvuru ile birleştirilen diğer başvuru numaraları: 2023/53274, 2023/53278, 2023/53280, 2023/53282, 2023/53284, 2023/53287, 2023/53292, 2023/53295). [1]\n\n**Karar Tarihi**\n\n23/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c9",
+  "c10",
+  "c13",
+  "c12",
+  "c11",
+  "c5",
+  "c3",
+  "c4",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

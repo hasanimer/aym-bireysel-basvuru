@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/46340",
+ "karar_dosyasi": "kararlar/2026/2022-46340.md",
+ "kaynak_sha256": "14540ff76a6634b2903708c0706a27e70c832efb50bd53a44edd49700f6b433a",
+ "karar_tarihi": "2026-04-09",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvuru No\n2022/46340 [1]\n\n### Karar Tarihi\n9/4/2026 [1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm [1]\n\n### Uyuşmazlık Konusu\nBaşvurucunun, kapatılan bir şirket bünyesinde kesintisiz çalıştığının tespiti ve yatırılmayan sigorta primlerinin yatırılması talebiyle açtığı hizmet tespiti davasında, uyuşmazlığın esasına yönelik bir inceleme yapılmadan dava şartı yokluğu gerekçesiyle davanın reddedilmesi; sonrasında idari mercilere ve idare mahkemesine yapılan başvurularda da tanık ve sair deliller gözetilmeksizin, sadece yazılı kayıt ve defterlerin esas alınarak talebin reddedilmesi nedeniyle adil yargılanma hakkı kapsamındaki karar hakkının ihlal edildiği iddiasıdır. [3, 7, 5, 2, 6]\n\n### Dayanılan Maddeler\n* **Anayasa Maddesi:** Anayasa'nın 36. maddesi (Ayrıca giderim bölümünde Anayasa'nın 148. ve 153. maddelerine atıfta bulunulmuştur). [4, 5]\n* **Kanun ve KHK Maddeleri:** \n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri\n  * 670 sayılı KHK'nın 5. maddesi\n  * 675 sayılı KHK'nın 16. maddesi\n  * 7036 sayılı İş Mahkemeleri Kanunu'nun 5. maddesi [4, 3, 5, 7]\n\n### Sonuç\n* Karar hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle karar verilmiştir. [4]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki karar hakkının **İHLAL EDİLDİĞİNE** oybirliğiyle karar verilmiştir. [4]\n* Kararın bir örneğinin, karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **İstanbul 19. İş Mahkemesine GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [4]\n* Başvurucunun tazminat talebinin **REDDİNE** oybirliğiyle karar verilmiştir. [4]\n* Toplam 40.664,10 TL yargılama giderinin başvurucuya **ÖDENMESİNE** oybirliğiyle karar verilmiştir. [4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c7",
+  "c6",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

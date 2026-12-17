@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/66676",
+ "karar_dosyasi": "kararlar/2026/2023-66676.md",
+ "kaynak_sha256": "390144bda32a188e913b28dd558a845fd9a5163175359f7a47e75f85c6b7cf41",
+ "karar_tarihi": "2026-10-07",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; başvurucuların tutuklama tedbirinin hukuki olmaması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir. [2] Başvurucular, tutuklama nedenleri ve kuvvetli belirti ortaya konulmadan gerekçesiz olarak tutuklandıklarını ileri sürmüşlerdir. [6]\n\n### Sonuç\n* Tutuklamanın hukuki olmaması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle karar verilmiştir. [4]\n* Adli yardım talebi kabul edilen başvurucuların, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası uyarınca yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMALARINA** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. ve 19. maddeleri (özellikle 19. maddesinin birinci, ikinci ve üçüncü fıkraları). [4, 6, 9]\n* **Kanun Maddeleri:** \n  * 5271 sayılı Ceza Muhakemesi Kanunu'nun 100. maddesi (özellikle 100/3 maddesi) ve 101. maddesi.\n  * 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası.\n  * 6415 sayılı Terörizmin Finansmanının Önlenmesi Hakkında Kanun. [5, 6, 8, 9, 4, 10]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/66676** (2023/66684 numaralı başvuru ile birleştirilmiştir). [1, 3]\n\n### Karar Tarihi\n**7/10/2026**. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c18",
+  "c27",
+  "c17",
+  "c22",
+  "c19",
+  "c24",
+  "c23",
+  "c26"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/36714",
+ "karar_dosyasi": "kararlar/2026/2020-36714.md",
+ "kaynak_sha256": "5eccf2a098d4f4e40479092fd44837ee367b2b4f33480ba3fbd4157632730fdb",
+ "karar_tarihi": "2026-05-20",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "İletilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvurunun konusu, ceza soruşturması kapsamında başvurucunun mal varlığına uygulanan elkoyma tedbiri nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu; mal varlığına uygulanan elkoyma tedbiri, emekli maaşına bloke konulması ve avukatına bıraktığı vekâletname üzerinde bloke bulunması nedenleriyle mülkiyet hakkı, adil yargılanma hakkı ile suçta ve cezada kanunilik ilkesinin ihlal edildiğini ileri sürmüştür. [3]\n\n**Sonuç**\n* Başvurunun başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [5]\n\n**Dayanılan Maddeler**\n* **Anayasa:** Anayasa'nın 148. maddesinin üçüncü fıkrası. [2]\n* **Kanunlar ve KHK:** \n  * 30/11/2011 tarihli ve 6216 sayılı Kanun'un 45. maddesinin (2) numaralı fıkrası.\n  * 5271 sayılı Ceza Muhakemesi Kanunu'nun 98, 128, 141 ve 142. maddeleri.\n  * 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 97. maddesinin dördüncü fıkrası.\n  * 668 sayılı Olağanüstü Hal Kapsamında Alınması Gereken Tedbirler ile Bazı Kurum ve Kuruluşlara Dair Düzenleme Yapılması Hakkında Kanun Hükmünde Kararname'nin 3. maddesinin (1) numaralı fıkrasının (ı) bendi. [2, 3, 4, 5, 7, 9]\n\n**Bölüm/Genel Kurul**\n* Anayasa Mahkemesi **Birinci Bölüm**. [1]\n\n**Başvuru No**\n* Başvuru Numarası: **2020/36714**. [1]\n\n**Karar Tarihi**\n* **20/5/2026**. [1, 3, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c10",
+  "c9",
+  "c2",
+  "c11",
+  "c3",
+  "c4",
+  "c6",
+  "c5",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

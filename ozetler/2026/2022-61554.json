@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/61554",
+ "karar_dosyasi": "kararlar/2026/2022-61554.md",
+ "kaynak_sha256": "ae9b0d1e50fede65fd12187fc2e8da3fc090fddcd86277f5da642ddec5dcd17f",
+ "karar_tarihi": "2026-01-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru, tapu iptali ve tescil davasında tereke temsilcisinin temyiz dilekçesinin reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\nAnayasa Mahkemesi, mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** ve yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar vermiştir. [8]\n\n**Dayanılan Maddeler**\n*   **Anayasa'nın:**\n    *   \"Temel hak ve hürriyetlerin korunması\" başlıklı 40. maddesi,\n    *   \"Hak arama hürriyeti\" başlıklı 36. maddesi,\n    *   \"Temel hak ve hürriyetlerin sınırlanması\" başlıklı 13. maddesi. [3, 5]\n*   **Kanunların:**\n    *   4721 sayılı Türk Medeni Kanunu'nun 640. maddesi ve 431. ile 422. maddeleri,\n    *   6100 sayılı Hukuk Muhakemeleri Kanunu'nun 341. ve 361. maddeleri ile 150. maddesi. [3, 9, 6]\n\n**Bölüm/Genel Kurul**\nBirinci Bölüm. [1]\n\n**Başvuru No**\n2022/61554. [1]\n\n**Karar Tarihi**\n14/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c5",
+  "c2",
+  "c8",
+  "c9",
+  "c3",
+  "c12",
+  "c6",
+  "c11"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

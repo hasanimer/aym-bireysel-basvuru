@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2021/3822",
+ "karar_dosyasi": "kararlar/2026/2021-3822.md",
+ "kaynak_sha256": "1b4984cf04663d96eca69845068aaf0d00179b3f1b76452243800f0a8dbf3542",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık; kat karşılığı inşaat yapımı ve gayrimenkul satış vaadi sözleşmesi kapsamında, ceza koşulu olarak kararlaştırılan bir miktar paranın ödenmesi talebiyle açılan davanın reddedilmesi, sözleşmeye aykırı davranıldığı iddiasıyla ipoteklerin fekki ve ceza koşulu talepleri, hukuk kurallarının açık bir biçimde hatalı uygulanması nedeniyle hakkaniyete uygun yargılanma hakkının ihlal edildiği iddiası ile yargılamanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [2, 7]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki hüküm kurulmuştur:\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın konu bakımından yetkisizlik nedeniyle **kabul edilemez olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucular üzerinde **bırakılmasına** karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Türkiye Cumhuriyeti Anayasası'nın 35. maddesi ve 148. maddesinin dördüncü fıkrası.\n* 22/11/2001 tarihli ve 4721 sayılı Türk Medeni Kanunu'nun 2. maddesi.\n* 9/1/2013 tarihli ve 6384 sayılı Avrupa İnsan Hakları Mahkemesine Yapılmış Bazı Başvuruların Tazminat Ödenmek Suretiyle Çözümüne Dair Kanun'un geçici 2. maddesi (28/3/2023 tarihli ve 7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik çerçevesinde). [3, 7, 4, 5, 8]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/3822. [1]\n\n### Karar Tarihi\n21/7/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c8",
+  "c5",
+  "c3",
+  "c4",
+  "c7",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

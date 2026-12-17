@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2020/23324",
+ "karar_dosyasi": "kararlar/2026/2020-23324.md",
+ "kaynak_sha256": "a138436f634663d2ed1d3eda2df44e3f55a23cb503a423177aa8a24636a020c0",
+ "karar_tarihi": "2026-03-12",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Başvuru No\n2020/23324. [1]\n\n### Karar Tarihi\n12/3/2026. [1, 4]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Uyuşmazlık Konusu\nBaşvurucunun infaz kurumunda askeri nizamda, ayakta ve avluda sayım yapılması şeklindeki uygulamaya karşı çıkarak oturma eylemi yapması gerekçesiyle üç ay süreyle ziyaretten men cezası alması ve bu doğrultuda aile hayatına saygı hakkı, kötü muamele yasağı ile adil yargılanma hakkının ihlal edildiğini ileri sürmesidir. [1, 3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13. maddesi.\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 43. maddesinin (2) numaralı fıkrasının (a) bendi. [2, 1, 3]\n* Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik'in 34. maddesinin (8) numaralı fıkrası.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'un 339. maddesinin (2) numaralı fıkrası. [3, 4]\n\n### Sonuç\n* Başvurucunun ödeme gücünden yoksun olması nedeniyle adli yardım talebinin **kabulüne**,\n* Aile hayatına saygı hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [3, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2023/88358",
+ "karar_dosyasi": "kararlar/2026/2023-88358.md",
+ "kaynak_sha256": "cada05bcb761da993194c074b78ae3db847032ce3f8cca12501b582dd016e2ab",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru; terör örgütüne üye olma suçundan verilen mahkûmiyet kararında, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların (özellikle ByLock programının örgütsel iletişimi sağlamak amacıyla kullanıldığına dair delillere ve değerlendirmelere yönelik itirazların) karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [1, 2] Ayrıca başvuruda; makul sürede yargılanma hakkı, silahların eşitliği ve çelişmeli yargılama ilkeleri ile suçta ve cezada kanunilik ilkesi gibi başkaca temel hak ve özgürlüklerin de ihlal edildiği iddiaları uyuşmazlık konusunu oluşturmaktadır. [1, 2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde oybirliğiyle şu kararlar verilmiştir:\n* Adli yardım ve kimlik gizliliği talebinde bulunan başvurucuların bu taleplerinin **kabulüne**,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Suçta ve cezada kanunilik ilkesi ile silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddianın **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** ilgili mahkemelere gönderilmesine,\n* Başvurucuların tazminat taleplerinin **reddine** karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (Adil yargılanma hakkı / Gerekçeli karar hakkı) ile Anayasa'nın 148. ve 153. maddeleri. [2, 4, 3]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/88358. [1]\n\n### Karar Tarihi\n18/6/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

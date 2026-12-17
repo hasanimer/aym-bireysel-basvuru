@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2023/54578",
+ "karar_dosyasi": "kararlar/2026/2023-54578.md",
+ "kaynak_sha256": "7c593f7778638b1427ce1b1bcaba9d1d2d1418d91ce32c65a2f0eb515b5819cd",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru; idari para cezasının iptal edilmesi talebiyle sulh ceza hâkimliğine yapılan başvuruda, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ve adil yargılanma hakkının farklı güvencelerinin ihlal edildiği iddiasına ilişkindir. [1] Başvurucu, mobilya işiyle uğraştığı için temas ettiği malzemeler nedeniyle alkol tespiti yapılmış olabileceğini, hastanede yapılan kan testi sonucunda alkollü olmadığının ortaya çıktığını belirterek uygulanan idari yaptırımların kaldırılmasını talep etmiştir. [1, 3]\n\n### Sonuç\nBaşvurunun, başvuru hakkının kötüye kullanılması nedeniyle **REDDİNE**; yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [2] Başvurucu aleyhine disiplin para cezasına hükmedilmesine gerek görülmemiştir. [2]\n\n### Dayanılan maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un **51. maddesi**. [2]\n* Anayasa Mahkemesi İçtüzüğü'nün **83. maddesi** ve **59. maddesinin (5) numaralı fıkrası**. [2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2023/54578. [1]\n\n### Karar tarihi\n5/5/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

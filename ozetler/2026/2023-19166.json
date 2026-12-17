@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2023/19166",
+ "karar_dosyasi": "kararlar/2026/2023-19166.md",
+ "kaynak_sha256": "544701106f13ec16538a1ccc05ebccb99bcc54035590c2244d22bfed447e598a",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Belirtilen karar metni doğrultusunda hazırlanan bilgiler aşağıda sunulmuştur:\n\n### Başvurunun Konusu\nBaşvuru, ceza infaz kurumunda yazılan bir dilekçede yer alan ifadeler nedeniyle başvurucuya disiplin cezası verilmesinin ifade özgürlüğünü ihlal ettiği iddiasına ilişkindir. [1] Ayrıca başvurucu, transseksüel birey olması nedeniyle kendisine sıcak su verilmediğini ve kaloriferlerin yakılmadığını belirterek kötü muamele yasağının ihlal edildiğini; infaz hâkimliğindeki yargılama sürecinde ise savunma hakkının kısıtlandığını ileri sürerek adil yargılanma hakkının ihlal edildiğini iddia etmiştir. [3]\n\n### Sonuç\n* **İfade Özgürlüğü Yönünden:** İfade özgürlüğünün ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3]\n* **Kötü Muamele Yasağı Yönünden:** Kötü muamele yasağının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [3]\n* **Adil Yargılanma Hakkı Yönünden:** Adil yargılanma hakkının ihlal edildiğine ilişkin iddianın **incelenmesine gerek olmadığına** oybirliğiyle karar verilmiştir. [3]\n* **Giderim ve Tazminat:** Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Silivri 1. İnfaz Hâkimliğine gönderilmesine; başvurucuya net **20.000 TL manevi tazminat ödenmesine**, maddi tazminat talebinin ise reddine oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 26. maddesi (İfade özgürlüğü), Anayasa'nın 148. ve 153. maddeleri. [2, 3]\n* **Kanun Maddeleri:** \n  * 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 37. maddesi, 40. maddesinin (2) numaralı fıkrasının (e) bendi.\n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4, 1, 2, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/19166. [1]\n\n### Karar Tarihi\n22/7/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c5",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

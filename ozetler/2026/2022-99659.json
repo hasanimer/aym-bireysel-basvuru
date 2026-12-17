@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/99659",
+ "karar_dosyasi": "kararlar/2026/2022-99659.md",
+ "kaynak_sha256": "86c8a6396147d5608cf61b22ee591f97ec27395ee69fe6d564e05025ec8f1c46",
+ "karar_tarihi": "2026-04-08",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Belirtilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun istifa dilekçesinin irade fesadı (baskı ve tehdit) altında düzenlendiği gerekçesiyle açtığı işe iade davasında, davanın sonucuna etkili iddiaların kararda karşılanmaması nedeniyle gerekçeli karar hakkının ve uzun süren yargılama nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddialarıdır. [3, 6] Ayrıca taraflar arasında iş sözleşmesinin hangi tarafça feshedildiği noktasında da uyuşmazlık bulunmaktadır. [1, 5]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Diyarbakır Bölge Adliye Mahkemesi 8. [4, 7, 6] Hukuk Dairesine iletilmek üzere Batman 1. İş Mahkemesine **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* Toplam 40.664,10 TL yargılama giderinin başvurucuya **ödenmesine** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (Adil yargılanma hakkı ve gerekçeli karar hakkı kapsamında), Anayasa'nın 148. ve 153. maddeleri. [4, 6, 7]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4] \n*(Metinde ayrıca davanın geçmişine ilişkin olarak 4857 sayılı İş Kanunu'nun 20. maddesi ile 7244 sayılı Kanun'un 9. maddesine de değinilmiştir). [5]*\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [2]\n\n### Başvuru No\n2022/99659. [2]\n\n### Karar Tarihi\n8/4/2026. [2, 4]",
+ "kaynak_parcalar": [
+  "c4",
+  "c1",
+  "c2",
+  "c7",
+  "c3",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

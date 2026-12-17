@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/62793",
+ "karar_dosyasi": "kararlar/2026/2021-62793.md",
+ "kaynak_sha256": "0291b9e775b8471777971ce6d11c4d2bf2dfa6e6004f6b6caf8572fde5c17e5d",
+ "karar_tarihi": "2026-01-13",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak başvurunun detayları aşağıda başlıklar halinde sunulmuştur:\n\n**Başvuru No**\n* 2021/62793. [1]\n\n**Karar Tarihi**\n* 13/1/2026. [1, 2]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Uyuşmazlık Konusu**\n* Başvuru, ceza davasında karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [5] Başvurucu, subay olarak görev yapmakta iken FETÖ/PDY terör örgütüne üye olma suçundan mahkûm edilmiş; bu mahkûmiyete esas alınan ankesörlü/sabit hatlardan aranma (HTS) kayıtlarına ve analizlerine yönelik savunma ve itirazlarının mahkemece karşılanmadığını ileri sürmüştür. [2, 5, 6, 8]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36. maddesi (Adil yargılanma hakkı kapsamındaki gerekçeli karar hakkı). [2, 8]\n* Anayasa'nın 141., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 210. ve 217. maddeleri. [4, 8, 9]\n\n**Sonuç**\n* **Kabul Edilebilirlik:** Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna oybirliğiyle karar verilmiştir. [2]\n* **İhlal Kararı:** Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının ihlal edildiğine Ömer ÇINAR'ın karşıoyu ve oyçokluğuyla karar verilmiştir. [2]\n* **Diğer İddialar:** Diğer ihlal iddiasının (hakkaniyete uygun yargılanma hakkı) incelenmesine gerek olmadığına oybirliğiyle karar verilmiştir. [2, 10]\n* **Yeniden Yargılama:** Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İstanbul 37. Ağır Ceza Mahkemesine (E.2018/35, K.2019/195) gönderilmesine karar verilmiştir. [2]\n* **Tazminat:** Başvurucunun tazminat talebinin reddine karar verilmiştir. [2]\n* **Yargılama Giderleri:** 487,60 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 40.487,60 TL yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c9",
+  "c10",
+  "c8",
+  "c2",
+  "c3",
+  "c4",
+  "c5",
+  "c6",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

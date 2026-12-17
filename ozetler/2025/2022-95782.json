@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/95782",
+ "karar_dosyasi": "kararlar/2025/2022-95782.md",
+ "kaynak_sha256": "89e558ef838babc3f70111d9add5245a2b4391654cd12e733ca3adf7f699be1d",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvuru No\nBaşvuru numarası 2022/95782'dir. [1]\n\n### Karar Tarihi\nKarar tarihi 24/12/2025'tir. [1]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi Birinci Bölüm tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; ceza infaz kurumunda hükümlü olarak bulunan başvurucunun, kuruma verdiğini iddia ettiği bazı dilekçelerin kurum tarafından ilgili mercilere iletilmediği ve kaybolduğu gerekçesiyle yaptığı şikâyetin infaz hâkimliğince reddedilmesi üzerine adil yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [1, 2]\n\n### Dayanılan Maddeler\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun’un 48. maddesinin (2) numaralı fıkrası. [2]\n* Anayasa’nın 148. maddesinin dördüncü fıkrası.\n* 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası. [2, 3]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Adil yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

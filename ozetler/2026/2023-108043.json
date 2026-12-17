@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2023/108043",
+ "karar_dosyasi": "kararlar/2026/2023-108043.md",
+ "kaynak_sha256": "3c131e3afccd012f282ae6ca25581ab0189f2d62bceb77cdeccf877cd4a8f56b",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Başvurunun Konusu ve İhlal İddiaları\nBaşvuru; konutu terk etmeme şeklindeki adli kontrol tedbirinin hukuka aykırı olması ve soruşturma dosyasına erişimin kısıtlanması nedenleriyle kişi hürriyeti ve güvenliği hakkı ile seyahat hürriyeti ve adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [2, 5, 6]\n\n### Sonuç\nAnayasa Mahkemesi oybirliğiyle şu kararları vermiştir:\n* Konutu terk etmeme şeklindeki adli kontrol tedbirinin hukuki olmaması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [6]\n* Soruşturma dosyasına erişimin kısıtlanması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [6]\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına karar verilmiştir. [6]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13. ve 19. maddeleri (özellikle 19. maddesinin üçüncü ve sekizinci fıkraları).\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 109. maddesi (özellikle 109. maddesinin 3. fıkrasının \"a\" ve \"j\" bentleri).\n* 5271 sayılı Kanun'un 153. maddesinin (2), (3) ve (4) numaralı fıkraları, 157. maddesi, 260. maddesinin (1) numaralı fıkrası ve 267. maddesi. [5, 6, 7, 4]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/108043. [1]\n\n### Karar Tarihi\n3/3/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c3",
+  "c5",
+  "c7",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

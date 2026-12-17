@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2025/23644",
+ "karar_dosyasi": "kararlar/2025/2025-23644.md",
+ "kaynak_sha256": "0cb88f2bb36bb3ea33e9de776cb8eb0696aa25ae5b5ac30bd58800eeed028068",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; taşınmaza kamulaştırma yapılmadan el atılması, bunun karşılığında hükmedilen tazminatın enflasyon karşısında değer kaybına uğratılması ve yargılamanın uzun sürmesidir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirmeler neticesinde şu hüküm ve sonuçlara varılmıştır:\n* **Kabul Edilebilirlik Yönünden:**\n  * 2025/33661 numaralı bireysel başvuru yönünden kamulaştırmasız el atma nedeniyle mülkiyet hakkının ihlal edildiği iddiasının *süre aşımı nedeniyle kabul edilemez olduğuna*,\n  * Diğer başvurular yönünden kamulaştırmasız el atma nedeniyle mülkiyet hakkının ihlal edildiği iddiasının *kabul edilebilir olduğuna*,\n  * Kamulaştırmasız el atma karşılığında hükmedilen tazminatın değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiği iddiasının *kabul edilebilir olduğuna*,\n  * 2025/23644, 2025/40382, 2025/40384 ve 2025/45590 numaralı başvurular yönünden makul sürede yargılanma hakkının ihlal edildiği iddiasının *başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna* karar verilmiştir. [2, 4, 3]\n* **Esas ve Giderim Yönünden:**\n  * Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının hem kamulaştırmasız el atma nedeniyle hem de tazminatın değer kaybına uğratılması nedeniyle *ihlal edildiğine* oybirliğiyle karar verilmiştir. [2, 3, 4]\n  * Kararın bir örneğinin, mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere ilgili mahkemelere gönderilmesine hükmedilmiştir. [4]\n  * Başvuruculara ekli listede belirtilen miktarlarda manevi tazminat, başvuru harçları ve vekâlet ücretinin ödenmesine, diğer tazminat taleplerinin ise reddine karar verilmiştir. [4]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan anayasal ve yasal maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri. [2, 4]\n* **Kanun Maddeleri:** \n  * 4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu.\n  * 9/1/2013 tarihli ve 6384 sayılı Tazminat Komisyonunun Görevleri ile Çalışma Usul ve Esasları Hakkında Kanun'un 5/A maddesi ve geçici 3. maddesi (7499 sayılı Kanun ile yapılan değişiklikler dahil).\n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2, 3, 4]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **İkinci Bölüm** tarafından verilmiştir. [1]\n\n### Başvuru No\nBaşvuru numarası **2025/23644**'tür (Aralarında bağlantı bulunan diğer başvurular bu dosya ile birleştirilmiştir). [1]\n\n### Karar Tarihi\nKarar tarihi **23/12/2025**'tir. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

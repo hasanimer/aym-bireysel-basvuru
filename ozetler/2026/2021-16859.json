@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2021/16859",
+ "karar_dosyasi": "kararlar/2026/2021-16859.md",
+ "kaynak_sha256": "e6f70a5ffac9897236697a1a58fb4c35efd7daa1a81111c32f3c0e26545618e3",
+ "karar_tarihi": "2026-05-20",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\nBir bankaya elkoyma sürecinde verilen iptale ilişkin yargı kararı sonrası hissedarların zararının tazminine ilişkin alacağın enflasyon karşısında değer kaybına uğratılmasıdır. [2]\n\n**Sonuç**\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna oybirliğiyle karar verilmiştir. [3]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine oybirliğiyle karar verilmiştir. [3]\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İstanbul 12. İdare Mahkemesine (E.2020/217, K.2021/324) gönderilmesine oybirliğiyle karar verilmiştir. [3]\n* Başvurucunun tazminat taleplerinin reddine oybirliğiyle karar verilmiştir. [3]\n* 487,60 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 40.487,60 TL yargılama giderinin başvurucuya ödenmesine oybirliğiyle karar verilmiştir. [3]\n* Ödemelerin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, ödemede gecikme olması hâlinde bu sürenin sona erdiği tarihten ödeme tarihine kadar geçen süre için yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 35. maddesi, 148. maddesi ve 153. maddesi.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 4/12/1984 tarihli ve 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun'un 4. maddesi. [3, 2]\n\n**Bölüm/Genel Kurul**\nBirinci Bölüm. [1]\n\n**Başvuru No**\n2021/16859. [1]\n\n**Karar Tarihi**\n20/5/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

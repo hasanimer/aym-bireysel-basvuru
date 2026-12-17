@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2021/3673",
+ "karar_dosyasi": "kararlar/2026/2021-3673.md",
+ "kaynak_sha256": "bb2b90c42a4bdaf70f0a093062b0fb4888e1a8f7780a817d8431843de6e9557a",
+ "karar_tarihi": "2026-03-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Uyuşmazlık Konusu**\n* Başvuru, üyesi olduğu sendikanın rehberlik öğretmenlerine ilişkin olarak aldığı karar üzerine nöbet görevini yerine getirmeyen kamu görevlisinin disiplin cezası (aylıktan kesme) ile cezalandırılması nedeniyle sendika hakkının ihlal edildiği iddiasına ilişkindir. [1, 6]\n\n**Sonuç**\n* Sendika hakkının ihlal edildiğine ilişkin iddianın KABUL EDİLEBİLİR OLDUĞUNA,\n* Anayasa’nın 51. maddesinde güvence altına alınan sendika hakkının İHLAL EDİLDİĞİNE,\n* Kararın bir örneğinin sendika hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İzmir 6. [3] İdare Mahkemesine GÖNDERİLMESİNE,\n* Toplam 40.487,60 TL yargılama giderinin başvurucuya ÖDENMESİNE,\n* Kararın bir örneğinin Adalet Bakanlığına GÖNDERİLMESİNE OYBİRLİĞİYLE karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 51. maddesi,\n* Anayasa'nın 148. ve 153. maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri,\n* 14/7/1965 tarihli ve 657 sayılı Devlet Memurları Kanunu'nun 26. maddesi ile 125. maddesinin birinci fıkrasının (C) bendinin (a) alt bendi. [3, 5, 4]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [2]\n\n**Başvuru No**\n* 2021/3673. [2]\n\n**Karar Tarihi**\n* 11/3/2026. [2, 3]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c7",
+  "c3",
+  "c5",
+  "c4",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

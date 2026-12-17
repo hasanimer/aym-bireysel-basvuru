@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/79028",
+ "karar_dosyasi": "kararlar/2025/2022-79028.md",
+ "kaynak_sha256": "382e1d44a991f8b6f5489ea2edbeb266302216f48dbbd3452ef281b65ab601a8",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; ceza davasında başvurucuların duruşmada bizzat hazır bulunma taleplerinin reddedilerek ses ve görüntü aktarımı (SEGBİS) suretiyle duruşmaya uzaktan katılımlarının sağlanması nedeniyle duruşmada hazır bulunma hakkının ihlal edildiği iddiasıdır. [6] Ayrıca başvurucuların soruşturma ve kovuşturma evrelerinde gerçekleştirilen işlemler nedeniyle başka temel haklarının ihlal edildiğine ilişkin şikâyetleri de uyuşmazlık kapsamındadır. [6]\n\n### Sonuç\n* **Birleştirme Kararı:** 2022/79044 ve 2022/82201 numaralı başvuruların, konu yönünden hukuki irtibat nedeniyle 2022/79028 numaralı başvuru ile birleştirilmesine,\n* **Kabul Edilebilirlik:** Duruşmada hazır bulunma hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**, adil yargılanma hakkı kapsamı dışında kalan diğer ihlal iddialarının (makul sürede yargılanma, müdafi yardımından yararlanma, eşitlik ilkesi, kişi hürriyeti ve güvenliği, kötü muamele yasağı ve mülkiyet hakkı) kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* **Esas Yönünden:** Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki duruşmada hazır bulunma hakkının **İHLAL EDİLDİĞİNE**,\n* **Diğer İddialar:** Adil yargılanma hakkı kapsamındaki diğer ihlal iddialarının (müdafi yardımından yararlanma, tanık sorgulama, isnadı öğrenme, gerekçeli karar, hakkaniyete uygun yargılanma ve mahkemeye erişim hakları) ayrıca **İNCELENMESİNE GEREK OLMADIĞINA**,\n* **Yeniden Yargılama:** Kararın bir örneğinin, duruşmada hazır bulunma hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Iğdır 1. [2, 4, 5, 3] Ağır Ceza Mahkemesine (E.2017/40, K.2018/55) **GÖNDERİLMESİNE**,\n* **Tazminat:** Başvurucuların maddi ve manevi tazminat taleplerinin **REDDİNE**,\n* **Yargılama Giderleri:** 664,10 TL harcın başvurucular Mehmet Dağlı ve Gökhan Karasu'ya ayrı ayrı, 40.000 TL vekâlet ücretinin ise bu başvuruculara müştereken **ÖDENMESİNE**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 196. maddesi [2, 3, 5]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/79028 (2022/79044 ve 2022/82201 numaralı başvurular ile birleştirilmiştir). [1, 4]\n\n### Karar Tarihi\n23/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c7",
+  "c4",
+  "c5",
+  "c2",
+  "c6",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/16161",
+ "karar_dosyasi": "kararlar/2026/2022-16161.md",
+ "kaynak_sha256": "3b4277e39f99e40b9f88dcec86e12c2fe835e7c0bfc366be3ccd2cc10b36e714",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, başvurucu hakkında tesis edilen sınır dışı edilme kararı nedeniyle aile hayatına saygı hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n### Sonuç\n* Başvurucunun aile hayatına saygı hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [5]\n* Anayasa'nın 20. maddesinde güvence altına alınan aile hayatına saygı hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [5]\n* Kararın bir örneğinin, aile hayatına saygı hakkının ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** Gaziantep 1. İdare Mahkemesine gönderilmesine oybirliğiyle karar verilmiştir. [5]\n* Toplam 40.664,10 TL yargılama giderinin (664,10 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine oybirliğiyle karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 20. maddesi (Aile hayatına saygı hakkı) ile Anayasa'nın 148. ve 153. maddeleri. [3, 5]\n* **Kanun Maddeleri:** \n  * 4/4/2013 tarihli ve 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu'nun 52. maddesi ile 54. maddesinin (1) numaralı fıkrasının (d) bendi.\n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2, 3, 5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2022/16161**. [1]\n\n### Karar Tarihi\n**10/2/2026**. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c3",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

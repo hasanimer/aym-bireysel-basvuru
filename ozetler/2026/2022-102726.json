@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/102726",
+ "karar_dosyasi": "kararlar/2026/2022-102726.md",
+ "kaynak_sha256": "e761a1bd6917804881a655e2765b648810b2cb6351fbf4f57828dd7231530e50",
+ "karar_tarihi": "2026-05-12",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "İletilen karar metnine dayanarak hazırlanan yanıt aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvurucunun, suç işlemek amacıyla kurulan örgüte üye olmamakla birlikte bilerek ve isteyerek yardım etme suçundan mahkûm edilmesi nedeniyle ifade ve basın özgürlüklerinin ihlal edildiği iddialarıdır. [1]\n\n**Sonuç**\n* İfade ve basın özgürlüklerinin ihlal edildiğine ilişkin iddiaların **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Adil yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması sebebiyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Anayasa’nın 26. ve 28. maddelerinde güvence altına alınan ifade ve basın özgürlüklerinin **İHLAL EDİLMEDİĞİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13., 26. ve 28. maddeleri,\n* Avrupa İnsan Hakları Sözleşmesi'nin 6. maddesi,\n* 5237 sayılı Türk Ceza Kanunu'nun 220. maddesinin (7) numaralı fıkrası. [2, 5, 4]\n\n**Bölüm/Genel Kurul**\n* Genel Kurul. [1]\n\n**Başvuru No**\n* 2022/102726. [1]\n\n**Karar Tarihi**\n* 12/5/2026. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c11",
+  "c6",
+  "c5",
+  "c7",
+  "c8",
+  "c10",
+  "c9",
+  "c4",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

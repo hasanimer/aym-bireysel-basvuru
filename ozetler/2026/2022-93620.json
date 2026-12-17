@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/93620",
+ "karar_dosyasi": "kararlar/2026/2022-93620.md",
+ "kaynak_sha256": "dfd52fb15a74771532dd1ad99781709f5f76285414e01ba8b5e2a279c0aea9d4",
+ "karar_tarihi": "2026-05-20",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun karar sonucunu değiştirebilecek nitelikteki esaslı iddialarının karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiası ile adil yargılanma hakkının diğer güvencelerinin ihlal edildiği iddialarına ilişkindir. [5] Başvuru, olay tarihinde uzman çavuş olarak görev yapan başvurucunun 15 Temmuz 2016 gecesi Kars'ta gerçekleşen darbe teşebbüsü eylemlerine katıldığı gerekçesiyle anayasal düzeni ortadan kaldırmaya teşebbüs etme suçuna yardım eden sıfatıyla cezalandırılması sürecindeki yargılamayı kapsamaktadır. [4, 5]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde:\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **İHLAL EDİLMEDİĞİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Türkiye Cumhuriyeti Anayasası'nın 36. maddesi. [3, 7, 10]\n\n### Bölüm/Genel Kurul\n* Birinci Bölüm. [1]\n\n### Başvuru No\n* 2022/93620 (2015/15377 sayılı başvuru ile birleştirilmiştir). [1, 6]\n\n### Karar Tarihi\n* 20/5/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c10",
+  "c4",
+  "c2",
+  "c7",
+  "c9",
+  "c5",
+  "c6",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

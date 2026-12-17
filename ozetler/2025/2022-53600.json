@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2022/53600",
+ "karar_dosyasi": "kararlar/2025/2022-53600.md",
+ "kaynak_sha256": "0ffefd38f360a9e694f83eb070d60c26f1376c8200647411c8ab545dbee16dbd",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvuru, ödeme emrinin iptali için idare aleyhine açılan davada adli yardım talebinin reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Başvurunun **düşmesine**,\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası uyarınca tahsil edilmesi mağduriyetine neden olacağından adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 48. maddesinin (5) numaralı fıkrası. [2]\n* Anayasa Mahkemesi İçtüzüğü'nün 80. maddesinin (1) numaralı fıkrasının (ç) bendi ve (2) numaralı fıkrası.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi İkinci Bölüm. [1]\n\n### Başvuru No\n2022/53600. [1]\n\n### Karar Tarihi\n23/12/2025. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

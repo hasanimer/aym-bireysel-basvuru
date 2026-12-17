@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/94380",
+ "karar_dosyasi": "kararlar/2026/2022-94380.md",
+ "kaynak_sha256": "53b1a4263d2e19e0ee1b201d3d0dc982f9e4280a8fa97ae7b07279d85fec13c8",
+ "karar_tarihi": "2026-01-13",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Uyuşmazlık Konusu**\n* Başvurucunun, askerî birimlerce açılan keyfî ateş sonucu uğradığını iddia ettiği zararın tazmin edilmesi talebiyle açtığı tam yargı (tazminat) davasında hakkaniyete aykırı karar verilmesi ve yapılan kanun yolu başvurusunun gerekçesiz kararla reddedilmesi ile bu süreçte idari eylem ile yaralanma olayı arasında illiyet bağının kurulup kurulamayacağı hususudur. [2, 5, 7]\n\n**Sonuç**\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [4]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 141. maddesinin üçüncü fıkrası\n* Anayasa'nın 148. maddesinin dördüncü fıkrası [4, 5]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm [1]\n\n**Başvuru No**\n* 2022/94380 [1]\n\n**Karar Tarihi**\n* 13/1/2026 [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c7",
+  "c5",
+  "c3",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2020/37818",
+ "karar_dosyasi": "kararlar/2026/2020-37818.md",
+ "kaynak_sha256": "fe0aeddd212d311cbeb18ded5c0d944f92c5fbffd79dacbfff9eeb4f211a9985",
+ "karar_tarihi": "2026-04-22",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2020/37818. [1]\n\n### Karar Tarihi\n22/4/2026. [1]\n\n### Uyuşmazlık Konusu\nBaşvuru, kamulaştırmasız el atma nedeniyle açılan davada başvurucu lehine hükmedilen tazminata yönelik olarak, mahkeme hükmü kesinleşmeksizin başlatılan icra takibinin durdurulması nedeniyle mülkiyet ve adil yargılanma haklarının ihlal edildiği iddialarına ilişkindir. [2, 4]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 46. maddesi. [4]\n* Anayasa Mahkemesi İçtüzüğü'nün 80. maddesinin (1) numaralı fıkrasının (c) bendi.\n* 2942 sayılı Kamulaştırma Kanunu'nun geçici 14. maddesi. [4, 2]\n\n### Sonuç\n* Başvurunun, ihlalin ve sonuçlarının ortadan kalkmış olması nedeniyle **DÜŞMESİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

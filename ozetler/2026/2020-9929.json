@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2020/9929",
+ "karar_dosyasi": "kararlar/2026/2020-9929.md",
+ "kaynak_sha256": "91f897bfe3ff9da673f5c79f4793012439ae9108cd2bbc5ecdaf78b481e84444",
+ "karar_tarihi": "2026-07-01",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu, ceza infaz kurumunda tutuklu olarak bulunan başvurucuya yabancı dilde yazılmış bir gazetenin temin edilmemesi ve ailesi tarafından posta yoluyla gönderilen yabancı dilde yazılmış bazı dergilerin teslim edilmemesi nedenleriyle ifade özgürlüğünün ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından verilen karar ve hükümler şu şekildedir:\n* Başvurucunun adli yardım talebinin kabulüne,\n* İfade özgürlüğünün ihlal edildiği iddialarının kabul edilebilir olduğuna,\n* Anayasa’nın 26. maddesinde güvence altına alınan ifade özgürlüğünün ihlal edildiğine,\n* Kararın bir örneğinin ifade özgürlüğünün ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Silivri 3. [2, 5] İnfaz Hâkimliğine gönderilmesine,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 26., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun’un 50. ve 66. maddeleri.\n* 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 3., 62. ve 62. maddesinin dördüncü fıkrası. [2, 3, 6, 7]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2020/9929. [1]\n\n### Karar Tarihi\n1/7/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c3",
+  "c5",
+  "c2",
+  "c6",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

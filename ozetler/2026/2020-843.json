@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2020/843",
+ "karar_dosyasi": "kararlar/2026/2020-843.md",
+ "kaynak_sha256": "f0b28a194a4cd4967e8174715e8629b703de033ece97f183aaccb6516a823499",
+ "karar_tarihi": "2026-03-04",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\n* Kat karşılığı inşaat sözleşmesi nedeniyle açılan tapu iptali ve tescil davasına konu taşınmaz üzerindeki ihtiyati tedbirin uzun süre devam etmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiası. [1]\n* Yargılamanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddiası. [1]\n\n### Sonuç\n* Başvuruların (2020/843 ve 2020/27351) birleştirilmesine oybirliğiyle karar verilmiştir. [2, 3]\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna oybirliğiyle karar verilmiştir.\n* 2020/27351 numaralı başvuru yönünden makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın, başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine oybirliğiyle karar verilmiştir. [2]\n* Başvuruculara ekli listenin (G) sütununda gösterilen miktarda manevi tazminat ödenmesine, tazminata ilişkin diğer (maddi tazminat) taleplerin reddine oybirliğiyle karar verilmiştir. [2]\n* Ekli listenin (E) sütunundaki harçların ve (H) sütunundaki vekâlet ücretinin başvuruculara ödenmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi (Mülkiyet hakkı).\n* 9/1/2013 tarihli ve 6384 sayılı Avrupa İnsan Hakları Mahkemesine Yapılmış Bazı Başvuruların Tazminat Ödenmek Suretiyle Çözümüne Dair Kanun'un geçici 2. maddesi (7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik çerçevesinde). [2, 3]\n\n### Bölüm/Genel Kurul\n* Birinci Bölüm. [1]\n\n### Başvuru No\n* 2020/843 (2020/27351 numaralı başvuru ile birleştirilmiştir). [1, 2]\n\n### Karar Tarihi\n* 4/3/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

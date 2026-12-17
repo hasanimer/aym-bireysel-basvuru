@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/7",
+ "karar_dosyasi": "kararlar/2026/2022-7.md",
+ "kaynak_sha256": "24a0418e454a8bb5ad236c55c560fc4604bb9b6afd7155bcbbf710c5982b060a",
+ "karar_tarihi": "2026-03-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Başvurunun Konusu**\nBaşvuru; havalimanı görevlisinin tekerlekli sandalye kullanan kişiyi gelen yolcu salonu dışına çıkarma konusunda siyasi saik güderek gerekli yardımda bulunmaması ve olayla ilgili etkili bir ceza soruşturması yürütülmemesi nedenleriyle kötü muamele yasağı ile ayrımcılık yasağının ihlal edildiği iddialarına ilişkindir. [2]\n\n**İhlal İddiaları**\nBaşvurucu; kötü muamele ve ayrımcılık yasağı, adil yargılanma ve etkili başvuru haklarının ihlal edildiğini ileri sürmüştür. [7]\n\n**Hüküm ve Sonuç**\nBaşvurunun açıkça dayanaktan yoksun olması nedeniyle KABUL EDİLEMEZ OLDUĞUNA oy çokluğuyla karar verilmiştir. [5] Yargılama giderlerinin başvurucu üzerinde bırakılmasına hükmedilmiştir. [5]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 17. maddesi (maddi ve manevi varlığın korunması ve geliştirilmesi hakkı, kötü muamele yasağı). [5, 7]\n* Anayasa'nın 15. maddesi. [7]\n* Anayasa'nın 5. maddesi. [9]\n\n**Bölüm/Genel Kurul**\nBirinci Bölüm. [1]\n\n**Başvuru No**\n2022/7. [1]\n\n**Karar Tarihi**\n11/3/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c11",
+  "c6",
+  "c9",
+  "c4",
+  "c5",
+  "c8",
+  "c10",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2023/68802",
+ "karar_dosyasi": "kararlar/2026/2023-68802.md",
+ "kaynak_sha256": "ab78491e2e8e437b0dcdcdbc187979f9081e9bfc34c03e6a87acb0f379363bf3",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvuru, Avrupa İnsan Hakları Mahkemesi tarafından verilen ihlal kararı sonrası yargılamanın yenilenmesi talebinin reddedilerek infazın devamına karar verilmesi nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Yargılamanın yenilenmesi talebinin reddi sonrası tutulmaya devam edilmesinin hukuki olmaması sebebiyle kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [3]\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [3]\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 19. maddesi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası.\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun (CMK) 311, 321, 321/1 ve 321/3. maddeleri.\n* 2802 sayılı Kanun'un 94. maddesi.\n* 2797 sayılı Kanun'un 46. maddesi. [7, 3, 5, 4]\n* Avrupa İnsan Hakları Sözleşmesi'nin (AİHS) 5. maddesi ve 5 § 1 maddesi. [4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [2]\n\n### Başvuru No\n2023/68802. [2]\n\n### Karar Tarihi\n6/5/2026. [2, 3]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c8",
+  "c3",
+  "c5",
+  "c4",
+  "c6",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

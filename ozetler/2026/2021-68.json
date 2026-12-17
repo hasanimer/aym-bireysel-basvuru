@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2021/68",
+ "karar_dosyasi": "kararlar/2026/2021-68.md",
+ "kaynak_sha256": "c0cb125d88bc625dcaf4ef333b4e6099ba4b820c49504f1baea78f3c87bdc98d",
+ "karar_tarihi": "2026-04-22",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda hazırlanan bilgiler aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru; fazla mesai alacağının düşük belirlenmesi nedeniyle mülkiyet hakkının, işçilik alacağının tahsili amacıyla açılan davada kıdem tazminatı, ihbar tazminatı ve yıllık izin alacağının dava şartı yokluğundan reddedilmesi nedeniyle de mahkemeye erişim hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Başvurunun süre aşımı nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [1]\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına karar verilmiştir. [1]\n\n### Dayanılan maddeler\nSunulan karar metninde, başvurunun süre aşımı nedeniyle kabul edilemez bulunması gerekçelendirilirken atıfta bulunulan anayasal veya kanuni bir madde numarasına yer verilmemiştir. [1]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2021/68. [1]\n\n### Karar tarihi\n22/4/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

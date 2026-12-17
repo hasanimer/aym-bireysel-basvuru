@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/74582",
+ "karar_dosyasi": "kararlar/2025/2022-74582.md",
+ "kaynak_sha256": "21cde4f75f8d19000758829029edd421c8786a414c697e4a30069c59a80e0879",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; hükümlü olarak ceza infaz kurumunda bulunan başvurucunun, başka bir ceza infaz kurumuna nakil talebinin reddi üzerine açtığı idari işlemin iptali davasının, vesayet makamının izni olmaksızın tek başına dava açma ehliyetinin bulunmadığı gerekçesiyle reddedilmesi ve bu durumun mahkemeye erişim hakkını ihlal ettiği iddiasıdır. [1, 3]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **KABULÜNE**,\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **İHLAL EDİLDİĞİNE**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 18. [4] İdare Mahkemesine (E.2021/2120, K.2022/80) **GÖNDERİLMESİNE**,\n* Başvurucunun tazminat talebinin **REDDİNE**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE**,\n* Kararın **OYBİRLİĞİYLE** verildiğine hükmedilmiştir. [4]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan anayasal ve kanuni maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 36. maddesi ve 148. ile 153. maddeleri. [5, 2, 4]\n* **Kanun Maddeleri:** \n  * 6216 sayılı Kanun'un 50. ve 66. maddeleri.\n  * 2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesi, 15. maddesinin (1) numaralı fıkrasının (b) bendi ve 31. maddesinin (1) numaralı fıkrası.\n  * 4721 sayılı Türk Medeni Kanunu'nun 9., 10., 16. ve 407. maddeleri.\n  * 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 51. maddesi. [4, 8, 10, 7]\n* **Uluslararası Sözleşmeler:** Avrupa İnsan Hakları Sözleşmesi'nin 6. maddesinin (1) numaralı fıkrası. [2, 9]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/74582. [1]\n\n### Karar Tarihi\n24/12/2025. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c10",
+  "c13",
+  "c15",
+  "c11",
+  "c7",
+  "c14",
+  "c12",
+  "c8",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

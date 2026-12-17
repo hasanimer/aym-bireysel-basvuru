@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2021/3032",
+ "karar_dosyasi": "kararlar/2026/2021-3032.md",
+ "kaynak_sha256": "2acdd7de0d4193f69eefd73f7d6592bea6a5ba5b5d021b75debfaea8d5419a0f",
+ "karar_tarihi": "2026-09-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; başvurucunun silahlı terör örgütü üyeliği suçundan verilen mahkûmiyet kararı nedeniyle, adil yargılanma hakkı kapsamındaki hakkaniyete uygun yargılanma hakkı ile silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oy çokluğuyla,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki hakkaniyete uygun yargılanma hakkının **İHLAL EDİLDİĞİNE** oy çokluğuyla,\n* Silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddianın **İNCELENMESİNE GEREK OLMADIĞINA** oy birliğiyle,\n* Kararın bir örneğinin hakkaniyete uygun yargılanma hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Mersin 7. [2] Ağır Ceza Mahkemesine GÖNDERİLMESİNE**,\n* Başvurucunun tazminat talebinin **REDDİNE**,\n* Kararın bir örneğinin **Adalet Bakanlığına GÖNDERİLMESİNE** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 2. maddesi, 36. maddesi, 148. maddesi ve 153. maddesi. [7, 2, 4, 5]\n* **Kanun Maddeleri:** 5271 sayılı Ceza Muhakemesi Kanunu'nun 210. ve 217. maddeleri; 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [6, 4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/3032**. [1]\n\n### Karar Tarihi\n**3/9/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c8",
+  "c6",
+  "c2",
+  "c5",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/14742",
+ "karar_dosyasi": "kararlar/2025/2021-14742.md",
+ "kaynak_sha256": "4461fdf7b6a58956980da4e6596d3ddc3dc37b111de840e82c45438dc023fe33",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, yargılamanın makul sürede sonuçlandırılmaması nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvuruların birleştirilmesine,\n* Talepte bulunan başvurucuların adli yardım taleplerinin kabulüne,\n* Kamuya açık belgelerde talepte bulunan başvurucuların kimliğinin gizli tutulması taleplerinin kabulüne,\n* Başvurucu Muhacır Çiçek yönünden başvurunun işlemden kaldırılmasına,\n* Diğer başvurucular yönünden makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın, başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna,\n* Adli yardım talebi kabul edilen başvurucuların yargılama giderlerini ödemekten tamamen muaf tutulmasına,\n* Diğer başvurucular tarafından yapılan yargılama giderlerinin başvurucular üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [2, 3]\n\n### Dayanılan Maddeler\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası. [2, 3]\n* Anayasa Mahkemesi İçtüzüğü'ünün 84. maddesi.\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 26. maddesi.\n* 9/1/2013 tarihli ve 6384 sayılı Tazminat Komisyonunun Görevleri ile Çalışma Usul ve Esasları Hakkında Kanun.\n* 2/3/2024 tarihli ve 7499 sayılı Kanun. [3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/14742. [1]\n\n### Karar Tarihi\n23/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

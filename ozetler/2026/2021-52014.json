@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/52014",
+ "karar_dosyasi": "kararlar/2026/2021-52014.md",
+ "kaynak_sha256": "6ba055377d8dffb62a57f5929dea12f1100b5db9b968f4c748ed548b026fe924",
+ "karar_tarihi": "2026-07-01",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıda sunulmuştur:\n\n### Başvuru No\n* 2021/52014 (2025/22964 numaralı başvuru ile birleştirilmiştir). [1, 3]\n\n### Karar Tarihi\n* 1/7/2026. [1, 5]\n\n### Bölüm/Genel Kurul\n* Birinci Bölüm. [1]\n\n### Uyuşmazlık Konusu\n* Başvuru; kamu makamları tarafından öngörülebilir ve önlenebilir nitelikteki bir canlı bomba saldırısı sonucu meydana gelen ölüm ve bu olaydan doğan zararların tazmini talebiyle açılan davanın kısmen reddedilmesi nedeniyle yaşam hakkı başta olmak üzere anayasal hakların ihlal edildiği iddialarına ilişkindir. [1] Başvurucular ayrıca, trafik kazasında ölenlerin yakınları tarafından açılan tazminat davalarında daha yüksek manevi tazminatlara hükmedildiğini belirterek ayrımcılık yasağının ihlal edildiğini de ileri sürmüştür. [5]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesi (Yaşam hakkı). [4]\n\n### Sonuç\n* **Başvuruların Birleştirilmesine:** Aralarında kişi ve konu yönünden hukuki irtibat bulunan 2025/22964 numaralı başvuru ile 2021/52014 numaralı başvurunun birleştirilmesine,\n* **Kabul Edilebilirlik Yönünden:** Yaşam hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**; ayrımcılık yasağının ihlal edildiğine ilişkin iddianın ise açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* **Esas Yönünden:** Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının maddi ve usul boyutunun **ihlal edilmediğine**,\n* **Yargılama Giderleri Yönünden:** Yargılama giderlerinin başvurucular üzerinde **bırakılmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3, 5, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

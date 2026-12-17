@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2024/5127",
+ "karar_dosyasi": "kararlar/2026/2024-5127.md",
+ "kaynak_sha256": "6f105d1dc9143a09662ad946b1d8af78691e2222eae48803a53d5ab944b395cb",
+ "karar_tarihi": "2026-01-28",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, kamulaştırmasız el atma tazminatının enflasyon karşısında değer kaybına uğraması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine oybirliğiyle karar verilmiştir. [1, 2]\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Kocaeli 3. Asliye Hukuk Mahkemesine (E.2016/380, K.2018/327) gönderilmesine karar verilmiştir. [2]\n* Başvurucuların tazminat taleplerinin reddine karar verilmiştir. [1, 2]\n* Toplam 43.518,70 TL yargılama giderinin (3.518,70 TL harç ve 40.000 TL vekâlet ücreti) başvuruculara müştereken ödenmesine karar verilmiştir. [2]\n* Ödemelerin, kararın tebliğini takiben başvurucuların Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına; gecikme olması halinde yasal faiz uygulanmasına karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 35. maddesi, 148. maddesi ve 153. maddesi. [1, 2]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2024/5127. [1]\n\n### Karar Tarihi\n28/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

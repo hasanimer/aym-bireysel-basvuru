@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2022/32592",
+ "karar_dosyasi": "kararlar/2026/2022-32592.md",
+ "kaynak_sha256": "6afe86e3a3cb62dd3ef3473a28eb57a78d2c704d5c37067b598e48cb83240e95",
+ "karar_tarihi": "2026-01-13",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Sunulan karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; sözleşmeli uzman çavuş olarak görev yapan başvurucunun, 2018 yılı sicil notunun 25,5 puan (olumsuz) olarak belirlenmesine yönelik işlemin iptali talebiyle açtığı davada, uyuşmazlığın esasına etkili iddialarının karşılanmaksızın karar verilmesi nedeniyle hakkaniyete uygun yargılanma hakkının ve gerekçeli karar hakkının ihlal edildiği iddialarına ilişkindir. [5, 6, 2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle:\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** karar verilmiştir. [8]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 36. Maddesi** (Adil yargılanma hakkı ve gerekçeli karar hakkı güvencesi kapsamında). [8]\n* **Anayasa'nın 141. Maddesinin Üçüncü Fıkrası** (Mahkeme kararlarının gerekçeli yazılması yükümlülüğü kapsamında). [8]\n* **Anayasa'nın 148. Maddesinin Dördüncü Fıkrası** (Bireysel başvuruda kanun yolunda gözetilmesi gereken hususların incelenemeyeceği kuralı kapsamında).\n* **7068 sayılı Kanun'un 8. maddesinin ilgili fıkra ve bentleri** (Başvurucuya verilen disiplin cezalarının yasal dayanağı olarak mahkeme kararında atıf yapılan maddeler). [4, 6]\n* **Uzman Erbaş Yönetmeliği'nin 4. maddesi** (Sicil yılı tanımı kapsamında mahkeme kararında atıf yapılan madde). [6]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/32592. [1]\n\n### Karar Tarihi\n13/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c6",
+  "c7",
+  "c4",
+  "c5",
+  "c3",
+  "c9",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

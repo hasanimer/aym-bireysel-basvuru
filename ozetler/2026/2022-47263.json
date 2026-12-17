@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/47263",
+ "karar_dosyasi": "kararlar/2026/2022-47263.md",
+ "kaynak_sha256": "834c68c77588626b82b200915d4ad5fdb2ce1b80075fc91531e1e8dedfdd463c",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucu şirketlerin D2 yetki belgesi çerçevesinde yaptıkları yolcu taşımacılığı faaliyetleri kapsamında, yapılan denetimler neticesinde kapsam dışı (bireysel) yolcu taşımacılığı yaptıklarının tespit edilmesi üzerine haklarında idari para cezası ile birlikte 50 uyarma cezası uygulanması ve bir takvim yılı içinde aynı ihlalin beş kez tekrarlanması gerekçesiyle D2 yetki belgelerinin resen iptal edilmesidir. [1] Başvurucular, kanunda kabahat olarak sayılmayan bir fiilden dolayı idari yaptırım uygulanması nedeniyle suçta ve cezada kanunilik ilkesinin ve adil yargılanma hakkının ihlal edildiğini ileri sürmüşlerdir. [1, 3]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirmeler neticesinde:\n* Başvuruların birleştirilmesine,\n* Adli yardım talebinde bulunan başvurucunun bu talebinin kabulüne,\n* Suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddiaların kabul edilebilir olduğuna,\n* Anayasa’nın 38. maddesinde güvence altına alınan suçta ve cezada kanunilik ilkesinin **ihlal edildiğine**,\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili İdare Mahkemelerine (İstanbul 11. [2, 3, 4] İdare Mahkemesi, İstanbul 10. İdare Mahkemesi, İstanbul 9. İdare Mahkemesi ve İstanbul 13. İdare Mahkemesi) gönderilmesine,\n* Başvurucuların tazminat taleplerinin reddine,\n* Belirlenen yargılama gideri, harç ve vekâlet ücretinin başvuruculara ödenmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 38., 148. ve 153. maddeleri. [2, 4]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri; 10/7/2003 tarihli ve 4925 sayılı Kara Yolu Taşıma Kanunu'nun 26. ve 34. maddeleri. [2, 1, 4]\n* **Yönetmelik Maddeleri:** Kara Yolu Taşıma Yönetmeliği'nin 30. maddesinin (4) numaralı fıkrası. [1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/47263. [1]\n\n### Karar Tarihi\n22/7/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

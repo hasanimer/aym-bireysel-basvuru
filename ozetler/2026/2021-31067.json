@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/31067",
+ "karar_dosyasi": "kararlar/2026/2021-31067.md",
+ "kaynak_sha256": "44431403c40065b72ca4ad78eb32a8d6d6b1be756eb6cfc35faa485ae85963d2",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; idarenin koronavirüs salgın hastalığının engellenmesi amacıyla verdiği kararlara (kamusal alanlarda maske takma zorunluluğuna) uyulmadığı gerekçesiyle başvurucuya idari para cezası uygulanması ve bu doğrultuda başvurucunun maddi ve manevi varlığın korunması ve geliştirilmesi hakkının ihlal edildiğini ileri sürmesidir. [1, 2]\n\n### Sonuç\nBaşvurunun, ihlalin ve sonuçlarının ortadan kalkması nedeniyle **düşmesine** ve yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\nKarar metninde atıfta bulunulan ve dayanılan kanun ile içtüzük maddeleri şunlardır:\n*   24/4/1930 tarihli ve 1593 sayılı Umumi Hıfzıssıhha Kanunu'nun 28. ve 282. maddeleri.\n*   30/3/2005 tarihli ve 5326 sayılı Kabahatler Kanunu. [1, 2]\n*   Anayasa Mahkemesi İçtüzüğü'nün 80. maddesinin (1) numaralı fıkrasının (c) bendi ve (2) numaralı fıkrası. [2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/31067. [1]\n\n### Karar Tarihi\n21/7/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

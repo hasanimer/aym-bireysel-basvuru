@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2022/50277",
+ "karar_dosyasi": "kararlar/2026/2022-50277.md",
+ "kaynak_sha256": "618f4ed09e3ae7def652eadafaa27fbc106eec5aeb112e00b16e44a94c846e77",
+ "karar_tarihi": "2026-07-01",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık; hatalı sınav sonucundan kaynaklanan zararların tazmini talebiyle açılan tazminat davasının reddedilmesi nedeniyle hakkaniyete uygun yargılanma hakkının, yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [3]\n\n### Sonuç\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucular üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 42. maddesi\n* Anayasa'nın 148. maddesinin dördüncü fıkrası\n* 7/11/2013 tarihli ve 6502 sayılı Tüketicinin Korunması Hakkında Kanun\n* 9/1/2013 tarihli ve 6384 sayılı Avrupa İnsan Hakları Mahkemesine Yapılmış Bazı Başvuruların Tazminat Ödenmek Suretiyle Çözümüne Dair Kanun'un geçici 2. maddesi (28/3/2023 tarihli ve 7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik) [5, 2, 4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi Birinci Bölüm. [1]\n\n### Başvuru No\n2022/50277. [1]\n\n### Karar Tarihi\n1/7/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c5",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

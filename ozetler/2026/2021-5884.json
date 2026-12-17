@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2021/5884",
+ "karar_dosyasi": "kararlar/2026/2021-5884.md",
+ "kaynak_sha256": "de7da35372b65e675ae9311cd1e318f79a6ba1c4da86b1f1785a0872cc14b0c2",
+ "karar_tarihi": "2026-04-22",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık, askıya alınmış olan pilot lisansının askı süresinin uzatılması nedeniyle başvurucunun özel hayata saygı hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oy birliğiyle verilen kararda:\n* Özel hayata saygı hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 20. maddesinde güvence altına alınan özel hayata saygı hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** Ankara Bölge İdare Mahkemesi 10. [4] İdari Dava Dairesine iletilmek üzere Ankara 14. İdare Mahkemesine gönderilmesine,\n* Belirlenen yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13., 20., 148. ve 153. maddeleri.\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 926 sayılı Türk Silâhlı Kuvvetleri Personel Kanunu'nun 113. maddesi ve ek geçici 98. maddesi.\n* 694 sayılı Olağanüstü Hal Kapsamında Bazı Düzenlemeler Yapılması Hakkında Kanun Hükmünde Kararname'nin 37. maddesi.\n* 7078 sayılı Kanun'un 35. maddesi.\n* 7166 sayılı Kanun'un 6. maddesi. [4, 7, 2, 6, 8]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/5884. [1]\n\n### Karar Tarihi\n22/4/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c8",
+  "c6",
+  "c3",
+  "c5",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

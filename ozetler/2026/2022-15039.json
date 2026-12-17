@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2022/15039",
+ "karar_dosyasi": "kararlar/2026/2022-15039.md",
+ "kaynak_sha256": "84c24a4162b87cf92ce31343de23ecfdf91812624769d9521c8e92eef856dc96",
+ "karar_tarihi": "2026-09-15",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık konusu\nBaşvuru; kanun hükmünde kararnameyle kapatılan bir eğitim kurumundan yapılan taşınmaz alım işleminin muvazaalı olduğu gerekçesiyle taşınmazın resen Hazine adına tescil edilmesi üzerine, bu işlemin iptali istemiyle açılan davanın süre aşımından reddedilmesi nedeniyle mülkiyet hakkının ve mahkemeye erişim hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\nBaşvurucunun bireysel başvuru yapıldıktan sonra vefat etmesi nedeniyle başvurunun **işlemden kaldırılmasına** ve yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası. [1]\n* Anayasa Mahkemesi İçtüzüğü'nün 84. maddesi.\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 26. maddesi. [1]\n\n*(Not: Metinde başvurucunun mülkiyet hakkı ve mahkemeye erişim hakkının ihlal edildiğini iddia ettiği belirtilmekle birlikte, doğrudan dayandığı spesifik bir Anayasa maddesi numarasına yer verilmemiştir.)*\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2022/15039. [1]\n\n### Karar tarihi\n15/9/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2023/27650",
+ "karar_dosyasi": "kararlar/2026/2023-27650.md",
+ "kaynak_sha256": "143f33d011f7c9d55e0ef47491712547cd3b494321c249f34c31bfcb88ca0c4d",
+ "karar_tarihi": "2026-09-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\nUyuşmazlık; başvurucunun işlettiği işyerinde saat 22.00'den sonra alkollü içki satışı yapıldığı gerekçesiyle uygulanan idari para cezasına karşı yaptığı başvurunun reddedilmesi sürecinde, deliller değerlendirilirken kolluk tutanağına aksi ispat edilemeyecek seviyede üstünlük tanınması ve bu nedenle adil yargılanma hakkı kapsamındaki silahların eşitliği ile çelişmeli yargılama ilkelerinin ihlal edildiği iddialarına ilişkindir. [1, 2, 4]\n\n**Sonuç**\n* Silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle,\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki silahların eşitliği ve çelişmeli yargılama ilkelerinin **İHLAL EDİLDİĞİNE** oy çokluğuyla,\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına oybirliğiyle,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İstanbul 3. [2] Sulh Ceza Hâkimliğine (2022/6058 D. İş) gönderilmesine,\n* 1.480,40 TL yargılama giderinin başvurucuya ödenmesine,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri\n* 8/6/1942 tarihli ve 4250 sayılı İspirto ve İspirtolu İçkiler Inhisarı Kanunu'nun 6. maddesinin beşinci fıkrasının son cümlesi ile 7. maddesinin birinci fıkrasının (e) bendi [2, 3, 5, 1]\n\n**Bölüm/Genel Kurul**\nBirinci Bölüm. [1]\n\n**Başvuru No**\n2023/27650. [1]\n\n**Karar Tarihi**\n22/9/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c8",
+  "c2",
+  "c4",
+  "c3",
+  "c7",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

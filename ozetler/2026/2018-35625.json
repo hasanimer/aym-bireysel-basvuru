@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2018/35625",
+ "karar_dosyasi": "kararlar/2026/2018-35625.md",
+ "kaynak_sha256": "24db6f5cc17d3ba7122138487006ea9617ea64f275493d5948013fd70b562510",
+ "karar_tarihi": "2026-02-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru, başvurucunun gözaltı sürecinde hukuka aykırı fiziksel müdahaleye maruz kalması ve bu olaya ilişkin olarak etkili bir soruşturma yürütülmemesi nedenleriyle insan haysiyetiyle bağdaşmayan muamele yasağının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde şu kararlara varılmıştır:\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle,\n* Anayasa’nın 17. maddesinde güvence altına alınan insan haysiyetiyle bağdaşmayan muamele yasağının maddi boyutunun **ihlal edildiğine** oy çokluğuyla (Muhterem İnce'nin karşıoyuyla),\n* Anayasa’nın 17. maddesinde güvence altına alınan insan haysiyetiyle bağdaşmayan muamele yasağının usul (etkili soruşturma) boyutunun **ihlal edildiğine** oybirliğiyle,\n* İhlal sonuçlarının ortadan kaldırılması amacıyla yeniden soruşturma yapılmak üzere kararın bir örneğinin **Ankara Cumhuriyet Başsavcılığına gönderilmesine**,\n* Başvurucuya net **380.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [5, 9]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan anayasal ve yasal maddeler şunlardır:\n* **Anayasa Maddeleri:** 5. madde, 15. madde, 17. madde, 148. madde ve 153. madde. [8, 3, 5, 4]\n* **Kanun Maddeleri:** 6216 sayılı Kanun'un 50. ve 66. maddeleri. [4]\n* **Avrupa İnsan Hakları Sözleşmesi (AİHS):** 3. madde. [2, 3]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **Birinci Bölüm** tarafından verilmiştir. [1]\n\n### Başvuru No\nBaşvuru numarası **2018/35625**'tir. [1] (Ayrıca 2019/23339 numaralı başvuru bu davayla birleştirilmiştir). [1]\n\n### Karar Tarihi\nKarar tarihi **11/2/2026**'dır. [1, 5, 7]",
+ "kaynak_parcalar": [
+  "c1",
+  "c16",
+  "c18",
+  "c13",
+  "c14",
+  "c17",
+  "c8",
+  "c9",
+  "c12",
+  "c10"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

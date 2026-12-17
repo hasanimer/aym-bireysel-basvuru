@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/20276",
+ "karar_dosyasi": "kararlar/2026/2021-20276.md",
+ "kaynak_sha256": "c09c59eddae6c75f659b979e58cd70185ea67e9bb0105837abc16336c058f47c",
+ "karar_tarihi": "2026-09-24",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru; tapu iptali ve tescil veya tazminat istemli davada tazminat talebinin kabul edilmesi nedeniyle hakkaniyete uygun yargılanma hakkının, bu davada haksız yere ihtiyati tedbir ve \"davalıdır\" şerhi konulması nedeniyle de mülkiyet hakkının ihlal edildiği iddialarına ilişkindir. [2]\n\n**Sonuç**\n* İhtiyati tedbir ve davalıdır şerhi kapsamındaki şikâyetler yönünden mülkiyet hakkının ihlal edildiğine ilişkin iddianın süre aşımı nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [4]\n* Yargılamanın sonucuna dair şikâyetler yönünden hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [4]\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [4]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 148. maddesi.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 47. maddesinin (5) numaralı fıkrası. [4, 3]\n* Anayasa Mahkemesi İçtüzüğü'nün 64. maddesinin (1) numaralı fıkrası. [3]\n\n**Bölüm/Genel Kurul**\nİkinci Bölüm. [1]\n\n**Başvuru No**\n2021/20276. [1]\n\n**Karar Tarihi**\n24/9/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c5",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

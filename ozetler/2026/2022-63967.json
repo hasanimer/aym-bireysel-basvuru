@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/63967",
+ "karar_dosyasi": "kararlar/2026/2022-63967.md",
+ "kaynak_sha256": "b388ce934fe6816f4d290f94a6daff4d1178130232dd0677e86dfe648b69e460",
+ "karar_tarihi": "2026-02-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Başvuru No\nBaşvuru numarası 2022/63967'dir. [1]\n\n### Karar Tarihi\nKarar tarihi 18/2/2026'dır. [1, 2]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi İkinci Bölüm tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; başvurucunun yokluğunda kayınbabasının şirket adresindeki kasada gerçekleştirilen haciz işlemine konu ziynet eşyaları için açtığı istihkak davasının, haciz sırasında hazır bulunan borçlu eski eşi ile birlikte oturduğundan bahisle haczi öğrendiği varsayılarak süresinde açılmadığı gerekçesiyle reddedilmesidir. [1, 2, 4, 7] Başvurucu, bu ret kararı nedeniyle mahkemeye erişim hakkının ihlal edildiğini ileri sürmüştür. [1, 2]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 36. maddesi, 148. maddesi ve 153. maddesi. [5, 3]\n* **Kanun Maddeleri:** 2004 sayılı İcra ve İflas Kanunu'nun 96. maddesi ve 97. maddesi; 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2, 3, 4, 7, 9]\n* **Uluslararası Sözleşme Maddeleri:** Avrupa İnsan Hakları Sözleşmesi'nin 6. maddesi. [5, 10]\n\n### Sonuç\n* Başvurucunun mahkemeye erişim hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3, 5]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması amacıyla **yeniden yargılama yapılmak üzere** İstanbul Bölge Adliye Mahkemesi 21. Hukuk Dairesine iletilmesi için Beykoz İcra Hukuk Mahkemesine gönderilmesine karar verilmiştir. [3]\n* Başvurucunun tazminat talebinin **reddine** karar verilmiştir. [3]\n* Toplam 40.664,10 TL yargılama giderinin başvurucuya **ödenmesine** karar verilmiştir. [3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c11",
+  "c2",
+  "c8",
+  "c5",
+  "c10",
+  "c9",
+  "c4",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

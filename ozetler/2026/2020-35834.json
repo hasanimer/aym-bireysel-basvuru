@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2020/35834",
+ "karar_dosyasi": "kararlar/2026/2020-35834.md",
+ "kaynak_sha256": "3ae2e02ff763d24578b4c822d511550d5c20b928b09af6a9a9cd4438ebc474d7",
+ "karar_tarihi": "2026-06-30",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; kamulaştırılan taşınmazın kamulaştırma bedelinin düşük belirlenmesi, bu bedelin değer kaybına uğratılması ile başvurucular aleyhine yargılama giderine ve vekâlet ücretine hükmedilmesi nedenleriyle mülkiyet hakkının ihlal edildiği iddialarına ilişkindir. [2]\n\n### Sonuç\n* Kamulaştırma bedelinin düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Aleyhe yargılama giderine ve vekâlet ücretine hükmedilmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Kamulaştırma bedelinin değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın süre aşımı nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Tarsus 3. [3] Asliye Hukuk Mahkemesine **gönderilmesine**,\n* Başvurucuların tazminat talebinin **reddine**,\n* Toplam 40.446,90 TL yargılama giderinin başvuruculara **müştereken ödenmesine**,\n* Ödemede gecikme olması hâlinde yasal **faiz uygulanmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 47., 50. ve 66. maddeleri.\n* 4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu. [3, 6, 5]\n* Anayasa Mahkemesi İçtüzüğü'nün 64. maddesi. [5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2020/35834**. [1]\n\n### Karar Tarihi\n**30/6/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c7",
+  "c3",
+  "c6",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

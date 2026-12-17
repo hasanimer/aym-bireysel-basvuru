@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2023/11738",
+ "karar_dosyasi": "kararlar/2026/2023-11738.md",
+ "kaynak_sha256": "9c44a77cc35711929d990e80dfa873b34b0219f5913df87e071e25caf0a2affe",
+ "karar_tarihi": "2026-04-09",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; başvuruculara ait taşınmazların kamulaştırılması sürecinde kamulaştırma bedelinin düşük belirlenmesi, taşınmazların niteliğinin (tarla/tarım arazisi olarak) yanlış değerlendirilmesi, objektif değer artış oranının yetersiz uygulanması ile kamulaştırma bedelinin tespiti ve tescili davasında hükmedilen faizin yetersiz kalması nedeniyle kamulaştırma bedelinin enflasyon karşısında değer kaybına uğratılması iddialarına ve bu doğrultuda mülkiyet ile adil yargılanma haklarının ihlal edildiği iddialarına ilişkindir. [4, 6, 7]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde oybirliğiyle şu kararlar verilmiştir:\n* Başvurucu Nehir Zungur'un bireysel başvuru tarihinden sonra vefat etmesi nedeniyle onun yönünden başvurunun **işlemden kaldırılmasına**,\n* Diğer başvurucular yönünden kamulaştırma bedelinin düşük belirlendiği iddiasının açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Diğer başvurucular yönünden kamulaştırma bedelinin değer kaybına uğratıldığı iddiasının **kabul edilebilir olduğuna**,\n* Kamulaştırma bedelinin değer kaybına uğratılması nedeniyle diğer başvurucuların mülkiyet hakkının **ihlal edildiğine**,\n* Mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere kararın bir örneğinin ilgili mercilere **gönderilmesine**,\n* Diğer başvurucuların tazminat taleplerinin **reddine**,\n* Belirlenen yargılama giderlerinin diğer başvuruculara **ödenmesine** karar verilmiştir. [3, 6, 7, 5]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri. [5, 7]\n* **Kanun Maddeleri:** 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası, 50. ve 66. maddeleri; 2577 sayılı İdari Yargılama Usulü Kanunu'nun 26. maddesi. [5, 6]\n* **Anayasa Mahkemesi İçtüzüğü:** İçtüzük'ün 84. maddesi. [6]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/11738. [1]\n\n### Karar Tarihi\n9/4/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c7",
+  "c2",
+  "c6",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

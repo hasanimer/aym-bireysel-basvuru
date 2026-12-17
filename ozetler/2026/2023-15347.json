@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/15347",
+ "karar_dosyasi": "kararlar/2026/2023-15347.md",
+ "kaynak_sha256": "86ab627bc5d9e35e3a1febd034b9373b184ccd4818857e90ae56e78f5807d698",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Sunulan karar metnine dayanarak uyuşmazlığa ilişkin bilgiler başlıklar halinde aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; devletin millî güvenliğine karşı faaliyette bulunduğuna karar verilen FETÖ/PDY ile irtibatlı ve iltisaklı olduğu değerlendirilerek olağanüstü hal kanun hükmünde kararnamesi (692 sayılı OHAL KHK'sı) ile kamu görevinden çıkarılan başvurucunun özel hayata saygı hakkının ihlal edildiği iddiasına ve açtığı iptal davasının kesinleşmiş bir ceza mahkemesi kararı olmaksızın reddedilmesi nedeniyle masumiyet karinesinin ihlal edildiği iddiasına ilişkindir. [1, 4, 7]\n\n### Sonuç\n* Masumiyet karinesinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Özel hayata saygı hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 15. maddesiyle birlikte değerlendirildiğinde, Anayasa'nın 20. maddesinde güvence altına alınan özel hayata saygı hakkının **ihlal edilmediğine**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [7]\n\n### Dayanılan Maddeler\n* Anayasa'nın 15. maddesi\n* Anayasa'nın 20. maddesi\n* Anayasa'nın 129. maddesi\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası [3, 7, 8, 6, 10]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [2]\n\n### Başvuru No\n**2023/15347**. [2]\n\n### Karar Tarihi\n**18/6/2026**. [2, 7]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c10",
+  "c3",
+  "c11",
+  "c19",
+  "c20",
+  "c9",
+  "c18",
+  "c13"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

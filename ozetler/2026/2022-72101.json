@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2022/72101",
+ "karar_dosyasi": "kararlar/2026/2022-72101.md",
+ "kaynak_sha256": "e53b3da6eccf17d3d4ca7d1a96dda6aee17a4e4f3b5ca2f374a149d14a6ee212",
+ "karar_tarihi": "2026-01-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu, başvurucunun iş akdinin feshedilmesi üzerine açtığı işe iade istemli tespit davasının, davalı şirketin pasif husumet ehliyeti bulunmadığı gerekçesiyle husumet yokluğundan reddedilmesi ve bu karar nedeniyle başvurucunun mahkemeye erişim hakkının ihlal edildiği iddiasıdır. [2, 3]\n\n### Sonuç\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [5]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **ihlal edilmediğine** oybirliğiyle karar verilmiştir. [5]\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [5]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verildi. [5]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. ve 36. maddeleri. [4, 5]\n* **Kanun Maddeleri:** 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 114., 115. ve 124. maddeleri. [4, 5]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/72101. [1]\n\n### Karar Tarihi\n6/1/2026. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

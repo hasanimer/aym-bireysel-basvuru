@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/51654",
+ "karar_dosyasi": "kararlar/2025/2021-51654.md",
+ "kaynak_sha256": "843188b5acbe9df7012074173ad6547141d2a5339c3f8c143c51a88259c4c0ad",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak başvurunun detayları aşağıda başlıklar halinde belirtilmiştir:\n\n### Başvuru No\n2021/51654 [1]\n\n### Karar Tarihi\n23/12/2025 [1, 6]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm [1]\n\n### Uyuşmazlık Konusu\nBaşvurucuların, çocuklarının tutuklu bulunduğu Ceza İnfaz Kurumunda çıkan yangın sonucu hayatını kaybetmesi üzerine açtıkları tam yargı (tazminat) davasının, idarenin hizmet kusuruna ilişkin iddiaları yeterince değerlendirilmeden ve illiyet bağının kesildiği gerekçesiyle reddedilmesidir. [4, 9, 10] Başvurucular; cezaevinde gerekli önleyici tedbirlerin alınmadığını, denetim ve gözetim eksikliği bulunduğunu, yangın alarm sisteminin çalışmadığını veya bulunmadığını, çocuk koğuşuna çakmak sokulmasının engellenmediğini ve psikolojik destek sağlanmadığını belirterek idarenin hizmet kusuru bulunduğunu ileri sürmüşlerdir. [9, 10]\n\n### Sonuç\n* Başvurucuların adli yardım talebinin **kabulüne**,\n* Yaşam hakkıyla bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Yaşam hakkıyla bağlantılı olarak Anayasa'nın 40. maddesinde güvence altına alınan etkili başvuru hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Mardin 2. [6, 9, 7] İdare Mahkemesine **gönderilmesine**,\n* Başvurucuların tazminat talebinin **reddine**,\n* Belirlenen vekâlet ücretinden oluşan yargılama giderinin başvuruculara müştereken ödenmesine oybirliğiyle karar verilmiştir. [6]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesi (Yaşam hakkı)\n* Anayasa'nın 40. maddesi (Etkili başvuru hakkı)\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'un 2. ve 13. maddeleri [3, 9, 6, 7]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c8",
+  "c12",
+  "c7",
+  "c13",
+  "c11",
+  "c4",
+  "c10",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

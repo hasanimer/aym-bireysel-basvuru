@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2023/100106",
+ "karar_dosyasi": "kararlar/2026/2023-100106.md",
+ "kaynak_sha256": "440fb5fd0260fc47917f2bff72533d6762c84384814ef151cbf409c268e83814",
+ "karar_tarihi": "2026-04-09",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nİtirazın iptali davasında yenileme dilekçesi dikkate alınmadan davanın açılmamış sayılmasına karar verilmesi nedeniyle adil yargılanma hakkının ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\nBaşvurunun süre aşımı nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** ve yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan maddeler\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 150. maddesi.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun’un 47. maddesinin (5) numaralı fıkrası. [1]\n* Anayasa Mahkemesi İçtüzüğü'nün 64. maddesinin (1) numaralı fıkrası. [1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2023/100106. [1]\n\n### Karar tarihi\n9/4/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

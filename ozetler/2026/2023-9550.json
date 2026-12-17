@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2023/9550",
+ "karar_dosyasi": "kararlar/2026/2023-9550.md",
+ "kaynak_sha256": "02d369efa9248149bfb211515b96bb53964894757fe8a631333a6ec443816045",
+ "karar_tarihi": "2026-10-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru, delillerin eksik ve hatalı değerlendirilerek mahkûmiyet kararı verilmesi nedeniyle adil yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu; sosyal medya hesabıyla ilgili düzenlenen bilirkişi raporuna karşı itiraz hakkı verilmediğini, şüpheyi aşan mahkûmiyete yeterli delil bulunmadığını, uyuşmazlığın sonucuna etkili nitelikteki iddia ve itirazlarının gerekçede karşılanmadığını ileri sürmüştür. [2]\n\n### Sonuç\nBaşvurunun başvuru hakkının kötüye kullanılması nedeniyle **REDDİNE**, yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [2] (Başvurucunun yargılama sürecinde lehine meydana gelen beraat kararı gibi yeni ve önemli gelişmeleri Anayasa Mahkemesine bildirmeyerek doğru bir kanaat oluşturulmasını engellediği saptanmıştır). [2]\n\n### Dayanılan maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 51. maddesi. [2]\n* Anayasa Mahkemesi İçtüzüğü'nün 59. maddesinin (5) numaralı fıkrası ve 83. maddesi.\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 272. maddesinin üçüncü fıkrası (Yargıtay Ceza Genel Kurulu kararında atıf yapılan madde). [2, 1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2023/9550. [1]\n\n### Karar tarihi\n14/10/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

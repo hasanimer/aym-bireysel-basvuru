@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/48452",
+ "karar_dosyasi": "kararlar/2026/2021-48452.md",
+ "kaynak_sha256": "be265204459f5fce379eb59ef450435933fc6e6c50abf8cf5a51249151628d54",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru, FETÖ/PDY üye olma suçundan yürütülen soruşturma kapsamında başvurucunun ikametinde yapılan aramada el konulan dijital materyallerin (cep telefonları, SIM kartlar) ve paranın (200 USD ve 15.000 TL) iade edilmemesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1, 2]\n\n### Sonuç\n* Başvurunun başvuru hakkının kötüye kullanılması nedeniyle **REDDİNE** oybirliğiyle karar verilmiştir. [3]\n* Adli yardım talebi kabul edilmiş olan başvurucunun, yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** karar verilmiştir. [3]\n* Başvurucu aleyhine disiplin para cezasına hükmedilmesine gerek görülmemiştir. [3]\n\n### Dayanılan maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun’un **51. maddesi**. [2]\n* Anayasa Mahkemesi İçtüzüğü'nün **83. maddesi**.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun **339. maddesinin (2) numaralı fıkrası**. [2, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru no\n**2021/48452**. [1]\n\n### Karar tarihi\n**22/7/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

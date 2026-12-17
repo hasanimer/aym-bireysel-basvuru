@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/21436",
+ "karar_dosyasi": "kararlar/2026/2020-21436.md",
+ "kaynak_sha256": "32b12a6b2b9020e579b53c7cfaeaa966df298d3a0e61a972d58549e8fde2c2c0",
+ "karar_tarihi": "2026-09-02",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2020/21436. [1]\n\n### Karar Tarihi\n2/9/2026. [1]\n\n### Uyuşmazlık Konusu\nBaşvurucunun;\n* Sağlık durumunun elverişli olmamasına rağmen ceza infaz kurumunda tutulması ve tek başına tutulduğu odadaki sıhhi alanların fiziksel durumuna uygun olmaması nedenleriyle kötü muamele yasağının ihlal edildiği iddiası,\n* Tutuklama tedbirinin azami süreyi aşması, adli kontrol tedbirlerine aykırı davranıldığı gerekçesiyle verilen tutuklama kararının ve süresinin hukuki olmaması nedenleriyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiası,\n* Ceza davasında tanıklarının dinlenmemesi, yargılamanın uzun sürmesi ve hatalı karar verilmesi nedenleriyle adil yargılanma hakkının ihlal edildiği iddialarıdır. [2]\n\n### Sonuç\nAnayasa Mahkemesi oybirliğiyle şu kararları vermiştir:\n* Sağlık durumu elverişli olmamasına rağmen ceza infaz kurumunda tutulma nedeniyle kötü muamele yasağının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Tek kişilik odada tutulma ve odadaki sıhhi tesislerin fiziksel durumuna uygun olmaması nedeniyle kötü muamele yasağının ihlal edildiğine ilişkin iddiaların başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddiaların başvuru yollarının tüketilmemesi ve süre aşımı nedeniyle **kabul edilemez olduğuna**,\n* Tanık dinletme hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** karar vermiştir. [8]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesi.\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 109. maddesinin (4) numaralı fıkrası ve 227. maddesi. [5, 7, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c9",
+  "c5",
+  "c10",
+  "c3",
+  "c8",
+  "c13",
+  "c11",
+  "c12"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

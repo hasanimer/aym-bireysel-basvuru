@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/22795",
+ "karar_dosyasi": "kararlar/2026/2021-22795.md",
+ "kaynak_sha256": "1a606f2a298dde8e06d4d8bfa428ba9ecbae98d2a0042b0007029e09077f9a0f",
+ "karar_tarihi": "2026-05-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru, iş akdinin ikale sözleşmesiyle sona ermesi üzerine başvurucuya yapılan iş sonu tazminatından kesilen gelir vergisinin yargı kararıyla iade edilmesine karşılık, verginin kesildiği tarih ile iade edildiği tarih arasında geçen süre için faiz ödenmemesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle karar verilmiştir. [4]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **İHLAL EDİLDİĞİNE** oybirliğiyle karar verilmiştir. [4]\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması amacıyla **yeniden yargılama yapılmak üzere** İstanbul Bölge İdare Mahkemesi 1. Vergi Dava Dairesine iletilmek üzere İstanbul 9. Vergi Mahkemesine gönderilmesine oybirliğiyle karar verilmiştir. [4]\n* Toplam 40.487,60 TL yargılama giderinin (487,60 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine, ödemenin Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme olması hâlinde yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [4]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 35. maddesi, 73. maddesi, 148. maddesi ve 153. maddesi. [9, 3, 4]\n* **Kanun Maddeleri:** 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri; 213 sayılı Vergi Usul Kanunu'nun 112. maddesi, 116. ve devamı maddeleri ile geçici 29. maddesi; 193 sayılı Gelir Vergisi Kanunu'nun 25. ve 61. maddeleri ile geçici 89. maddesi; 7162 sayılı Kanun'un 4. maddesi. [4, 6, 8, 5, 7]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2021/22795. [1]\n\n### Karar tarihi\n18/5/2026. [1, 2, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c8",
+  "c14",
+  "c2",
+  "c10",
+  "c12",
+  "c4",
+  "c9",
+  "c11"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2021/51554",
+ "karar_dosyasi": "kararlar/2026/2021-51554.md",
+ "kaynak_sha256": "63c397a256681bde379f2756820521403bf0803a4f7869af6170bfb51b49a812",
+ "karar_tarihi": "2026-06-30",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; ceza infaz kurumunda bulunan başvuruculara verilen disiplin cezasına (3 ay süreyle ziyaretçi kabulünden yoksun bırakma) ilişkin infaz hâkimliğince yapılan inceleme sırasında, duruşmada hazır bulunma talebinde bulunulmasına rağmen yalnızca ses ve görüntü aktarımı yoluyla (SEGBİS) duruşmaya katılma imkânı verilmesi nedeniyle duruşmada hazır bulunma hakkının ihlal edildiği iddiasıdır. [3] Ayrıca, savcılık mütalaasının tebliğ edilmemesi nedeniyle silahların eşitliği ve çelişmeli yargılama ilkelerinin, Ağır Ceza Mahkemesi kararının gerekçesiz olması nedeniyle de gerekçeli karar hakkının ihlal edildiği iddiaları uyuşmazlığın diğer unsurlarını oluşturmaktadır. [5]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde oybirliğiyle şu kararlar verilmiştir:\n* Başvurucuların adli yardım taleplerinin **kabulüne**,\n* Duruşmada hazır bulunma hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Diğer ihlal iddialarının (silahların eşitliği, çelişmeli yargılama ve gerekçeli karar hakkı) kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki duruşmada hazır bulunma hakkının **ihlal edilmediğine**,\n* Adli yardım talebi kabul edilen başvurucuların yargılama giderlerini ödemekten **tamamen muaf tutulmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [5, 7, 6]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan maddeler şunlardır:\n* **Anayasa'nın 36. maddesi** (Adil yargılanma hakkı kapsamındaki duruşmada hazır bulunma hakkı yönünden),\n* **5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 42. maddesinin (2) numaralı fıkrasının (e) bendi** ve **37. maddesi**,\n* **5275 sayılı Kanun'un 105/A, 107 ve 108. maddeleri**,\n* **5271 sayılı Ceza Muhakemesi Kanunu'nun (CMK) 196/4. maddesi**,\n* **6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası**. [5, 6, 2, 3]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **İkinci Bölüm** tarafından verilmiştir. [1]\n\n### Başvuru No\nBaşvuru Numarası: **2021/51554**. [1]\n\n### Karar Tarihi\nKarar Tarihi: **30/6/2026**. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c5",
+  "c7",
+  "c6",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

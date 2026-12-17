@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2019/15873",
+ "karar_dosyasi": "kararlar/2026/2019-15873.md",
+ "kaynak_sha256": "e80891e579b6d38c58aa52eeffbe635deda45f11f179659084f67ca00462653c",
+ "karar_tarihi": "2026-09-15",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru, terör örgütüne üye olma suçundan verilen mahkûmiyet kararında karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [4]\n\n**Sonuç**\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın KABUL EDİLEBİLİR OLDUĞUNA oybirliğiyle,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının İHLAL EDİLDİĞİNE oy çokluğuyla,\n* Kararın bir örneğinin gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Kütahya 3. [5] Ağır Ceza Mahkemesine GÖNDERİLMESİNE,\n* Başvurucunun tazminat talebinin REDDİNE,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ÖDENMESİNE karar verilmiştir. [5]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36., 148. ve 153. maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2, 5]\n\n**Bölüm/Genel Kurul**\nİkinci Bölüm. [1]\n\n**Başvuru No**\n2019/15873. [1]\n\n**Karar Tarihi**\n15/9/2026. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c9",
+  "c2",
+  "c8",
+  "c4",
+  "c3",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

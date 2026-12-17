@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/13921",
+ "karar_dosyasi": "kararlar/2026/2023-13921.md",
+ "kaynak_sha256": "790ee4a59f86d043ef5f50999e58edc8e945c9f0dbf4333e12f47a3d3d4e19e1",
+ "karar_tarihi": "2026-10-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak başvurunun detayları aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; terör örgütü propagandası yapma suçundan yürütülen soruşturma kapsamında yakalanıp ifadesi alındıktan sonra beraat eden başvurucunun, gözaltı tedbiri (haksız koruma tedbiri) nedeniyle açtığı tazminat davasının reddedilmesi üzerine kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasıdır. [3, 5]\n\n### Sonuç\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oy çokluğuyla,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oy birliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa:** 19. maddesi (özellikle birinci, ikinci, üçüncü ve dokuzuncu fıkraları). [3, 7, 10]\n* **Kanunlar:** \n  * 5271 sayılı Ceza Muhakemesi Kanunu'nun 141. maddesinin (1) numaralı fıkrasının (e) bendi ve 147. maddesi.\n  * 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [3, 4, 8, 2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/13921**. [1]\n\n### Karar Tarihi\n**14/10/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c9",
+  "c5",
+  "c13",
+  "c2",
+  "c14",
+  "c8",
+  "c12",
+  "c7",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/22709",
+ "karar_dosyasi": "kararlar/2026/2020-22709.md",
+ "kaynak_sha256": "aeb9c4d5a27eb967c9d444be8de61946cc330e5a06039d2534baac311c48a8dd",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2020/22709. [1]\n\n### Karar Tarihi\n6/5/2026. [1]\n\n### Uyuşmazlık Konusu\nBaşvuru; terör örgütü üyeliği suçuyla ilgili olarak yapılan yargısal yorumların öngörülebilir olmaması ve mahkûmiyet kararında esas olarak suç oluşturmayan bazı eylemlere de dayanılması nedeniyle suçta ve cezada kanunilik ilkesinin, yargılama konusu olay nedeniyle kovuşturmaya yer olmadığı kararı verilmesine bağlı olarak aynı fiil nedeniyle birden fazla yargılanmama veya cezalandırılmama ilkesinin, Yargıtay Cumhuriyet Başsavcısı tarafından yapılan itirazın kabulünden sonra gerçekleştirilen temyiz incelemesinde itirazdan önceki aşamadaki ilk temyiz incelemesine katılan üyenin görev alması nedeniyle de tarafsız mahkemede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 36. Maddesi** (Adil yargılanma hakkı ve tarafsız mahkemede yargılanma hakkı kapsamında). [2, 4]\n* **Anayasa'nın 38. Maddesi** (Suçta ve cezada kanunilik ilkesi kapsamında).\n* **6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. [2, 3, 8] Maddesinin (2) Numaralı Fıkrası** (Adli yardım ve yargılama giderlerinden muafiyet kapsamında). [2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde oybirliğiyle şu kararlar verilmiştir:\n* Başvurucuların adli yardım taleplerinin **KABULÜNE**,\n* Başvurucuların kamu kurum ve kuruluşlarının zararına dolandırıcılık suçu yönünden suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddialarının **KABUL EDİLEBİLİR OLDUĞUNA**, ancak Anayasa'nın 38. maddesinde güvence altına alınan bu ilkenin **İHLAL EDİLMEDİĞİNE**,\n* Başvurucuların kamu kurum ve kuruluşlarının zararına dolandırıcılık suçu yönünden aynı fiilden dolayı birden fazla yargılanmama veya cezalandırılmama ilkesinin ihlal edildiğine ilişkin iddialarının açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Başvurucu Ali Odabaşı'nın silahlı terör örgütüne üye olma suçu yönünden suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddiasının **KABUL EDİLEBİLİR OLDUĞUNA**, ancak Anayasa'nın 38. maddesinde güvence altına alınan bu ilkenin **İHLAL EDİLMEDİĞİNE**,\n* Başvurucu Ali Odabaşı'nın silahlı terör örgütüne üye olma suçu yönünden tarafsız mahkemede yargılanma hakkının ihlal edildiğine ilişkin iddiasının **KABUL EDİLEBİLİR OLDUĞUNA**, ancak Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamında tarafsız mahkemede yargılanma hakkının **İHLAL EDİLMEDİĞİNE**,\n* Başvurucu Ali Odabaşı'nın silahlı terör örgütüne üye olma suçu yönünden diğer ihlal iddialarının (gerekçeli karar hakkı, hakkaniyete uygun yargılanma hakkı ile kişi özgürlüğü ve güvenliği hakkı) kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Adli yardım talebi kabul edilen başvurucuların yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** karar verilmiştir. [2, 5, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c26",
+  "c14",
+  "c23",
+  "c16",
+  "c22",
+  "c9",
+  "c20",
+  "c17",
+  "c24"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

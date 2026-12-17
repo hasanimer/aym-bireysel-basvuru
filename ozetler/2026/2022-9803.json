@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/9803",
+ "karar_dosyasi": "kararlar/2026/2022-9803.md",
+ "kaynak_sha256": "cfab784eba86fad6d752ee8fdfb6a22ce01b999eec5ef089ab5fc32484082b43",
+ "karar_tarihi": "2026-01-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan bilgiler şu şekildedir:\n\n**Uyuşmazlık konusu**\n* Başvurucunun, KHK ile kapatılan ve ticaret sicilinden resen terkin edilen bir şirketteki çalışmasına ilişkin kıdem tazminatı ve işçilik alacaklarının tahsili talebiyle açtığı davanın, uyuşmazlığın esasına yönelik bir inceleme yapılmadan (dava şartı yokluğu gerekçesiyle usulden) reddedilmesi ve bu nedenle adil yargılanma hakkı kapsamındaki karar hakkının ihlal edildiği iddiasıdır. [1, 4]\n\n**Sonuç**\n* Başvurucunun adli yardım talebinin kabulüne,\n* Karar hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki karar hakkının ihlal edildiğine,\n* Kararın bir örneğinin, karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 22. [2, 4] İş Mahkemesine (E.2021/340, K.2021/520) gönderilmesine,\n* Başvurucunun tazminat talebinin reddine,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine,\n* Kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 7. [2] Hukuk Dairesine ve Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan maddeler**\n* Anayasa'nın 36. maddesi,\n* Anayasa'nın 148. ve 153. maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri. [2, 3]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru no**\n* 2022/9803. [1]\n\n**Karar tarihi**\n* 6/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

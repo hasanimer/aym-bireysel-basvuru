@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2020/24097",
+ "karar_dosyasi": "kararlar/2026/2020-24097.md",
+ "kaynak_sha256": "bd767fbde709789d7e888f40c38685b744e15970a5c89df536358dfb1e932ead",
+ "karar_tarihi": "2026-01-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; Adalet Bakanlığı İnsan Hakları Tazminat Komisyonu tarafından uzun süren yargılamalara ilişkin hükmedilen tazminat miktarının yetersiz olması nedeniyle, makul sürede yargılanma hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Adli yardım talebinde bulunan başvurucuların taleplerinin kabulüne karar verilmiştir. [2]\n* Kamuya açık belgelerde kimliğin gizli tutulması talebinde bulunan başvurucuların taleplerinin kabulüne karar verilmiştir. [2]\n* Makul sürede yargılanma hakkıyla bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna karar verilmiştir. [2]\n* Anayasa'nın 36. maddesinde düzenlenen adil yargılanma hakkı kapsamındaki makul sürede yargılanma hakkı ile bağlantılı olarak Anayasa'nın 40. maddesinde düzenlenen etkili başvuru hakkının ihlal edildiğine karar verilmiştir. [2]\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına karar verilmiştir. [2]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara Bölge İdare Mahkemesi 11. İdari Dava Dairesine gönderilmesine karar verilmiştir. [2]\n* Başvurucuların tazminat taleplerinin reddine karar verilmiştir. [2]\n* Ekli listenin (G) sütununda belirtilen 40.000 TL vekâlet ücretinin başvuruculara ödenmesine karar verilmiştir. [2]\n* Kararın birer örneğinin bilgi için Adalet Bakanlığı İnsan Hakları Tazminat Komisyonu Başkanlığına ve Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi (Adil yargılanma hakkı kapsamındaki makul sürede yargılanma hakkı). [2]\n* Anayasa'nın 40. maddesi (Etkili başvuru hakkı).\n* 9/1/2013 tarihli ve 6384 sayılı Avrupa İnsan Hakları Mahkemesine Yapılmış Bazı Başvuruların Tazminat Ödenmek Suretiyle Çözümüne Dair Kanun. [2, 1]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi Birinci Bölüm. [1]\n\n### Başvuru No\n2020/24097. [1]\n\n### Karar Tarihi\n6/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

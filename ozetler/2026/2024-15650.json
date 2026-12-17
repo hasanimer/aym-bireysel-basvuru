@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2024/15650",
+ "karar_dosyasi": "kararlar/2026/2024-15650.md",
+ "kaynak_sha256": "60f0d546337e4f3513fa5ac31650fe9f66b728626b3077d8341f51d179bd5122",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nCeza infaz kurumunda hükümlü olarak bulunan başvurucunun, odasında yapılan arama sırasında kurum görevlilerine karşı söylediği sözler nedeniyle disiplin cezasıyla (bir ay süreyle ücret karşılığı çalışılan işten yoksun bırakma) cezalandırılmasının ifade özgürlüğünü ihlal edip etmediğidir. [5, 6]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [2, 4]\n* İfade özgürlüğünün ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** karar verilmiştir. [2, 4]\n* Anayasa’nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **ihlal edildiğine** karar verilmiştir. [2, 6]\n* Kararın bir örneğinin, ifade özgürlüğünün ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Diyarbakır 2. İnfaz Hâkimliğine gönderilmesine** karar verilmiştir. [2]\n* Başvurucunun tazminat taleplerinin **reddine** karar verilmiştir. [2]\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 26. maddesi, 148. maddesi ve 153. maddesi. [2, 4, 6]\n* **Kanun Maddeleri:** \n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 37. maddesi, 40. maddesinin (2) numaralı fıkrasının (e) bendi ve 48. maddesinin (2) numaralı fıkrası. [2, 5, 7, 4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2024/15650**. [1]\n\n### Karar Tarihi\n**22/7/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c3",
+  "c4",
+  "c2",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/23584",
+ "karar_dosyasi": "kararlar/2026/2021-23584.md",
+ "kaynak_sha256": "714de568427e0f40d4a1f75953871c37dd1ab2d02986c223496032590a6e7c18",
+ "karar_tarihi": "2026-09-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru, terör örgütüne üye olma suçundan verilen mahkûmiyet hükmü nedeniyle suçta ve cezada kanunilik ilkesinin, adil yargılanma hakkının ve diğer anayasal hakların ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin kabulüne karar verilmiştir. [2]\n* Başvurunun süre aşımı nedeniyle **kabul edilemez** olduğuna karar verilmiştir. [2]\n* Başvurucunun yargılama giderlerini ödemekten tamamen muaf tutulmasına oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 47. maddesinin (5) numaralı fıkrası. [2]\n* Anayasa Mahkemesi İçtüzüğü'nün 64. maddesinin (1) numaralı fıkrası.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [2]\n\n*(Not: Verilen metinde doğrudan Anayasa maddesi numarasına yer verilmemiştir.)*\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/23584. [1]\n\n### Karar Tarihi\n3/9/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

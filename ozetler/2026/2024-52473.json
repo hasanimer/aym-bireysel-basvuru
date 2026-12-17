@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2024/52473",
+ "karar_dosyasi": "kararlar/2026/2024-52473.md",
+ "kaynak_sha256": "56908f62cbd2a2031cc99c83cb673384d65a1c5a8cea9b045c3e4e2f75487ec1",
+ "karar_tarihi": "2026-01-28",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nTaşınmaza kamulaştırma yapılmadan el atılması ve kamulaştırmasız el atma tazminatının enflasyon karşısında değer kaybına uğratılması nedenleriyle mülkiyet hakkının ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\n* Kamulaştırmasız el atma tazminatının değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [1, 2]\n* Kamulaştırmasız el atma nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın süre aşımı nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [1, 2]\n* Mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması için kararın bir örneğinin yeniden yargılama yapılmak üzere Midyat 1. Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir. [2]\n* Başvurucunun tazminat talebinin **reddine** karar verilmiştir. [2]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [1, 2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2024/52473. [1]\n\n### Karar Tarihi\n28/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

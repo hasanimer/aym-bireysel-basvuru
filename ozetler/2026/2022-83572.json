@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/83572",
+ "karar_dosyasi": "kararlar/2026/2022-83572.md",
+ "kaynak_sha256": "eb9ddeb2685b066cfaa118ab194203d717d517436ff601cb7762eceaa00175f6",
+ "karar_tarihi": "2026-09-15",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık konusu**\n* Başvurunun konusu; beyanları mahkûmiyet kararında belirleyici ölçüde delil olarak kullanılan bir tanığın duruşmada başvurucu (sanık) tarafından sorgulanamaması nedeniyle tanık sorgulama hakkının ihlal edildiği iddiasına ilişkindir. [3] \n* Ayrıca başvurucu; yetersiz gerekçe ile karar verilmesi, mahkemelerin tarafsız ve bağımsız olmaması, ayrımcılık yapılması, kişi hürriyeti ve güvenliği hakkının ihlal edilmesi, silahların eşitliği ve çelişmeli yargılama ilkelerinin zedelenmesi, aynı suçtan iki kez yargılanmama hakkı ile savunma hakkının ihlal edilmesi, haksız mahkûmiyet kararı verilmesi, müdafi yardımından yeterince yararlanamama, suçta ve cezada kanunilik ilkesine aykırılık ve bilirkişi raporlarının hukuka aykırı şekilde mahkûmiyete esas alınması gibi çeşitli ihlal iddialarını da ileri sürmüştür. [4, 5]\n\n**Sonuç**\n* Tanık sorgulama hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki tanık sorgulama hakkının **İHLAL EDİLMEDİĞİNE**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [4]\n\n**Dayanılan maddeler**\n* Anayasa'nın 36. maddesi,\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası,\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 210. maddesinin (1) numaralı fıkrası. [4, 10]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [2]\n\n**Başvuru no**\n* 2022/83572. [2]\n\n**Karar tarihi**\n* 15/9/2026. [2]",
+ "kaynak_parcalar": [
+  "c6",
+  "c1",
+  "c2",
+  "c11",
+  "c10",
+  "c9",
+  "c5",
+  "c3",
+  "c7",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

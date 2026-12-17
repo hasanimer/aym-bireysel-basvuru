@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2023/8346",
+ "karar_dosyasi": "kararlar/2026/2023-8346.md",
+ "kaynak_sha256": "6ad9e5b07e15c3c7331842fa32de5954101f5f6210c904ffb3f137fa351d0064",
+ "karar_tarihi": "2026-04-09",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvuru No\nBaşvuru numarası 2023/8346'dır. [1]\n\n### Karar Tarihi\nKarar tarihi 9/4/2026'dır. [1]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi Birinci Bölüm tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; ceza infaz kurumunda tutuklu bulunan başvurucunun zorunlu ihtiyaçları için kullandığı elektriğin ticarethane tarifesi üzerinden fiyatlandırılması üzerine yaptığı şikâyetin, infaz hâkimliği tarafından esasının incelenmeksizin reddedilmesi nedeniyle adil yargılanma hakkının ihlal edildiği iddiası ile başvuru formunun sonuç talepleri kısmında dile getirdiği fazladan ödenen bedellerin iadesi talebine ilişkindir. [2, 4, 5, 3]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirmeler neticesinde oybirliğiyle şu hüküm kurulmuştur:\n* Başvurucunun adli yardım talebinin **KABULÜNE**,\n* Tarife değişikliğine yönelik şikâyetin esasının incelenmemesi yönünden adil yargılanma hakkının ihlal edildiğine ilişkin iddianın, bireysel başvuru tarihinden sonra ceza infaz kurumlarında mesken tarifesine geçilmiş olması ve başvurunun incelenmesinin sürdürülmesini haklı kılan bir sebep kalmaması nedeniyle **DÜŞMESİNE**,\n* Fazladan ödenen bedelin iadesi talebi yönünden adil yargılanma hakkının ihlal edildiğine ilişkin iddianın, iç hukukta sahip olunan yargısal yollar usulünce tüketilmeden doğrudan Anayasa Mahkemesi önünde dile getirilmiş olması nedeniyle başvuru yollarının tüketilmemesi gerekçesiyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** karar verilmiştir. [3, 4]\n\n### Dayanılan Maddeler\nKararda dayanılan Anayasa ve kanun maddeleri şunlardır:\n* **Anayasa'nın 148. maddesinin üçüncü fıkrası** (Bireysel başvuruda başvuru yollarının tüketilmesi kuralı).\n* **30/3/2011 tarihli ve 6216 sayılı Kanun'un 45. maddesinin (2) numaralı fıkrası** (Bireysel başvuruda başvuru yollarının tüketilmesi kuralı) ve **48. maddesinin (5) numaralı fıkrası** (Kabul edilebilirlik şartları ve inceleme usulü). [3, 4]\n* **Anayasa Mahkemesi İçtüzüğü'nün 80. maddesinin (1) numaralı fıkrasının (ç) bendi** (Düşme kararı verilmesi).\n* **12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası** (Yargılama giderlerinden muafiyet).\n* **14/4/2020 tarihli ve 7242 sayılı Kanun'un 6. maddesiyle değişik 4675 sayılı Kanun'un 6. maddesinin birinci fıkrası** (İnfaz hâkimliğinin görev ve yetki alanı - derece mahkemesi kararında dayanılan madde). [4, 3, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c6",
+  "c5",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

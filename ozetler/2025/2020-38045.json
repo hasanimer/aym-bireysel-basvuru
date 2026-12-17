@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2020/38045",
+ "karar_dosyasi": "kararlar/2025/2020-38045.md",
+ "kaynak_sha256": "1776a2f9456e9a349c6d6208028dc845d67533abb54d783949377145fa14415a",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan bilgiler aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, kamu kurumlarından olan alacağın değer kaybına uğratılması veya uğratılarak ödenmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucu Meryem Numan tarafından yapılan başvurunun **işlemden kaldırılmasına**,\n* Diğer başvurucular yönünden mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Samsun 2. [2, 3] Asliye Hukuk Mahkemesine (E.2017/27, K.2017/149) **gönderilmesine**,\n* Başvurucuların tazminat taleplerinin **reddine**,\n* Toplam 40.446,90 TL yargılama giderinin başvuruculara **müştereken ödenmesine**,\n* Ödemelerin kararın tebliğini takiben başvurucuların Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme olması hâlinde yasal faiz **uygulanmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. [2, 3], 148. ve 153. maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası, 50. ve 66. maddeleri,\n* Anayasa Mahkemesi İçtüzüğü'nün 84. maddesi,\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu’nun 26. maddesi. [2, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2020/38045**. [1]\n\n### Karar Tarihi\n**24/12/2025**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

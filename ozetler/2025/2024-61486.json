@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2024/61486",
+ "karar_dosyasi": "kararlar/2025/2024-61486.md",
+ "kaynak_sha256": "54715f99811f31752d96f7b18dbd1ad9d911ca9fe743753d0c92d63654f0c8f6",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru, sınır dışı etme kararı verilmesi nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin kabulüne,\n* Başvurunun süre aşımı nedeniyle kabul edilemez olduğuna,\n* Sınır dışı etme işlemine ilişkin verilen tedbir kararının sonlandırılmasına,\n* Başvurucunun yargılama giderlerini ödemekten tamamen muaf tutulmasına,\n* Kararın bir örneğinin İçişleri Bakanlığı Göç İdaresi Başkanlığı ve Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [1, 2]\n\n### Dayanılan maddeler\n* 4/4/2013 tarihli ve 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu'nun 54. maddesinin (1) numaralı fıkrasının (b) ve (d) bentleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 47. maddesinin (5) numaralı fıkrası. [1]\n* Anayasa Mahkemesi İçtüzüğü'nün 64. maddesinin (1) numaralı fıkrası ve 73. maddesi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [1, 2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2024/61486. [1]\n\n### Karar tarihi\n23/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

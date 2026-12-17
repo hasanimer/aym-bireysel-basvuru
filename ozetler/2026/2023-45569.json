@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/45569",
+ "karar_dosyasi": "kararlar/2026/2023-45569.md",
+ "kaynak_sha256": "5993375e3c997272eedeead8b7201f3e5106b448ac647216e490954a00e0d472",
+ "karar_tarihi": "2026-05-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; kamulaştırmasız el atma tazminatının 4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu'nun ek 3. maddesi kapsamında belirlenmesi nedeniyle silahların eşitliği ilkesinin ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde oybirliğiyle şu kararlar verilmiştir:\n* Silahların eşitliği ilkesinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki silahların eşitliği ilkesinin **ihlal edildiğine**,\n* Diğer ihlal iddiasının (mülkiyet hakkı) **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 3. [3, 4, 10] Asliye Hukuk Mahkemesine gönderilmesine,\n* Belirlenen yargılama giderlerinin başvuruculara müştereken ödenmesine ve ödemede gecikme olması halinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [3]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan anayasal ve yasal maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 35., 36., 46., 148. ve 153. maddeleri. [3, 4, 7]\n* **Kanun Maddeleri:** 2942 sayılı Kamulaştırma Kanunu'nun ek 3. maddesi, geçici 15. maddesi; 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri; mülga 6830 sayılı Kanun'un 16. ve 17. maddeleri. [1, 3, 4, 6]\n\n### Bölüm/Genel Kurul\nBaşvuru, Anayasa Mahkemesi **İkinci Bölüm** tarafından incelenmiş ve karara bağlanmıştır. [1]\n\n### Başvuru No\nBaşvuru numarası **2023/45569**'dur. [1]\n\n### Karar Tarihi\nKarar tarihi **18/5/2026**'dır. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c9",
+  "c13",
+  "c10",
+  "c2",
+  "c5",
+  "c6",
+  "c8",
+  "c4",
+  "c12"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/93642",
+ "karar_dosyasi": "kararlar/2026/2022-93642.md",
+ "kaynak_sha256": "a11b0f9bd959a31ee2e2b34f6aafb56bcbbb600dfdecd1fb4a83afc1c0f0f348",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru; karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ve adil yargılanma hakkının farklı güvencelerinin ihlal edildiği iddialarına ilişkindir. [5]\n\n### Sonuç\n* Başvuruların **birleştirilmesine**,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edilmediğine**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [6, 7, 9, 8]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi. [6, 8, 9]\n* Türk Ceza Kanunu'nun (TCK) 30/4 ve 309. maddeleri. [4, 5]\n* Ceza Muhakemesi Kanunu'nun (CMK) 223/3-d, 298. ve 307/5. maddeleri. [2, 4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2022/93642** (Ayrıca bu başvuru ile birleştirilmesine karar verilen **2025/15345** numaralı başvuru). [1, 7]\n\n### Karar Tarihi\n**21/7/2026**. [1, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c4",
+  "c3",
+  "c2",
+  "c11",
+  "c8",
+  "c10",
+  "c9",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

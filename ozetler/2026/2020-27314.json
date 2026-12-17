@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2020/27314",
+ "karar_dosyasi": "kararlar/2026/2020-27314.md",
+ "kaynak_sha256": "941b4d03c0d5080584223347419ba5df014f7cb5628cdca9afd21111146e3d6b",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık; icra emrinin iptaline ilişkin davada talep edilen ihtiyati tedbir hakkında karar verilmemesi sonucunda taşınmazın satılması nedeniyle mülkiyet hakkının, uzun zaman geçmesine rağmen bir karar verilmemiş olması nedeniyle de karar hakkının ihlal edildiği iddialarına ilişkindir. [2]\n\n### Sonuç\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın başvuru hakkının kötüye kullanılması nedeniyle **reddine**,\n* Karar hakkının ihlal edildiğine ilişkin iddianın incelenmesinin sürdürülmesini haklı kılan bir neden kalmaması sebebiyle **düşmesine**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [7]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 48. maddesinin (5) numaralı fıkrası ve 51. maddesi,\n* Anayasa Mahkemesi İçtüzüğü'nün 80. ve 83. maddeleri,\n* Anayasa'nın 36. maddesi,\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 27. maddesi,\n* 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanunu'nun 134. maddesi. [4, 7, 6]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2020/27314**. [1]\n\n### Karar Tarihi\n**6/5/2026**. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c5",
+  "c6",
+  "c4",
+  "c3",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

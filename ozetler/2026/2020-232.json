@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/232",
+ "karar_dosyasi": "kararlar/2026/2020-232.md",
+ "kaynak_sha256": "e442a8b79f9235c01a752977f92647b37d11c3c746920c3f7c6860d9b4971f96",
+ "karar_tarihi": "2026-01-13",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucuların kanun hükmünde kararname ile kapatılan bir derneğe üye olmaları gerekçe gösterilerek, kendilerinin ve ortağı oldukları şirketin bir yıl süreyle kamu ihalelerine katılmaktan yasaklanmalarına karar verilmesi nedeniyle örgütlenme özgürlüklerinin ihlal edildiği iddiasına ilişkindir. [1, 5, 8]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Başvuruların **birleştirilmesine**,\n* Başvurucu Aydın Top yönünden başvurunun süre aşımı nedeniyle **kabul edilemez olduğuna**,\n* Başvurucu Fatih Top yönünden örgütlenme özgürlüğünün ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 33. maddesinde güvence altına alınan örgütlenme özgürlüğünün **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere ilgili mahkemelere **gönderilmesine**,\n* Belirlenen yargılama giderlerinin başvurucu Fatih Top'a **ödenmesine** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan Anayasa ve kanun maddeleri şunlardır:\n* **Anayasa Maddeleri:** 13. madde, 15. madde, 33. maddedeki dernek kurma hürriyeti/örgütlenme özgürlüğü, 48. madde, 148. ve 153. maddeler. [5, 6, 9, 7, 8, 4]\n* **Kanun Maddeleri:** 6216 sayılı Kanun'un 47. maddesinin (5) numaralı fıkrası, 50. ve 66. maddeleri; 4734 sayılı Kamu İhale Kanunu'nin 11. maddesi (özellikle 11. maddesinin (g) bendi), 17. maddesi ve 58. maddesi. [2, 4, 5, 8, 9, 10]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **İkinci Bölüm** tarafından verilmiştir. [1]\n\n### Başvuru No\nBaşvuru numarası **2020/232**'dir. [1] (Ayrıca konu yönünden hukuki irtibat nedeniyle 2020/235 numaralı başvurunun bu başvuru ile birleştirilmesine karar verilmiştir). [1]\n\n### Karar Tarihi\nKarar tarihi **13/1/2026**'dır. [1, 2, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c6",
+  "c13",
+  "c9",
+  "c11",
+  "c10",
+  "c12",
+  "c7",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

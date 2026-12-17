@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/51332",
+ "karar_dosyasi": "kararlar/2026/2021-51332.md",
+ "kaynak_sha256": "a23d246dcf65da958904e2aaea05231cb9d83e6137534e5270210828cd12c923",
+ "karar_tarihi": "2026-09-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Belirtilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvuru No\nBaşvuru numarası 2021/51332'dir. [1]\n\n### Karar Tarihi\nKarar tarihi 3/9/2026'dır. [1, 3]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi İkinci Bölüm tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; beyanları belirleyici ölçüde hükme esas alınan tanığın sanık tarafından duruşmada sorgulanmasına imkân verilmemesi nedeniyle tanık sorgulama hakkının, ByLock verilerini içeren dijital materyaller üzerinde bilirkişi incelemesi yaptırılmaması nedeniyle silahların eşitliği ve çelişmeli yargılama ilkelerinin, yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 36. Maddesi** (Adil yargılanma hakkı kapsamındaki tanık sorgulama hakkı, silahların eşitliği ve çelişmeli yargılama ilkeleri yönünden). [3, 8]\n* **6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 339. Maddesinin (2) Numaralı Fıkrası** (Yargılama giderlerinden muafiyet yönünden). [3]\n* **5271 Sayılı Ceza Muhakemesi Kanunu'nun 210. Maddesinin (1) Numaralı Fıkrası** (Tanık açıklamaları ve duruşmada dinlenme zorunluluğu yönünden). [10]\n* **6384 Sayılı Kanun'un Geçici 2. Maddesi** (7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik kapsamında makul sürede yargılanma hakkı yönünden). [4]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Tanık sorgulama hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle,\n* Silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki tanık sorgulama hakkının **İHLAL EDİLMEDİĞİNE** oy çokluğuyla (Yıldız Seferinoğlu ve Kenan Yaşar'ın karşıoyuyla),\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA**,\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** karar verilmiştir. [3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c8",
+  "c7",
+  "c11",
+  "c9",
+  "c4",
+  "c6",
+  "c10",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

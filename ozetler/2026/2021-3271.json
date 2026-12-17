@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/3271",
+ "karar_dosyasi": "kararlar/2026/2021-3271.md",
+ "kaynak_sha256": "10c6e13978e3d070cb1a079b1a16bcf012d0e7acc36712dfe379f38210f0a991",
+ "karar_tarihi": "2026-09-15",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; başvurucunun terör örgütüne üye olma suçundan mahkûm edildiği ceza yargılamasında, karar sonucunu değiştirebilecek nitelikteki esaslı iddia ve itirazlarının gerekçeli kararda karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiası ile başkaca temel hak ve özgürlüklerin ihlal edildiği iddialarına ilişkindir. [3, 6, 7]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Başvurucunun adli yardım talebinin **kabulüne** oybirliğiyle,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine** oy çokluğuyla,\n* Suçta ve cezada kanunilik ilkesi ile adil yargılanma hakkı kapsamındaki diğer ihlal iddialarının **incelenmesine gerek olmadığına** oybirliğiyle,\n* Diğer ihlal iddialarının (kişi hürriyeti ve güvenliği hakkı, özel hayata saygı hakkı, mülkiyet hakkı ve ayrımcılık yasağı ihlali iddiaları) kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna** oybirliğiyle,\n* Kararın bir örneğinin, gerekçeli karar hakkı ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere ilgili mahkemelere **gönderilmesine** oybirliğiyle,\n* Başvurucunun tazminat talebinin **reddine** oybirliğiyle,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine** ve gecikme halinde yasal **faiz uygulanmasına** oybirliğiyle karar verilmiştir. [3, 10]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi (Adil yargılanma hakkı ve gerekçeli karar hakkı kapsamında). [3, 7]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [5]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/3271. [1]\n\n### Karar Tarihi\n15/9/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c13",
+  "c12",
+  "c14",
+  "c11",
+  "c2",
+  "c7",
+  "c8",
+  "c9",
+  "c10"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

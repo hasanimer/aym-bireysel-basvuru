@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/101987",
+ "karar_dosyasi": "kararlar/2026/2022-101987.md",
+ "kaynak_sha256": "1d2b74571ff71b3642151d6edd921777e0674cbdf1005ffb4d699db0f0a5255c",
+ "karar_tarihi": "2026-07-01",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; başvurucuların öğretmenliğe atanma tarihine kadar yoksun kaldıkları parasal hakların tazmin edilmemesi nedeniyle mülkiyet hakkının, bu konuda farklı yargısal kararlar verilmesi nedeniyle de eşitlik ilkesi ile adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [2] Başvurucular, aynı olay hakkında kendileriyle tamamen aynı durumda olan kişilerin açtığı davalarda parasal hakların ödenmesine dair lehe kararlar verilip onandığı halde, kendileri yönünden ret kararı verilmesinin hukuki bir açıklamasının bulunmadığını ileri sürmüştür. [4]\n\n### Sonuç\n* Başvuruların birleştirilmesine,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının ihlal edildiğine,\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına,\n* Kararın bir örneğinin gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili yargı mercilerine gönderilmesine,\n* Başvurucuların tazminat talebinin reddine,\n* Yargılama giderleri ile vekâlet ücretinin başvuruculara ödenmesine oybirliğiyle karar verilmiştir. [3, 4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi,\n* Anayasa'nın 148. ve 153. maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3, 4]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/101987. [1]\n\n### Karar Tarihi\n1/7/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c11",
+  "c9",
+  "c3",
+  "c4",
+  "c10",
+  "c5",
+  "c6",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

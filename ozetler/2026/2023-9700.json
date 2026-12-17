@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2023/9700",
+ "karar_dosyasi": "kararlar/2026/2023-9700.md",
+ "kaynak_sha256": "d6528dc6a47a9cc124dfbf93f8b42f55bfc99db8494b026e2155484a4df18d09",
+ "karar_tarihi": "2026-09-02",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; idari para cezasının iptal edilmesi talebiyle sulh ceza hâkimliğine yapılan başvuruda, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle karar verilmiştir. [4]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **İHLAL EDİLDİĞİNE** oybirliğiyle karar verilmiştir. [4]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İstanbul Anadolu 2. Sulh Ceza Hâkimliğine (D. İş 2022/4866) **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [4]\n* Başvurucunun tazminat talebinin **REDDİNE** oybirliğiyle karar verilmiştir. [4]\n* Toplam 41.480,40 TL yargılama giderinin başvurucuya **ÖDENMESİNE** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi ve 141. maddesi. [3, 4] (Ayrıca usule ilişkin olarak Anayasa'nın 148. ve 153. maddelerine atıfta bulunulmuştur). [4]\n* **Kanun ve Yönetmelik Maddeleri:** \n  * 6563 sayılı Elektronik Ticaretin Düzenlenmesi Hakkında Kanun'un 5., 6., 7., 8. ve 12. maddeleri.\n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2, 6, 9, 4]\n  * Ticari İletişim ve Ticari Elektronik İletiler Hakkında Yönetmelik'in 4., 5., 7., 8., 9., 10. ve 13. maddeleri.\n  * 5326 sayılı Kabahatler Kanunu hükümleri. [2, 6, 7, 9]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/9700. [1]\n\n### Karar Tarihi\n2/9/2026. [1, 2, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c7",
+  "c9",
+  "c3",
+  "c2",
+  "c5",
+  "c8",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

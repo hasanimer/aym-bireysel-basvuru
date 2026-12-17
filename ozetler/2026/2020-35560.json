@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2020/35560",
+ "karar_dosyasi": "kararlar/2026/2020-35560.md",
+ "kaynak_sha256": "27df8fbcf53448081b7e7771c8f9916f7db8bde422e06a6b3e7b44f2e687ff58",
+ "karar_tarihi": "2026-04-21",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık konusu\nİmar uygulaması sırasında bedele dönüştürülen, murislere ait paya takdir edilen karşılığın arttırılması talebiyle açılan ve birleşen davalarda hükmedilen bedelin değer kaybına uğratılması veya uğratılarak ödenmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna oybirliğiyle karar verilmiştir. [2]\n* Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İstanbul Anadolu 30. Asliye Hukuk Mahkemesine (E.2018/347, K.2019/158) gönderilmesine karar verilmiştir. [2]\n* Başvurucuların tazminat taleplerinin reddine karar verilmiştir. [1, 2]\n* Toplam 40.446,90 TL yargılama giderinin başvuruculara müştereken ödenmesine ve ödemede gecikme olması halinde yasal faiz uygulanmasına karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n### Dayanılan maddeler\n* Anayasa'nın 35. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri [1, 2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2020/35560. [1]\n\n### Karar tarihi\n21/4/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

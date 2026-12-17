@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/36834",
+ "karar_dosyasi": "kararlar/2026/2020-36834.md",
+ "kaynak_sha256": "d1b11d860278c37bcda4a36a9f9ae691e256e080ce67292c345f894b7b94bdd8",
+ "karar_tarihi": "2026-02-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlığın konusu; başvurucu şirketin mülga Yönetmelik'in geçici 33. maddesi uyarınca yaptığı elektrik üretim lisansı başvurusunun askıya alınması, bu başvurunun neticelendirilmemesi ve sonrasında mülga Yönetmelik'in geçici 33. maddesi uyarınca ön lisans verilmesi talebiyle yaptığı başvuruların Enerji Piyasası Düzenleme Kurulu (EPDK) tarafından reddedilmesine ilişkin işlemlerin iptali talebidir. [2, 8] Başvurucu, bu süreçte hakkaniyete uygun yargılanma hakkı ile mülkiyet hakkının ihlal edildiğini ileri sürmüştür. [4, 7]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki kararlar verilmiştir:\n* Başvuruların birleştirilmesine,\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın konu bakımından yetkisizlik nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına karar verilmiştir. [9]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi\n* Anayasa'nın 148. maddesi\n* 6446 sayılı Elektrik Piyasası Kanunu (Geçici 10. madde, Geçici 17. madde)\n* Mülga Yönetmelik'in Geçici 33. maddesi\n* Elektrik Piyasası Lisans Yönetmeliği'nin Geçici 8. maddesi [7, 9, 10, 2, 4, 8, 5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2020/36834**. [1]\n\n### Karar Tarihi\n**18/2/2026**. [1, 9]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c6",
+  "c10",
+  "c9",
+  "c11",
+  "c12",
+  "c4",
+  "c13",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

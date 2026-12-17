@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/96499",
+ "karar_dosyasi": "kararlar/2026/2022-96499.md",
+ "kaynak_sha256": "2cbade766661b52ef55a0261fe225272f17febfcdd9e4cb965480dc9ec5a46a2",
+ "karar_tarihi": "2026-04-21",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru; itiraz süresi dolduktan sonra karardan haberdar olan başvurucunun eski hâle getirme talebinin, gerekçeli kararın tebliğine ilişkin tebligatın usulüne uygun olduğu gerekçesiyle reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın KABUL EDİLEBİLİR OLDUĞUNA oybirliğiyle karar verilmiştir. [7]\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamında mahkemeye erişim hakkının İHLAL EDİLMEDİĞİNE oybirliğiyle karar verilmiştir. [7]\n* Yargılama giderlerinin başvurucu üzerinde BIRAKILMASINA oybirliğiyle karar verilmiştir. [7]\n* Kararın bir örneğinin Adalet Bakanlığına GÖNDERİLMESİNE oybirliğiyle karar verilmiştir. [7]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13. ve 36. maddeleri.\n* 5271 sayılı Kanun'un 35., 40., 42. (özellikle 42/1) ve 260. maddeleri.\n* 7201 sayılı Tebligat Kanunu'nun 16. ve 21. maddeleri. [3, 5, 10, 7]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2022/96499. [1]\n\n**Karar Tarihi**\n* 21/4/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c7",
+  "c5",
+  "c8",
+  "c9",
+  "c11",
+  "c3",
+  "c10",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2024/4323",
+ "karar_dosyasi": "kararlar/2026/2024-4323.md",
+ "kaynak_sha256": "5a2294c817b4d3b8b03273638d9b3af3d20c4e1ac347c5734a084db7bb0428fb",
+ "karar_tarihi": "2026-10-06",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu, ceza infaz kurumunda bulunan başvurucunun edebiyat, kültür-sanat, tarih vb. içerikli \"Kafa, Ot ve Kafkaokur\" isimli dergilere abone olma talebinin, kurumda kartlı ödeme sistemine geçilmesi ve başvurucuya verilen kartın kurum dışı pos cihazlarında kullanılamaması gerekçesiyle reddedilmesi üzerine ifade özgürlüğünün ihlal edildiği iddiasına ilişkindir. [1, 4]\n\n### Sonuç\n* Başvurucunun ifade özgürlüğünün ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [6]\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **ihlal edildiğine** oybirliğiyle karar verilmiştir. [6]\n* Başvurucuya net **30.000 TL manevi tazminat ödenmesine** karar verilmiştir. [6]\n* Başvurucunun tahliye olması sebebiyle yeniden yargılama yapılmasında hukuki yarar ve zorunluluk bulunmadığına hükmedilmiştir. [6]\n* Kararın bir örneğinin bilgi için Dinar İnfaz Hâkimliğine ve Adalet Bakanlığına gönderilmesine karar verilmiştir. [6]\n\n### Dayanılan Maddeler\n* Anayasa'nın 26. maddesi (İfade özgürlüğü / Haber veya fikir alma özgürlüğü).\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 3. ve 62. maddeleri. [4, 5, 6]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2024/4323**. [1]\n\n### Karar Tarihi\n**6/10/2026**. [1, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c4",
+  "c2",
+  "c3",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

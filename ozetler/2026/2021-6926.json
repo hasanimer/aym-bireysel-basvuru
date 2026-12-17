@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2021/6926",
+ "karar_dosyasi": "kararlar/2026/2021-6926.md",
+ "kaynak_sha256": "f36eaaf9c7c2f5949a8c4ef29cb0e0ec0840195645ffd53e98e4d490c9424288",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; ön alım hakkından kaynaklanan tapu iptal ve tescil davasında davanın sonucuna etki edebilecek esaslı iddiaların değerlendirilmemesi, hatalı sonuca ulaşılması ve ön alım bedelinin nemalandırılmaması sonucunda enflasyon karşısında değer kaybına uğratılması nedenleriyle mülkiyet hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Davanın sonucuna etki edebilecek esaslı iddiaların değerlendirilmemesi ve hatalı sonuca ulaşılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle karar verilmiştir. [2]\n* Ön alım bedelinin nemalandırılmaması sonucunda enflasyon karşısında değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ön alım bedelinin nemalandırılmaması sonucunda enflasyon karşısında değer kaybına uğratılması nedeniyle **İHLAL EDİLDİĞİNE** oybirliğiyle karar verilmiştir. [2]\n* Başvurucuya net **30.000 TL maddi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine oybirliğiyle karar verilmiştir. [2]\n* 487,60 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam **40.487,60 TL yargılama giderinin başvurucuya ödenmesine** oybirliğiyle karar verilmiştir. [2]\n* Ödemelerin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, ödemede gecikme olması hâlinde yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi. [2, 6]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 22/11/2001 tarihli ve 4721 sayılı Türk Medeni Kanunu'nun 733. ve 734. maddeleri. [2, 4, 8]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/6926**. [1]\n\n### Karar Tarihi\n**21/7/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c4",
+  "c5",
+  "c2",
+  "c7",
+  "c3",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

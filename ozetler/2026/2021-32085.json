@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2021/32085",
+ "karar_dosyasi": "kararlar/2026/2021-32085.md",
+ "kaynak_sha256": "79937e7d6004b6e1ae1d437c414b67e9e9319cec71bc8b1441453a3eb972e8ad",
+ "karar_tarihi": "2026-05-20",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvuru; terör örgütü üyeliği suçundan mahkûmiyet kararıyla sonuçlanan ceza davasında suç oluşturmayan bazı eylemlere dayanılması nedeniyle suçta ve cezada kanunilik ilkesinin; ByLock verilerini içeren dijital materyallerin mahkeme huzuruna getirtilmemesi ve bu materyaller üzerinden bilirkişi incelemesi yaptırılmaması nedenleriyle silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiği iddialarına ilişkindir. [1] Başvurucu ayrıca Anayasa'da güvence altına alınan diğer hak ve özgürlüklerinin de ihlal edildiğini ileri sürmüştür. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki kararlar verilmiştir:\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [3, 4]\n* Suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [3, 4]\n* Silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** karar verilmesi gerekmiştir. [4]\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [4]\n* Başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi (Adil yargılanma hakkı kapsamındaki silahların eşitliği ve çelişmeli yargılama ilkeleri). [4]\n* Anayasa'nın 38. maddesi (Suçta ve cezada kanunilik ilkesi).\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [3, 4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [2]\n\n### Başvuru No\n**2021/32085**. [2]\n\n### Karar Tarihi\n**20/5/2026**. [2, 4]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

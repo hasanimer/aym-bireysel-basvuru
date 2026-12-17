@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2023/2832",
+ "karar_dosyasi": "kararlar/2026/2023-2832.md",
+ "kaynak_sha256": "cb9998614aaac9bf8ec766ef7fc009e34809c09465a48f38dca46e405b657939",
+ "karar_tarihi": "2026-04-08",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvuru No\nBaşvuru numarası 2023/2832'dir. [1]\n\n### Karar Tarihi\nKarar tarihi 8/4/2026'dır. [1, 2]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi İkinci Bölüm tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; ceza infaz kurumunda kullanılmasına imkân tanınan savunma hazırlama programının amacına uygun kullanılmadığı gerekçesiyle başvurucuya kınama cezası verilmesi ve bu nedenle ifade özgürlüğünün ihlal edildiği iddiasıdır. [3]\n\n### Sonuç\n* İfade özgürlüğünün ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün ihlal edildiğine oybirliğiyle karar verilmiştir. [2]\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına karar verilmiştir. [2]\n* Kararın bir örneğinin, ifade özgürlüğü ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere İzmir 3. İnfaz Hâkimliğine (E.2022/15461, K.2022/16319) gönderilmesine karar verilmiştir. [2]\n* Başvurucuya net 20.000 TL manevi tazminat ödenmesine, tazminata ilişkin diğer taleplerin reddine karar verilmiştir. [2]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 26. maddesi, 36. maddesi, 148. ve 153. maddeleri. [2, 6, 9, 7]\n* **Kanun Maddeleri:** 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 37. maddesi, 39. maddesi, 39. maddesinin (2) numaralı fıkrasının (j) bendi ve (m) bendi. 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [6, 8, 3, 4, 7, 9]",
+ "kaynak_parcalar": [
+  "c1",
+  "c9",
+  "c2",
+  "c3",
+  "c6",
+  "c5",
+  "c8",
+  "c7",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

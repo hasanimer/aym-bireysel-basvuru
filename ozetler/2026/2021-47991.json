@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/47991",
+ "karar_dosyasi": "kararlar/2026/2021-47991.md",
+ "kaynak_sha256": "e9d5e20e5dc5426caa8ddb6034b7cf91536fa0a31ff039f5ea7d35f61c2b7fa3",
+ "karar_tarihi": "2026-05-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru, ceza infaz kurumunda bulunan başvurucuya ailesi tarafından kargo yoluyla gönderilen iki adet kartpostala ceza infaz kurumu tarafından el konulması nedeniyle haberleşme hürriyetinin ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [2]\n* Başvurunun kişi bakımından yetkisizlik nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [2]\n* Adli yardım talebi kabul edilen başvurucunun, yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 46. maddesi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2021/47991. [1]\n\n### Karar tarihi\n18/5/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2023/44303",
+ "karar_dosyasi": "kararlar/2026/2023-44303.md",
+ "kaynak_sha256": "51cdf26a56624425bbd644560dec323063044295713e9f1ab036e9d21a6bebe1",
+ "karar_tarihi": "2026-09-02",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; ceza davasında karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiası ile adil yargılanma hakkının farklı güvencelerinin ihlal edildiği iddialarıdır. [4] Başvuru, başvurucunun bir telefon görüşmesinde müştekiye iletilme kastıyla söylediği iddia edilen sözler nedeniyle tehdit suçundan cezalandırılmasına karar verilmesi ve bu süreçteki yargılama pratikleri ile ilgilidir. [3, 4]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle şu kararlar verilmiştir:\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Diğer ihlal iddialarının (hakkaniyete uygun yargılanma hakkı ve masumiyet karinesi) kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** karar verilmiştir. [6]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 251. maddesi ve 252. maddesinin (2) numaralı fıkrası\n* Türk Ceza Kanunu'nun (TCK) 106/1-2. cümlesi [5, 4, 3, 1]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [2]\n\n### Başvuru No\n**2023/44303**. [2]\n\n### Karar Tarihi\n**2/9/2026**. [2, 6]",
+ "kaynak_parcalar": [
+  "c4",
+  "c1",
+  "c3",
+  "c2",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

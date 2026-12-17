@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/15080",
+ "karar_dosyasi": "kararlar/2026/2020-15080.md",
+ "kaynak_sha256": "f0419512bc12e336d84af5028b5f7d4d7a9107703ede8f3136c5fdb58de736ba",
+ "karar_tarihi": "2026-09-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; imar planında yeşil alan (kamu hizmeti alanı) olarak ayrılan taşınmazlar üzerinde inşaat yapılmasına izin verilmemesi, taşınmazların uzun süredir kısıtlı olması ve bu kısıtlılık süresince meydana gelen maddi ve manevi zararların karşılanmaması nedenleriyle mülkiyet hakkının ihlal edildiği iddiası ile tam yargı davası ile revizyon ve ilave imar planının onayının iptaline ilişkin davada yargılamanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddiasıdır. [3, 4, 8, 10, 2]\n\n### Sonuç\n* **Makul Sürede Yargılanma Hakkı Yönünden:** Başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez** olduğuna karar verilmiştir. [2]\n* **Mülkiyet Hakkı Yönünden:** Taşınmazların kısıtlı kaldıkları dönem yönünden meydana gelen zararların karşılanmadığına ilişkin iddia bakımından başvurunun **kabul edilebilir** olduğuna ve Anayasa'nın 35. maddesinde güvence altına alınan **mülkiyet hakkının ihlal edildiğine** karar verilmiştir. [7, 10]\n* **Giderim Yönünden:** Tespit edilen hak ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** kararın ilgili yargı merciine gönderilmesine, yeniden yargılama yapılmasının yeterli bir giderim sağlayacağı anlaşıldığından başvurucuların **tazminat taleplerinin reddine** karar verilmiştir. [10]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 35. maddesi, 148. ve 153. maddeleri. [9, 7, 10]\n* **Kanun Maddeleri:** 3194 sayılı İmar Kanunu, 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri, 6384 sayılı Kanun'un geçici 2. maddesi (7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik). [9, 10, 2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2020/15080** (2021/11611 numaralı başvuru ile birleştirilmiştir). [1, 2]\n\n### Karar Tarihi\n**22/9/2026**. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c2",
+  "c12",
+  "c11",
+  "c10",
+  "c8",
+  "c3",
+  "c9",
+  "c14"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

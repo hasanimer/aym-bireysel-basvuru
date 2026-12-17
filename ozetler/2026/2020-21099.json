@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2020/21099",
+ "karar_dosyasi": "kararlar/2026/2020-21099.md",
+ "kaynak_sha256": "201010df7d46e7ac59683ad752e15f64c1428e2ff20fbef15afe55e1d6d54c32",
+ "karar_tarihi": "2026-07-01",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Uyuşmazlık konusu**\nBaşvuru, Çin Halk Cumhuriyeti vatandaşı olan başvurucunun geri gönderme merkezinde tutulduğu sırada ailesiyle görüşme taleplerinin reddedilmesi nedeniyle aile hayatına saygı hakkı ile haberleşme özgürlüğünün ihlal edildiği iddiasına ilişkindir. [1] Başvurucu ayrıca, bu kısıtlamalara neden olan memurlar hakkındaki suç duyurusunun sonuçsuz kalması nedeniyle tazminat davası açma imkânının ortadan kalktığını belirterek etkili başvuru hakkının da ihlal edildiğini ileri sürmüştür. [3]\n\n**Sonuç**\n* Kamuya açık belgelerde başvurucunun kimliğinin gizli tutulması talebinin KABULÜNE,\n* Başvurunun başvuru yollarının tüketilmemesi nedeniyle KABUL EDİLEMEZ OLDUĞUNA,\n* Başvurucunun yargılama giderlerini ödemekten TAMAMEN MUAF TUTULMASINA oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan maddeler**\n* 4/4/2013 tarihli ve 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu'nun 54. maddesinin (1) numaralı fıkrasının (d) ve (k) bentleri ile 57. maddesi.\n* 2/12/1999 tarihli ve 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası. [1, 2]\n* Anayasa'nın 125. maddesi.\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 2. maddesi. [3]\n\n**Bölüm/Genel Kurul**\nBirinci Bölüm. [1]\n\n**Başvuru no**\n2020/21099. [1]\n\n**Karar tarihi**\n1/7/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

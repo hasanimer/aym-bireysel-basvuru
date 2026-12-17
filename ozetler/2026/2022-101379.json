@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/101379",
+ "karar_dosyasi": "kararlar/2026/2022-101379.md",
+ "kaynak_sha256": "da79d7ec80e3abce23999b60065cd584d4747d6b4af6e7420d1047e230f089d1",
+ "karar_tarihi": "2026-09-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\n\nBaşvuru, bir toplantıya yaralayıcı madde ile katılındığından bahisle mahkûmiyet kararı verilmesi nedeniyle toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiği iddiasına ilişkindir. [3]\n\n**Sonuç**\n\nAnayasa Mahkemesi oy birliğiyle şu kararları vermiştir:\n* Başvurucunun adli yardım talebinin kabulüne,\n* Toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle kabul edilemez olduğuna,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten tamamen muaf tutulmasına karar vermiştir. [9]\n\n**Dayanılan Maddeler**\n\n* **Anayasa:** 34. madde. [7]\n* **Kanunlar:** \n  * 2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu'nun 17. maddesi, 28. maddesinin birinci fıkrası, 32. maddesi ve 33. maddesinin birinci fıkrasının (a) bendi.\n  * 5442 sayılı İl İdaresi Kanunu'nun 11. maddesinin (A) ve (C) fıkraları.\n  * 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [3, 4, 7, 8, 9]\n\n**Bölüm/Genel Kurul**\n\nBirinci Bölüm. [1, 2]\n\n**Başvuru No**\n\n2022/101379. [1]\n\n**Karar Tarihi**\n\n22/9/2026. [1, 9]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c2",
+  "c5",
+  "c9",
+  "c3",
+  "c7",
+  "c8",
+  "c10",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

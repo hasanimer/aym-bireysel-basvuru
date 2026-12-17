@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/76993",
+ "karar_dosyasi": "kararlar/2026/2022-76993.md",
+ "kaynak_sha256": "bb43530da2dae84eab924b1abf5142582e128e750b9d50421b99d9f6beae0db8",
+ "karar_tarihi": "2026-09-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; ceza davasında sanık olan başvurucunun duruşmada bizzat hazır bulunma talebinin reddedilerek SEGBİS (ses ve görüntü aktarımı) vasıtasıyla duruşmaya uzaktan katılımının sağlanması nedeniyle duruşmada hazır bulunma hakkının; ceza infaz kurumundaki tutulma koşullarının sağlık durumuna elverişli olmaması nedeniyle kötü muamele yasağının; ve adil yargılanma hakkının diğer güvencelerinin ihlal edildiği iddialarına ilişkindir. [4]\n\n### Sonuç\n*   Duruşmada hazır bulunma hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n*   Ceza infaz kurumundaki tutulma koşulları nedeniyle kötü muamele yasağının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n*   Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki duruşmada hazır bulunma hakkının **ihlal edildiğine**,\n*   Diğer ihlal iddialarının **incelenmesine gerek olmadığına**,\n*   Kararın bir örneğinin duruşmada hazır bulunma hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Kocaeli 5. [3] Ağır Ceza Mahkemesine gönderilmesine**,\n*   Başvurucunun tazminat taleplerinin **reddine**,\n*   Belirlenen yargılama giderinin başvurucuya **ödenmesine** karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n*   **Anayasa Maddeleri:** Anayasa'nın 36. maddesi, 148. maddesi ve 153. maddesi. [2, 3]\n*   **Kanun Maddeleri:** 6216 sayılı Kanun'un 45. maddesinin (2) numaralı fıkrası, 50. maddesi ve 66. maddesi; 5271 sayılı Ceza Muhakemesi Kanunu'nun 196. maddesi; 4675 sayılı İnfaz Hâkimliği Kanunu'nun 4. maddesi; 5275 sayılı Kanun'un 16. maddesi. [6, 3, 5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2022/76993**. [1]\n\n### Karar Tarihi\n**3/9/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c8",
+  "c2",
+  "c4",
+  "c7",
+  "c3",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

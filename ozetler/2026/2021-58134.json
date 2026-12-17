@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2021/58134",
+ "karar_dosyasi": "kararlar/2026/2021-58134.md",
+ "kaynak_sha256": "21b8fc3d72d025a9332b69580bddda41d9a1717ab07daec5579b2be6567c1505",
+ "karar_tarihi": "2026-05-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru, kamudaki görevine iade edilirken atamanın önceki göreve yapılmaması nedeniyle özel hayata saygı hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nBaşvurunun feragat nedeniyle **DÜŞMESİNE** ve yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası ile 50. maddesinin (5) numaralı fıkrası. [1]\n* Anayasa Mahkemesi İçtüzüğü'nün 80. maddesinin (1) numaralı fıkrasının (a) bendi ve (2) numaralı fıkrası.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 307. maddesi. [1]\n\n*(Not: Sunulan metinde Anayasa'nın herhangi bir maddesine doğrudan atıfta bulunulmamıştır.)*\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2021/58134. [1]\n\n### Karar tarihi\n18/5/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

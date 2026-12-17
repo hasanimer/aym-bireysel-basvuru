@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2023/67503",
+ "karar_dosyasi": "kararlar/2026/2023-67503.md",
+ "kaynak_sha256": "2e14493c8caf4e7aa4ba7ebc847f02ac9a8ee6b0052c770bf9c69c6ba86280af",
+ "karar_tarihi": "2026-05-20",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvurunun konusu; kamu görevinden çıkarılan başvurucunun ruhsatları iptal edilen silahlarının bedelleri ödenmeden veya üçüncü bir kişiye devrine fırsat verilmeden mülkiyetinin kamuya geçirilmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu ayrıca silahlarının bedelsiz müsadere edildiğini ve devir imkânı tanınmadığını belirterek mülkiyet ve adil yargılanma haklarının ihlal edildiğini ileri sürmüştür. [3]\n\n### Sonuç\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 26. İdare Mahkemesine (E.2021/2110, K.2022/1534) **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n* Başvurucunun tazminat taleplerinin **reddine** oybirliğiyle karar verilmiştir. [2]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine** oybirliğiyle karar verilmiştir. [2]\n* Ödemenin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme olması hâlinde yasal **faiz uygulanmasına** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 35. maddesi, Anayasa'nın 148. ve 153. maddeleri. [2, 4]\n* **Kanun Maddeleri:** 12/4/1991 tarihli ve 3713 sayılı Terörle Mücadele Kanunu'nun ek 4. maddesi; 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [1, 4]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2023/67503. [1]\n\n### Karar tarihi\n20/5/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

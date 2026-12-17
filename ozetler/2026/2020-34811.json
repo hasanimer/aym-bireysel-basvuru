@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/34811",
+ "karar_dosyasi": "kararlar/2026/2020-34811.md",
+ "kaynak_sha256": "67aac382c21853e3dcebf635d651b89e4b6369c1781963e0e640d821e64970ff",
+ "karar_tarihi": "2026-04-02",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık konusu\nBaşvurunun konusu; tutuklama tedbirinin hukuki olmaması, soruşturma dosyasına erişimin kısıtlanması ve tutukluluğa ilişkin kararların bağımsız ve tarafsız hâkim ilkelerine aykırı olan sulh ceza hâkimliklerince verilmesi nedenleriyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun tutuklamanın hukuki olmaması ve soruşturma dosyasına erişimin kısıtlanması nedenleriyle Anayasa’nın 19. maddesinin üçüncü ve sekizinci fıkralarının ihlal edildiğine karar verilmiştir. [4]\n* Soruşturma dosyasına erişimin kısıtlanması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddia açısından, başvuru yollarının (tazminat davası yolunun) tüketilmemesi nedeniyle kabul edilemezlik kararı verilmesi gerektiği belirtilmiştir. [3]\n* Sulh ceza hâkimliklerinin bağımsız ve tarafsız hâkim ilkelerine aykırı olduğuna ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle kabul edilemez olduğuna karar verilmesi gerektiği belirtilmiştir. [4]\n* Hak ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmasında hukuki yarar bulunmadığına karar verilmiştir. [4]\n* Başvurucunun kişi hürriyeti ve güvenliği hakkına yönelik müdahaleler nedeniyle uğradığı manevi zararlar karşılığında talebiyle bağlı kalınarak net 150.000 TL manevi tazminat ödenmesine, maddi tazminat talebinin ise reddine karar verilmiştir. [4]\n\n### Dayanılan maddeler\n* Anayasa'nın 13. maddesi. [7]\n* Anayasa'nın 19. maddesi (özellikle üçüncü ve sekizinci fıkraları).\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 100. maddesi ve 141. maddesi (özellikle birinci fıkrasının (k) bendi). [3, 4, 7, 10]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi Genel Kurulu. [1]\n\n### Başvuru no\n2020/34811. [1]\n\n### Karar tarihi\n2/4/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c32",
+  "c49",
+  "c45",
+  "c50",
+  "c48",
+  "c34",
+  "c40",
+  "c51",
+  "c12"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

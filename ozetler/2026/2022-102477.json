@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2022/102477",
+ "karar_dosyasi": "kararlar/2026/2022-102477.md",
+ "kaynak_sha256": "575e88c283980f16d9ef6437908c5efd7805664096d39638c0d2cbc005e1ca61",
+ "karar_tarihi": "2026-03-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; hükümlü olan başvurucunun, kişisel verilerin işlenmesine dair bilgi talebinin reddine ilişkin idari işlemin iptali talebiyle açtığı davanın, dava ehliyeti yokluğu gerekçesiyle reddedilmesi nedeniyle özel hayata saygı hakkı kapsamındaki kişisel verilerin korunmasını isteme hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **KABULÜNE**,\n* Özel hayata saygı hakkı kapsamındaki kişisel verilerin korunmasını isteme hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa’nın 20. maddesinde düzenlenen özel hayata saygı hakkı kapsamındaki kişisel verilerin korunmasını isteme hakkı ile bağlantılı olarak Anayasa’nın 40. maddesinde güvence altına alınan etkili başvuru hakkının **İHLAL EDİLDİĞİNE**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 6. [2] İdare Mahkemesine **GÖNDERİLMESİNE**,\n* Başvurucunun tazminat taleplerinin **REDDİNE**,\n* Kararın bir örneğinin bilgi için Ankara Bölge İdare Mahkemesi 12. [2] İdari Dava Dairesine ve Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13., 20., 40., 148. ve 153. maddeleri. [2, 4, 5]\n* **Kanun Maddeleri:** \n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 22/11/2001 tarihli ve 4721 sayılı Türk Medeni Kanunu'nun 14. ve 407. maddeleri.\n  * 9/10/2003 tarihli ve 4982 sayılı Bilgi Edinme Kanunu'nun 16., 19. ve 20. maddeleri. [2, 1, 4, 5]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/102477. [1]\n\n### Karar Tarihi\n11/3/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

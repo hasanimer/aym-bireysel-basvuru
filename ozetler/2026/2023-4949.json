@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2023/4949",
+ "karar_dosyasi": "kararlar/2026/2023-4949.md",
+ "kaynak_sha256": "6c34f7424db56c57dde4c688acc7075b4f875a6523c48a11b66f2cc155a4bf51",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Belirtilen karar metnine dayanarak oluşturulan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; ceza infaz kurumunda bulunan başvurucunun, açık görüş gününün öğrenim gören çocuklarıyla görüşmesini sağlayacak şekilde (hafta sonuna) belirlenmesi ve pandemi döneminde yaptırılmayan açık/kapalı görüşlerin sonradan telafi edilmesi taleplerinin reddedilmesi nedeniyle aile hayatına saygı hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Ziyaret gününün öğrenim gören çocuklarla görüşmeyi sağlayacak şekilde belirlenmesi talebinin reddedilmesi nedeniyle aile hayatına saygı hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Pandemi döneminde yaptırılmayan açık/kapalı görüşlerin sonradan telafi edilmesine yönelik taleplerin reddedilmesi nedeniyle aile hayatına saygı hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 20. maddesinde güvence altına alınan aile hayatına saygı hakkının **ihlal edildiğine**,\n* Başvurucuya net **50.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine,\n* Kararın bir örneğinin bilgi için Kilis İnfaz Hâkimliği ile Adalet Bakanlığına gönderilmesine **oybirliğiyle** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 20. maddesi (aile hayatına saygı hakkı) ve Anayasa'nın 41. maddesi. [2, 3, 4]\n* **Kanun ve Yönetmelik Maddeleri:** 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 83. maddesi ile Hükümlü ve Tutukluların Ziyaret Edilmeleri Hakkındaki Yönetmeliğin 5. maddesinin (p) bendi. [4, 1]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/4949**. [1]\n\n### Karar Tarihi\n**22/7/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

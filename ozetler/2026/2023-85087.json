@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2023/85087",
+ "karar_dosyasi": "kararlar/2026/2023-85087.md",
+ "kaynak_sha256": "5661b0bb674ad7e31361cb9ebbe70b4a1e70a043f0487d0493483d49304a0503",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, tutuklamanın hukuki olmaması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir. [4] Başvurucu; suç şüphesi ve bunu haklı kılan deliller olmamasına rağmen hakkında tutuklama kararı verildiğini, delilleri karartma tehlikesi ve kaçma şüphesinin bulunmadığını, tutuklama ve tutukluluğun devamı kararlarının gerekçe içermediğini, sağlık koşullarının gözetilmediğini ve eşinin cenaze törenine katılamadığını belirterek kişi hürriyeti ve güvenliği hakkı, özel hayata ve aile hayatına saygı hakkı ile yaşam hakkının ihlal edildiğini ileri sürmüştür. [7]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirmeler neticesinde oybirliğiyle şu kararlar verilmiştir:\n* Tutuklamanın hukuki olmaması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 19. maddesinin üçüncü fıkrası bağlamındaki kişi hürriyeti ve güvenliği hakkının **ihlal edildiğine**,\n* Başvurucuya net **250.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine,\n* Toplam **42.220,60 TL yargılama giderinin** (2.220,60 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya **ödenmesine**,\n* Kararın bir örneğinin bilgi için Ankara 33. [5] Ağır Ceza Mahkemesine ve Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* Anayasa'nın 19. maddesinin üçüncü fıkrası.\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun (CMK) 100. ve 101. maddeleri. [5, 7, 2]\n* Avrupa İnsan Hakları Sözleşmesi'nin (AİHS) 5. maddesi. [2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/85087. [1]\n\n### Karar Tarihi\n3/3/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c5",
+  "c2",
+  "c7",
+  "c4",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

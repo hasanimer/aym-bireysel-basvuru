@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2020/36825",
+ "karar_dosyasi": "kararlar/2026/2020-36825.md",
+ "kaynak_sha256": "a04f269e52720d8f200fb0b5eaf5521fe42eb59f8898242ad566c134a11dac74",
+ "karar_tarihi": "2026-01-28",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvurunun konusu; taşınmaza kamulaştırma yapılmadan el atılması ve mahkeme kararının icra edilmemesi nedenleriyle mülkiyet hakkı ile adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Kamulaştırmasız el atma nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir** olduğuna,\n* Mahkeme kararının icra edilmemesine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez** olduğuna,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının kamulaştırmasız el atma nedeniyle **ihlal edildiğine**,\n* Başvuruculara net 50.000 TL manevi tazminatın **müştereken ödenmesine**, tazminata ilişkin diğer taleplerin **reddine**,\n* 446,90 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 40.446,90 TL yargılama giderinin başvuruculara **müştereken ödenmesine**,\n* Ödemelerin kararın tebliğini takiben başvurucuların Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, ödemede gecikme olması hâlinde yasal **faiz uygulanmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13., 35. ve 46. maddeleri,\n* 4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu,\n* 9/1/2013 tarihli ve 6384 sayılı Avrupa İnsan Hakları Mahkemesine Yapılmış Bazı Başvuruların Tazminat Ödenmek Suretiyle Çözümüne Dair Kanun'un geçici 2. maddesi (28/3/2023 tarihli ve 7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik çerçevesinde). [1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2020/36825. [1]\n\n### Karar Tarihi\n28/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

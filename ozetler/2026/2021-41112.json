@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2021/41112",
+ "karar_dosyasi": "kararlar/2026/2021-41112.md",
+ "kaynak_sha256": "9a45004174e2ad9e6b4ff09a4dcae7809a296e31164cbb1e8fd805056792fcd0",
+ "karar_tarihi": "2026-01-13",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun murisine ait olan ve metruk/harabe olduğu gerekçesiyle yıktırılan yapıya ilişkin olarak uğranıldığı ileri sürülen zararın tazmini talebiyle açılan tam yargı davasında, uyuşmazlığın esasına etkili iddianın karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasıdır. [1] Başvurucu, dava konusu yapıya ilişkin bir yıkım kararı olmadığını, kendilerine tebligat yapılmadığını, yapının hatalı yıkıldığını ve bu nedenle iptal davasına konu olabilecek bir idari işlemden söz edilemeyeceğini belirterek adil yargılanma hakkının ihlal edildiğini ileri sürmüştür. [3]\n\n### Sonuç\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Diyarbakır 1. İdare Mahkemesine (E.2020/219, K.2021/55) **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n* Başvurucunun tazminat talebinin **reddine** oybirliğiyle karar verilmiştir. [2]\n* Toplam 40.487,60 TL yargılama giderinin (487,60 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya **ödenmesine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 141. maddesinin üçüncü fıkrası\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri\n* 3/5/1985 tarihli ve 3194 sayılı İmar Kanunu'nun 39. maddesi [2, 3, 1]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/41112**. [1]\n\n### Karar Tarihi\n**13/1/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

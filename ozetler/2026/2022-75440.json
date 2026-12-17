@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/75440",
+ "karar_dosyasi": "kararlar/2026/2022-75440.md",
+ "kaynak_sha256": "4fbffef4d5583083b83d2a4480d6c913cde85fd12d4978355689d2e335afe692",
+ "karar_tarihi": "2026-03-12",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nTrafik kazası neticesinde araçta meydana gelen değer kaybının tazmini amacıyla açılan tazminat davasında, kusur oranının daha yüksek belirlendiği bilirkişi raporunun hükme esas alınması nedeniyle gerekçeli karar hakkı ile silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiği iddialarıdır. [1]\n\n### Sonuç\nBaşvurunun anayasal ve kişisel önemden yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** ve yargılama giderlerinin başvurucular üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan maddeler\nSunulan karar metninde, başvurucuların iddialarını dayandırdığı anayasal haklar ve ilkeler şu şekildedir:\n* Adil yargılanma hakkı\n* Gerekçeli karar hakkı\n* Silahların eşitliği ilkesi\n* Çelişmeli yargılama ilkesi [3, 1]\n\n*(Not: Metinde bu hakların dayandığı spesifik Anayasa veya kanun madde numaralarına yer verilmemiştir.)*\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2022/75440. [1]\n\n### Karar tarihi\n12/3/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

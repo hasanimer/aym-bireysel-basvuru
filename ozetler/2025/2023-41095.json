@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2023/41095",
+ "karar_dosyasi": "kararlar/2025/2023-41095.md",
+ "kaynak_sha256": "dabf83ec86debd0683d7c8793b6aca27a31ca62bf134d86ef01b7923dcf7f4a0",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu, başvurucuların bedelini ödeyerek satın aldıkları ateşli silahlarının ruhsatlarının iptal edilmesi ve herhangi bir giderim yolu, tazminat veya silahı üçüncü kişilere devretme imkânı tanınmaksızın mülkiyetinin doğrudan kamuya geçirilmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1, 2, 4] Ayrıca bir başvurucu yönünden yargılama sürecinin makul sürede neticelendirilmediği iddiası da uyuşmazlık kapsamındadır. [2]\n\n### Sonuç\n* Başvuruların **birleştirilmesine** karar verilmiştir. [3, 5]\n* Gizlilik talebinde bulunan başvurucunun kamuya açık belgelerde kimliğinin gizli tutulması talebinin **kabulüne** karar verilmiştir. [3]\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** karar verilmiştir. [3, 4]\n* Bir başvurucu yönünden makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın, başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [2, 3]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** karar verilmiştir. [2, 3]\n* Kararın bir örneğinin, mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** ilgili mahkemelere gönderilmesine karar verilmiştir. [3]\n* Başvurucuların tazminat taleplerinin **reddine** karar verilmiştir. [3]\n* Belirlenen harç ve vekâlet ücretlerinin başvuruculara ödenmesine, ödemede gecikme olması durumunda yasal faiz uygulanmasına karar verilmiştir. [3]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine **oybirliğiyle** karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 35. maddesi (Mülkiyet hakkı), Anayasa'nın 148. ve 153. maddeleri. [2, 3]\n* **Kanun Maddeleri:** \n  * 3713 sayılı Terörle Mücadele Kanunu'nun ek 4. maddesi.\n  * 7145 sayılı Kanun'un 12. maddesi.\n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 6384 sayılı Kanun'un geçici 2. maddesi (7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik). [1, 2, 4, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n2023/41095. [1, 5]\n\n### Karar Tarihi\n24/12/2025. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c5",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

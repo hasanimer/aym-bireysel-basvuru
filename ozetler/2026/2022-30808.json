@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/30808",
+ "karar_dosyasi": "kararlar/2026/2022-30808.md",
+ "kaynak_sha256": "10b67d509236f445e6f61f7a2dac20aa7526abbd0be0a7258880aee89568c247",
+ "karar_tarihi": "2026-04-22",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; ceza kovuşturması sonunda verilen müsadere kararının, hükmün açıklanmasının geri bırakılması (HAGB) kararının kesinleştirilmesiyle birlikte infaz edilmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu, müsadere kararının bu şekilde infaz edilmesinin mülkiyet hakkı, adil yargılanma hakkı, hak arama hürriyeti ve hukuk devleti ilkesini ihlal ettiğini ileri sürmüştür. [3]\n\n### Sonuç\n* Başvurucunun mülkiyet hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2, 3]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2, 3]\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması amacıyla **yeniden yargılama yapılmak üzere** Adana 21. Asliye Ceza Mahkemesine (E.2019/811, K.2021/797) gönderilmesine karar verilmiştir. [2]\n* Başvurucunun tazminat talebinin **reddine** karar verilmiştir. [2]\n* Toplam 40.664,10 TL yargılama giderinin (664,10 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine ve ödemede gecikme olması halinde yasal faiz uygulanmasına karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 17., 35., 148. ve 153. maddeleri. [2, 3]\n* **Kanun Maddeleri:** \n  * 31/8/1956 tarihli ve 6831 sayılı Orman Kanunu'nun 93. maddesi.\n  * 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. ve 272. maddeleri.\n  * 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanunu'nun 54. maddesi.\n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 2/3/2024 tarihli ve 7499 sayılı Kanun'un 15. maddesi. [1, 4, 2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/30808. [1]\n\n### Karar Tarihi\n22/4/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

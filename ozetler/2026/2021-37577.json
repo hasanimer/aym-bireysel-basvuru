@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2021/37577",
+ "karar_dosyasi": "kararlar/2026/2021-37577.md",
+ "kaynak_sha256": "0dac0088a42d1f90d726941ac925b49ab513329e79e9aba2c7b8ba9d5635f1ea",
+ "karar_tarihi": "2026-01-28",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru, ceza infaz kurumunda kalabalık odada tutulma ve hijyen koşullarının elverişsiz olması nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin kabulüne,\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa’nın 17. maddesinde güvence altına alınan kötü muamele yasağının ihlal edildiğine,\n* Başvurucuya net 115.000 TL manevi tazminat ödenmesine, tazminata ilişkin diğer taleplerin reddine,\n* Ödemenin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, ödemede gecikme olması hâlinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [4, 8, 7]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesi (kötü muamele yasağı). [4, 7, 8]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [2]\n\n### Başvuru No\n2021/37577. [2]\n\n### Karar Tarihi\n28/1/2026. [2]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c6",
+  "c5",
+  "c3",
+  "c7",
+  "c8",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

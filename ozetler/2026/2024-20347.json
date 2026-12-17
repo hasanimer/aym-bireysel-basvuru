@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2024/20347",
+ "karar_dosyasi": "kararlar/2026/2024-20347.md",
+ "kaynak_sha256": "ef43139a5b2f5e9585db7b98e97b716bb6c1288489e2b8a33cab5f874e151a52",
+ "karar_tarihi": "2026-02-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kamulaştırma bedelinin düşük belirlenmesi ve enflasyon karşısında değer kaybına uğraması nedenleriyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde oybirliğiyle aşağıdaki hüküm kurulmuştur:\n* **Başvurucu Havva Şeker yönünden:** Başvuru tarihinden önce vefat etmiş olması nedeniyle, vekâlet ilişkisi sona eren avukatı tarafından yapılan başvurunun başvuru hakkının kötüye kullanılması nedeniyle **reddine**,\n* **Diğer başvurucular yönünden:** \n  * Kamulaştırma bedelinin düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n  * Kamulaştırma bedelinin değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n  * Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının kamulaştırma bedelinin değer kaybına uğratılması nedeniyle **ihlal edildiğine**,\n* İhlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere kararın bir örneğinin **Batman 4. [2, 3] Asliye Hukuk Mahkemesine gönderilmesine**,\n* Başvurucuların tazminat taleplerinin **reddine**,\n* Başvurucu vekili Avukat Veysel Topkan'ın Anayasa Mahkemesini yanıltıcı nitelikte başvuru yapması sebebiyle **2.000 TL disiplin para cezası ile cezalandırılmasına** ve kararın bir örneğinin Batman Barosuna gönderilmesine,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin diğer başvuruculara müştereken ödenmesine karar verilmiştir. [2, 3]\n\n### Dayanılan Maddeler\nKararda dayanılan anayasal ve yasal maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri. [2, 4]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50., 51. and 66. maddeleri. [2, 3]\n* **İçtüzük Maddesi:** Anayasa Mahkemesi İçtüzüğü'nin 83. maddesi. [2, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2024/20347. [1]\n\n### Karar Tarihi\n11/2/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

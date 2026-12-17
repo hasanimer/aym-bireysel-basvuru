@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/60190",
+ "karar_dosyasi": "kararlar/2025/2021-60190.md",
+ "kaynak_sha256": "1214a4378e13f4d6f14e391e9b93f81fcfb51abb00abada2973de0e5458dd564",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvuru; ceza infaz kurumu disiplin kurulu kararına karşı yapılan şikâyette esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının, delillerin dikkate alınmaması nedeniyle silahların eşitliği ve çelişmeli yargılama ilkelerinin, kişinin çıplak aramaya maruz kaldığı ve arama esnasında yaralandığı iddiaları nedeniyle kötü muamele yasağının ihlal edildiği iddialarına ilişkindir. [2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki hüküm kurulmuştur:\n* Adli yardım talebinin **GEÇİCİ OLARAK KABULÜNE**,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemiş olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Geçici olarak muaf tutulan 487,60 TL harçtan ibaret yargılama giderinin başvurucudan **TAHSİLİNE** karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 45. maddesinin (2) numaralı fıkrası.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (1) numaralı fıkrası.\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 44. maddesinin (3) numaralı fıkrasının (e) bendi. [9, 5, 4, 8]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/60190. [1]\n\n### Karar Tarihi\n24/12/2025. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c5",
+  "c6",
+  "c10",
+  "c4",
+  "c3",
+  "c8",
+  "c7",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

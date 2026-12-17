@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2022/106059",
+ "karar_dosyasi": "kararlar/2026/2022-106059.md",
+ "kaynak_sha256": "6dcffa9f1bf7d63a2b895cd55d955e7017a464b69f0bbd45eeda6e0a2fcd141c",
+ "karar_tarihi": "2026-09-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nUyuşmazlık; başvurucunun işe iade davasında, davanın sonucuna etkili iddiasının kararda karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiası ile başkaca temel hak ve özgürlüklerin ihlal edildiği iddialarına ilişkindir. [2] Başvurucu, doğum sonrası kısmi süreli çalışma talebinin banka tarafından kabul edilmemesi üzerine kendi belirttiği koşullarda işe gitmeye devam etmiş; banka ise gelinmeyen günler için tutanak düzenleyerek iş akdini feshetmiştir. [2, 8] Bu feshin geçersizliği ve işe iade talebi uyuşmazlığın temelini oluşturmaktadır. [2]\n\n### Sonuç\nAnayasa Mahkemesi Birinci Bölümü tarafından yapılan değerlendirme neticesinde:\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle,\n* Diğer ihlal iddialarının (hakkaniyete uygun yargılanma hakkı ve çalışma özgürlüğü) kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle,\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **İHLAL EDİLMEDİĞİNE** iki üyenin (Recai AKYEL ve Selahaddin MENTEŞ) karşıoyu ve oyçokluğuyla,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** karar verilmiştir. [4, 8]\n\n### Dayanılan maddeler\n* Anayasa'nın 36. maddesi (Adil yargılanma hakkı ve gerekçeli karar hakkı kapsamında)\n* Anayasa'nın 141. maddesinin üçüncü fıkrası (Mahkeme kararlarının gerekçeli yazılması yükümlülüğü kapsamında)\n* 22/5/2003 tarihli ve 4857 sayılı İş Kanunu'nun 17., 18. ve 19. maddeleri\n* 8/11/2016 tarihli ve 29882 sayılı Resmî Gazete'de yayımlanan Analık İzni veya Ücretsiz İzin Sonrası Yapılacak Kısmi Süreli Çalışmalar Hakkında Yönetmelik hükümleri [4, 6, 7, 8, 2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2022/106059. [1]\n\n### Karar tarihi\n22/9/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c6",
+  "c8",
+  "c7",
+  "c4",
+  "c5",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

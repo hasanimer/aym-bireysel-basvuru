@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2023/68916",
+ "karar_dosyasi": "kararlar/2026/2023-68916.md",
+ "kaynak_sha256": "e2b485c0fc5b13bcd4fdb971506a8e1bfbd297f92d3e8178752f3aff711547c4",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; terör örgütüne üye olma suçundan verilen mahkûmiyet kararında, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların (özellikle ByLock programının örgütsel iletişimi sağlamak amacıyla kullanıldığına dair delillere ve değerlendirmelere yönelik itirazların) karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [1, 2] Ayrıca başvuruda makul sürede yargılanma hakkı ile diğer bazı temel hak ve özgürlüklerin ihlal edildiği iddiaları da uyuşmazlık konusunu oluşturmaktadır. [1, 2, 3]\n\n### Sonuç\n*   Adli yardım talebinde bulunan başvurucuların adli yardım taleplerinin kabulüne,\n*   Kamuya açık belgelerde talepte bulunan başvurucunun kimliğinin gizli tutulması talebinin kabulüne,\n*   Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna ve Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine**,\n*   Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna,\n*   Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle kabul edilemez olduğuna,\n*   Suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın incelenmesine gerek olmadığına,\n*   Kararın bir örneğinin gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mahkemelere gönderilmesine,\n*   Başvurucuların maddi ve manevi tazminat taleplerinin reddine,\n*   Vekâlet ücreti, harç ve ödemelere ilişkin usuli işlemlerin hükümde belirtilen şekilde yerine getirilmesine oybirliğiyle karar verilmiştir. [4, 3]\n\n### Dayanılan Maddeler\n*   Anayasa'nın 36. maddesi\n*   Anayasa'nın 148. ve 153. maddeleri\n*   30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri [2, 4, 3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/68916. [1]\n\n### Karar Tarihi\n3/3/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

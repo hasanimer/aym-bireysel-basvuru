@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/1909",
+ "karar_dosyasi": "kararlar/2026/2021-1909.md",
+ "kaynak_sha256": "36c73ca476b815680a452f4f9082a01544a1214eea1e13e80610143c3fd7a238",
+ "karar_tarihi": "2026-09-15",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvurunun Konusu\nBaşvuru; ceza mahkemesinin beraat kararında hükmedilen vekâlet ücretinin tahsili amacıyla idare aleyhine başlatılan ilamlı icra takibinin, idareye başvurulduğuna dair evrakın takip dosyasına eklenmediğinden bahisle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 28. maddesinin ikinci fıkrası uyarınca iptal edilmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun mülkiyet hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** karar verilmiştir. [4]\n* Anayasa'nın 35. maddesinde güvence altına alınan **mülkiyet hakkının ihlal edildiğine** karar verilmiştir. [10]\n* Tespit edilen anayasal hak ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmasında** hukuki yarar ve zorunluluk bulunduğu belirtilmiştir. [10]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13. maddesi\n* Anayasa'nın 35. maddesi\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 125. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 6216 sayılı Kanun'un 48. maddesinin (2) numaralı fıkrası ile 50. ve 66. maddeleri\n* 2577 sayılı İdari Yargılama Usulü Kanunu'nun 1., 2., 3., 22., 24. maddeleri ile 28. maddesinin birinci ve ikinci fıkraları\n* 5271 sayılı Kanun'un 141. maddesi [9, 4, 10, 3, 5, 6, 7, 8, 1, 2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/1909. [1]\n\n### Karar Tarihi\n15/9/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c10",
+  "c6",
+  "c11",
+  "c5",
+  "c7",
+  "c8",
+  "c14",
+  "c13",
+  "c15"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

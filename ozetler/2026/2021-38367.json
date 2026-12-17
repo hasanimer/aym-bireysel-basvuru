@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/38367",
+ "karar_dosyasi": "kararlar/2026/2021-38367.md",
+ "kaynak_sha256": "11916e5f611563926b2ee3c1de48ca00b8a2111a85ba6026d67bf7267b509b3c",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık; yaşanan bir terör saldırısı sonucu meydana gelen ölüm olayı ve bu olaya ilişkin açılan tazminat davasının etkili ve hızlı yürütülmemesi, hükmedilen tazminat miktarının yetersiz olması nedenleriyle yaşam hakkının, hakkaniyete uygun yargılanma hakkının ve makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1, 2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde:\n* Yaşam hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir** olduğuna oybirliğiyle,\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez** olduğuna oybirliğiyle,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez** olduğuna oybirliğiyle,\n* Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının maddi ve usul boyutunun **ihlal edilmediğine** oyçokluğuyla,\n* Yargılama giderlerinin başvurucular üzerinde **bırakılmasına** oybirliğiyle,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 5. maddesi (\"Devletin temel amaç ve görevleri\") ve 17. maddesi (\"Kişinin dokunulmazlığı, maddi ve manevi varlığı\" / \"Yaşama hakkı\"). [8, 2, 6, 7]\n* **Kanun Maddeleri:** 5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun ve 6384 sayılı Tazminat Komisyonunun Görevleri ile Çalışma Usul ve Esasları Hakkında Kanun'un 5/A maddesi ile geçici 3. maddesi. [5, 6, 9, 10, 3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/38367. [1]\n\n### Karar Tarihi\n5/5/2026. [1, 2, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c20",
+  "c19",
+  "c12",
+  "c14",
+  "c18",
+  "c17",
+  "c13",
+  "c10",
+  "c21"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

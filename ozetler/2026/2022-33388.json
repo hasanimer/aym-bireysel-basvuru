@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/33388",
+ "karar_dosyasi": "kararlar/2026/2022-33388.md",
+ "kaynak_sha256": "c012e6a6449dd98cd9c08b29dc244fa22f4ae532b98902ce3754f63ba87749bc",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun işçilik alacaklarının (kıdem tazminatı) tazmini talebiyle açtığı davada, uyuşmazlığın esasına yönelik bir inceleme yapılmadan davanın usulden reddedilmesi nedeniyle karar hakkının (adil yargılanma hakkının) ihlal edildiği iddiasına ilişkindir. [1, 3]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki karar hakkının **ihlal edildiğine**,\n* Karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere kararın bir örneğinin Ankara 59. [2] İş Mahkemesine **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi, Anayasa'nın 148. ve 153. maddeleri. [2, 4]\n* **Kanun ve KHK Maddeleri:** 6216 sayılı Kanun'un 50. ve 66. maddeleri; 668 sayılı KHK; 670 sayılı KHK'nın 5. maddesi; 675 sayılı KHK'nın 16. maddesi. [4, 1, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2022/33388**. [1]\n\n### Karar Tarihi\n**7/1/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

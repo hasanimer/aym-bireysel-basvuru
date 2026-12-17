@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/1724",
+ "karar_dosyasi": "kararlar/2026/2020-1724.md",
+ "kaynak_sha256": "7e2aabb7a178e93470029eecec5c797c738232f0fae4b7812f9690600b4dd032",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvurucu şirketin ödediği işverenlere ait sigorta primlerinin beş puanlık kısmının Hazinece karşılanması gerektiğinden bahisle iadesi talebiyle yaptığı idari başvurunun reddi üzerine açtığı dava devam ederken yapılan kanun değişikliği ile mülkiyet hakkıyla bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasıdır. [1]\n\n**Sonuç**\n* Mülkiyet hakkıyla bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** karar verilmiştir. [2]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkı ile bağlantılı olarak Anayasa'nın 40. maddesinde düzenlenen etkili başvuru hakkının **ihlal edildiğine** karar verilmiştir. [2]\n* Kararın bir örneğinin, mülkiyet hakkıyla bağlantılı olarak etkili başvuru hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Bilecik 1. Asliye Hukuk Mahkemesine** (E.2018/199, K.2018/522) gönderilmesine karar verilmiştir. [2]\n* Başvurucunun tazminat taleplerinin **reddine** karar verilmiştir. [2]\n* 446,90 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 40.446,90 TL yargılama giderinin başvurucuya **ödenmesine** karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 35. maddesi (Mülkiyet hakkı). [2, 10]\n* Anayasa'nın 40. maddesi (Etkili başvuru hakkı / Temel hak ve hürriyetlerin korunması).\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2, 10, 9]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2020/1724. [1]\n\n**Karar Tarihi**\n* 6/5/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c13",
+  "c6",
+  "c9",
+  "c8",
+  "c11",
+  "c7",
+  "c2",
+  "c12",
+  "c10"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/9437",
+ "karar_dosyasi": "kararlar/2026/2022-9437.md",
+ "kaynak_sha256": "39830b90297d67172b2231dfa36e070b9291e1455fda22d33774086eee63f825",
+ "karar_tarihi": "2026-04-21",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; menşe ülkesine sınır dışı edilmesinde sakınca görülen yabancının, güvenli üçüncü ülkeye sınır dışı edilmesine karar verilmesi nedeniyle yaşam hakkı ve kötü muamele yasağının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki kararlar verilmiştir:\n* Adli yardım talebinin kabulüne,\n* Kamuya açık belgelerde başvurucunun kimliğinin gizli tutulması talebinin kabulüne,\n* Yaşam hakkı ve kötü muamele yasağının ihlal edildiğine ilişkin iddiaların kabul edilebilir olduğuna,\n* Anayasa’nın 17. maddesinde güvence altına alınan yaşam hakkı ve kötü muamele yasağının ihlal edildiğine,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Manisa 1. [5] İdare Mahkemesine gönderilmesine,\n* Sınır dışı etme kararıyla ilgili yargılama sonuçlanıncaya kadar başvurucunun sınır dışı edilmemesine,\n* Başvurucunun tazminat talebinin reddine,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 15. maddesi, 17. maddesi, 148. maddesi ve 153. maddesi. [6, 4, 5]\n* **Kanun Maddeleri:** 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu'nun 4. maddesi, 54. maddesinin (1) numaralı fıkrasının (i) bendi, 55. maddesi, 55. maddesinin (1) numaralı fıkrasının (a) bendi ve 57. maddesi; 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [7, 3, 5]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/9437. [1]\n\n### Karar Tarihi\n21/4/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c3",
+  "c7",
+  "c8",
+  "c5",
+  "c2",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

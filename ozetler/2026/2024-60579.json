@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2024/60579",
+ "karar_dosyasi": "kararlar/2026/2024-60579.md",
+ "kaynak_sha256": "4dd98b9c80af9d35dfb855b92ee448e9fdd45bf36ff72a52fbdccd5032ccaded",
+ "karar_tarihi": "2026-04-08",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\n* Kamu kurumlarından olan alacağın değer kaybına uğratılması veya uğratılarak ödenmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiası.\n* 2024/62683 numaralı başvuru yönünden makul sürede yargılanma hakkının ihlal edildiği iddiası. [1]\n\n### Sonuç\n* Başvuruların birleştirilmesine,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* 2024/62683 numaralı başvuru yönünden makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine,\n* Kararın bir örneğinin mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mahkemelere gönderilmesine,\n* Başvurucuların tazminat talebinin reddine,\n* Belirlenen yargılama giderlerinin başvuruculara ödenmesine, ödemelerin Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına ve gecikme halinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2, 1]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri\n* 9/1/2013 tarihli ve 6384 sayılı Kanun'un 5/A maddesi ve geçici 3. maddesi [1, 2]\n\n### Bölüm/Genel Kurul\n* İkinci Bölüm [1]\n\n### Başvuru No\n* 2024/60579 (2024/62683 numaralı başvuru ile birleştirilmiştir) [1]\n\n### Karar Tarihi\n* 8/4/2026 [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

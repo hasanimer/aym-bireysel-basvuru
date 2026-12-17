@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/62759",
+ "karar_dosyasi": "kararlar/2026/2021-62759.md",
+ "kaynak_sha256": "1780573c84a9c8700f2f6251d9e929c9573c3258837c88b8fe79f797d44f29fd",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru, kamu görevlisi olan başvurucunun katıldığı bir toplantı (basın açıklaması) nedeniyle görevden uzaklaştırılması üzerine, toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu ayrıca bu işlem nedeniyle ifade ve örgütlenme özgürlüğü ile toplantı hakkının ve masumiyet karinesinin ihlal edildiğini ileri sürmüştür. [3]\n\n### Sonuç\n* **Gerçek kişi başvurucu yönünden:** Başvurucunun görevden uzaklaştırma tedbirinin yargılama süreci devam ederken kaldırılması ve göreve iade edilmesi nedeniyle başvurunun incelenmesinin sürdürülmesini haklı kılan bir neden kalmadığı gerekçesiyle başvurunun **DÜŞMESİNE**,\n* **Tüzel kişi başvurucu (Sendika) yönünden:** Sendikaya yönelik doğrudan uygulanan bir yaptırım veya sendika tüzel kişiliğinin haklarını doğrudan etkileyen somut bir olgu bulunmadığından, başvurunun kişi bakımından yetkisizlik nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucular üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [3, 2]\n\n### Dayanılan Maddeler\n* **Anayasa Mahkemesi İçtüzüğü:** 80. maddesinin (1) numaralı fıkrasının (ç) bendi ve (2) numaralı fıkrası. [3]\n*(Not: Metinde başvurucunun Anayasa'daki hak ihlali iddialarına değinilmiş olmakla birlikte, Mahkemenin kararını dayandırdığı spesifik bir Anayasa veya kanun maddesi numarasına yer verilmemiştir.)*\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/62759. [1]\n\n### Karar Tarihi\n10/2/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

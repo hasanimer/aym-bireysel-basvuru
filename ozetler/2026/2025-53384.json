@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2025/53384",
+ "karar_dosyasi": "kararlar/2026/2025-53384.md",
+ "kaynak_sha256": "05f2df89b4264905c08919686b841dc2c2365fcbfc6c4cfdb9d43d061a3a71b5",
+ "karar_tarihi": "2026-04-08",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n**Başvuru No**\n* 2025/53384. [1]\n\n**Karar Tarihi**\n* 8/4/2026. [1, 2]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Uyuşmazlık Konusu**\n* Hekim olan başvurucunun, yasal usul uyarınca soruşturma izni alınmadan tutuklanması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasıdır. [1, 4, 5]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 19. maddesinin üçüncü fıkrası.\n* 3359 sayılı Sağlık Hizmetleri Temel Kanunu'nun Ek 18. maddesi.\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (6) numaralı fıkrası ile 50. maddesinin (1) ve (2) numaralı fıkraları. [2, 5, 6, 4, 10, 3]\n* Anayasa Mahkemesi İçtüzüğü'nün 79. maddesinin (1) numaralı fıkrasının (a) bendi ve (2) numaralı fıkrası. [3]\n\n**Sonuç**\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 19. maddesinin üçüncü fıkrası bağlamında güvence altına alınan kişi hürriyeti ve güvenliği hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması amacıyla yeniden yapılacak yargılamada durma kararı verilmesi ve dosyanın soruşturma izni hususunda değerlendirilmesi için Mesleki Sorumluluk Kuruluna iletilmesini sağlamak üzere Bakırköy 21. Ağır Ceza Mahkemesine gönderilmesine karar verilmiştir. [2]\n* Başvurucuya net 250.000 TL manevi tazminat ödenmesine, tazminata ilişkin diğer taleplerin reddine karar verilmiştir. [2]\n* Toplam 45.064,40 TL yargılama giderinin (5.064,40 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c22",
+  "c21",
+  "c16",
+  "c20",
+  "c17",
+  "c2",
+  "c18",
+  "c13",
+  "c11"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

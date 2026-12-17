@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2020/21584",
+ "karar_dosyasi": "kararlar/2026/2020-21584.md",
+ "kaynak_sha256": "480fe13eecb05a2a390800c44ec52352dc1cc91cfdc9fb90961f015f65a5e21d",
+ "karar_tarihi": "2026-09-24",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler başlıklar halinde aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; 3713 sayılı Terörle Mücadele Kanunu'nun 20/A maddesi kapsamında uygulandığı iddia edilen tasarruf yetkisinin kısıtlanmasına yönelik şerhin kaldırılmaması nedeniyle mülkiyet hakkının, soruşturmanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle:\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın konu bakımından yetkisizlik nedeniyle **kabul edilemez olduğuna**,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** karar verilmiştir. [4, 5, 3]\n\n### Dayanılan Maddeler\nKararda atıfta bulunulan ve uyuşmazlığın temelini oluşturan kanun ile anayasa hükümleri şunlardır:\n* 12/4/1991 tarihli ve 3713 sayılı Terörle Mücadele Kanunu'nun 20/A maddesi.\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 128. maddesi.\n* 668 sayılı Olağanüstü Hal Kapsamında Alınması Gereken Tedbirler İle Bazı Kurum ve Kuruluşlara Dair Düzenleme Yapılması Hakkında Kanun Hükmünde Kararname'nin 3. maddesinin (1) numaralı fıkrasının (ı) bendi.\n* 667 sayılı Olağanüstü Hal Kapsamında Alınan Tedbirlere İlişkin Kanun Hükmünde Kararname hükümleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 45. maddesinin (1) numaralı fıkrası. [1, 3, 8, 6, 7, 5]\n* Avrupa İnsan Hakları Sözleşmesi'nin 6. maddesi. [5]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2020/21584. [1]\n\n### Karar Tarihi\n24/9/2026. [1, 4, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c7",
+  "c8",
+  "c6",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

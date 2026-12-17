@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/103410",
+ "karar_dosyasi": "kararlar/2026/2022-103410.md",
+ "kaynak_sha256": "a318b95beb739926b51beeab980f47845ab39d45008a2e034ed94bf7add52955",
+ "karar_tarihi": "2026-09-16",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Sunulan karar metnine bağlı kalınarak hazırlanan yanıtlar aşağıda başlıklar halinde yer almaktadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; başvurucu hakkında özel soruşturma usulüne uyulmaması ve kovuşturmanın görevli olmayan mahkemede yapılması nedeniyle kanuni hâkim güvencesinin; beyanları belirleyici ölçüde hükme esas alınan tanığın duruşmada sorgulanmasına imkân verilmemesi nedeniyle tanık sorgulama hakkının; terör örgütü üyeliği suçuyla ilgili yapılan yargısal yorumların öngörülebilir olmaması ve mahkûmiyet kararında esas olarak suç oluşturmayan bazı eylemlere de dayanılması nedeniyle suçta ve cezada kanunilik ilkesinin ihlal edildiği iddiaları ile soruşturma ve kovuşturma evrelerindeki diğer bazı temel hak ihlali şikâyetleridir. [1]\n\n### Sonuç\n* **Kanuni Hâkim Güvencesinin İhlal Edildiğine İlişkin İddialar:** Özel soruşturma usulünün uygulanmadığına ve kovuşturma merciine (yetkili mahkemeye) ilişkin iddiaların, açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez** olduğuna karar verilmiştir. [2, 3]\n* **Diğer İhlal İddiaları:** Kişi hürriyeti ve güvenliği hakkı (süre aşımı ve haksız infaz iddiaları), özel hayata saygı hakkı (başvuru yollarının tüketilmemesi ve temellendirilememe), aynı fiil nedeniyle birden fazla yargılanmama veya cezalandırılmama ilkesi (konu bakımından yetkisizlik), savunma için gerekli zaman ve kolaylıklara sahip olma hakkı, tanık dinletme hakkı, silahların eşitliği ve çelişmeli yargılama ilkeleri, hakkaniyete uygun yargılanma hakkı ile bağımsız ve tarafsız mahkemede yargılanma hakkı yönünden ileri sürülen şikâyetlerin tamamının **kabul edilemez** olduğuna karar verilmiştir. [4]\n\n### Dayanılan Maddeler\nKarar metninde başvurucu iddiaları, değerlendirmeler ve ilgili hukuk kapsamında dayanak gösterilen Anayasa ve kanun maddeleri şunlardır:\n* **T.C. Anayasası:** 36. madde, 37. madde, 38. madde ve 142. madde. [2, 6, 10, 5, 7]\n* **5271 Sayılı Ceza Muhakemesi Kanunu:** 161. maddenin (8) numaralı fıkrası. [2, 6]\n* **5237 Sayılı Türk Ceza Kanunu:** 2. madde ve 314. madde. [5, 7]\n* **2575 Sayılı Danıştay Kanunu:** 82. madde. [3, 6, 10]\n* **2797 Sayılı Yargıtay Kanunu:** 14. madde, 15. madde ve 46. madde. [9, 10, 2, 6]\n* **Avrupa İnsan Hakları Sözleşmesi:** 6. madde. [6]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/103410**. [1]\n\n### Karar Tarihi\n**16/9/2026**. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c20",
+  "c23",
+  "c30",
+  "c27",
+  "c18",
+  "c28",
+  "c24",
+  "c22",
+  "c12"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

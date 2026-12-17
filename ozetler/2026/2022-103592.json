@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2022/103592",
+ "karar_dosyasi": "kararlar/2026/2022-103592.md",
+ "kaynak_sha256": "0b449d10e21fb8b57c2e212ac2debb53e0339d21bd57380d20316e3d7bd69887",
+ "karar_tarihi": "2026-01-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru, yargılamanın yenilenmesi talebinin kabul edilmesine rağmen hüküm kurulmaması nedeniyle hakkaniyete uygun yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu ayrıca dava şartının gerçekleşmediğini, dava zamanaşımı süresinin dolduğunu ve bilirkişi raporunun hukuka aykırı olduğunu ileri sürmüştür. [2]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [2]\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın *konu bakımından yetkisizlik* nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [2]\n* Başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir.\n\n### Dayanılan Maddeler\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası.\n\n*(Not: Karar metninde Anayasa'nın belirli bir madde numarasına doğrudan atıf yapılmamış; genel olarak \"Anayasa\" ve \"Sözleşme\" ifadelerine yer verilmiştir). [2]*\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/103592**. [1]\n\n### Karar Tarihi\n**14/1/2026**. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

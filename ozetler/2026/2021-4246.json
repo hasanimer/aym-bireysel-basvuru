@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2021/4246",
+ "karar_dosyasi": "kararlar/2026/2021-4246.md",
+ "kaynak_sha256": "7706dfcb2ecbfeae3096d85039edc6adbebc926775c9b47865b38f67fee20634",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvurunun konusu; kamulaştırma bedel tespiti ve tescil davasında depo kararı gereğinin yerine getirilmemesi üzerine davanın reddine karar verilmesi gerekirken bedelin depo edilmesi dolayısıyla davanın kabulüne karar verilmesi, depo edilmesi talep edilen bedelin geç depo edilmesinden dolayı değer kaybına uğraması ve kamulaştırma bedelinin düşük belirlenmesi nedeniyle adil yargılanma hakkının ve mülkiyet hakkının ihlal edildiği iddialarıdır. [1] Ayrıca, karar kesinleştiğinde işlemiş faiziyle birlikte ödenmesine karar verilen bedelin değer kaybına uğraması ve kesinleşme sonrasında yapılan faiz ödemesinin eksik olması nedeniyle mülkiyet hakkının ihlal edildiği iddiaları da uyuşmazlığın konusunu oluşturmaktadır. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde aşağıdaki kararlar verilmiştir:\n* Dava sürecine yönelik iddialar kapsamında adil yargılanma hakkının ve mülkiyet hakkının ihlal edildiğine ilişkin iddianın süre aşımı nedeniyle **kabul edilemez olduğuna**,\n* Kamulaştırma bedelinin kesinleşme sonrasında ödenmesine karar verilen kısmının değer kaybına uğraması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Samsun Bölge Adliye Mahkemesi 6. [5] Hukuk Dairesine iletilmek üzere Rize 2. Asliye Hukuk Mahkemesine **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* Belirlenen yargılama giderlerinin başvuruculara müştereken ödenmesine karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri [3, 5]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm [2]\n\n### Başvuru No\n2021/4246 [2]\n\n### Karar Tarihi\n18/6/2026 [2]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c5",
+  "c4",
+  "c6",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

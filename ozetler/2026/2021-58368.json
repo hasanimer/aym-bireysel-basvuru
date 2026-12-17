@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2021/58368",
+ "karar_dosyasi": "kararlar/2026/2021-58368.md",
+ "kaynak_sha256": "4fa249ab9098fdb0f4c9ede03e2bc8a639c7303a7e3d765d636ab6005c145b4c",
+ "karar_tarihi": "2026-07-01",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvurunun Konusu\nBaşvuru; sağlık sorunları ve ağır engellilik durumu olan hükümlünün, infazın ertelenmesi talebinin reddedilmesi nedeniyle kötü muamele yasağının ve adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [3, 5]\n\n### Sonuç\nAnayasa Mahkemesi oybirliğiyle şu kararları vermiştir:\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [6]\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** karar verilmiştir. [6]\n\n### Dayanılan Maddeler\n* Türkiye Cumhuriyeti Anayasası'nın 15. maddesi\n* Türkiye Cumhuriyeti Anayasası'nın 17. maddesi\n* Türkiye Cumhuriyeti Anayasası'nın 104. maddesi\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 16. maddesinin (6) numaralı fıkrası [5, 2, 4]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/58368. [1]\n\n### Karar Tarihi\n1/7/2026. [1, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

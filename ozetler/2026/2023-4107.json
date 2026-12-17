@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/4107",
+ "karar_dosyasi": "kararlar/2026/2023-4107.md",
+ "kaynak_sha256": "7d05bfd3ba21d2ac115750d2f65d2398f96c14bc31691d9bb618931ce870b7bd",
+ "karar_tarihi": "2026-04-08",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; ceza infaz kurumunda \"tedavi hakkımız engellenemez\" şeklinde slogan atılması dolayısıyla başvurucuya disiplin cezası verilmesi nedeniyle ifade özgürlüğünün, duruşmada hazır bulunma talebinin reddedilerek SEGBİS ile sözlü yargılama yapılması nedeniyle de duruşmada hazır bulunma hakkının ihlal edildiği iddialarına ilişkindir. [4, 3, 5]\n\n### Sonuç\n* İfade özgürlüğünün ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Duruşmada hazır bulunma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Başvurucuya net **30.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin bilgi için Adana 4. İnfaz Hâkimliğine ve Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 26. maddesi**\n* **Anayasa'nın 141. maddesi**\n* **5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun**'un 37., 42., 47. ve 48. maddeleri\n* **5271 sayılı Ceza Muhakemesi Kanunu**'un 196. maddesi\n* **4675 sayılı İnfaz Hâkimliği Kanunu** [2, 6, 9, 7, 4, 5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2023/4107**. [1]\n\n### Karar Tarihi\n**8/4/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c12",
+  "c5",
+  "c2",
+  "c10",
+  "c9",
+  "c4",
+  "c6",
+  "c7",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

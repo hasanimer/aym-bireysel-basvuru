@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/54315",
+ "karar_dosyasi": "kararlar/2026/2021-54315.md",
+ "kaynak_sha256": "0b88756bd5bc1e4b19a1812af44f229a03840a216c61f030df9f40f93765fd53",
+ "karar_tarihi": "2026-03-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvurucunun, kolluk kuvvetlerinin bir etkinliğe müdahalesi sırasında kafasına copla vurularak yaralanması, bayılıp yere düştükten sonra da polisler tarafından kendisine vurulmaya çalışılması, olayla ilgili kamera görüntüleri olmasına rağmen etkili bir soruşturma yürütülmemesi, sadece bir polis memuru hakkında işkence yerine kasten yaralama suçundan dava açılması ve makul olmayan bir sürede tamamlanan yargılama neticesinde bu kişinin beraatine karar verilerek sorumluların cezasız bırakılması nedenleriyle kötü muamele yasağı ile adil yargılanma hakkının ihlal edildiği iddialarıdır. [2, 4]\n\n### Sonuç\nAnayasa Mahkemesi Birinci Bölümü tarafından oybirliğiyle aşağıdaki kararlar verilmiştir:\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 17. maddesinde güvence altına alınan kötü muamele yasağının maddi ve usul boyutunun **ihlal edildiğine**,\n* Kararın bir örneğinin kötü muamele yasağının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Muradiye 1. [2] Asliye Ceza Mahkemesine gönderilmesine**,\n* Başvurucuya net **250.000 TL manevi tazminat ödenmesine**,\n* 487,60 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam **40.487,60 TL yargılama giderinin başvurucuya ödenmesine**,\n* Ödemelerin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme olması hâlinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 17. maddesi (maddi ve manevi varlığın korunması, kötü muamele/eziyet yasağı), Anayasa'nın 5. maddesi, Anayasa'nın 15. maddesi, Anayasa'nın 148. ve 153. maddeleri. [2, 3, 4, 8, 9]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/54315**. [1]\n\n### Karar Tarihi\n**11/3/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c12",
+  "c11",
+  "c8",
+  "c7",
+  "c15",
+  "c6",
+  "c9",
+  "c13",
+  "c10"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

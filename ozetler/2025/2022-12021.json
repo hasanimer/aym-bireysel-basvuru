@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/12021",
+ "karar_dosyasi": "kararlar/2025/2022-12021.md",
+ "kaynak_sha256": "a9d479a13004da32696803c0ca598b61b811fef2df3ecefc9f0ae595c63bb1a9",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2022/12021. [1]\n\n### Karar tarihi\n24/12/2025. [1, 2]\n\n### Uyuşmazlık konusu\nBaşvuru; ceza davasında sanığın hazır bulunma talebinin reddedilerek ses ve görüntü aktarımı (SEGBİS) suretiyle duruşmaya uzaktan katılımının sağlanması nedeniyle duruşmada hazır bulunma hakkının, birleşen dosya kapsamında mahkûmiyet kararı verilen silahlı terör örgütüne üye olma suçu yönünden savunmasının alınmamasına bağlı olarak savunma için gerekli zaman ve kolaylıklara sahip olma hakkının ihlal edildiği iddialarına ilişkindir. [4, 8, 6] Başvuruda ayrıca adil yargılanma hakkının farklı güvencelerinin (gerekçeli karar hakkı, silahların eşitliği, çelişmeli yargılama, müdafi yardımından yararlanma ve suçta ve cezada kanunilik ilkeleri) ihlal edildiği iddiaları da uyuşmazlık konusunu oluşturmaktadır. [3, 4, 7]\n\n### Sonuç\n* **Suç uydurma suçu yönünden:** Adil yargılanma hakkının ihlal edildiğine ilişkin başvurunun süre aşımı nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* **Diğer suçlar yönünden:** Duruşmada hazır bulunma hakkı ile savunma için gerekli zaman ve kolaylıklara sahip olma hakkının ihlal edildiğine ilişkin iddiaların **KABUL EDİLEBİLİR OLDUĞUNA**,\n* **Esas yönünden:** Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki duruşmada hazır bulunma hakkının ve savunma için gerekli zaman ve kolaylıklara sahip olma hakkının **İHLAL EDİLMEDİĞİNE**,\n* **Diğer ihlal iddiaları yönünden:** Gerekçeli karar hakkı, silahların eşitliği ve çelişmeli yargılama ilkeleri, müdafi yardımından yararlanma hakkı ile suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddiaların açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* **Yargılama giderleri yönünden:** Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [2, 5, 6, 8, 7, 10]\n\n### Dayanılan maddeler\n* **Anayasa'nın 36. Maddesi** (Adil yargılanma hakkı, duruşmada hazır bulunma hakkı, savunma için gerekli zaman ve kolaylıklara sahip olma hakkı kapsamında).\n* **6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası** (Adli yardım ve yargılama giderlerinden muafiyet kapsamında).\n* **5271 sayılı Ceza Muhakemesi Kanunu'nun 196. maddesi** (Duruşmada hazır bulunma hakkı ve SEGBİS kullanımı kapsamında). [2, 6, 10, 9]\n* **Avrupa İnsan Hakları Sözleşmesi'nin 6. maddesinin (3) numaralı fıkrasının (b) bendi** (Savunmayı hazırlamak için gerekli zaman ve kolaylıklara sahip olma hakkı kapsamında). [6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c14",
+  "c7",
+  "c2",
+  "c8",
+  "c12",
+  "c13",
+  "c9",
+  "c10",
+  "c11"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

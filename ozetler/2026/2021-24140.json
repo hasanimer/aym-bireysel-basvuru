@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/24140",
+ "karar_dosyasi": "kararlar/2026/2021-24140.md",
+ "kaynak_sha256": "168547d81b0de766fe8be14bf296ad6caf9899a3e1ff9317712736c983b5ed5b",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; boşanma davasının uzun sürmesi ve kanunda öngörülen bekleme süresi nedeniyle evlenme hakkının, yapılan yargılamada davanın sonucuna etkili iddiaların kararda karşılanmaması nedeniyle de gerekçeli karar hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde:\n* Evlenme hakkının ihlal edildiğine ilişkin iddianın oy çokluğuyla **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın oy birliğiyle **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa'nın 20. ve 41. maddelerinde güvence altına alınan evlenme hakkının oy çokluğuyla **İHLAL EDİLDİĞİNE**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının oy birliğiyle **İHLAL EDİLDİĞİNE**,\n* Kararın bir örneğinin evlenme hakkının ve gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Bursa 6. [2] Aile Mahkemesine GÖNDERİLMESİNE**,\n* Başvurucuya net **50.000 TL manevi tazminat ÖDENMESİNE**, tazminata ilişkin diğer taleplerin reddine,\n* Toplam **40.487,60 TL yargılama giderinin başvurucuya ÖDENMESİNE** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 20., 36. ve 41. maddeleri. [2]\n* **Kanun Maddeleri:** 4721 sayılı Türk Medenî Kanunu'nun 166. maddesi, 6216 sayılı Kanun'un 45., 50. ve 66. maddeleri. [2, 5, 6, 3, 9]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/24140. [1]\n\n### Karar Tarihi\n18/6/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c18",
+  "c17",
+  "c9",
+  "c12",
+  "c15",
+  "c14",
+  "c16",
+  "c19",
+  "c10"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

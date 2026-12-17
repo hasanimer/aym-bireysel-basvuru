@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2022/2748",
+ "karar_dosyasi": "kararlar/2026/2022-2748.md",
+ "kaynak_sha256": "d7b22ecae1cb823cea05b5d659f613dbbb25b95b7890535f1f8048f1c1e34395",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvuru No\nBaşvuru numarası 2022/2748'dir. [1]\n\n### Karar Tarihi\nKarar tarihi 10/2/2026'dır. [1, 2]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi İkinci Bölüm tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nBaşvuru, ceza infaz kurumunda hükümlü olarak bulunan başvurucunun, aynı ceza infaz kurumunda bulunan diğer kişilere göndermek istediği mektuplarda yer alan ifadeler nedeniyle disiplin cezasıyla (11 gün hücreye koyma) cezalandırılması ve bu doğrultuda ifade özgürlüğünün ihlal edildiği iddiasına ilişkindir. [4, 5, 6]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi ve 26. maddesi. [8, 2, 7]\n* **Kanun Maddeleri:** 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 37. maddesi, 44. maddesi (özellikle 44. maddesinin 3. fıkrasının \"ı\" ve \"l\" bentleri), 48. maddesinin 3. fıkrasının (a) bendi ile 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [9, 3, 5, 8, 7]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* İfade özgürlüğünün ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Karşıyaka 2. [2, 6, 8, 7] İnfaz Hâkimliğine (E.2021/901, K.2021/1767) **gönderilmesine**,\n* Başvurucuya net **30.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin (maddi tazminat) **reddine**,\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** oybirliğiyle karar verilmiştir. [2, 7]",
+ "kaynak_parcalar": [
+  "c1",
+  "c9",
+  "c4",
+  "c2",
+  "c3",
+  "c5",
+  "c8",
+  "c6",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

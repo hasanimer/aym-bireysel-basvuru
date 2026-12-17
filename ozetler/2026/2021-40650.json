@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/40650",
+ "karar_dosyasi": "kararlar/2026/2021-40650.md",
+ "kaynak_sha256": "90e6d9199d790f956be71acf8ed4db5f8eafa9e544eaf4fab6cddd88f48dd023",
+ "karar_tarihi": "2026-04-02",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlık konusu, sonuç, dayanılan maddeler, bölüm/genel kurul bilgisi, başvuru numarası ve karar tarihi aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; infaz edildikten uzun süre sonra kaldırılan disiplin cezasından dolayı meydana gelen maddi ve manevi zararların giderilmemesi nedeniyle ifade özgürlüğüyle bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* İfade özgürlüğü ile bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 26. maddesi ile bağlantılı olarak Anayasa'nın 40. maddesinde güvence altına alınan etkili başvuru hakkının **ihlal edildiğine**,\n* Yapısal sorunun çözümü için keyfiyetin Türkiye Büyük Millet Meclisine **bildirilmesine**,\n* Başvurucuya net 40.000 TL manevi tazminat **ödenmesine**,\n* Ödemenin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme olması halinde yasal **faiz uygulanmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 26. maddesi (Düşünceyi açıklama ve yayma hürriyeti) ve Anayasa'nın 40. maddesi (Etkili başvuru hakkı / Temel hak ve hürriyetlerin korunması). [4, 8, 2]\n* **Kanun Maddeleri:** 4675 sayılı İnfaz Hâkimliği Kanunu'nun 1, 4, 5 ve 6. maddeleri; 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 37, 44, 48 ve 52. maddeleri; 2577 sayılı İdari Yargılama Usulü Kanunu'nun 2. maddesi; 5271 sayılı Ceza Muhakemesi Kanunu'nun 141. maddesi. [3, 4, 10, 2, 9, 5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Genel Kurul**. [1]\n\n### Başvuru No\n**2021/40650**. [1]\n\n### Karar Tarihi\n**2/4/2026**. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c18",
+  "c23",
+  "c26",
+  "c22",
+  "c25",
+  "c17",
+  "c16",
+  "c19",
+  "c20"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

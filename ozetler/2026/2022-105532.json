@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/105532",
+ "karar_dosyasi": "kararlar/2026/2022-105532.md",
+ "kaynak_sha256": "8a88d623f163b170de6014cf34c323afa8c28880e574ac6ce50092f6b866dd7b",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Uyuşmazlık Konusu**\n* Başvurucunun, imar planı değişiklikleri sonrasında yan parseldeki taşınmaza yapılaşmaya izin verilmesi (yapı ruhsatı ve yapı kayıt belgesi verilmesi) sebebiyle uğradığı maddi ve manevi zararların tazmin edilmemesi; \n* Kararın temyiz kanun yolu kapalı şekilde verilmesi nedeniyle hükmün denetlenmesini talep etme hakkının ihlal edildiği iddiaları;\n* İmar plan değişiklikleri ile inşaat ruhsatının iptaline ilişkin mahkeme kararlarının gereğinin yerine getirilmediği ve idarece yıkım işleminin yapılmadığı iddialarıdır. [1, 3, 7]\n\n**Sonuç**\n* Hükmün denetlenmesini talep etme hakkının ihlal edildiğine ilişkin iddianın konu bakımından yetkisizlik nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [3]\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3, 7]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edilmediğine** oybirliğiyle karar verilmiştir. [3, 6]\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13. maddesi\n* Anayasa'nın 35. maddesi\n* Anayasa'nın 138. maddesi\n* 3194 sayılı İmar Kanunu (özellikle 12, 15, 16, 18, 32. maddeleri ile geçici 16. maddesi)\n* 2577 sayılı İdari Yargılama Usulü Kanunu'nun 28. maddesi\n* 2942 sayılı Kamulaştırma Kanunu'nun 8. ve 10. maddeleri\n* 7143 sayılı Kanun'un 16. maddesi [10, 3, 6, 7, 8, 4]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2022/105532. [1]\n\n**Karar Tarihi**\n* 5/5/2026. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c10",
+  "c2",
+  "c4",
+  "c9",
+  "c6",
+  "c3",
+  "c8",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

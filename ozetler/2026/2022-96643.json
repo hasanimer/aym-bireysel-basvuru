@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/96643",
+ "karar_dosyasi": "kararlar/2026/2022-96643.md",
+ "kaynak_sha256": "8ebeb554cfc665e7d7f567c13fc7e513d730113147505d31256508c83fc0d1a8",
+ "karar_tarihi": "2026-05-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurucunun bihakkın tahliye tarihinin yanlış hesaplanması (2040 yılı yerine 2049 yılı olarak belirlenmesi) nedeniyle kişi hürriyeti ve güvenliği hakkı ile adil yargılanma hakkının ihlal edildiği iddiasıdır. [1, 2]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [3]\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın, başvurucunun güncel bir hakkının ihlal edilmediği ve mağdur sıfatı taşımadığı gerekçesiyle *kişi bakımından yetkisizlik* nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [3]\n* Başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa ve Kanun Maddeleri:** \n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 45. ve 46. maddeleri.\n  * 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası.\n  * 1/3/1926 tarihli ve 765 sayılı mülga Türk Ceza Kanunu'nun 125. maddesi.\n  * 13/7/1965 tarihli ve 647 sayılı mülga Cezaların İnfazı Hakkında Kanun'un 19. maddesi.\n  * 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 107. maddesinin (6) numaralı fıkrası. [2, 3, 1]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/96643. [1]\n\n### Karar Tarihi\n18/5/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

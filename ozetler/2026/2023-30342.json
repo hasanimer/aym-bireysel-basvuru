@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2023/30342",
+ "karar_dosyasi": "kararlar/2026/2023-30342.md",
+ "kaynak_sha256": "e44922c43f8abefe4ba756b9b68447cb915fe8394a9d73959db2e7b5926cbc65",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Uyuşmazlık Konusu**\n* Başvuru, başvurucunun adli yardım talebinin reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Başvurucunun adli yardım talebinin kabulüne,\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının ihlal edildiğine,\n* Kararın bir örneğinin mahkemeye erişim hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Batman 3. [2] Asliye Hukuk Mahkemesine gönderilmesine,\n* Başvurucunun tazminat talebinin reddine,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine,\n* Ödemenin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, ödemede gecikme olması hâlinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13. [3], 36. [2, 5], 148. ve 153. maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri,\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 336. maddesinin (2) numaralı fıkrası. [2, 3]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2023/30342. [1]\n\n**Karar Tarihi**\n* 3/3/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c2",
+  "c3",
+  "c5",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

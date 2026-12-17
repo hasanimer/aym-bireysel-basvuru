@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2024/25460",
+ "karar_dosyasi": "kararlar/2026/2024-25460.md",
+ "kaynak_sha256": "c20157adedadc960880f6f9b4500763dc6c08860b1eb818eb18fc36d3ec2e28a",
+ "karar_tarihi": "2026-03-12",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; yakalama, gözaltı ve tutuklama tedbirlerinin hukuki olmaması, gözaltı süresinin makul süreyi aşması ve soruşturma dosyasına erişimin kısıtlanması nedenleriyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddialarıdır. [2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle şu kararlar verilmiştir:\n* Yakalama ve gözaltının hukuki olmaması ile gözaltı süresinin makul süreyi aşması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Tutuklamanın hukuki olmaması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Soruşturma dosyasına erişimin kısıtlanması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar verilmiştir. [5]\n\n### Dayanılan Maddeler\nKararda dayanılan Anayasa ve kanun maddeleri şunlardır:\n* **Anayasa:** 13. madde ve 19. madde (üçüncü fıkra ve sekizinci fıkra). [5, 6]\n* **5271 Sayılı Ceza Muhakemesi Kanunu (CMK):** 100. madde, 141. madde, 153. maddenin (2), (3) ve (4) numaralı fıkraları, 157. madde, 260. madde, 260. maddenin (1) numaralı fıkrası ve 267. madde. [2, 5, 6, 4]\n* **6100 Sayılı Hukuk Muhakemeleri Kanunu:** 339. maddesinin (2) numaralı fıkrası. [5]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2024/25460. [1]\n\n### Karar Tarihi\n12/3/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

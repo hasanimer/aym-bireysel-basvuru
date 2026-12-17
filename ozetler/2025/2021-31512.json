@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/31512",
+ "karar_dosyasi": "kararlar/2025/2021-31512.md",
+ "kaynak_sha256": "08586e726e9d634f95b8528a3ea7ea95af07c1525a7df704991c7bc4d4620b82",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru, başvurucu hakkında sınır dışı etme kararı verilmesi nedeniyle kötü muamele yasağının, yaşam hakkının ve adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun kimliğinin resen gizli tutulmasına,\n* Başvurunun süre aşımı nedeniyle **kabul edilemez** olduğuna,\n* Sınır dışı etme işlemine ilişkin verilen tedbir kararının sonlandırılmasına,\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına,\n* Kararın bir örneğinin bilgi için İçişleri Bakanlığı Göç İdaresi Başkanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2, 1]\n\n### Dayanılan Maddeler\n* 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu'nun 4., 54. ve 55. maddeleri,\n* Anayasa Mahkemesi İçtüzüğü'nun 73. maddesi. [1]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/31512. [1]\n\n### Karar Tarihi\n23/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/23245",
+ "karar_dosyasi": "kararlar/2026/2022-23245.md",
+ "kaynak_sha256": "4e5f243af06d651694d192cacc35d993983820c2a51d34ea8b5cd2cfb72125ca",
+ "karar_tarihi": "2026-03-04",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; ceza davasında hükmün açıklanmasının geri bırakılması (HAGB) kararı verilmesi nedeniyle adil yargılanma hakkının, ceza kovuşturması sonunda verilen müsadere kararının HAGB kararının kesinleştirilmesiyle birlikte infaz edilmesi nedeniyle de mülkiyet hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adil yargılanma hakkının ihlal edildiğine ilişkin iddiası kabul edilebilir bulunmuştur. [4]\n* Başvurucunun mülkiyet hakkının ihlal edildiğine ilişkin iddiası kabul edilebilir bulunmuştur. [4]\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkının ihlal edildiğine karar verilmiştir. [4]\n* Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine karar verilmiştir. [4]\n* Kararın bir örneği, ihlallerin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Düzce 1. Asliye Ceza Mahkemesine (E.2021/113, K.2021/682) gönderilmiştir. [4]\n* Başvurucunun tazminat talepleri reddedilmiştir. [4]\n* 664,10 TL harçtan oluşan yargılama giderinin başvurucuya ödenmesine ve gecikme halinde yasal faiz uygulanmasına karar verilmiştir. [4]\n* Karar oybirliğiyle alınmıştır. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 35. maddesi (mülkiyet hakkı), 36. maddesi (adil yargılanma hakkı), 148. ve 153. maddeleri. [2, 4]\n* **Kanun Maddeleri:** 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/23245. [1]\n\n### Karar Tarihi\n4/3/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c6",
+  "c3",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

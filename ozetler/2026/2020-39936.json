@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/39936",
+ "karar_dosyasi": "kararlar/2026/2020-39936.md",
+ "kaynak_sha256": "db9fb0a7e9a521c0d34d0c0a53be48948e726d6d6fa368d2a7d475412147f171",
+ "karar_tarihi": "2026-01-27",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak belirlenen başlıklar altındaki bilgiler şu şekildedir:\n\n### Bölüm/Genel Kurul\n* Genel Kurul. [1]\n\n### Başvuru no\n* 2020/39936. [1]\n\n### Karar tarihi\n* 27/1/2026. [1]\n\n### Uyuşmazlık konusu\n* Ceza davasında bağlantılı suçlardan birine ilişkin temyiz incelemesi devam ederken diğer suçtan kurulan hükmün istinaf aşamasında kesinleşmesi ve kesinleşen hüküm yönünden infaz aşamasına geçilmesi nedeniyle hakkaniyete uygun yargılanma hakkının ihlal edildiği iddiasıdır. [1, 3]\n\n### Sonuç\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3]\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki hakkaniyete uygun yargılanma hakkının **ihlal edildiğine** oy çokluğuyla karar verilmiştir. [3]\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin, hakkaniyete uygun yargılanma hakkının ihlalinin sonuçlarının ortadan kaldırılması ve Anayasa'nın 152. maddesi uyarınca ilgili kanun hükmünün iptali için Anayasa Mahkemesine itiraz yoluyla başvurulabilmesi amacıyla yeniden yargılama yapılmak üzere Ankara Bölge Adliye Mahkemesi 20. Ceza Dairesine gönderilmesine oy çokluğuyla karar verilmiştir. [3]\n* Tespit edilen sorunla ilgili olarak kararın bir örneğinin bilgi ve takdiri için Türkiye Büyük Millet Meclisine bildirilmesine oy çokluğuyla karar verilmiştir. [3]\n* Başvurucunun tazminat taleplerinin reddine oybirliğiyle karar verilmiştir. [3]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine ve gecikme halinde yasal faiz uygulanmasına karar verilmiştir. [3]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [3]\n\n### Dayanılan maddeler\n* Anayasa'nın 36. maddesi. [3, 9]\n* Anayasa'nın 148., 152. ve 153. maddeleri.\n* 6216 sayılı Kanun'un 50. ve 66. maddeleri. [3, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c31",
+  "c26",
+  "c24",
+  "c27",
+  "c34",
+  "c28",
+  "c32",
+  "c16",
+  "c29"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

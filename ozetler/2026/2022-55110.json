@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2022/55110",
+ "karar_dosyasi": "kararlar/2026/2022-55110.md",
+ "kaynak_sha256": "dcdeed18d3a342d3e8758ad9cb644e4ab33afcfd0c6c3af4b2bac1892ed288b5",
+ "karar_tarihi": "2026-01-29",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru, silahla yaralama suçundan yürütülen soruşturmanın etkisiz olması nedeniyle yaşam hakkının ihlal edildiği iddiasına ilişkindir. [4]\n\n**Sonuç**\n* Başvurucunun adli yardım talebinin kabulüne,\n* Kamuya açık belgelerde başvurucunun kimliğinin gizli tutulması talebinin kabulüne,\n* Yaşam hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten tamamen muaf tutulmasına oybirliğiyle karar verilmiştir. [2, 3]\n\n**Dayanılan Maddeler**\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası.\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 234. maddesi. [2, 3]\n\n**Bölüm/Genel Kurul**\nİkinci Bölüm. [1]\n\n**Başvuru No**\n2022/55110. [1]\n\n**Karar Tarihi**\n29/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

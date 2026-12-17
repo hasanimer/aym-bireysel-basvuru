@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/50883",
+ "karar_dosyasi": "kararlar/2026/2021-50883.md",
+ "kaynak_sha256": "e15f2f23a71bb5c36b600ea9362e23a403e071def70b18f39c348d0807473d0f",
+ "karar_tarihi": "2026-07-01",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvuru; kolluk görevlilerince başvuruculara fiziksel ve sözlü şiddet uygulanması (kötü muamele yapılması) ve bu olay hakkında etkili bir ceza soruşturması yürütülmemesi nedeniyle kötü muamele yasağının ve etkili başvuru hakkının ihlal edildiği iddialarına ilişkindir. [3, 5]\n\n**Sonuç**\n* Başvurucular Abdulsamet Barış, Fethi Karadağ ve Rafet Karadağ yönünden kötü muamele yasağının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Başvurucu Fatih Karadağ yönünden kötü muamele yasağının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Başvurucu Fatih Karadağ yönünden Anayasa’nın 17. maddesinde güvence altına alınan kötü muamele yasağının maddi ve usul boyutlarının **ihlal edilmediğine** oybirliğiyle karar verilmiştir. [2]\n* Yargılama giderlerinin başvurucular üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 15. maddesi. [10]\n* Anayasa'nın 17. maddesi (özellikle 17. maddesinin birinci ve üçüncü fıkraları). [2, 6, 8, 9, 10]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/50883. [1]\n\n**Karar Tarihi**\n* 1/7/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c11",
+  "c2",
+  "c5",
+  "c6",
+  "c8",
+  "c4",
+  "c10",
+  "c9",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

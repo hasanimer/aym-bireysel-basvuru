@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/2778",
+ "karar_dosyasi": "kararlar/2026/2020-2778.md",
+ "kaynak_sha256": "032e2da6a722cadf910a47672316a1db2ff44117fee1e9ab290614c6d85f9d1e",
+ "karar_tarihi": "2026-04-21",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; ceza infaz kurumunda açık görüş sırasında masaların, ziyaretçiler ile mahpuslar arasındaki teması ve geçişi engelleyecek şekilde bariyer düzeninde konulması nedeniyle başvurucuların aile hayatına saygı hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi oybirliğiyle şu kararları vermiştir:\n* Başvurucuların adli yardım talebinin **kabulüne**,\n* Aile hayatına saygı hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 20. maddesinde güvence altına alınan aile hayatına saygı hakkının **ihlal edilmediğine**,\n* Adli yardım talebi kabul edilen başvurucuların yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar vermiştir. [2, 3, 6]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan anayasa ve kanun maddeleri şunlardır:\n* **Anayasa'nın 20. maddesi** (Aile hayatına saygı hakkı)\n* **Anayasa'nın 41. maddesi** (Ailenin korunması ve çocuk hakları)\n* **Anayasa'nın 19. maddesi** (Kişi hürriyeti ve güvenliği bağlamında tutulma)\n* **5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 83. ve 86. maddeleri**\n* **6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası**\n* **Hükümlü ve Tutukluların Ziyaret Edilmeleri Hakkında Yönetmelik (Ziyaret Yönetmeliği) 13, 14, 15, 16 ve 18. maddeleri** [2, 6, 7, 5, 8, 10]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **Birinci Bölüm** tarafından verilmiştir. [1]\n\n### Başvuru No\nİnceleme, konu yönünden hukuki irtibat nedeniyle birleştirilen 2020/5955 ve 2020/5366 numaralı başvurularla birlikte **2020/2778** numaralı bireysel başvuru dosyası üzerinden yürütülmüştür. [1]\n\n### Karar Tarihi\nKarar tarihi **21/4/2026**'dır. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c10",
+  "c5",
+  "c2",
+  "c3",
+  "c6",
+  "c7",
+  "c9",
+  "c8",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

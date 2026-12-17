@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2023/58706",
+ "karar_dosyasi": "kararlar/2026/2023-58706.md",
+ "kaynak_sha256": "4e0347c7d3973c028a47d20c8c1cff2fa82dcb732a50e6e3c6af6eb577bf05dd",
+ "karar_tarihi": "2026-01-28",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; emniyet hizmetleri sınıfından genel idari hizmetler sınıfına atama yapılması sonucunda, bedeli ödenen zatî demirbaş tabancanın (CZ-75 marka) başvurucuya iade edilmemesidir. [1]\n\n### Sonuç\nAnayasa Mahkemesi, bireysel başvuru tarihinden sonra uyuşmazlığa konu tabancanın başvurucuya iade edilmesine rağmen başvurucunun bu gelişme hakkında Mahkemeyi bilgilendirmeyerek doğru bir kanaat oluşturulmasını engellediğini tespit etmiştir. [1, 2] Bu gerekçeyle;\n* Başvurunun başvuru hakkının kötüye kullanılması nedeniyle **REDDİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar vermiştir. [2] \n* Başvurucu aleyhine disiplin para cezasına hükmedilmesine gerek görülmemiştir. [2]\n\n### Dayanılan Maddeler\nKararda dayanılan kanun ve içtüzük maddeleri şunlardır:\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un **51. maddesi**. [2, 3]\n* Anayasa Mahkemesi İçtüzüğü'nün **83. maddesi**. [2, 3]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **Birinci Bölüm** tarafından verilmiştir. [1]\n\n### Başvuru No\nBaşvuru numarası **2023/58706**'dır. [1]\n\n### Karar Tarihi\nKarar tarihi **28/1/2026**'dır. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

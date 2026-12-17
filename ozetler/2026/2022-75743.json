@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/75743",
+ "karar_dosyasi": "kararlar/2026/2022-75743.md",
+ "kaynak_sha256": "f9ca419325e52d162f6ee2f294eb0c73ddbe754046228679555f88a6b9463234",
+ "karar_tarihi": "2026-07-02",
+ "birim": "Genel Kurul",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık konusu\nUyuşmazlık konusu; başvurucunun sürekli işçi kadrosuna geçirilme talebinin reddedilmesi ve bu reddin temelini oluşturan \"4/12/2017 tarihi itibarıyla fiilen çalışıyor olma\" şartını, kendi kusuru olmaksızın (idare tarafından özel güvenlik kartı ile çalışma izninin iptal edilmesi ve hakkında yürütülen ceza soruşturmasının uzun sürmesi nedeniyle) sağlayamamış olmasına dayanmaktadır. [1, 5, 4] Başvurucu, bu durumun hakkaniyete uygun yargılanma hakkını ve çalışma hakkını ihlal ettiğini ileri sürmüştür. [4, 10]\n\n### Sonuç\nHakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle başvurunun **KABUL EDİLEMEZ OLDUĞUNA** oy çokluğuyla karar verilmiş ve yargılama giderleri başvurucu üzerinde bırakılmıştır. [5]\n\n### Dayanılan maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi ve Anayasa'nın 148. maddesi. [3, 10]\n* **Kanun ve KHK Maddeleri:** 696 sayılı KHK ile 375 sayılı KHK'ya eklenen geçici 23. madde. [3, 5, 4, 6]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Genel Kurul**. [1]\n\n### Başvuru no\n**2022/75743**. [1]\n\n### Karar tarihi\n**2/7/2026**. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c8",
+  "c14",
+  "c11",
+  "c13",
+  "c10",
+  "c12",
+  "c15",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

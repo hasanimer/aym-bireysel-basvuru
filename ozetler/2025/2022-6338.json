@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/6338",
+ "karar_dosyasi": "kararlar/2025/2022-6338.md",
+ "kaynak_sha256": "3e49b6dd47865bbd511fbbfa28b7471a492aaf3c754b358e473cc84939122509",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak başvurunun detayları aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, kamulaştırma bedelinin düşük belirlenmesi ve kamulaştırma bedeline %9 oranında yasal faiz uygulanması dolayısıyla bedelin enflasyon karşısında değer kaybına uğraması nedenleriyle mülkiyet hakkının ihlal edildiği iddialarına ilişkindir. [2, 4] Başvurucu, taşınmazı üzerindeki binanın yapı sınıfının çelişkili ve eksik belirlendiğini, ayrıca taşınmazın kapitalizasyon faiz oranının hatalı tespit edildiğini ileri sürmüştür. [4]\n\n### Sonuç\n* Kamulaştırma bedelinin düşük belirlendiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Kamulaştırma bedelinin değer kaybına uğratıldığına ilişkin iddianın süre aşımı nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13., 35. ve 46. maddeleri. [8]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun’un 47. maddesinin (5) numaralı fıkrası. [5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/6338**. [1]\n\n### Karar Tarihi\n**24/12/2025**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c8",
+  "c4",
+  "c7",
+  "c3",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

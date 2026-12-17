@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/60752",
+ "karar_dosyasi": "kararlar/2026/2022-60752.md",
+ "kaynak_sha256": "a9912bcf05c94c590525ea60f033f69a8a12baec41b2fea1992f9ba2fa183c5d",
+ "karar_tarihi": "2026-04-21",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Başvuru No\nBaşvuru numarası 2022/60752'dir. [1]\n\n### Karar Tarihi\nKarar tarihi 21/4/2026'dır. [1, 2]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi Birinci Bölüm tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; bir dergide yayımlanan yazıdan dolayı başvurucuya iki ay süreyle geçici olarak meslekten alıkoyma cezası verilmesi nedeniyle ifade özgürlüğünün ihlal edildiği iddiasına ilişkindir. [1] Başvurucu, bu disiplin cezası nedeniyle adil yargılanma hakkının, bilim ve sanat özgürlüğünün ve ifade özgürlüğünün ihlal edildiğini ileri sürmüştür. [3]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 2. maddesi, 13. maddesi, 26. maddesi, 148. maddesi ve 153. maddesi. [4, 8, 5, 2]\n* **Kanun ve Yönetmelik Maddeleri:** 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri; 6023 sayılı Türk Tabipleri Birliği Kanunu'nun 1. maddesi, 39. maddesi ve 59. maddesi; Türk Tabipleri Birliği Disiplin Yönetmeliği'sının 1. maddesi, 4. maddesinin birinci fıkrası ve 5. maddesinin birinci fıkrasının (l) bendi. [2, 6, 1, 4, 8]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki hüküm kurulmuştur:\n* İfade özgürlüğünün ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün ihlal edildiğine,\n* Diğer ihlal iddialarının (adil yargılanma hakkı vb.) incelenmesine gerek olmadığına,\n* Kararın bir örneğinin, ifade özgürlüğünün ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere Ankara 12. [2, 5, 4] İdare Mahkemesine gönderilmesine,\n* Toplam 40.664,10 TL yargılama giderinin (664,10 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c3",
+  "c7",
+  "c4",
+  "c2",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

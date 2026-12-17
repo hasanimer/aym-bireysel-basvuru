@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2020/19019",
+ "karar_dosyasi": "kararlar/2026/2020-19019.md",
+ "kaynak_sha256": "5463e71c3f2d3bf01125fc6966d9cab850b6f8cfebf9f3cf799274a681a6054f",
+ "karar_tarihi": "2026-03-04",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlığın konusu; başvurucuların hissedarı oldukları taşınmaza, usulüne uygun bir kamulaştırma işlemi yapılmaksızın ve bedeli ödenmeksizin yüksek gerilim hattı yapılmak suretiyle fiilen el atılması ve bu kamulaştırmasız el atmaya dayalı olarak açtıkları tazminat davasının derece mahkemelerince haksız olarak reddedilmesidir. [3, 5]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle;\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 10. Asliye Hukuk Mahkemesine (E.2013/225, K.2015/118) **gönderilmesine**,\n* Toplam 40.446,90 TL yargılama giderinin (446,90 TL harç ve 40.000 TL vekâlet ücreti) başvuruculara **müştereken ödenmesine**,\n* Ödemelerin Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme hâlinde yasal **faiz uygulanmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 25/3/2020 tarihli ve 7226 sayılı Kanun. [4, 5, 2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2020/19019. [1]\n\n### Karar Tarihi\n4/3/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c6",
+  "c5",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

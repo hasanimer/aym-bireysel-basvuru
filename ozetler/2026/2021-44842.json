@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/44842",
+ "karar_dosyasi": "kararlar/2026/2021-44842.md",
+ "kaynak_sha256": "c19b638788335ce74e447edb5d522c3929874a9565af0b605e5cd9b41ca2a11e",
+ "karar_tarihi": "2026-03-12",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvuru, ceza infaz kurumunda hastalığa bağlı ölüm nedeniyle yaşam hakkının ihlal edildiği iddiasına ilişkindir. [2] Başvurucu; eşinin sağlık bakımından olumsuz ve kalabalık koğuşlarda tutulma nedeniyle kanser hastalığına yakalandığını, tedavisinin yapılabileceği imkânlara sahip hastanelere sevk edilmediğini, tedavisi tamamlanmadan tekrar ceza infaz kurumuna konulduğunu, hayatını tek başına idame ettiremeyecek raddeye gelmesine rağmen gerekli idari tedbirlerin alınmadığını, infazının durdurulmadığını ve ölüm olayına ilişkin soruşturmanın etkili bir şekilde yürütülmediğini ileri sürmüştür. [5, 7]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Sağlık kuruluşlarının uygulamaları bakımından yaşam hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** oybirliğiyle,\n* İnfaz kurumu uygulamaları ve infaz erteleme prosedürü bakımından yaşam hakkının maddi boyutunun ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle,\n* Yürütülen ceza soruşturması bakımından yaşam hakkının usul boyutunun ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle,\n* Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının infaz kurumu uygulamaları ve infaz erteleme prosedürü bakımından maddi boyutunun **ihlal edilmediğine** oy çokluğuyla (Engin Yıldırım ve Yıldız Seferinoğlu'nun karşıoyuyla),\n* Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının yürütülen ceza soruşturması bakımından usul boyutunun **ihlal edilmediğine** oybirliğiyle,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesi [3, 4, 6, 7, 9, 10]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm [1]\n\n### Başvuru No\n2021/44842 [1]\n\n### Karar Tarihi\n12/3/2026 [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c6",
+  "c10",
+  "c5",
+  "c7",
+  "c9",
+  "c4",
+  "c11",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

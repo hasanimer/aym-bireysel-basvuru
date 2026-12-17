@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/15880",
+ "karar_dosyasi": "kararlar/2026/2020-15880.md",
+ "kaynak_sha256": "f799d9a8f142b11772b1f64e5056696e117b8af1c2c4cbaf6b479c9cd0c2a0b7",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Kanun yoluna başvurulamaması nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiası,\n* Asli müdahale talebi hakkında mahkemece olumlu veya olumsuz bir karar verilmemesi nedeniyle karar hakkının ihlal edildiği iddiası,\n* Yargılamanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddiası. [3, 7, 9]\n\n**Sonuç**\n* Başvuruların birleştirilmesine,\n* Başvurucuların mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Başvurucular Asiye Ünal, Orhan Görgül ve Zuhal Koyuncu'nun karar hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Başvurucu Leyla Yılmaz'ın makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının tüm başvurucular yönünden ihlal edildiğine,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki karar hakkının başvurucular Asiye Ünal, Orhan Görgül ve Zuhal Koyuncu yönünden ihlal edildiğine,\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına,\n* Kararın bir örneğinin mahkemeye erişim hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara Bölge Adliye Mahkemesi 15. [6, 2] Hukuk Dairesine iletilmek üzere Ankara 4. Asliye Hukuk Mahkemesine gönderilmesine,\n* Başvurucuların tazminat talebinin reddine,\n* Belirlenen yargılama giderlerinin başvuruculara ödenmesine oybirliğiyle karar verilmiştir. [6]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36., 148. ve 153. maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri,\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 65., 341. ve ek 1. maddeleri,\n* 2/7/1964 tarihli ve 492 sayılı Harçlar Kanunu'nun 16. ve 30. maddeleri,\n* 9/1/2013 tarihli ve 6384 sayılı Kanun'un geçici 2. maddesi,\n* 28/3/2023 tarihli ve 7445 sayılı Kanun'un 40. maddesi. [2, 5, 6, 7, 9, 3, 4]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2020/15880. [1]\n\n**Karar Tarihi**\n* 10/2/2026. [1, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c11",
+  "c2",
+  "c6",
+  "c7",
+  "c12",
+  "c10",
+  "c5",
+  "c8",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

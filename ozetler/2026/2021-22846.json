@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/22846",
+ "karar_dosyasi": "kararlar/2026/2021-22846.md",
+ "kaynak_sha256": "c5110e3e1ce325b548caacb1fc7f4d6d66154c213d46ad90ebbad9d6765aed64",
+ "karar_tarihi": "2026-05-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Uyuşmazlık Konusu**\n* Başvurucunun sakıncalı bulunarak alıkonulan mektubunun iade edilmemesi nedeniyle haberleşme hürriyetinin ihlal edildiği iddiasıdır. [1] Başvurucu, çocuk hikâye kitapları yazdığını, aynı ceza infaz kurumundaki arkadaşına incelemesi ve resimlemesi amacıyla gönderdiği tek nüsha olan hikâyelerinin (mektubun) gönderilmemesi, uygun görülmediği takdirde de kendisine iade edilmemesi ve bu süreçte gerekçesiz karar verilmesi nedenleriyle haklarının ihlal edildiğini ileri sürmüştür. [3]\n\n**Sonuç**\n* Başvurucunun kamuya açık belgelerde kimliğinin gizli tutulması talebinin **kabulüne**,\n* Haberleşme hürriyetinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 22. maddesinde güvence altına alınan haberleşme hürriyetinin **ihlal edildiğine**,\n* Kararın bir örneğinin, haberleşme hürriyetinin ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere Dinar İnfaz Hâkimliğine (E.2021/156, K.2021/184) **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 22. maddesi (Haberleşme hürriyeti),\n* Anayasa'nın 148. ve 153. maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/22846. [1]\n\n**Karar Tarihi**\n* 18/5/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

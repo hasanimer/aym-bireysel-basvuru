@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/43836",
+ "karar_dosyasi": "kararlar/2025/2021-43836.md",
+ "kaynak_sha256": "382b66c878715b466dc06693cd04c04ce0e0dddb60e8447d237b2fced76aacde",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\n* Başvuru, mahpusun tutulduğu ceza infaz kurumunun fiziki koşulları (odada kalanların sayısının çokluğu, sağlık ve hijyen koşullarının uygun olmaması nedeniyle oluşan kişisel alan eksikliği) sebebiyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [2, 8, 10]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Başvurucunun 3 m²den daha az kişisel yaşam alanına sahip olduğu dönem yönünden kötü muamele yasağının **ihlal edildiğine**,\n* Başvurucunun 3 m² ile 4 m² arasında kişisel yaşam alanına sahip olduğu dönem yönünden kötü muamele yasağının **ihlal edilmediğine**,\n* Başvurucuya net **125.000 TL manevi tazminat ödenmesine**,\n* Kararın bir örneğinin bilgi için Kocaeli İnfaz Hâkimliğine, Kocaeli 1. [3, 9] Ağır Ceza Mahkemesine ve Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 15. maddesi,\n* Anayasa'nın 17. maddesinin birinci ve üçüncü fıkraları. [8, 3]\n\n### Bölüm/Genel Kurul\n* İkinci Bölüm. [1, 2]\n\n### Başvuru No\n* 2021/43836. [1]\n\n### Karar Tarihi\n* 23/12/2025. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c10",
+  "c4",
+  "c5",
+  "c6",
+  "c3",
+  "c7",
+  "c8",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

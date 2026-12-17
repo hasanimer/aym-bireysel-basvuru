@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2022/33834",
+ "karar_dosyasi": "kararlar/2026/2022-33834.md",
+ "kaynak_sha256": "e21978abb092fbd8f0e59569f73baf395a0bf6c21f3445a7c7a68046cddefb30",
+ "karar_tarihi": "2026-03-12",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun tıbbi ihmal sonucu zarara uğraması (bel fıtığı ameliyatı sırasında yanlış uygulama yapılarak takılması gerekenden daha büyük vida takılması ve vida basısı sonucu felç kalması) nedeniyle maddi ve manevi varlığın korunması ve geliştirilmesi hakkının ihlal edildiği iddiası ile bu kapsamda açılan tazminat davasında yargı mercilerince makul derecede dikkatli ve özenli inceleme yapılmaması ve hükmedilen manevi tazminat miktarının yetersiz olmasıdır. [3, 5, 8, 9]\n\n### Sonuç\n* Maddi ve manevi varlığın korunması ve geliştirilmesi hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa'nın 17. maddesinde güvence altına alınan maddi ve manevi varlığın korunması ve geliştirilmesi hakkının **İHLAL EDİLDİĞİNE**,\n* Kararın bir örneğinin ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Kocaeli 1. [2] İdare Mahkemesine GÖNDERİLMESİNE**,\n* Başvurucunun tazminat talebinin **REDDİNE**,\n* Toplam 40.664,10 TL yargılama giderinin başvurucuya **ÖDENMESİNE**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesi\n* Anayasa'nın 56. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri [2, 5, 9]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/33834. [1]\n\n### Karar Tarihi\n12/3/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c9",
+  "c2",
+  "c6",
+  "c5",
+  "c4",
+  "c3",
+  "c7",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

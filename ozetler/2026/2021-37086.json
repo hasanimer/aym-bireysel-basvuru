@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2021/37086",
+ "karar_dosyasi": "kararlar/2026/2021-37086.md",
+ "kaynak_sha256": "7db2615a8adb0a18bd5a06a988783fe8e493ecd4fc8812f5cb14ef26f8e3d508",
+ "karar_tarihi": "2026-03-12",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak başvurunun detayları aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru, kanser teşhisi konulan hastaya reçete edilen ilaç bedelinin Sosyal Güvenlik Kurumu (SGK) tarafından karşılanmasına yönelik olarak verilen ihtiyati tedbir (yürütmeyi durdurma) kararının uygulanmaması nedeniyle maddi ve manevi varlığın korunması ve geliştirilmesi hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [4]\n* Başvurunun, ihlalin ve sonuçlarının ortadan kalkması nedeniyle **düşmesine** karar verilmiştir. [4]\n* Başvurucunun ölümü nedeniyle 24/9/2021 tarihinde verilen tedbir kararının devamına yönelik **değerlendirme yapılmasına gerek olmadığına** karar verilmiştir. [4]\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa Mahkemesi İçtüzüğü'nün 80. maddesinin (1) numaralı fıkrasının (c) bendi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [4]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/37086. [1]\n\n### Karar Tarihi\n12/3/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

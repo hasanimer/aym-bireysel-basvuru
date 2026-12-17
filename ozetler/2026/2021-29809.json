@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2021/29809",
+ "karar_dosyasi": "kararlar/2026/2021-29809.md",
+ "kaynak_sha256": "dbb7abfba5c16ae103430230d657bac727440b19bbf1a80ceae8f6b05a0a5b57",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; eğitim kurulu kararına karşı infaz hâkimliğine yapılan şikâyetin süre yönünden reddedilmesi nedeniyle, ifade özgürlüğü ile bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasına ilişkindir. [2] Başvurucu, ceza infaz kurumunun süreli ve süresiz yayınlara (kitap, gazete, dergi) erişimi sınırlandıran duyurularına karşı yaptığı şikâyetlerin İnfaz Hâkimliğince esastan incelenmeyip süre yönünden reddedilmesinden şikâyetçi olmuştur. [5, 7]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* İfade özgürlüğü ile bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğü ile bağlantılı olarak Anayasa'nın 40. maddesinde teminat altına alınan etkili başvuru hakkının **ihlal edildiğine**,\n* Başvurucuya net **30.000 TL manevi tazminat ödenmesine**,\n* Kararın bir örneğinin bilgi için Gebze İnfaz Hâkimliğine ve Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3, 5]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 26. Maddesi** (İfade özgürlüğü)\n* **Anayasa'nın 40. [3, 5] Maddesi** (Etkili başvuru hakkı) [3, 5]\n\n### Bölüm/Genel Kurul\n* Anayasa Mahkemesi **İkinci Bölüm** [1, 6]\n\n### Başvuru No\n* **2021/29809** [1]\n\n### Karar Tarihi\n* **5/5/2026** [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c8",
+  "c3",
+  "c5",
+  "c4",
+  "c7",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

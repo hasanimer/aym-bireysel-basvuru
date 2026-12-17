@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/29101",
+ "karar_dosyasi": "kararlar/2026/2021-29101.md",
+ "kaynak_sha256": "f5cfaf06ccb9e2da2bde964db2121cade0106a474bafc79a56dc0fd540128190",
+ "karar_tarihi": "2026-03-04",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvuru No\nBaşvuru numarası 2021/29101'dir. [1]\n\n### Karar Tarihi\nKarar tarihi 4/3/2026'dır. [1, 2]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi Birinci Bölüm tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nBaşvuru, başvurucu hakkında tesis edilen sınır dışı edilme kararı nedeniyle aile hayatına saygı hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu, izinsiz çalıştığı gerekçesiyle hakkında alınan sınır dışı etme ve terke davet kararına karşı açtığı iptal davasının reddedilmesi üzerine bireysel başvuruda bulunmuştur. [1]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 20. [2, 3], 148. ve 153. maddeleri. [2]\n* **Kanun Maddeleri:** \n  * 4/4/2013 tarihli ve 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu'nun 54. maddesinin (1) numaralı fıkrasının (ğ) bendi.\n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 11/4/1928 tarihli ve 1219 sayılı Tababet ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun. [1, 2]\n\n### Sonuç\nAnayasa Mahkemesi Birinci Bölümü tarafından oybirliğiyle aşağıdaki hüküm ve sonuçlara varılmıştır:\n* Aile hayatına saygı hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** karar verilmiştir. [2]\n* Anayasa'nın 20. maddesinde güvence altına alınan aile hayatına saygı hakkının **ihlal edildiğine** karar verilmiştir. [2]\n* Masumiyet karinesine ilişkin iddiaların **incelenmesine gerek olmadığına** karar verilmiştir. [2]\n* Kararın bir örneğinin, aile hayatına saygı hakkının ihlalinin sonuçlarının ortadan kaldırılması amacıyla **yeniden yargılama yapılmak üzere İzmir 1. İdare Mahkemesine gönderilmesine** karar verilmiştir. [2]\n* Toplam 40.487,60 TL yargılama giderinin (487,60 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine ve ödemede gecikme olması durumunda yasal faiz uygulanmasına karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

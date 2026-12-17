@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/61118",
+ "karar_dosyasi": "kararlar/2026/2022-61118.md",
+ "kaynak_sha256": "17aa65c59362e2c26c9ac594345a2467b0e3a17ff120421be78c717b7bd7ffd9",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Sunulan karar metnine dayanarak talep edilen bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; sanığın savunması alınmaksızın yokluğunda mahkûmiyet kararı verilmesi nedeniyle savunma için gerekli zaman ve kolaylıklara sahip olma hakkı ile duruşmada hazır bulunma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Savunma için gerekli zaman ve kolaylıklara sahip olma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Duruşmada hazır bulunma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 36. Maddesi** (Adil yargılanma hakkı, iddia ve savunma hakkı kapsamında).\n* **2004 sayılı İcra ve İflas Kanunu'nun 349. [6] Maddesi**.\n* **5941 sayılı Çek Kanunu'nun 5. [5] Maddesi**. [1]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2022/61118**. [1]\n\n### Karar Tarihi\n**7/1/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c2",
+  "c5",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

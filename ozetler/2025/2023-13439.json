@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2023/13439",
+ "karar_dosyasi": "kararlar/2025/2023-13439.md",
+ "kaynak_sha256": "9e6e2561d1238271b3037628a28a11ed8f37b2a10efb1c37c113de6ddf2d44d6",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, başvurucu adına kayıtlı taşınmaz üzerine konulan ihtiyati tedbirin uzun sürmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1, 3]\n\n### Sonuç\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Diğer ihlal iddialarının (makul sürede yargılanma, etkili başvuru ve adil yargılanma hakkı ihlali iddiaları) kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Başvurucuya net **75.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine,\n* 1.480,40 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam **41.480,40 TL yargılama giderinin başvurucuya ödenmesine**,\n* Ödemelerin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme olması hâlinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin bilgi için Antalya 5. [2, 3] Aile Mahkemesine ve Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi (Mülkiyet hakkı). [2, 3]\n\n### Bölüm/Genel Kurul\n* İkinci Bölüm. [1]\n\n### Başvuru No\n* 2023/13439. [1]\n\n### Karar Tarihi\n* 23/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

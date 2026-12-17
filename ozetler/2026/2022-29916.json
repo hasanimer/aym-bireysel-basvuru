@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/29916",
+ "karar_dosyasi": "kararlar/2026/2022-29916.md",
+ "kaynak_sha256": "b12149c2513c408bbf80e70bf19d78e2c9c7214a0aa75c4c581269c2f1174f3e",
+ "karar_tarihi": "2026-02-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; başvurucunun hâkim adaylığı eğitim sonu sözlü sınav sonucuna yaptığı itirazın reddedilmesi üzerine açtığı iptal davasında, davanın sonucuna etkili iddiasının kararda karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine**,\n* Diğer ihlal iddialarının **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere Ankara 3. [3] İdare Mahkemesine **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi, Anayasa'nın 148. ve 153. maddeleri. [3]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/29916**. [1]\n\n### Karar Tarihi\n**17/2/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c6",
+  "c4",
+  "c3",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

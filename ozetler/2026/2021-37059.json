@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2021/37059",
+ "karar_dosyasi": "kararlar/2026/2021-37059.md",
+ "kaynak_sha256": "493d927d9ea97924f2fa41bb06cc12d03e253cb4e42725c35051a26b495547dc",
+ "karar_tarihi": "2026-02-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nKanser teşhisi konulan başvurucuya reçete edilen ilaç bedelinin Sosyal Güvenlik Kurumu (SGK) tarafından karşılanmasına yönelik olarak mahkemece verilen yürütmeyi durdurma (ihtiyati tedbir) kararının uygulanmaması ve SGK'nın ödeme yapmak için boş ilaç kutularını talep etmesi nedeniyle maddi ve manevi varlığın korunması ve geliştirilmesi hakkının ihlal edildiği iddiasıdır. [2, 4]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **KABULÜNE**,\n* Başvurunun incelenmesinin sürdürülmesini haklı kılan bir neden görülmemesi nedeniyle **DÜŞMESİNE**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa Mahkemesi İçtüzüğü'nün 80. maddesinin (1) numaralı fıkrasının (ç) bendi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası. [4]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/37059. [1]\n\n### Karar Tarihi\n17/2/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

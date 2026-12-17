@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/28206",
+ "karar_dosyasi": "kararlar/2026/2022-28206.md",
+ "kaynak_sha256": "98d6c6a346acd928c42a07e610d8b840ca8ad67cb8e0b9905afbf04f3a2f3be8",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; ceza davasında hükmün açıklanmasının geri bırakılması (HAGB) kararı verilmesi nedeniyle adil yargılanma hakkının, ceza kovuşturması sonunda verilen müsadere kararının HAGB kararının kesinleştirilmesiyle birlikte infaz edilmesi nedeniyle de mülkiyet hakkının ihlal edildiği iddialarıdır. [1]\n\n### Sonuç\n* Başvurucunun kamuya açık belgelerde kimliğinin gizli tutulması talebinin **kabulüne**,\n* Adil yargılanma hakkı ile mülkiyet hakkının ihlal edildiğine ilişkin iddiaların **kabul edilebilir olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkının **ihlal edildiğine**,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlallerin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Nallıhan Asliye Ceza Mahkemesine **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* Toplam 40.664,10 TL yargılama giderinin başvurucuya **ödenmesine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 17. maddesi, 35. maddesi, 36. maddesi, 148. ve 153. maddeleri. [4, 2, 5]\n* **Kanun Maddeleri:** \n  * 5237 sayılı Türk Ceza Kanunu'nun 54. maddesi.\n  * 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi ve 272. maddesi.\n  * 6831 sayılı Orman Kanunu'nun 93. maddesi.\n  * 6216 sayılı Kanun'un 43., 50. ve 66. maddeleri.\n  * 5607 sayılı Kaçakçılıkla Mücadele Kanunu.\n  * 5560 sayılı Kanun'un 23. maddesi.\n  * 7499 sayılı Kanun'un 15. maddesi. [1, 2, 5, 7, 4]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/28206. [1]\n\n### Karar Tarihi\n3/3/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c7",
+  "c4",
+  "c3",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

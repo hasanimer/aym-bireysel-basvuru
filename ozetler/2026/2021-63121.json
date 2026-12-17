@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/63121",
+ "karar_dosyasi": "kararlar/2026/2021-63121.md",
+ "kaynak_sha256": "b111538ad0201eed4f0ccc38f5763588b485d63c5423eeec5654093ff098efa9",
+ "karar_tarihi": "2026-06-30",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "### Başvurunun Konusu\nBaşvuru, Cizre'de terör örgütüne yönelik gerçekleştirilen operasyonlar sırasında ölüm olayı meydana gelmesi ve konuya ilişkin etkili soruşturma yürütülmemesi nedeniyle yaşam hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### İhlal İddiaları\nBaşvurucular;\n* Yürütülen soruşturma neticesinde yalnızca internet üzerinden ulaşılan haberlerden hareketle yakınlarının örgüt üyesi olduğu sonucuna ulaşıldığını,\n* Telsiz kayıtlarının kesintisiz şekilde celbedilmediğini,\n* Operasyonlar sırasında insansız hava araçları ve askerî zırhlı araçlar kullanılmasına rağmen bu araçlarca kaydedilen görüntülerin getirtilmediğini,\n* Başvuru konusu olayda silah kullanan personelin tespit edilerek ifadelerine başvurulmadığını,\n* Olay yerinde bulunduğu ileri sürülen silah ve mühimmatların olay yeri inceleme tutanağına işlenmediğini,\n* Soruşturma işlemlerinin operasyona katılan personelden bağımsız şekilde yürütülmediğini,\n* Güvenlik güçlerinin ölçüsüz olarak ölümcül güç kullandıklarını iddia ederek yaşam hakkının ve adil yargılanma hakkının ihlal edildiğini ileri sürmüşlerdir. [4]\n\n### Hüküm ve Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki kararlar verilmiştir:\n* Adli yardım talebinin kabulüne,\n* Yaşam hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının maddi ve usul boyutlarının ihlal edilmediğine,\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası uyarınca, adli yardım talebi kabul edilen başvurucuların yargılama giderlerini ödemekten tamamen muaf tutulmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n### Dayanılan Anayasa ve Kanun Maddeleri\n* **Anayasa Maddeleri:** Anayasa'nın 5. maddesi (\"Devletin temel amaç ve görevleri\"), 13. maddesi (\"Temel hak ve hürriyetlerin sınırlanması\") ve 17. maddesi (\"Kişinin dokunulmazlığı, maddi ve manevi varlığı\"). [5, 2]\n* **Kanun Maddeleri:** 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [2]\n\n### Genel Kurul veya Bölüm\nİkinci Bölüm. [1]\n\n### Başvuru Numarası\n2021/63121. [1]\n\n### Karar Tarihi\n30/6/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c13",
+  "c9",
+  "c7",
+  "c8",
+  "c2",
+  "c10",
+  "c6",
+  "c12",
+  "c11"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

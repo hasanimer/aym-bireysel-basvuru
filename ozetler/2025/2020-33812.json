@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2020/33812",
+ "karar_dosyasi": "kararlar/2025/2020-33812.md",
+ "kaynak_sha256": "a82a9ff13c48ffb8e55fdc8c3b87af9e93b8a4fa91d7ba4380478c71df1abe2a",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Uyuşmazlık konusu**\nİmar uygulaması sırasında bedele dönüştürülen pay karşılığının düşük belirlenmesi ve enflasyon karşısında değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiği iddiasıdır. [1]\n\n**Sonuç**\nBaşvurunun, ihlalin ve sonuçlarının ortadan kalkması (başvurucuların bireysel başvuru tarihinden sonra ödemeyi tahsil etmeleri, her türlü alacak talebinden feragat ederek belediyeyi ibra etmeleri ve böylece mağdur sıfatının ortadan kalkması) nedeniyle **DÜŞMESİNE**, yargılama giderlerinin başvurucular üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan maddeler**\n* Anayasa Mahkemesi İçtüzüğü'nün 80. maddesinin (1) numaralı fıkrasının (c) bendi. [2]\n\n**Bölüm/Genel Kurul**\nBirinci Bölüm. [1]\n\n**Başvuru no**\n2020/33812. [1]\n\n**Karar tarihi**\n24/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

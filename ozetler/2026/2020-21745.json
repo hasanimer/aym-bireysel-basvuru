@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/21745",
+ "karar_dosyasi": "kararlar/2026/2020-21745.md",
+ "kaynak_sha256": "3800b12bcdc3a6d17e8a0fc6aba999a233bb7722b41422e925ad3cf971bc8328",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; imar planında yeşil alan olarak ayrılan taşınmazların bedelinin ödenmemesi ve bu taşınmazların kısıtlı kaldıkları dönem yönünden meydana gelen zararların karşılanmaması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [3]\n\n### Sonuç\n* Başvurucuların mülkiyet hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [4]\n* Taşınmazların bedelinin ödenmediğine ilişkin iddia yönünden mülkiyet hakkının **ihlal edilmediğine** oybirliğiyle karar verilmiştir. [4]\n* Taşınmazların kısıtlı kaldıkları dönem yönünden meydana gelen zararların karşılanmadığına ilişkin iddia yönünden mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [4]\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere Kahramanmaraş İdare Mahkemesine **gönderilmesine** karar verilmiştir. [4]\n* Başvurucuların tazminat taleplerinin **reddine** karar verilmiştir. [4]\n* Toplam 40.446,90 TL yargılama giderinin başvuruculara **müştereken ödenmesine** karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 35. maddesi, 148. maddesi ve 153. maddesi. [6, 4, 5, 9, 10]\n* **Kanun Maddeleri:** 3194 sayılı İmar Kanunu'nun 1. maddesi ve 10. maddesi; 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri; 7226 sayılı Kanun. [10, 3, 9, 4, 2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2020/21745. [1]\n\n### Karar Tarihi\n6/5/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c10",
+  "c9",
+  "c4",
+  "c8",
+  "c7",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

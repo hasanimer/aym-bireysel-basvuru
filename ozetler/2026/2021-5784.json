@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/5784",
+ "karar_dosyasi": "kararlar/2026/2021-5784.md",
+ "kaynak_sha256": "af0636984475bb6b7599c7b5c399635d21d545f44a88978584dd3a2c752a3321",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; ceza davasında hükmün açıklanmasının geri bırakılması (HAGB) kararı verilmesi nedeniyle adil yargılanma hakkının, ceza kovuşturması sonunda verilen müsadere kararı nedeniyle de mülkiyet hakkının ihlal edildiği iddialarına ilişkindir. [2]\n\n### Sonuç\n*   **Başvurucu Şirket Yönünden:** Başvurunun kişi bakımından yetkisizlik nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [3, 6]\n*   **Başvurucu Orhan Seyfi Terzibaşıoğlu Yönünden:** \n    *   Adil yargılanma hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkının **ihlal edildiğine** karar verilmiştir. [6]\n    *   Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** karar verilmiştir. [6]\n    *   Kararın bir örneğinin, ihlallerin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Muğla 2. Asliye Ceza Mahkemesine **gönderilmesine** karar verilmiştir. [6]\n    *   Başvurucunun tazminat talebinin **reddine** karar verilmiştir. [6]\n    *   Belirlenen yargılama giderlerinin başvurucu gerçek kişiye ödenmesine, ödemede gecikme olması halinde yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [6]\n\n### Dayanılan Maddeler\n*   Anayasa'nın 35. maddesi (Mülkiyet hakkı)\n*   Anayasa'nın 36. maddesi (Adil yargılanma hakkı)\n*   Anayasa'nın 148. ve 153. maddeleri\n*   6216 sayılı Kanun'un 46. ve 50. maddeleri ile 66. maddesi\n*   5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi\n*   6831 sayılı Orman Kanunu'nun 17., 93. maddeleri\n*   5237 sayılı Türk Ceza Kanunu'nun 54. maddesi [4, 6, 7, 3, 9, 10, 2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/5784**. [1]\n\n### Karar Tarihi\n**3/3/2026**. [1, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c8",
+  "c7",
+  "c5",
+  "c10",
+  "c6",
+  "c4",
+  "c3",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

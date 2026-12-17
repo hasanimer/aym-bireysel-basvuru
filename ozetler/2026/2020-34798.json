@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2020/34798",
+ "karar_dosyasi": "kararlar/2026/2020-34798.md",
+ "kaynak_sha256": "8d86f15b197718c7b1df182cf46251c0ca34bdb44ffb0e0f58587a82dd2dd208",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; kamu görevinden çıkarılan ve resen emekliye sevk edilen başvuruculara ödenen emekli aylıklarının, başvurucuların emekliye ayrılma talebinin bulunmadığı gerekçesiyle idare tarafından iadesinin istenmesi ve bu doğrultuda aylıklarından kesinti yapılması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1, 4]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle;\n* Başvuruların birleştirilmesine,\n* Talepte bulunan başvurucu yönünden kimliğin gizli tutulması talebinin kabulüne,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** ilgili mahkemeye gönderilmesine,\n* Başvurucuların tazminat taleplerinin reddine,\n* Vekâlet ücreti, harç ödemeleri ve gecikme halinde uygulanacak yasal faize ilişkin hususların hüküm altına alınmasına karar verilmiştir. [3]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan ulusal mevzuat maddeleri şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 13. [7], 35. [3, 5, 7], 125. [2], 148. ve 153. maddeleri. [3]\n* **Kanun Maddeleri:** \n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu'nun mülga 39. maddesinin birinci fıkrasının (ç) ve (e) bentleri, mülga 87. maddesi, mülga 91. maddesinin birinci fıkrasının (c) bendi ve mülga 121. maddesi.\n  * 667 ve 668 sayılı Olağanüstü Hal Kapsamında Alınan Tedbirlere İlişkin Kanun Hükmünde Kararnameler. [3, 4, 7, 9]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2020/34798. [1]\n\n### Karar Tarihi\n7/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c9",
+  "c2",
+  "c5",
+  "c8",
+  "c6",
+  "c7",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

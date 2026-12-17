@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/22287",
+ "karar_dosyasi": "kararlar/2026/2021-22287.md",
+ "kaynak_sha256": "0721ade33ecc34cb2a7a6260eac56b26ab8fd49711f5de23e5a46dde7d54e5dd",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucu şirketin pilot ortak olarak katıldığı bir kamu ihalesinde, özel ortağın vekilinin ihalelerden yasaklı olduğunun tespit edilmesi üzerine sunulan teklifin değerlendirme dışı bırakılması ve başvurucu tarafından sunulan geçici teminatın gelir kaydedilmesine ilişkin işleme karşı açılan davanın reddedilmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasıdır. [1, 3]\n\n### Sonuç\n* Kamu ihalelerine katılmaktan yasaklanma kararına ilişkin şikâyetin, başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Geçici teminatın gelir kaydedilmesine ilişkin şikâyet yönünden mülkiyet hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **İHLAL EDİLMEDİĞİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [2, 6, 8]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi ve 35. maddesi. [5, 2, 8]\n* **Kanun Maddeleri:** 4/1/2002 tarihli ve 4734 sayılı Kamu İhale Kanunu'nun 4. maddesi, 11. maddesi ve 17. maddesi. [7, 9, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/22287**. [1]\n\n### Karar Tarihi\n**17/6/2026**. [1, 2, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c18",
+  "c2",
+  "c8",
+  "c11",
+  "c9",
+  "c13",
+  "c10",
+  "c16",
+  "c12"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

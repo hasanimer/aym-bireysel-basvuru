@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/59413",
+ "karar_dosyasi": "kararlar/2026/2022-59413.md",
+ "kaynak_sha256": "15ccd874ef86914b976f26536cff904483296311921f6ea0a2f41d4d4d3b806f",
+ "karar_tarihi": "2026-10-07",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; kamu görevlisinin açıkta kaldığı döneme ilişkin mali haklarının (maaş kesintileri, yasal faiz ve sair mali/sosyal haklar) ödenmesi talebiyle açtığı davanın süre aşımı gerekçesiyle reddedilmesi nedeniyle mahkemeye erişim hakkının ve mülkiyet hakkının ihlal edildiği iddialarına ilişkindir. [1, 4]\n\n### Sonuç\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Anayasa'nın 36. maddesi kapsamında güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **İHLAL EDİLMEDİĞİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi ve 36. maddesi. [4, 2, 3]\n* **Kanun Maddeleri:** 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 7. ve 11. maddeleri. [1, 4]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/59413. [1]\n\n### Karar Tarihi\n7/10/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

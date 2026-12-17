@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2020/28850",
+ "karar_dosyasi": "kararlar/2026/2020-28850.md",
+ "kaynak_sha256": "6af4a52760694998372386764ca991e2ddb7fad5da8eb1e793c5efa98939a2ef",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru; kamulaştırmasız el atma karşılığında hükmedilen tazminatın ödenmemesi ve enflasyon karşısında değer kaybına uğratılması nedeniyle mülkiyet hakkının ve adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Başvurunun kişi bakımından yetkisizlik nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle karar verilmiştir. [2]\n* Yargılama giderlerinin başvurucular üzerinde **BIRAKILMASINA** karar verilmiştir. [2]\n\n### Dayanılan maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 46. maddesi.\n* 24/4/1969 tarihli ve 1163 sayılı Kooperatifler Kanunu'nun 55, 58 ve 59. maddeleri. [2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2020/28850. [1]\n\n### Karar tarihi\n18/6/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

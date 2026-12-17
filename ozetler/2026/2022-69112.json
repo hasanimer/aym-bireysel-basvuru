@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2022/69112",
+ "karar_dosyasi": "kararlar/2026/2022-69112.md",
+ "kaynak_sha256": "3fa898218c48fd03c64dcbd25f9913831c8a0bcd3cfe40ae2dc0cc4d46a6fbbd",
+ "karar_tarihi": "2026-03-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; mülke ulaşılamamasından kaynaklanan zararın tazmini için yapılan idari başvurunun süresinde görülmemesi nedeniyle mülkiyet hakkıyla bağlantılı olarak etkili başvuru hakkı ile makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Başvurucuların adli yardım taleplerinin **kabulüne** karar verilmiştir. [2]\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [2]\n* Mülkiyet hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkı ile bağlantılı olarak Anayasa'nın 40. maddesinde düzenlenen etkili başvuru hakkının **ihlal edildiğine** karar verilmiştir. [2]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Erzurum Bölge İdare Mahkemesi 2. İdari Dava Dairesine **gönderilmesine** karar verilmiştir. [2]\n* Başvurucuların tazminat taleplerinin **reddine** karar verilmiştir. [2]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvuruculara müştereken **ödenmesine** ve ödemede gecikme olması durumunda yasal **faiz uygulanmasına** karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi (Mülkiyet hakkı)\n* Anayasa'nın 40. maddesi (Etkili başvuru hakkı)\n* Anayasa'nın 148. ve 153. maddeleri\n* 6216 sayılı Kanun'un 50. ve 66. maddeleri\n* 5233 sayılı Kanun'un 6. maddesi\n* 6384 sayılı Kanun'un 5/A maddesi ve geçici 3. maddesi [1, 2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/69112. [1]\n\n### Karar Tarihi\n11/3/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

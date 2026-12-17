@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/108740",
+ "karar_dosyasi": "kararlar/2026/2022-108740.md",
+ "kaynak_sha256": "6b2e822b412aa45a153737ce95a9527bd1d73b235f3365dbe618f2efa8c4913d",
+ "karar_tarihi": "2026-05-20",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvurunun Konusu\nBaşvuru; davanın sonucunu etkileyebilecek tanığın dinlenmemesi ve eksik inceleme sonucu haksız ve hukuka aykırı olarak karar verilmesi nedenleriyle adil yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [4]\n\n### İhlal İddiaları\n* **Silahların Eşitliği İlkesinin İhlal Edildiğine İlişkin İddia:** Başvurucu, tanıklarının dinlenmediğini ve özellikle davanın sonucunu etkileyebilecek annesinin tanık olarak dinlenilmeden karar verilmesi nedeniyle adil yargılanma hakkının ihlal edildiğini ileri sürmüştür. [6]\n* **Diğer İhlal İddiaları:** Başvurucu, eksik inceleme sonucu haksız ve hukuka aykırı karar verilmesi nedeniyle adil yargılanma hakkının ihlal edildiğini ileri sürmüştür. [3]\n\n### Hüküm ve Sonuç\nAnayasa Mahkemesi oybirliğiyle şu kararları vermiştir:\n* Silahların eşitliği ilkesinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Diğer ihlal iddialarının açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** karar vermiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 2. maddesi, 36. maddesi ve 148. maddesinin dördüncü fıkrası. [3, 6]\n* **Kanun Maddeleri:** 4721 sayılı Türk Medeni Kanunu'nun 3. maddesi, 683. maddesi, 684. maddesi, 718. maddesi, 722. maddesi, 723. maddesi ve 724. maddesi. [7, 4, 5, 3, 8]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/108740**. [1]\n\n### Karar Tarihi\n**20/5/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c7",
+  "c2",
+  "c3",
+  "c5",
+  "c4",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

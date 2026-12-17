@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2015/8645",
+ "karar_dosyasi": "kararlar/2025/2015-8645.md",
+ "kaynak_sha256": "fbe2281c410da3d3c408c0d2d9124c0d95dffd2e1f0a07bbd3a3f407a6bc962a",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucular tarafından çalışanları adına T.İ.B. A.Ş. Mensupları Munzam Sosyal Güvenlik ve Yardımlaşma Sandığı Vakfına yapılan katkı payı ödemelerinin ücret olarak değerlendirilmesi sonucu gelir vergisi ve damga vergisi tarh edilerek vergi ziyaı cezaları kesilmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Kamuya açık belgelerde başvurucuların kimliklerinin gizli tutulması taleplerinin kabulüne,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine,\n* Kararın bir örneğinin mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mahkemelere gönderilmesine,\n* Başvurucuların tazminat taleplerinin reddine,\n* Belirlenen harç ve vekâlet ücretlerinin başvuruculara ödenmesine,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 31/12/1960 tarihli ve 193 sayılı Gelir Vergisi Kanunu'num 63. maddesi\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri [2, 3, 1]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2015/8645. [1]\n\n### Karar Tarihi\n23/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2020/30222",
+ "karar_dosyasi": "kararlar/2026/2020-30222.md",
+ "kaynak_sha256": "bf5ac65acf0bea7dc98d95c8d1f4cc8f7efbe24650efe1a9b2b8153f2834819f",
+ "karar_tarihi": "2026-01-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; alacak davası nedeniyle taşınır ve taşınmazlar üzerine konulan ihtiyati tedbirin uzun süre devam etmesi nedeniyle mülkiyet hakkının, kamu zararından kişi sorumlu tutulurken benzer durumda olanların sorumlu tutulmaması nedeniyle hakkaniyete uygun yargılanma hakkının ve eşitlik ilkesinin ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Diğer ihlal iddialarının (hakkaniyete uygun yargılanma hakkı ve eşitlik ilkesi) kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\nMetinde başvurucunun iddialarını dayandırdığı haklar ve ilkeler şu şekildedir:\n* Mülkiyet hakkı,\n* Adil yargılanma hakkı kapsamında hakkaniyete uygun yargılanma hakkı,\n* Eşitlik ilkesi. [1, 2]\n\n*(Not: Karar metninde Anayasa veya kanunlara ait spesifik madde numaralarına yer verilmemiştir.)*\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2020/30222. [1]\n\n### Karar Tarihi\n6/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

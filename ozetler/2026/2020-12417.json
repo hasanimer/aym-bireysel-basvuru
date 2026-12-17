@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/12417",
+ "karar_dosyasi": "kararlar/2026/2020-12417.md",
+ "kaynak_sha256": "1274a3ccc6bcd440f89d3fae26e5d858a81bb735c3c9572fcaf0f0f4c914e471",
+ "karar_tarihi": "2026-09-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu, cemaat vakfı niteliğindeki başvurucunun, 1936 Beyannamesi'nde kayıtlı olduğunu ve hâlihazırda mazbut bir vakıf (Harameyn Şerifeyn Vakfı) adına tescilli bulunduğunu belirttiği taşınmazın iadesi (adına tescili) talebinin reddedilmesi nedeniyle mülkiyet hakkı ve adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1, 2, 5, 9]\n\n### Sonuç\nAnayasa Mahkemesi, mülkiyet hakkının ihlal edildiğine ilişkin başvurunun *başvuru yollarının tüketilmemesi nedeniyle* **kabul edilemez olduğuna** ve yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar vermiştir. [10]\n\n### Dayanılan Maddeler\n*   **Anayasa Maddeleri:** Anayasa'nın 148. maddesinin üçüncü fıkrası. [5]\n*   **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 45. maddesinin (2) numaralı fıkrası; 20/2/2008 tarihli ve 5737 sayılı Vakıflar Kanunu'nun 3. maddesi ve geçici 11. maddesi. [5, 1, 2, 10]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [3]\n\n### Başvuru No\n2020/12417. [3]\n\n### Karar Tarihi\n22/9/2026. [3, 10]",
+ "kaynak_parcalar": [
+  "c2",
+  "c7",
+  "c1",
+  "c5",
+  "c9",
+  "c6",
+  "c3",
+  "c4",
+  "c8",
+  "c10"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

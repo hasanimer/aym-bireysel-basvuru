@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/60219",
+ "karar_dosyasi": "kararlar/2026/2021-60219.md",
+ "kaynak_sha256": "a15ffd8671c22fca4d1cadb575f195d5c0ceb3382ca9606afc140f8674a243dd",
+ "karar_tarihi": "2026-03-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvuru, başvurucunun gözaltında tutulduğu süreçte fiziksel ve sözlü şiddete maruz kalması, küçük bir odada çok sayıda kişiyle tutulması, uzun süre yemek verilmemesi ve elleri arkadan kelepçeli olarak bekletilmesi nedenleriyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [1, 3]\n\n### Sonuç\nAnayasa Mahkemesi, başvurunun diğer kabul edilebilirlik şartları yönünden incelenmeksizin **süre aşımı nedeniyle kabul edilemez olduğuna** ve yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar vermiştir. [2]\n\n### Dayanılan Maddeler\n*   Türkiye Cumhuriyeti Anayasası'nın 5. maddesi\n*   Türkiye Cumhuriyeti Anayasası'nın 17. maddesi (Kötü muamele yasağı kapsamında) [3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/60219. [1]\n\n### Karar Tarihi\n11/3/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

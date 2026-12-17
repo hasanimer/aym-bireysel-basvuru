@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/82383",
+ "karar_dosyasi": "kararlar/2026/2022-82383.md",
+ "kaynak_sha256": "c7b019bba6825a5bb507ffb16be00683872c17b73e1c7202cc417e8e0b9a0e58",
+ "karar_tarihi": "2026-05-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu, Cumhuriyet savcısı olan başvurucunun hukuka aykırı şekilde tutuklanması nedeniyle kişi hürriyeti ve güvenliği hakkının, adil yargılanma hakkına yönelik güvencelerin ve şeref ile itibar hakkının ihlal edildiği iddialarına ilişkindir. [2, 5, 7]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Diğer ihlal iddialarının (adil yargılanma hakkı ile şeref ve itibar hakkı) başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Anayasa'nın 19. maddesinde güvence altına alınan kişi hürriyeti ve güvenliği hakkının **İHLAL EDİLMEDİĞİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [7]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. ve 19. maddeleri. [5, 7, 10]\n* **Kanun Maddeleri:** \n  * 5271 sayılı Ceza Muhakemesi Kanunu'nun 100., 101. ve 141. maddeleri.\n  * 2802 sayılı Hakimler ve Savcılar Kanunu'nun 93. ve 94. maddeleri. [3, 5, 9, 10]\n  * Türk Ceza Kanunu'nun (TCK) 43/1, 188/3, 188/4-a, 188/5, 220/1 ve 220/4-5 maddeleri. [8]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1, 8]\n\n### Başvuru No\n2022/82383. [1]\n\n### Karar Tarihi\n18/5/2026. [1, 7]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c5",
+  "c7",
+  "c3",
+  "c10",
+  "c6",
+  "c8",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

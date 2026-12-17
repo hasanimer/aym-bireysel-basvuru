@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/71827",
+ "karar_dosyasi": "kararlar/2026/2022-71827.md",
+ "kaynak_sha256": "ef44e7ba018954a489c224cecbe1178b11b547ae91520826a724149b8b0dbcee",
+ "karar_tarihi": "2026-01-29",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; ceza infaz kurumunda bulunan başvurucuya slogan attığından bahisle disiplin cezası (1 ay süre ile haberleşme ve iletişim araçlarından yoksun bırakma veya kısıtlama) verilmesi nedeniyle ifade özgürlüğünün ihlal edildiği iddiasına ilişkindir. [4]\n\n### Sonuç\n* Başvurucunun ifade özgürlüğünün ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3]\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3]\n* İfade özgürlüğünün ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere kararın bir örneğinin Ankara Batı 1. Ağır Ceza Mahkemesine iletilmek üzere Ankara Batı 1. İnfaz Hâkimliğine **gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n* Başvurucuya net **50.000 TL manevi tazminat ödenmesine**, maddi tazminat talebi dâhil diğer tazminat taleplerinin ise **reddine** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 26. maddesi, 148. maddesi ve 153. maddesi. [3, 7, 8]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri; 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 37. maddesi ile 42. maddesinin (2) numaralı fıkrasının (e) bendi. [3, 8, 4]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/71827. [1]\n\n### Karar Tarihi\n29/1/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c8",
+  "c2",
+  "c3",
+  "c5",
+  "c7",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

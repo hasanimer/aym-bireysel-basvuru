@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2021/6308",
+ "karar_dosyasi": "kararlar/2026/2021-6308.md",
+ "kaynak_sha256": "8a20a0654a1a0f347b9c9e956e1fdc8da5db00425054a08ac55475ca679f737c",
+ "karar_tarihi": "2026-04-22",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; kamulaştırma bedelinin düşük belirlenmesi nedeniyle mülkiyet hakkının ve adil yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [3, 4] Başvurucu, idare lehine usule ilişkin kazanılmış hak oluştuğu gerekçesiyle kamulaştırma bedelinin düşük tespit edilmesinin hukuka aykırı olduğunu ileri sürmüştür. [4, 5]\n\n### Sonuç\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Sakarya 3. Asliye Hukuk Mahkemesine** (E.2018/393, K.2018/479) gönderilmesine oybirliğiyle karar verilmiştir. [2]\n* Toplam **40.487,60 TL** yargılama giderinin (487,60 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine, ödemede gecikme olması durumunda yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin **Adalet Bakanlığına** gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın **13. maddesi**\n* Anayasa'nın **35. maddesi**\n* Anayasa'nın **46. maddesi**\n* Anayasa'nın **148. ve 153. maddeleri**\n* 6216 sayılı Kanun'un **50. ve 66. maddeleri** [6, 8, 2, 7]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/6308**. [1]\n\n### Karar Tarihi\n**22/4/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c2",
+  "c4",
+  "c3",
+  "c5",
+  "c6",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

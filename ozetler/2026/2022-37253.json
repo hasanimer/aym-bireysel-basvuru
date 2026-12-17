@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/37253",
+ "karar_dosyasi": "kararlar/2026/2022-37253.md",
+ "kaynak_sha256": "0517520d64bc67d122c76d75557c5a428f34dc9d372a0f0735c7d774d7240888",
+ "karar_tarihi": "2026-10-06",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; başvurucu hakkında kasten yaralama suçundan verilen 2 yıl 1 ay hapis cezasının koşullu salıverilme oranının müddetnamede 1/2 yerine 3/4 olarak belirlenmesi ve müddetnamenin yanlış düzenlenmesi nedeniyle suçta ve cezada kanunilik ilkesi ile eşitlik ilkesinin ihlal edildiği iddiasına ilişkindir. [1, 3, 4]\n\n### Sonuç\n* Suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** Yıldız SEFERİNOĞLU'nun karşıoyu ve OYÇOKLUĞUYLA,\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası uyarınca adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 38. maddesi\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası\n* 12/4/1991 tarihli ve 3713 sayılı Terörle Mücadele Kanunu'nun 4. maddesi ve 5. maddesinin birinci fıkrası\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 107. maddesinin (4) numaralı fıkrası\n* 6216 sayılı Kanun'un 48. maddesinin (2) numaralı fıkrası\n* 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 326. maddesinin son fıkrası\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 307. maddesinin (4) numaralı fıkrası [2, 4, 3, 1]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi İkinci Bölüm. [1]\n\n### Başvuru No\n2022/37253. [1]\n\n### Karar Tarihi\n6/10/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

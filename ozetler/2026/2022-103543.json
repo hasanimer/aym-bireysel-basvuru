@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/103543",
+ "karar_dosyasi": "kararlar/2026/2022-103543.md",
+ "kaynak_sha256": "1919c26b57e46205ca7252c710a96d2fe4aa562df6ad0805f615e5867e71ab1f",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvuru, işlendiği zaman yürürlükte bulunan kanunun suç saymadığı fiillerden dolayı silahlı terör örgütüne üye olma suçundan mahkûmiyet kararı verilmesi nedeniyle suçta ve cezada kanunilik ilkesinin ihlal edildiği iddiasına ilişkindir. [3]\n\n### Sonuç\n* Suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [8]\n* Adli yardım talebi kabul edilen başvurucunun, yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [8]\n\n### Dayanılan Maddeler\n* Anayasa'nın 38. maddesi.\n* 5237 sayılı Türk Ceza Kanunu'nun 2. maddesi ve 314. maddesi.\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [4, 5, 8]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [2]\n\n### Başvuru No\n**2022/103543**. [2]\n\n### Karar Tarihi\n**17/6/2026**. [2, 8]",
+ "kaynak_parcalar": [
+  "c4",
+  "c1",
+  "c2",
+  "c5",
+  "c7",
+  "c3",
+  "c6",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

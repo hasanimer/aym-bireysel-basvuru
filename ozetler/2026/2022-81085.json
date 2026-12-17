@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/81085",
+ "karar_dosyasi": "kararlar/2026/2022-81085.md",
+ "kaynak_sha256": "930d4b689f4259e682cf8dac967bbd21255614562156918bbf99514a5d959130",
+ "karar_tarihi": "2026-05-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru konusu uyuşmazlık; başvurucunun 15 Temmuz darbe teşebbüsünün hemen sonrasında sosyal medya hesabından yaptığı paylaşımlar gerekçe gösterilerek, terör örgütleriyle (FETÖ/PDY) irtibatlı ve iltisaklı olduğu şüphesiyle iş sözleşmesinin feshedilmesi ve bu feshin iptali talebiyle açtığı davanın reddedilmesidir. [2, 3, 6]\n\n**Sonuç**\n* İfade özgürlüğü ile özel hayata saygı hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle,\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **İHLAL EDİLMEDİĞİNE** oy çokluğuyla,\n* Anayasa'nın 20. maddesinde güvence altına alınan özel hayata saygı hakkının **İHLAL EDİLMEDİĞİNE** oy çokluğuyla,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 15. maddesi\n* Anayasa'nın 20. maddesi\n* Anayasa'nın 26. maddesi\n* 667 sayılı KHK [3, 5, 8, 2, 4]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm [1]\n\n**Başvuru No**\n* 2022/81085 [1]\n\n**Karar Tarihi**\n* 18/5/2026 [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c13",
+  "c18",
+  "c10",
+  "c7",
+  "c17",
+  "c11",
+  "c12",
+  "c6",
+  "c14"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

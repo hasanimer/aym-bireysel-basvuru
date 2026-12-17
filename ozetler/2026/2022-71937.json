@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/71937",
+ "karar_dosyasi": "kararlar/2026/2022-71937.md",
+ "kaynak_sha256": "b577ff8e4654df9433216aac84e92aa99d10c99f3e5144946d565271eab19bd1",
+ "karar_tarihi": "2026-01-13",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucu şirkete uygulanan idari para cezasına karşı yapılan başvuruda, iş müfettişlerince tanzim edilen rapordaki hususlara dair bilirkişi incelemesi yaptırılmaması nedeniyle silahların eşitliği ve çelişmeli yargılama ilkelerinin (adil yargılanma hakkının) ihlal edildiği iddiasıdır. [1, 3]\n\n### Sonuç\n* Silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki silahların eşitliği ve çelişmeli yargılama ilkelerinin **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere İzmir 3. Sulh Ceza Hâkimliğine** (2022/2934 D.İş) gönderilmesine oybirliğiyle karar verilmiştir. [2]\n* Toplam **40.664,10 TL yargılama giderinin** (664,10 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine, ödemede gecikme olması halinde yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36., 148. ve 153. maddeleri. [2, 4]\n* **Kanun Maddeleri:** 4857 sayılı İş Kanunu'nun 32., 39. ve 102. maddeleri ile 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [1, 4]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/71937. [1]\n\n### Karar Tarihi\n13/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

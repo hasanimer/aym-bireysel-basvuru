@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2024/41032",
+ "karar_dosyasi": "kararlar/2026/2024-41032.md",
+ "kaynak_sha256": "d567137487b9134e0e09a60556def3bad88b931472ac8b8d31cabf623f994278",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık konusu\nBaşvuru, kamulaştırma bedelinin düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun kamuya açık belgelerde kimliğinin gizli tutulması talebinin kabulüne karar verilmiştir. [1]\n* Başvurunun açıkça dayanaktan yoksun olması nedeniyle kabul edilemez olduğuna karar verilmiştir. [1]\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan maddeler\nKararda Anayasa'nın 13., 35. ve 46. maddelerine dayanılmıştır. [1]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2024/41032. [1]\n\n### Karar tarihi\n18/6/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

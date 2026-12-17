@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2021/32019",
+ "karar_dosyasi": "kararlar/2026/2021-32019.md",
+ "kaynak_sha256": "0487da29e1eb87b94b5c87a6355924bb19b393beb925e5ddcf61a3388d5dc17c",
+ "karar_tarihi": "2026-09-16",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler şu şekildedir:\n\n### Uyuşmazlık konusu\nBaşvuru, memnu hakların iadesi talebinin reddi nedeniyle özel hayata saygı hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Kamuya açık belgelerde başvurucunun kimliğinin gizli tutulması talebinin kabulüne,\n* Başvurunun süre aşımı nedeniyle kabul edilemez olduğuna,\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 47. maddesinin (5) numaralı fıkrası,\n* Anayasa Mahkemesi İçtüzüğü'nün 64. maddesinin (1) numaralı fıkrası. [1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2021/32019. [1]\n\n### Karar tarihi\n16/9/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2021/826",
+ "karar_dosyasi": "kararlar/2026/2021-826.md",
+ "kaynak_sha256": "2f6f216bb1f7174b9eb2ec27e519209d4535fdf975ff2a66f8ce15dea4b8fcfb",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık konusu\nUyuşmazlık konusu; başvurucunun 193 sayılı Gelir Vergisi Kanunu'nun 31. maddesi uyarınca engellilik indiriminden yararlanmak amacıyla yaptığı başvuruda, hastane tarafından %58 olarak belirlenen çalışma gücü kaybı oranının Maliye Bakanlığı Merkez Sağlık Kurulunca %38'e düşürülmesi üzerine tesis edilen ret işleminin iptali davasına ilişkindir. [3] Temel uyuşmazlık, bu oranlar arasındaki çelişkinin giderilmesi sürecinde alınan bilirkişi (hakem hastane) raporuna karşı başvurucunun yaptığı esaslı, bilimsel ve teknik itirazların mahkemece karşılanmaması ve gerekçeli karar hakkının ihlal edilip edilmediğidir. [3, 6, 7]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle şu kararlar verilmiştir:\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine**,\n* Diğer ihlal iddiasının (mülkiyet hakkı) **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İstanbul 8. [4, 7] Vergi Mahkemesine (E.2019/634, K.2019/1360) **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* 446,90 TL harçtan oluşan yargılama giderinin başvurucuya **ödenmesine** karar verilmiştir. [4]\n\n### Dayanılan maddeler\nKararda dayanılan ve atıfta bulunulan maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (adil yargılanma hakkı ve gerekçeli karar hakkı kapsamında), 148. ve 153. maddeleri. [4]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri; 193 sayılı Gelir Vergisi Kanunu'nun 31. maddesi. [2, 3, 4]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **Birinci Bölüm** tarafından verilmiştir. [1]\n\n### Başvuru no\nBaşvuru numarası **2021/826**'dır. [1]\n\n### Karar tarihi\nKarar tarihi **6/5/2026**'dır. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c7",
+  "c3",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

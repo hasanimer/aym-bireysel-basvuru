@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/61646",
+ "karar_dosyasi": "kararlar/2026/2021-61646.md",
+ "kaynak_sha256": "db17bf972b976be775eb40ab7b4a10f042b23e19f33c2ffe8b67116d248fb567",
+ "karar_tarihi": "2026-03-04",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Başvuru No\nBaşvuru numarası 2021/61646'dır. [1]\n\n### Karar Tarihi\nKarar tarihi 4/3/2026'dır. [1, 3]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi Birinci Bölümü tarafından verilmiştir. [1, 2]\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; çeşitli uyarılara rağmen kaçmaya devam eden başvurucunun yakalandığı esnada kolluk kuvvetinin fiziksel şiddetine maruz kalması ve bu olay hakkında etkili soruşturma yürütülmemesi nedeniyle kötü muamele yasağının ihlal edildiği iddiasıdır. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesi (özellikle üçüncü fıkrasında güvence altına alınan kötü muamele yasağı). [3, 5, 7]\n* Anayasa'nın \"Devletin temel amaç ve görevleri\" başlıklı 5. maddesi. [3, 6, 7]\n* Anayasa'nın 15. maddesi. [5, 7]\n* Soruşturma sürecinde bahsi geçen suçlar kapsamında 5607 sayılı Kaçakçılıkla Mücadele Kanunu. [2, 8]\n\n### Sonuç\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oy çokluğuyla (Yusuf Şevki Hakyemez ve Selahaddin Menteş'in karşıoyuyla) karar verilmiştir. [3]\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** karar verilmiştir. [3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c10",
+  "c2",
+  "c12",
+  "c6",
+  "c13",
+  "c4",
+  "c8",
+  "c14"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

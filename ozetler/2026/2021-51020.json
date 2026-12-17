@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/51020",
+ "karar_dosyasi": "kararlar/2026/2021-51020.md",
+ "kaynak_sha256": "06256ef2b3b7fe577694bf337f8884d138fafe18b9cea57574dee0c9fd588222",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde yer almaktadır:\n\n### Başvurunun Konusu\nBaşvuru, başvurucunun terör örgütüne üye olma suçundan yargılandığı ceza davasında tanık sorgulama hakkının ihlal edildiği iddiasına ilişkindir. [4] Ayrıca, soruşturma ve kovuşturma evrelerinde gerçekleştirilen işlemler nedeniyle başka temel hakların ihlal edildiğine ilişkin şikâyetleri de içermektedir. [4]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [2, 9]\n* Tanık sorgulama hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** karar verilmiştir. [2, 9]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki tanık sorgulama hakkının **ihlal edildiğine** karar verilmiştir. [2, 5]\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına karar verilmiştir. [2, 5]\n* Kararın bir örneğinin, tanık sorgulama hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Kocaeli 2. Ağır Ceza Mahkemesine gönderilmesine karar verilmiştir. [2]\n* Başvurucunun tazminat talebinin **reddine** karar verilmiştir. [2, 5]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine **oybirliğiyle** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 36. Maddesi** (Adil yargılanma hakkı kapsamındaki tanık sorgulama hakkı yönünden). [2, 5]\n* **Anayasa'nın 148. ve 153. Maddeleri**.\n* **6216 sayılı Kanun'un 50. ve 66. [5] Maddeleri** (Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun). [5]\n\n### Bölüm/Genel Kurul\nBaşvuru, Anayasa Mahkemesi **İkinci Bölüm** tarafından incelenmiş ve karara bağlanmıştır. [1, 3]\n\n### Başvuru No\nBaşvuru numarası **2021/51020**'dir. [1]\n\n### Karar Tarihi\nKarar tarihi **18/6/2026**'dır. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c11",
+  "c5",
+  "c2",
+  "c10",
+  "c7",
+  "c4",
+  "c3",
+  "c6",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

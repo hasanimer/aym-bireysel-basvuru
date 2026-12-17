@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2024/28416",
+ "karar_dosyasi": "kararlar/2026/2024-28416.md",
+ "kaynak_sha256": "9710b77cfd7f21d6cb1ff20957bea7bd8702ee6d8a5abbbe90cb5ec1b66adbd1",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvurunun konusu; kamulaştırmasız el atmadan kaynaklanan tapu iptali ve tescil talebinin, hak düşürücü sürenin geçmiş olduğu gerekçesiyle reddedilmesi nedeniyle mülkiyet hakkının ve mahkemeye erişim hakkının ihlal edildiği iddialarına ilişkindir. [1, 2]\n\n### Sonuç\nMahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** ve yargılama giderlerinin başvurucular üzerinde bırakılmasına **oybirliğiyle** karar verilmiştir. [3]\n\n### Dayanılan maddeler\nKarar metninde başvurucuların iddiaları ve değerlendirmeler kapsamında dayandığı belirtilen maddeler şunlardır:\n*   **Anayasa'nın 46. maddesi**\n*   **3402 sayılı Kadastro Kanunu'nun 12. maddesinin üçüncü fıkrası**\n*   **221 sayılı mülga Kanun** (Amme Hükmi Şahısları Veya Müesseseleri Tarafından Fiilen Amme Hizmetlerine Tahsis Edilmiş Gayrimenkuller Hakkında Kanun) [2, 1, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2024/28416. [1]\n\n### Karar tarihi\n22/7/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

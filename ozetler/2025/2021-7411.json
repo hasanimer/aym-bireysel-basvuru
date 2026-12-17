@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/7411",
+ "karar_dosyasi": "kararlar/2025/2021-7411.md",
+ "kaynak_sha256": "2499b960848df331995f96ba1806d63a70ce84094f2b503c89b93d3453f5d470",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; alacağın tahsili amacıyla kanun hükmünde kararname kapsamında yapılan talebin kabul edilmemesine ilişkin işlemin iptali talebiyle açılan davanın reddedilmesi nedeniyle anayasal hakların ihlal edildiği iddialarıdır. [1] Başvurucu, yargı mercileri tarafından yeterli inceleme yapılmadan ve deliller toplanmadan karar verilmesi nedeniyle adil yargılanma ve mülkiyet haklarının ihlal edildiğini ileri sürmüştür. [2]\n\n### Sonuç\n* Başvurunun başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\nMetinde başvurucunun ihlal edildiğini ileri sürdüğü haklar kapsamında **Anayasa'nın adil yargılanma ve mülkiyet haklarına** ve süreçle ilgili olarak **667 sayılı** ile **670 sayılı** Olağanüstü Hal Kapsamında Alınan Tedbirlere İlişkin Kanun Hükmünde Kararnamelere dayanılmıştır. [2, 1]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/7411**. [1]\n\n### Karar Tarihi\n**24/12/2025**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2021/5208",
+ "karar_dosyasi": "kararlar/2026/2021-5208.md",
+ "kaynak_sha256": "e1c8219da5c8662b44f439c2f2f18243fed58192db5697ca3ffab54adf412537",
+ "karar_tarihi": "2026-09-24",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvuru; mühendis ve şube müdürü kadrolarında görev yaptıktan sonra araştırmacı kadrosuna atanan başvurucunun, mühendis kökenli genel idare hizmetleri sınıfındaki müdür yardımcılarına uygulanan özel hizmet tazminatı oranından (%155) yararlandırılmaması ve kendisine %125 oranı üzerinden ödeme yapılması nedeniyle eşitlik ilkesinin ve mülkiyet hakkının; yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [2, 6, 7]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oy birliğiyle:\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın konu bakımından yetkisizlik nedeniyle **kabul edilemez olduğuna**,\n* Eşitlik ilkesinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** karar verilmiştir. [7]\n\n### Dayanılan Maddeler\n* Anayasa'nın 10. maddesi (Eşitlik ilkesi)\n* Anayasa'nın 35. maddesi (Mülkiyet hakkı)\n* Avrupa İnsan Hakları Sözleşmesi'nin 14. maddesi (Ayrımcılık yasağı)\n* 657 sayılı Devlet Memurları Kanunu'nun 152. maddesi\n* 375 sayılı KHK'nın geçici 11. maddesi ve ek 9. maddesi\n* 4046 sayılı Kanun'un 22. maddesi\n* 6360 sayılı Kanun'un geçici 1. maddesi\n* 6384 sayılı Kanun'un geçici 2. maddesi\n* 17/4/2006 tarihli ve 2006/10344 sayılı Bakanlar Kurulu Kararı [7, 4, 8, 5, 6, 2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/5208. [1]\n\n### Karar Tarihi\n24/9/2026. [1, 7]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c5",
+  "c4",
+  "c3",
+  "c6",
+  "c8",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

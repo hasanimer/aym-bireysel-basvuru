@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/24239",
+ "karar_dosyasi": "kararlar/2026/2022-24239.md",
+ "kaynak_sha256": "9180ecf15890a6f4727e68180ddd524690afd2e3e82788e42cfabf8b36134fe2",
+ "karar_tarihi": "2026-01-28",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru, başvurucunun askerlik görevi sırasında hastalanarak vefat eden oğluna şehitlik belgesi verilmesi talebiyle yaptığı başvurunun reddedilmesi üzerine, bu işlemin iptali istemiyle açtığı davanın reddedilmesi nedeniyle hakkaniyete uygun yargılanma hakkı ve eşitlik ilkesinin ihlal edildiği iddialarına ilişkindir. [1, 3]\n\n**Sonuç**\nHakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** ve yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n*   Türkiye Cumhuriyeti Anayasası'nın 148. maddesinin dördüncü fıkrası\n*   5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu\n*   5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu\n*   926 sayılı Türk Silâhlı Kuvvetleri Kanunu\n*   Anayasa'nın 92. maddesi [3, 1, 6, 5]\n\n**Bölüm/Genel Kurul**\nBirinci Bölüm. [1]\n\n**Başvuru No**\n2022/24239. [1]\n\n**Karar Tarihi**\n28/1/2026. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c5",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

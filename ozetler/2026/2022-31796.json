@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2022/31796",
+ "karar_dosyasi": "kararlar/2026/2022-31796.md",
+ "kaynak_sha256": "86f1132edf31c7fcde723cfb83df24ce0f048b35d29b411cce75a0352f126a5e",
+ "karar_tarihi": "2026-01-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Belirtilen karar metni doğrultusunda hazırlanan bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nGüvenlik soruşturması ve arşiv araştırmasının olumsuz sonuçlandığı gerekçesiyle yedek subaylık statüsünün er olarak değiştirilmesine dair işleme karşı açılan iptal davasında adil yargılanma hakkının ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\n* Adil yargılanma hakkının ihlal edildiğine ilişkin iddianın konu bakımından yetkisizlik nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36., 72. ve 148. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 45. maddesi. [2]\n* Avrupa İnsan Hakları Sözleşmesi'nin 6. maddesi. [2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi Birinci Bölüm. [1]\n\n### Başvuru No\n2022/31796. [1]\n\n### Karar Tarihi\n14/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c5",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

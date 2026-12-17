@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/36868",
+ "karar_dosyasi": "kararlar/2025/2020-36868.md",
+ "kaynak_sha256": "8b69636fe5484d0797dd02b4fe07dc57d08cf497ec428d88006cb8c8c0391c92",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru, taşınmazın iadesi ve uğranılan kira kaybının tazmini istemiyle açılan tam yargı davasının zımni ret hükümlerinin uygulanamayacağı gerekçesiyle incelenmeksizin reddedilmesi nedeniyle mülkiyet hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Mülkiyet hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkı ile bağlantılı olarak Anayasa'nın 40. maddesinde teminat altına alınan etkili başvuru hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** Ankara Bölge İdare Mahkemesi 10. İdari Dava Dairesine iletilmek üzere Ankara 18. İdare Mahkemesine gönderilmesine oybirliğiyle karar verilmiştir. [2]\n* Başvurucuların tazminat talebinin **reddine** oybirliğiyle karar verilmiştir. [2]\n* Toplam 40.446,90 TL yargılama giderinin başvuruculara müştereken ödenmesine oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 35. maddesi. [2, 4]\n* Anayasa'nın 40. maddesi. [2, 4]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri. [2]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2020/36868. [1]\n\n**Karar Tarihi**\n* 23/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c13",
+  "c3",
+  "c8",
+  "c2",
+  "c6",
+  "c11",
+  "c9",
+  "c12",
+  "c10"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

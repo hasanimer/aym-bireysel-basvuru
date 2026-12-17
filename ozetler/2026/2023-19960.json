@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2023/19960",
+ "karar_dosyasi": "kararlar/2026/2023-19960.md",
+ "kaynak_sha256": "0288f7d6fcf2e5fc9e1fa15902a551679337288804a018a3ceb2650cc3e1944e",
+ "karar_tarihi": "2026-10-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; gelir vergisi stopaj ödemelerinin iadesi istemiyle yapılan düzeltme şikâyet başvurusunun reddine ilişkin işlemin iptali istemiyle açılan davanın süre yönünden reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Kamuya açık belgelerde başvurucunun kimliğinin gizli tutulması talebinin **kabulüne** oybirliğiyle karar verilmiştir. [2]\n* Başvurunun, kamu tüzel kişiliğini haiz başvurucunun bireysel başvuru ehliyeti bulunmaması nedeniyle kişi yönünden yetkisizlik gerekçesiyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa'nın** 40. maddesi, 130. maddesi ve 148. maddesinin üçüncü fıkrası.\n* **6216 sayılı Kanun'un** 45. maddesinin (1) numaralı fıkrası ile 46. maddesinin (2) numaralı fıkrası.\n* **2809 sayılı** Yükseköğretim Kurumları Teşkilatı Kanunu. [3, 2, 1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/19960 (2023/19984 numaralı başvuru ile birleştirilmiştir). [1]\n\n### Karar Tarihi\n14/10/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

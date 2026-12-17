@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/107328",
+ "karar_dosyasi": "kararlar/2026/2022-107328.md",
+ "kaynak_sha256": "923e92ed7846e7d833c278cfc512896f71f87f087f5f22d2529b4a7e16878790",
+ "karar_tarihi": "2026-04-21",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; kanunda arama sırasında hazır bulunması gereken kişiler hazır edilmeden başvurucunun kullanımında olan işyerinde arama yapılması, arama neticesinde elde edilen delillerin hukuka aykırı olması ve bu delillerin mahkûmiyete esas alınması nedeniyle hakkaniyete uygun yargılanma hakkı başta olmak üzere adil yargılanma hakkının ihlal edildiği iddialarıdır. [2, 6, 8]\n\n### Sonuç\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle,\n* Diğer ihlal iddialarının (gerekçeli karar hakkı, aleni yargılanma hakkı, yargılamanın sonucunun adil olmadığı iddiası, tanık dinletme ve sorgulama hakkı) kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle,\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki hakkaniyete uygun yargılanma hakkının **İHLAL EDİLMEDİĞİNE** oyçokluğuyla,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA**,\n* Kararın bir örneğinin **Adalet Bakanlığına GÖNDERİLMESİNE** karar verilmiştir. [2, 4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi, Anayasa'nın 38. maddesi (özellikle 38. maddesinin altıncı fıkrası) ve Anayasa'nın 148. maddesi. [2, 4, 7, 8, 9]\n* **Kanun Maddeleri:** 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası ile 5271 sayılı Ceza Muhakemesi Kanunu’nun 119. maddesinin (4) numaralı fıkrası. [2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/107328. [1]\n\n### Karar Tarihi\n21/4/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c12",
+  "c13",
+  "c11",
+  "c8",
+  "c2",
+  "c15",
+  "c6",
+  "c14",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

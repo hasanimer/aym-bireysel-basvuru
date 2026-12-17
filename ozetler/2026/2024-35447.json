@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2024/35447",
+ "karar_dosyasi": "kararlar/2026/2024-35447.md",
+ "kaynak_sha256": "a5487f786634d1a0a7305da51c3be0262cb86fe750cea2a50695bf8f657004ea",
+ "karar_tarihi": "2026-01-28",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık konusu\nBaşvurunun konusu, ihtiyati tedbirin uzun sürmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna karar verilmiştir. [1]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine karar verilmiştir. [1]\n* Başvurucuya net 50.000 TL manevi tazminat ödenmesine, tazminata ilişkin diğer taleplerin (maddi tazminat talebinin) reddine karar verilmiştir. [1]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [1]\n* Ödemelerin, kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına; gecikme olması hâlinde yasal faiz uygulanmasına karar verilmiştir. [1]\n* Kararın bir örneğinin bilgi için Kızıltepe 2. Asliye Hukuk Mahkemesine ve Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan maddeler\n* Anayasa'nın 35. maddesi. [1]\n\n### Bölüm/Genel Kurul\n* Birinci Bölüm. [1]\n\n### Başvuru no\n* 2024/35447. [1]\n\n### Karar tarihi\n* 28/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

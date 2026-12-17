@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2021/46044",
+ "karar_dosyasi": "kararlar/2025/2021-46044.md",
+ "kaynak_sha256": "6b457a68b04df29c98af92e0cd822be1483bf24fcd9bfa02fd66e6abbc2e3f6d",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/46044. [1]\n\n### Karar Tarihi\n23/12/2025. [1]\n\n### Uyuşmazlık Konusu\nBaşvuru, mahpus olan başvurucunun tutulduğu ceza infaz kurumunun fiziki koşulları (koğuşun kalabalık olması, asgari yaşam ve hijyen koşullarının sağlanamaması, ranza yetersizliği, tuvalet ve banyonun yetersizliği iddiaları) nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [3, 5]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesinin birinci fıkrası (maddi ve manevi varlığın korunması ve geliştirilmesi hakkı). [5]\n* Anayasa'nın 17. maddesinin üçüncü fıkrası (kötü muamele yasağı). [2, 5]\n* Anayasa'nın 15. maddesi. [5]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **KABULÜNE**,\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Başvurucunun 3 m²den daha az kişisel yaşam alanına sahip olduğu dönem yönünden Anayasa'nın 17. maddesinin üçüncü fıkrasında güvence altına alınan kötü muamele yasağının **İHLAL EDİLDİĞİNE**,\n* Başvurucunun 3 m² ile 4 m² arasında kişisel yaşam alanına sahip olduğu dönem yönünden Anayasa'nın 17. maddesinin üçüncü fıkrasında güvence altına alınan kötü muamele yasağının **İHLAL EDİLMEDİĞİNE**,\n* Başvurucuya net **115.000 TL manevi tazminat ÖDENMESİNE**,\n* Ödemenin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme olması hâlinde yasal **FAİZ UYGULANMASINA**,\n* Kararın bir örneğinin bilgi için Kocaeli İnfaz Hâkimliğine, Kocaeli 1. [2] Ağır Ceza Mahkemesine ve Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c2",
+  "c4",
+  "c5",
+  "c3",
+  "c6",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

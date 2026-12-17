@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2022/29141",
+ "karar_dosyasi": "kararlar/2026/2022-29141.md",
+ "kaynak_sha256": "183ace3033e84a23c7e3ab3c9e62f8465767172082e14ed20f27300036ac4efc",
+ "karar_tarihi": "2026-10-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru, hile sonucu başvurucunun imzası taklit edilerek görülen ve kesinleştirilen boşanma davası sonrasında, yargılanmanın iadesi istemiyle açılan davanın hak düşürücü süreden reddine karar verilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1, 2]\n\n### Sonuç\n* Başvurunun süre aşımı nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun’un 47. maddesinin (5) numaralı fıkrası. [3]\n* Anayasa Mahkemesi İçtüzüğü’nün 64. maddesinin (1) numaralı fıkrası. [3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/29141. [1]\n\n### Karar Tarihi\n14/10/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c5",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/12091",
+ "karar_dosyasi": "kararlar/2026/2022-12091.md",
+ "kaynak_sha256": "4c8a516c81ed5a1491f14841051514c0bbb77d123821be7792b97200e3b22837",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık; başvurucunun şikâyetçi olmak üzere gittiği karakolda ifadesini değiştirmesi yönünde baskıya maruz kalması hakkında etkili bir ceza soruşturması yürütülmemesi nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [2]\n\n### Sonuç\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oy çokluğuyla,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA**,\n* 22/7/2026 tarihinde karar verilmiştir. [3, 5]\n\n### Dayanılan Maddeler\n* Anayasa'nın 15. maddesi\n* Anayasa'nın 17. maddesi (özellikle birinci fıkrası ve üçüncü fıkrasında güvence altına alınan kötü muamele yasağı)\n* Türk Ceza Kanunu (TCK) [6, 3, 5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/12091**. [1]\n\n### Karar Tarihi\n**22/7/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c6",
+  "c3",
+  "c7",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

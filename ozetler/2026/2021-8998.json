@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2021/8998",
+ "karar_dosyasi": "kararlar/2026/2021-8998.md",
+ "kaynak_sha256": "325e84cb0db0036511d2ed0fa23f2165d51ad2d12ef97eb2265aed5713edc0ae",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde yer almaktadır:\n\n### Uyuşmazlık Konusu\nBaşvuru, istinaf başvurusunun süresinde yapılmadığı gerekçesiyle incelenmemesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [3] Başvurucu ayrıca; istinaf süresinin gerekçesi açıklanmayan kararın tefhim edildiği tarihten başlatılarak istinaf talebinin süre aşımı gerekçesiyle reddedilmesi nedeniyle adil yargılanma hakkının, gerekçeli karar hakkının, kanun önünde eşitlik ilkesinin ve ihale konusu yapılan taşınmazlarının değerinin altında satılması nedeniyle mülkiyet hakkının ihlal edildiğini ileri sürmüştür. [6]\n\n### Sonuç\nAnayasa Mahkemesi, başvurunun süre aşımı nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** ve yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar vermiştir. [4]\n\n### Dayanılan Maddeler\nKarar metninde doğrudan atıfta bulunulan ve dayanılan kanun maddeleri şunlardır:\n* **6216 sayılı Kanun:** 47. maddesinin (5) numaralı fıkrası. [6]\n* **Anayasa Mahkemesi İçtüzüğü:** 64. maddesinin (1) numaralı fıkrası.\n* **2004 sayılı İcra ve İflas Kanunu (İİK):** 363. maddesinin birinci fıkrası ve 365. maddesinin birinci ve üçüncü fıkraları.\n* **6100 sayılı Hukuk Muhakemeleri Kanunu (HMK):** 304. maddesi, 346. maddesinin (2) numaralı fıkrası, 352. maddesinin (1) numaralı fıkrasının (c) bendi, 362. maddesinin (1) numaralı fıkrasının (a) bendi ve 366. maddesi. [6, 4, 5, 3]\n\n*(Not: Başvurucunun ihlal iddiaları kapsamında Anayasa'nın belirli maddelerine yaptığı atıflara veya doğrudan dayandığı Anayasa maddesi numaralarına metinde yer verilmemiştir.)*\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [2]\n\n### Başvuru No\n2021/8998. [2]\n\n### Karar Tarihi\n5/5/2026. [2, 4]",
+ "kaynak_parcalar": [
+  "c4",
+  "c1",
+  "c2",
+  "c6",
+  "c3",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

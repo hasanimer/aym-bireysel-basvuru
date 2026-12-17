@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2019/42466",
+ "karar_dosyasi": "kararlar/2026/2019-42466.md",
+ "kaynak_sha256": "a1d9a765b0891c76be530d47b1a629d7f24e8e1461aae4c40277a2663cc32d00",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun beyanları belirleyici ölçüde hükme esas alınan tanık H.Ö. tarafından sorgulanmasına imkân verilmemesi nedeniyle tanık sorgulama hakkının ihlal edildiği iddiası ile birlikte, yasama ve yürütme organlarında görev alan kişilerin tavırları ve açıklamaları nedeniyle masumiyet karinesinin ihlal edildiği iddiası, suç isnadına bağlı ve mahkûmiyet kararına bağlı tutma süreçleri itibarıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddialarıdır. [3, 8, 2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Adli yardım talebinin **kabulüne**,\n* Tanık sorgulama hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki tanık sorgulama hakkının **ihlal edildiğine**,\n* Suç isnadına bağlı olarak tutma süreci itibarıyla kişi özgürlüğü ve güvenliği hakkının ihlal edildiğine ilişkin iddianın mükerrer başvuru olması nedeniyle **reddine**,\n* Adil yargılanma hakkı kapsamındaki masumiyet karinesinin ve mahkûmiyet kararına bağlı tutma süreci itibarıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddiaların açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Suçta ve cezada kanunilik ilkesi ile adil yargılanma hakkı kapsamındaki diğer ihlal iddialarının **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin tanık sorgulama hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 18. [5, 8, 10, 2] Ağır Ceza Mahkemesine **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine** oybirliğiyle karar verilmiştir. [5, 2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri [5, 10, 2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n2019/42466. [1]\n\n### Karar Tarihi\n17/6/2026. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c10",
+  "c2",
+  "c5",
+  "c11",
+  "c4",
+  "c8",
+  "c6",
+  "c7",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

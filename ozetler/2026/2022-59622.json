@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/59622",
+ "karar_dosyasi": "kararlar/2026/2022-59622.md",
+ "kaynak_sha256": "b4784090402387fbeec6d0f4e896cb8a57199955a10d4471ddfc4f0c996e1c6a",
+ "karar_tarihi": "2026-04-08",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; üyesi olduğu sendikanın (EĞİTİM-İŞ) aldığı karar doğrultusunda aynı hafta içinde ücreti ödenmeyen ikinci nöbet görevini yerine getirmeyen kamu görevlisinin (öğretmenin) disiplin cezası (kınama cezası) ile cezalandırılması nedeniyle sendika hakkının ihlal edildiği iddiasına ilişkindir. [1, 4, 5]\n\n### Sonuç\n* Sendika hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle karar verilmiştir. [4]\n* Anayasa'nın 51. maddesinde güvence altına alınan sendika hakkının **İHLAL EDİLDİĞİNE** Ömer ÇINAR'ın karşıoyu ve oy çokluğuyla karar verilmiştir. [4]\n* Diğer ihlal iddiasının (adil yargılanma hakkı/angarya yasağı) **İNCELENMESİNE GEREK OLMADIĞINA** oybirliğiyle karar verilmiştir. [4, 5, 7]\n* Kararın bir örneğinin, sendika hakkı ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Hatay 2. İdare Mahkemesine **GÖNDERİLMESİNE** karar verilmiştir. [4]\n* Toplam 40.664,10 TL yargılama giderinin başvurucuya **ÖDENMESİNE** ve kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 51. maddesi (Sendika hakkı), Anayasa'nın 148. ve 153. maddeleri. [4, 5, 7]\n* **Kanun Maddeleri:** 14/7/1965 tarihli ve 657 sayılı Devlet Memurları Kanunu'nun 26. maddesi ile 125. maddesi; 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri. [1, 5, 7]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2022/59622**. [1]\n\n### Karar Tarihi\n**8/4/2026**. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c7",
+  "c5",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

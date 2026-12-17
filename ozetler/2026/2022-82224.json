@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/82224",
+ "karar_dosyasi": "kararlar/2026/2022-82224.md",
+ "kaynak_sha256": "8fb120617ec079a7c648f7df5bf568e53d8adef215c3f9540a01ebc9321eb552",
+ "karar_tarihi": "2026-01-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru; gözaltı koruma tedbirinin haksızlığının yargılama neticesinde kesinleşen beraat kararı ile ortaya çıkmasına rağmen açılan tazminat davasının reddedilmesi nedeniyle kişi hürriyeti ve güvenliği hakkı ile adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [2]\n\n### Sonuç\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle karar verilmiştir. [6]\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [6]\n\n### Dayanılan Maddeler\n* **Anayasa:** 19. maddesi (özellikle beşinci fıkrasıyla bağlantılı olarak dokuzuncu fıkrası). [3, 5, 6]\n* **Kanun Maddeleri:** \n  * 5271 sayılı Ceza Muhakemesi Kanunu'nun 141. maddesinin (1) numaralı fıkrasının (e) bendi.\n  * 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [3, 4, 6]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/82224**. [1]\n\n### Karar Tarihi\n**6/1/2026**. [1, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c3",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

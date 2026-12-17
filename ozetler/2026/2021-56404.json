@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/56404",
+ "karar_dosyasi": "kararlar/2026/2021-56404.md",
+ "kaynak_sha256": "46f6bed7de104bef5a939938cf707202fad3799fefb50a093f982f4ce1eb6065",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvurunun Konusu\nBaşvuru, iki farklı icra takibinin iptali için açılan davada istinaf talebinin her bir takip yönünden ayrı ayrı değerlendirilmesi ve takiplerin biri yönünden yapılan istinaf talebinin kesinlik sınırının altında kaldığı gerekçesiyle reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Uyuşmazlık Konusu\nBaşvurucu aleyhine iki farklı icra takibi başlatılmış, başvurucu bu takiplerin iptali için tek bir dava açmıştır. [7, 9] İlk derece mahkemesinin davanın reddine karar vermesi üzerine başvurucu istinaf yoluna başvurmuştur. [7, 8] Bölge Adliye Mahkemesi, icra takiplerinden biri yönünden istinaf talebini kabul ederek takibi iptal etmiş; ancak diğer icra takibi yönünden, takibe konu esas alacak miktarının (7.970,00 TL) karar tarihi itibarıyla geçerli olan kesinlik sınırının (12.600,00 TL) altında kaldığı gerekçesiyle istinaf başvurusunu kesin olarak reddetmiştir. [7, 8] Uyuşmazlık, davaların yığılması (objektif dava birleşmesi) durumunda kesinlik sınırının her bir talep için ayrı ayrı mı yoksa taleplerin toplamı üzerinden mi belirleneceği ve bu doğrultuda başvurucunun istinaf talebinin reddedilmesinin mahkemeye erişim hakkını ihlal edip etmediği noktalarında toplanmaktadır. [2, 8, 9]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme sonucunda:\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3, 6]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3, 9]\n* Kararın bir örneğinin, mahkemeye erişim hakkının ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak amacıyla** İzmir Bölge Adliye Mahkemesi 8. Hukuk Dairesine iletilmek üzere Aliağa İcra Hukuk Mahkemesine gönderilmesine karar verilmiştir. [3]\n* Başvurucunun tazminat taleplerinin **reddine** karar verilmiştir. [3]\n* Toplam 40.487,60 TL yargılama giderinin başvurucuya ödenmesine ve ödemede gecikme olması halinde yasal faiz uygulanmasına karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 36. maddesi, 148. maddesi ve 153. maddesi. [4, 8, 3, 6, 9]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3] \n*(Metinde ayrıca derece mahkemelerinin kararlarında atıf yapılan 2004 sayılı İcra ve İflas Kanunu'nun 169/a-1, 170/a, 170/a-2 ve 363. maddeleri ile 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 110. maddesi ve 6102 sayılı Türk Ticaret Kanunu'nun 796 ve 808. maddeleri geçmektedir). [7, 8, 9]*\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/56404. [1]\n\n### Karar Tarihi\n6/5/2026. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c9",
+  "c15",
+  "c12",
+  "c13",
+  "c10",
+  "c2",
+  "c11",
+  "c14",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

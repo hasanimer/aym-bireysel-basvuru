@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2025/36576",
+ "karar_dosyasi": "kararlar/2026/2025-36576.md",
+ "kaynak_sha256": "4967bb3b185dcd43c18bbf72d2c1ae28e00d0a299f8d518bd0ef6b4491c30206",
+ "karar_tarihi": "2026-07-23",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler başlıklar halinde aşağıda sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvuru, özel hukuk kişileri arasındaki borç ilişkisinden doğan alacağın enflasyon karşısında değer kaybına uğramasından kaynaklanan zararın tazmin edilmemesi nedeniyle mülkiyet hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkı ile bağlantılı olarak Anayasa'nın 40. maddesinde teminat altına alınan etkili başvuru hakkının ihlal edildiğine karar verilmiştir. [6]\n* İhlalin niteliği dikkate alınarak, manevi zararları karşılığında başvuruculara ayrı ayrı net 85.000 TL manevi tazminat ödenmesine karar verilmiştir. [3]\n* Doğrudan maddi tazminat talepleri yönünden ise, bireysel başvuru kapsamında başvurucuların maddi zararlarının miktarını belirleyerek devlet aleyhine doğrudan maddi tazminata hükmedilemeyeceğine karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın \"Mülkiyet hakkı\" başlıklı 35. maddesi. [10]\n* Anayasa'nın \"Temel hak ve hürriyetlerin korunması\" başlıklı 40. maddesi.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. maddesi. [10, 9]\n\n**Bölüm/Genel Kurul**\n* Genel Kurul. [1]\n\n**Başvuru No**\n* 2025/36576 (2025/59961 numaralı bireysel başvuru dosyası, aralarındaki hukuki irtibat nedeniyle bu dosya ile birleştirilmiştir). [1]\n\n**Karar Tarihi**\n* 23/7/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c11",
+  "c7",
+  "c5",
+  "c9",
+  "c8",
+  "c6",
+  "c10",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

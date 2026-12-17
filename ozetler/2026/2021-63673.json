@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/63673",
+ "karar_dosyasi": "kararlar/2026/2021-63673.md",
+ "kaynak_sha256": "fab3a6d93e8d5093e56b95847a6c755c0a44fb6b765911f8a114c2fa6f128451",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; 6284 sayılı Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanun uyarınca verilen tedbir kararına yönelik esaslı iddiaların itiraz mercii tarafından karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna karar verilmiştir. [2]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının ihlal edildiğine karar verilmiştir. [1, 2]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mahkemeye gönderilmesine karar verilmiştir. [2]\n* Başvurucuya net 20.000 TL manevi tazminat ödenmesine, maddi tazminat talebinin ise reddine karar verilmiştir. [2]\n* Belirlenen yargılama giderlerinin başvurucuya ödenmesine ve kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36., 148. ve 153. maddeleri.\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 6284 sayılı Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanun. [1, 2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi İkinci Bölüm. [1]\n\n### Başvuru No\n2021/63673. [1]\n\n### Karar Tarihi\n7/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

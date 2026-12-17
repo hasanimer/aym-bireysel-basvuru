@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2025/6785",
+ "karar_dosyasi": "kararlar/2026/2025-6785.md",
+ "kaynak_sha256": "e7304b8bb782e8b3b55ddeb20d4b0d26702b494b23704a2781e1db817346a800",
+ "karar_tarihi": "2026-09-24",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvurunun konusu; tutukluluğun makul süreyi aşması, soruşturma dosyasına erişimin kısıtlanması ve tutukluluk incelemesinde alınan Cumhuriyet savcısı görüşünün tebliğ edilmemesi nedenleriyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddialarıdır. [3]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Tutukluluğun makul süreyi aşması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Soruşturma dosyasına erişimin kısıtlanması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Tutukluluk incelemesinde alınan Cumhuriyet savcısı görüşünün tebliğ edilmemesi dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Soruşturma dosyasına erişimin kısıtlanması nedeniyle Anayasa'nın 19. maddesinin sekizinci fıkrası bağlamında kişi hürriyeti ve güvenliği hakkının **ihlal edildiğine**,\n* Başvurucuya net **40.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine oybirliğiyle karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 19. maddesinin yedinci fıkrası ve 19. maddesinin sekizinci fıkrası. [7, 5, 6]\n* **Kanun Maddeleri:** 5271 sayılı Ceza Muhakemesi Kanunu'nun 100, 141 ve 153. maddeleri; 5237 sayılı Türk Ceza Kanunu'nun 204/1, 220/1, 252/2 ve 257/3 maddeleri; 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun. [2, 7, 3, 6]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2025/6785. [1]\n\n### Karar Tarihi\n24/9/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c4",
+  "c7",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2023/41089",
+ "karar_dosyasi": "kararlar/2026/2023-41089.md",
+ "kaynak_sha256": "0288d71e1a1e3977c460ef31ceaabc26757b1f2c73fbd8ec3caafacd4b206a3a",
+ "karar_tarihi": "2026-09-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru, ceza infaz kurumunda yapılan aramada ele geçen radyodan dolayı başvurucuya disiplin cezası verilmesi nedeniyle ifade özgürlüğünün ihlal edildiği iddiasına ilişkindir. [3]\n\n**Sonuç**\n* İfade özgürlüğünün ihlal edildiğine ilişkin iddianın KABUL EDİLEBİLİR OLDUĞUNA,\n* Anayasa’nın 26. maddesinde güvence altına alınan ifade özgürlüğünün İHLAL EDİLDİĞİNE,\n* Başvurucuya net 20.000 TL manevi tazminat ÖDENMESİNE,\n* Kararın bir örneğinin bilgi için İstanbul Anadolu 1. [2] İnfaz Hâkimliğine ve Adalet Bakanlığına GÖNDERİLMESİNE OYBİRLİĞİYLE karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 26. maddesi.\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 44. maddesinin (3) numaralı fıkrasının (g) bendi. [2, 6, 5]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2023/41089. [1]\n\n**Karar Tarihi**\n* 22/9/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c9",
+  "c2",
+  "c4",
+  "c3",
+  "c5",
+  "c7",
+  "c8",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

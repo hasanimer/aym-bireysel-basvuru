@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/51307",
+ "karar_dosyasi": "kararlar/2026/2023-51307.md",
+ "kaynak_sha256": "729fdf24947d60628fe01142ca72e5d9b2e1d36b46ac50c28b417c17863247e4",
+ "karar_tarihi": "2026-09-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; davacı işçi tarafından, alt işveren olan başvurucu aleyhine açılan ve tarafların imzalarını taşıyan ihtiyari ara buluculuk anlaşma tutanağının (belgesinin) irade fesadı (hile ve gabi) iddialarıyla iptali talebine ilişkindir. [2, 9]\n\n### Sonuç\n* Başvurucunun hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddiasının açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** Kenan YAŞAR'ın karşıoyu ve oy çokluğuyla karar verilmiştir. [4]\n* Başvurucunun gerekçeli karar hakkının ihlal edildiğine ilişkin iddiasının açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** Kenan YAŞAR'ın karşıoyu ve oy çokluğuyla karar verilmiştir. [4]\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (adil yargılanma hakkı, gerekçeli karar hakkı ve hakkaniyete uygun yargılanma hakkı kapsamında) ve Anayasa'nın 148. maddesinin dördüncü fıkrası. [5, 10, 3]\n* **Kanun Maddeleri:** 11/1/2011 tarihli ve 6098 sayılı Türk Borçlar Kanunu'nun 420. maddesi ile 12/10/2017 tarihli ve 7036 sayılı İş Mahkemeleri Kanunu'nun 3. maddesinin (8) numaralı fıkrası. [2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2023/51307**. [1]\n\n### Karar Tarihi\n**3/9/2026**. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c8",
+  "c6",
+  "c3",
+  "c7",
+  "c5",
+  "c9",
+  "c10"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

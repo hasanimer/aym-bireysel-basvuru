@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/41175",
+ "karar_dosyasi": "kararlar/2026/2022-41175.md",
+ "kaynak_sha256": "c9e890a9cf7a58572a161dc9cb325880aab36e06dddf69d90c14a59d81b3ec8b",
+ "karar_tarihi": "2026-04-09",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucu müdafiine daha önce tebliğ edilen istinaf dairesi kararının asil (başvurucunun kendisi) tarafından temyiz edilmesi üzerine, temyiz isteminin süresinde yapılmadığı gerekçesiyle reddedilmesi ve bu nedenle başvurucunun mahkemeye erişim hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki kararlar verilmiştir:\n* Başvurucunun adli yardım talebinin ve kamuya açık belgelerde kimliğinin gizli tutulması talebinin **kabulüne**,\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **ihlal edildiğine**,\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına,\n* Kararın bir örneğinin, mahkemeye erişim hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İstanbul Bölge Adliye Mahkemesi 2. [2] Ceza Dairesine iletilmek üzere Edirne 3. Ağır Ceza Mahkemesine **gönderilmesine**,\n* Başvurucunun tazminat taleplerinin **reddine**,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine**. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkı), Anayasa'nın 148. ve 153. maddeleri. [2, 5]\n* **Kanun Maddeleri:** \n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 5271 sayılı Ceza Muhakemesi Kanunu'nun 35., 260. ve 261. maddeleri.\n  * 7201 sayılı Tebligat Kanunu'nun 11. maddesi. [2, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/41175**. [1]\n\n### Karar Tarihi\n**9/4/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c3",
+  "c2",
+  "c6",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

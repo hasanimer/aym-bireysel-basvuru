@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2024/54133",
+ "karar_dosyasi": "kararlar/2026/2024-54133.md",
+ "kaynak_sha256": "f5c614c9c65a59c620a12ba8567e1eb2a8997859758f22d12eb0836ea4b14c32",
+ "karar_tarihi": "2026-01-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru, başvurucu hakkında sınır dışı etme kararı verilmesi nedeniyle yaşam hakkı ile aile hayatına saygı hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Başvurunun süre aşımı nedeniyle **kabul edilemez olduğuna**,\n* Sınır dışı etme işlemine ilişkin verilen tedbir kararının **sonlandırılmasına**,\n* Kararın bir örneğinin bilgi için İçişleri Bakanlığı Göç İdaresi Başkanlığına **gönderilmesine**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 4/4/2013 tarihli ve 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu'nun 54. maddesinin (1) numaralı fıkrasının (b) bendi. [1]\n* Anayasa Mahkemesi İçtüzüğü'nün 73. maddesi ve 64. maddesinin bir numaralı fıkrası.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun’un 47. maddesinin (5) numaralı fıkrası.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'un 339. maddesinin (2) numaralı fıkrası. [1, 2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2024/54133. [1]\n\n### Karar Tarihi\n14/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

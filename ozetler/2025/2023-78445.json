@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2023/78445",
+ "karar_dosyasi": "kararlar/2025/2023-78445.md",
+ "kaynak_sha256": "a86958622f5ad3838205e8f175da99c566ffbee5abccd7abd758fd333a04ea25",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvurunun konusu; taşınmaza kamulaştırma yapılmadan el atılması ve açılan kamulaştırmasız el atma davasında başvurucu aleyhine yargılama gideri ile vekâlet ücretine hükmedilmesi nedeniyle mülkiyet hakkının ihlal edildiği iddialarıdır. [1]\n\n### Sonuç\n* Kamulaştırmasız el atma nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine karar verilmiştir. [2]\n* Aleyhe yargılama gideri ve vekâlet ücretine hükmedilmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine karar verilmiştir. [2]\n* Kamulaştırmasız el atma davasında aleyhe hükmedilen yargılama gideri ve vekâlet ücreti yönünden ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere kararın bir örneğinin Küçükçekmece 8. Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir. [2]\n* Başvurucunun tazminat talebi bulunmadığından kamulaştırmasız el atma şikâyeti yönünden ihlalin tespiti ile yetinilmesine karar verilmiştir. [2]\n* Toplam 42.220,60 TL yargılama giderinin (2.220,60 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine ve kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan maddeler\n* Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri.\n* 4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [1, 2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru no\n**2023/78445**. [1]\n\n### Karar tarihi\n**24/12/2025**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

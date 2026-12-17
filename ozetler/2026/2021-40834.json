@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/40834",
+ "karar_dosyasi": "kararlar/2026/2021-40834.md",
+ "kaynak_sha256": "c230d100545647ba4aff543b4b221b327b57c863da615ff1b5422c9051b1f386",
+ "karar_tarihi": "2026-02-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "**Uyuşmazlık Konusu**\nUyuşmazlık konusu; şüpheli ölüm olayı hakkında yürütülen soruşturmanın etkisizliği nedeniyle yaşam hakkının ihlal edildiği iddiasına ilişkindir. [3]\n\n**Sonuç**\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde oybirliğiyle şu kararlar verilmiştir:\n* Kamuya açık belgelerde başvurucunun kimliğinin gizli tutulması talebinin kabulüne,\n* Yaşam hakkının usul boyutunun ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının usul boyutunun ihlal edilmediğine,\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 17. maddesi. [2]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/40834. [1]\n\n**Karar Tarihi**\n* 18/2/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c16",
+  "c2",
+  "c11",
+  "c13",
+  "c7",
+  "c10",
+  "c9",
+  "c12",
+  "c15"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/57516",
+ "karar_dosyasi": "kararlar/2026/2021-57516.md",
+ "kaynak_sha256": "de9c5faf76ad281ef2e59e5dd26285c34c7ce00d9a71c779571771470f675fdc",
+ "karar_tarihi": "2026-07-01",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu, Cizre'de terör örgütüne yönelik gerçekleştirilen operasyonlar sırasında bir ölüm olayının meydana gelmesi ve bu konuya ilişkin etkili bir soruşturma yürütülmemesi nedeniyle yaşam hakkının ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde aşağıdaki kararlar verilmiştir:\n* Başvurucuların adli yardım talebinin **kabulüne**,\n* Yaşam hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 17. maddesinde güvence altına alınan yaşam hakkının öldürmeme yükümlülüğüne ilişkin maddi boyutunun **ihlal edilmediğine**,\n* Anayasa’nın 17. maddesinde güvence altına alınan yaşam hakkının etkili soruşturma yükümlülüğüne ilişkin usul boyutunun **ihlal edildiğine**,\n* Başvuruculara net 330.000 TL manevi tazminatın müştereken ödenmesine, tazminata ilişkin diğer taleplerin ise **reddine**,\n* 40.000 TL vekâlet ücretinin başvuruculara müştereken ödenmesine,\n* Kararın bir örneğinin bilgi için Şırnak Cumhuriyet Başsavcılığına ve Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2, 3, 4, 6, 9]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13. maddesi\n* Anayasa'nın 17. maddesi [5, 2, 4, 6, 8, 9]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/57516. [1]\n\n### Karar Tarihi\n1/7/2026. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c15",
+  "c7",
+  "c8",
+  "c9",
+  "c12",
+  "c10",
+  "c11",
+  "c14",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2022/61506",
+ "karar_dosyasi": "kararlar/2025/2022-61506.md",
+ "kaynak_sha256": "ddffe57630371ebde1861cd5c3804c3ab80be0fa3d7ac35a10f8081df242f3f9",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; idari para cezasının iptal edilmesi talebiyle sulh ceza hâkimliğine yapılan başvuruda, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiası ile adil yargılanma hakkının farklı güvencelerinin ihlal edildiği iddialarına ilişkindir. [2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oy birliğiyle:\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi.\n* 29/4/1959 tarihli ve 7258 sayılı Futbol ve Diğer Spor Müsabakalarında Bahis ve Şans Oyunları Düzenlenmesi Hakkında Kanun'un 5. maddesinin (d) bendi. [3, 2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/61506. [1]\n\n### Karar Tarihi\n24/12/2025. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c5",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

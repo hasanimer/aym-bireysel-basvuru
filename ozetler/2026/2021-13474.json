@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2021/13474",
+ "karar_dosyasi": "kararlar/2026/2021-13474.md",
+ "kaynak_sha256": "7eabcd4c3a74fe821b49a34539168ac47c146d8225985a5c586ca37fd8b4ff12",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; idari işlemin iptali istemiyle açılan davada, iddianame ve kesin mahkûmiyet hükmü ile sonuçlanmayan ceza yargılamasına (hükmün açıklanmasının geri bırakılması kararına) dayanılarak iptal talebinin reddedilmesi nedeniyle gerekçeli karar hakkının ihlal edildiği iddialarına ilişkindir. [3, 4]\n\n### Sonuç\n* Başvurucunun kimliğinin kamuya açık belgelerde **gizli tutulmasına**,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine**,\n* Diğer ihlal iddialarının **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin, gerekçeli karar hakkı ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılması için Samsun Bölge İdare Mahkemesi 1. [2] İdari Dava Dairesine iletilmek üzere Tokat 1. İdare Mahkemesine **gönderilmesine**,\n* Toplam 40.487,60 TL yargılama giderinin başvurucuya **ödenmesine** ve gecikme halinde yasal **faiz uygulanmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi (Adil yargılanma hakkı / Gerekçeli karar hakkı),\n* Anayasa'nın 148. ve 153. maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri. [2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/13474**. [1]\n\n### Karar Tarihi\n**17/6/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c2",
+  "c4",
+  "c3",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

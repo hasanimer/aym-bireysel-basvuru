@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2020/14006",
+ "karar_dosyasi": "kararlar/2026/2020-14006.md",
+ "kaynak_sha256": "f1833d6a131c1163383c9c2cf38ded68ad9df71c5c3f461c4ac533c296275870",
+ "karar_tarihi": "2026-04-22",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nİdarece usulüne uygun kamulaştırma bedeli ödenmeden taşınmaza el konulması nedeniyle mülkiyet hakkının ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\n* Başvuruların birleştirilmesine,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine,\n* Kararın bir örneğinin mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mahkemelere gönderilmesine,\n* Başvurucuların tazminat talebinin reddine,\n* Belirlenen başvuru harçları ile vekâlet ücretinin başvuruculara ödenmesine,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13., 35. ve 46. maddeleri.\n* 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesi.\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. maddesi. [3, 1, 4]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2020/14006. [1]\n\n### Karar Tarihi\n22/4/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

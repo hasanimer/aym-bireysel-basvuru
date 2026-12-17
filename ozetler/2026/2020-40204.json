@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2020/40204",
+ "karar_dosyasi": "kararlar/2026/2020-40204.md",
+ "kaynak_sha256": "e7b92c620c2ca7bf167bd74ff16955ac033f1111ea5aedc2c579cc6ceb05f25e",
+ "karar_tarihi": "2026-02-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak başvurunun detayları aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvurucunun (yeminli mali müşavir) hakkında uygulanan mesleki kısıtlamanın (kısıtlı yeminli mali müşavirler listesine/koda alınma uygulamasının) kaldırılması ve doğan zararların giderilmesi istemiyle açtığı davanın, işlemin kesin ve yürütülebilir bir işlem olmadığı gerekçesiyle incelenmeksizin reddedilmesidir. [1, 7]\n\n**Sonuç**\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **ihlal edildiğine**,\n* Diğer ihlal iddialarının **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin, mahkemeye erişim hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 17. [3, 5] İdare Mahkemesine **gönderilmesine**,\n* Toplam 40.446,90 TL yargılama giderinin başvurucuya **ödenmesine** oybirliğiyle karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13. maddesi,\n* Anayasa'nın 36. maddesi,\n* Anayasa'nın 148. ve 153. maddeleri,\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri,\n* 2577 sayılı İdari Yargılama Usulü Kanunu'nun 15. maddesinin (1) numaralı fıkrasının (b) bendi. [5, 3]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2020/40204. [1]\n\n**Karar Tarihi**\n* 11/2/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c9",
+  "c3",
+  "c6",
+  "c4",
+  "c2",
+  "c7",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

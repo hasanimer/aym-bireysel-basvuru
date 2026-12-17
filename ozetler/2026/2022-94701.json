@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/94701",
+ "karar_dosyasi": "kararlar/2026/2022-94701.md",
+ "kaynak_sha256": "a047b29b5e0387259210dca0e66d1ed431a7c77c9ea34ad1029fce96ba879967",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\nBaşvurunun konusu; başvurucu hakkında uygulanan gözaltı ve tutuklama tedbirlerinden kaynaklanan zararların tazmini amacıyla açılan tazminat davasının reddedilmesi nedeniyle kişi hürriyeti ve güvenliği hakkı ile makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1, 5]\n\n**Sonuç**\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [2, 6]\n\n**Dayanılan Maddeler**\n* **Anayasa:** \"Kişi hürriyeti ve güvenliği\" başlıklı 19. maddesi. [5]\n* **Kanun Maddeleri:** \n  * 466 sayılı mülga Kanun Dışı Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkında Kanun'un 1. ve 2. maddeleri.\n  * 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 1., 2., 6. ve 18. maddeleri.\n  * 5271 sayılı Ceza Muhakemesi Kanunu'un 141. maddesi. [4, 10]\n\n**Bölüm/Genel Kurul**\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n**Başvuru No**\n2022/94701. [1]\n\n**Karar Tarihi**\n22/7/2026. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c18",
+  "c14",
+  "c10",
+  "c15",
+  "c17",
+  "c4",
+  "c7",
+  "c16",
+  "c11"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

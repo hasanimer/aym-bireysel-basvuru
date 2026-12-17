@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2021/4770",
+ "karar_dosyasi": "kararlar/2026/2021-4770.md",
+ "kaynak_sha256": "bf2251d58ebc877978d1e228ab018bbcb2a419a85269668b7adeed33c7a4d7c3",
+ "karar_tarihi": "2026-09-15",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Yalnızca belirtilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/4770**. [1]\n\n### Karar Tarihi\n**15/9/2026**. [1, 6]\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kanun hükmünde kararname ile kapatılan ve Hazineye devredilen vakıf üniversitesinden olan işçilik alacaklarının yargı kararına rağmen ödenmemesi nedeniyle kararın icrası hakkının, etkili başvuru hakkının ve mülkiyet hakkının; yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* **Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın** başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna oybirliğiyle** karar verilmiştir. [6]\n* **Diğer ihlal iddiaları yönünden** başvurunun incelenmesinin sürdürülmesini haklı kılan bir neden görülmemesi nedeniyle **düşmesine** Yıldız Seferinoğlu'nun karşıoyu ve **oy çokluğuyla** karar verilmiştir. [6]\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına karar verilmiştir. [6]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 2. maddesi** (insan haklarına saygılı devlet ilkesi bağlamında). [5]\n* **Anayasa'nın 36. maddesi** (hak arama hürriyeti ve kararın icrası hakkı bağlamında). [3, 6]\n* **Anayasa'nın 138. maddesinin dördüncü fıkrası** (mahkeme kararlarının uygulanması zorunluluğu bağlamında).\n* **6384 sayılı Kanun'un geçici 2. maddesi** (7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik kapsamında).\n* **2577 sayılı Kanun'un 28. maddesinin (1) numaralı fıkrası** (yargı kararlarının otuz gün içinde yerine getirilmesi bağlamında).\n* **670 sayılı Kanun Hükmünde Kararname'nin 5. maddesi**. [6, 2, 1]\n* **Anayasa Mahkemesi İçtüzüğü'nün 80. maddesi** (Düşme kararı başlığı altında yer alan 1. fıkranın \"c\" ve \"ç\" bentleri ile 2. fıkrası). [4, 5, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c7",
+  "c4",
+  "c3",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

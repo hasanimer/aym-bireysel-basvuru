@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/78840",
+ "karar_dosyasi": "kararlar/2025/2022-78840.md",
+ "kaynak_sha256": "ca4465f6c96d53cd2d94168bf6a83d0f40ba349b67189a0e5757d2a47d92dee8",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; başvurucu hakkında uygulanan gözaltı tedbiri sonrasında açılan tazminat davasında hükmedilen maddi ve manevi tazminat miktarlarının yetersiz olması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddialarına ilişkindir. [1, 2, 4]\n\n### Sonuç\n* Manevi tazminatın yetersizliği nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir** olduğuna,\n* Maddi tazminatın yetersizliği nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın süre aşımı nedeniyle **kabul edilemez** olduğuna,\n* Anayasa'nın 19. maddesinin üçüncü fıkrasıyla bağlantılı olarak dokuzuncu fıkrasında güvence altına alınan kişi hürriyeti ve güvenliği hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Adana 13. [3] Ağır Ceza Mahkemesine gönderilmesine**,\n* Başvurucunun maddi ve manevi tazminat taleplerinin **reddine**,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine**,\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 19. maddesinin üçüncü ve dokuzuncu fıkraları\n* Anayasa'nın 148. ve 153. maddeleri\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 141. maddesinin (1) numaralı fıkrasının (e) bendi\n* 6216 sayılı Kanun'un 47. maddesinin (5) numaralı fıkrası ile 50. ve 66. maddeleri\n* Anayasa Mahkemesi İçtüzüğü'nin 64. maddesinin (1) numaralı fıkrası [3, 4, 1, 2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/78840. [1]\n\n### Karar Tarihi\n24/12/2025. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

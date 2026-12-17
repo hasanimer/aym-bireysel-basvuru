@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/2031",
+ "karar_dosyasi": "kararlar/2026/2021-2031.md",
+ "kaynak_sha256": "2a8b51eaef0f8a91d2d6dc387dfd02eb200e7c29bb1ef68487229449ff72048c",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvurunun konusu, kamulaştırmasız el atma karşılığında hükmedilen tazminatın düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nBaşvurucunun bireysel başvuru tarihinden sonra vefat etmesi ve mirasçılarının başvuruyu devam ettirme yönünde bir bildirimde bulunmaması gerekçesiyle başvurunun **işlemden kaldırılmasına** ve yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [1, 2]\n\n### Dayanılan maddeler\nKararda dayanılan kanun ve içtüzük maddeleri şunlardır:\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası. [2]\n* Anayasa Mahkemesi İçtüzüğü'nün 84. maddesi.\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu’nun 26. maddesi. [2]\n\n*(Not: Metinde ihlal iddiasına ilişkin olarak Anayasa'nın doğrudan bir madde numarasına atıf yapılmamış, genel olarak \"mülkiyet hakkı\" ve \"makul sürede yargılanma hakkı\" ifadelerine yer verilmiştir). [1]*\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2021/2031. [1]\n\n### Karar tarihi\n17/6/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/9501",
+ "karar_dosyasi": "kararlar/2026/2020-9501.md",
+ "kaynak_sha256": "5349bb9234c4fa05899716ceea77e2adb671208bb759c39f0b508be1ccf330ef",
+ "karar_tarihi": "2026-02-19",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Aşağıda, yalnızca belirtilen karar metnine dayanarak hazırlanan yanıtlar yer almaktadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; tutuklu bulunan başvurucunun ceza infaz kurumunda saçını kestirmeye zorlanması, bu süreçte infaz ve koruma memurları tarafından kendisine karşı maddi güç kullanılması ve bu olay hakkında yürütülen ceza soruşturmasının etkisizliği nedenleriyle insan haysiyetiyle bağdaşmayan muamele yasağının ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\nAnayasa Mahkemesi Genel Kurulu tarafından yapılan inceleme neticesinde aşağıdaki kararlar verilmiştir:\n* Başvurucunun adli yardım talebi kabul edilmiştir. [2, 4]\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna karar verilmiştir. [2, 5]\n* Anayasa'nın 17. maddesinde güvence altına alınan insan haysiyetiyle bağdaşmayan muamele yasağının maddi ve usul boyutlarının ihlal edildiğine karar verilmiştir. [2, 6]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması amacıyla yeniden soruşturma yapılmak üzere Ankara Batı Cumhuriyet Başsavcılığına gönderilmesine karar verilmiştir. [2, 6]\n* Başvurucuya net 100.000 TL manevi tazminat ödenmesine, maddi tazminat dâhil diğer tazminat taleplerinin reddine karar verilmiştir. [2, 6]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [2]\n* Kararın bir örneğinin bilgi için Sincan 1 No.lu L Tipi Kapalı Ceza İnfaz Kurumuna ve Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan anayasal ve yasal maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 5. maddesi, 15. maddesi, 17. maddesi, 148. maddesi ve 153. maddesi. [9, 5, 2, 6]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri ile 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 27. [6, 7], 43. ve 116. maddeleri. [10, 7]\n\n### Bölüm/Genel Kurul\nBaşvuru, Anayasa Mahkemesi **Genel Kurulu** tarafından incelenmiş ve karara bağlanmıştır. [1, 4]\n\n### Başvuru No\nBaşvuru numarası **2020/9501**'dir. [1]\n\n### Karar Tarihi\nKarar tarihi **19/2/2026**'dır. [1, 2, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c18",
+  "c15",
+  "c12",
+  "c13",
+  "c17",
+  "c16",
+  "c11",
+  "c14",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

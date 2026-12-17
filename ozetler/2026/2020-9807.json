@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/9807",
+ "karar_dosyasi": "kararlar/2026/2020-9807.md",
+ "kaynak_sha256": "7c5350b90b4c225a4c9a71d136aee8eeba7a0402b673f9e425a28fb5df7c3525",
+ "karar_tarihi": "2026-02-24",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvuru No\n* 2020/9807 (2023/10094 numaralı bireysel başvuru dosyası, kişi yönünden hukuki irtibat nedeniyle bu dosya ile birleştirilmiştir). [1]\n\n### Karar Tarihi\n* 24/2/2026. [1, 2, 5]\n\n### Bölüm/Genel Kurul\n* Genel Kurul. [1]\n\n### Uyuşmazlık Konusu\n* Başvurunun konusu; anlatımları mahkûmiyet kararında belirleyici ölçüde delil olarak kullanılan tanıkların (kırılgan mağdurların) duruşmada sorgulanmalarına fırsat verilmemesi nedeniyle tanık sorgulama hakkının ve dolayısıyla adil yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [1, 4, 7]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi. [5, 7, 8, 9]\n* Anayasa'nın 38., 148. ve 153. maddeleri.\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 236. maddesi. [6, 8, 3, 4, 9]\n\n### Sonuç\n* **Gizlilik Talebi:** Başvurucunun gizlilik talebinin kabulüne ve kimlik bilgilerinin kamuya açık belgelerde gizli tutulmasına oybirliğiyle karar verilmiştir. [5]\n* **Kabul Edilebilirlik:** Tanık sorgulama hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna oybirliğiyle karar verilmiştir. [5]\n* **Çocukların Cinsel İstismarı Suçu Yönünden:** Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki tanık sorgulama hakkının ihlal edilmediğine oybirliğiyle karar verilmiştir. [5]\n* **Kişiyi Hürriyetinden Yoksun Kılma Suçu Yönünden:** Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki tanık sorgulama hakkının ihlal edildiğine oy çokluğuyla (Üye Yıldız Seferinoğlu'nun karşıoyuyla) karar verilmiştir. [5]\n* **Giderim ve Yeniden Yargılama:** Kişiyi hürriyetinden yoksun kılma suçu bakımından tanık sorgulama hakkı ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere kararın bir örneğinin İstanbul 21. Ağır Ceza Mahkemesine gönderilmesine karar verilmiştir. [5]\n* **Yargılama Giderleri:** 2020/9807 numaralı bireysel başvuru yönünden 40.446,90 TL yargılama giderinin başvurucuya ödenmesine; 2023/10094 numaralı bireysel başvuru yönünden ise yargılama giderlerinin başvurucu üzerinde bırakılmasına karar verilmiştir. [5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c18",
+  "c38",
+  "c19",
+  "c36",
+  "c35",
+  "c21",
+  "c34",
+  "c33",
+  "c32"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

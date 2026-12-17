@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2023/61011",
+ "karar_dosyasi": "kararlar/2025/2023-61011.md",
+ "kaynak_sha256": "2fd4a7c72a17776b76e683d3914ff4109b6119a25c51a25283eaee1406b55c53",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun hakkındaki yurt dışına çıkamama adli kontrol tedbirini ihlal etmediğini, uluslararası sularda yakalanmadığını, buna rağmen şartları oluşmaksızın tutuklama kararı verildiğini ve adli kontrol tedbirine uymaması gerekçesiyle tutuklanmasının hukuki olmadığını belirterek kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasıdır. [3, 5] Ayrıca başvurucu; makul sürede yargılanma hakkının ihlal edildiğini, aynı durumdaki diğer şüphelilerin aksine tutuklanması nedeniyle eşitlik ilkesinin ihlal edildiğini ve mahkûmiyet kararının kesinleşmesi sonrasında adil yargılanma hakkının ihlal edildiğini ileri sürmüştür. [2]\n\n### Sonuç\n* Tutuklamanın hukuki olmaması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Diğer ihlal iddialarının (makul sürede yargılanma hakkı, eşitlik ilkesi ve adil yargılanma hakkı şikâyetleri) kabul edilebilirlik kriterlerini karşılamaması ve mükerrer başvuru olması gibi nedenlerle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 100., 109/3-a, 112., 112/1 ve 141. maddesinin (1) numaralı fıkrasının (a) bendi\n* 5237 sayılı Türk Ceza Kanunu'nun 314/2 maddesi [3, 4, 5]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm [1, 4]\n\n### Başvuru No\n2023/61011 [1]\n\n### Karar Tarihi\n23/12/2025 [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

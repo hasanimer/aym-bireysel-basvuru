@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/52228",
+ "karar_dosyasi": "kararlar/2026/2022-52228.md",
+ "kaynak_sha256": "b65c5fd3c5cfb601bca8805f3971f8063c7b9aef865b63bfe868e85414d83bd5",
+ "karar_tarihi": "2026-02-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru, işe iade talebiyle açılan davanın ara bulucuya başvurulmadığı gerekçesiyle dava şartı yokluğundan reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin, mahkemeye erişim hakkının ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** Sakarya Bölge Adliye Mahkemesi 12. Hukuk Dairesine iletilmek üzere Kocaeli 4. İş Mahkemesine gönderilmesine oybirliğiyle karar verilmiştir. [3]\n* Başvurucuların tazminat talebinin **reddine** oybirliğiyle karar verilmiştir. [3]\n* Toplam 40.487,60 TL yargılama giderinin başvuruculara müştereken ödenmesine ve gecikme halinde yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13. maddesi. [6]\n* Anayasa'nın 36. maddesi. [3, 6]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 124. maddesi.\n* 7036 sayılı İş Mahkemeleri Kanunu'nun 3. ve 9. maddeleri.\n* 4857 sayılı İş Kanunu'nun 20. maddesi. [3, 5, 7, 8, 9, 4]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2022/52228. [1]\n\n**Karar Tarihi**\n* 18/2/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c13",
+  "c7",
+  "c6",
+  "c9",
+  "c4",
+  "c12",
+  "c10",
+  "c11"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

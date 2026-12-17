@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/87695",
+ "karar_dosyasi": "kararlar/2026/2022-87695.md",
+ "kaynak_sha256": "95754e29d6c44a887c12fff2d1c4c7a29386686b2101679a6a596d859059a0b9",
+ "karar_tarihi": "2026-04-21",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiası ile savunma için gerekli zaman ve kolaylıklara sahip olma hakkı dahil adil yargılanma hakkının farklı güvencelerinin ihlal edildiği iddialarına ilişkindir. [2, 4]\n\n### Sonuç\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Diğer ihlal iddialarının (savunma için gerekli zaman ve kolaylıklara sahip olma hakkının ihlali iddiası dahil) kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına **oybirliğiyle** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun (CMK) 280/1-a, 289 ve 302/1. maddeleri\n* Türk Ceza Kanunu'nun (TCK) 53, 61 ve 149/1. maddeleri [6, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/87695. [1]\n\n### Karar Tarihi\n21/4/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c4",
+  "c2",
+  "c3",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

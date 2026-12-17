@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2021/28003",
+ "karar_dosyasi": "kararlar/2026/2021-28003.md",
+ "kaynak_sha256": "f1299cd1f9387f92c3a46f559beae1cf4e0753aa6c9b6593deb97b085d673fc4",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık, başvurucuya ait işletmede gece vakti (saat 22.00'den sonra) alkollü içecek satışı yapıldığı gerekçesiyle 4250 ve 4733 sayılı Kanunlar uyarınca uygulanan idari para cezasının, başvurucunun mülkiyet hakkını ihlal ettiği iddiasına ilişkindir. [3, 4, 5] Başvurucu; idari para cezasına dayanak olan tutanağın kendisine tebliğ edilmediğini, savunma yapamadığını, tanık dinletme ve tutanağın celbi yönündeki taleplerinin Hâkimlikçe değerlendirilmediğini belirterek adil yargılanma ve mülkiyet haklarının ihlal edildiğini ileri sürmüştür. [3, 4, 5]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle şu kararlar verilmiştir:\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **İzmir 3. [2] Sulh Ceza Hâkimliğine (2020/4872 D. İş) gönderilmesine**,\n* Toplam **40.487,60 TL** yargılama giderinin (487,60 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine,\n* Ödemelerin kararın tebliğini takiben Hazine ve Maje Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme hâlinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, Anayasa'nın 35. maddesi, Anayasa'nın 148. ve 153. maddeleri. [5, 2, 4, 7]\n* **Kanun Maddeleri:** \n  * 8/6/1942 tarihli ve 4250 sayılı İspirto ve İspirtolu İçkiler İnhisarı Kanunu’nun 6. maddesinin beşinci fıkrası ile 7. maddesinin birinci fıkrasının (e) bendi ve üçüncü fıkrası.\n  * 3/1/2002 tarihli ve 4733 sayılı Tütün, Tütün Mamülleri ve Alkol Piyasasının Düzenlenmesine Dair Kanun’un 8. maddesinin beşinci fıkrasının (k) bendi.\n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3, 6, 7]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/28003. [1]\n\n### Karar Tarihi\n6/5/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c2",
+  "c5",
+  "c3",
+  "c4",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

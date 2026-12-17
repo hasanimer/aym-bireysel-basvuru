@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/41001",
+ "karar_dosyasi": "kararlar/2025/2021-41001.md",
+ "kaynak_sha256": "b00ca97bbece8bbfa14074c9546c93cd6aedee37d0ef394aaee7c8c42f361bcc",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak başvurunun detayları aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kolluk personelinin silahından çıkan kurşun nedeniyle bir yaralanmanın meydana gelmesi, bu olaya ilişkin yürütülen soruşturma ve kovuşturmanın etkisiz olması, eylemin yanlış vasıflandırılması ve yargılama sonucunda beraat kararı verilmesi nedenleriyle yaşam hakkının ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\n* Başvurucunun yaşam hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3]\n* Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının usul boyutunun **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin, yaşam hakkının usul boyutunun ihlalinin sonuçlarının ortadan kaldırılması amacıyla **yeniden yargılama yapılmak üzere Konya 7. Asliye Ceza Mahkemesine gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n* Başvurucuya net **225.000 TL manevi tazminat ödenmesine**, maddi tazminat talebi dâhil diğer tazminat taleplerinin reddine oybirliğiyle karar verilmiştir. [3]\n* Toplam **40.487,60 TL yargılama giderinin** başvurucuya ödenmesine oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 5. maddesi, 13. maddesi, 17. maddesi, 148. ve 153. maddeleri. [4, 5, 3]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/41001**. [1]\n\n### Karar Tarihi\n**24/12/2025**. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c14",
+  "c9",
+  "c10",
+  "c7",
+  "c12",
+  "c6",
+  "c13",
+  "c11"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

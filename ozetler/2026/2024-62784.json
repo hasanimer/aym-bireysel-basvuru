@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2024/62784",
+ "karar_dosyasi": "kararlar/2026/2024-62784.md",
+ "kaynak_sha256": "27b45cc9511c7b78e59f33741c4bad9f662be3de1b58d7a386fd5649c0747acc",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; taşınmaza kamulaştırma yapılmadan el atılması ve bunun karşılığında hükmedilen tazminatın enflasyon karşısında değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiği iddialarıdır. [1]\n\n### Sonuç\n* Başvurucunun kamulaştırmasız el atma ve tazminatın değer kaybına uğratılması nedenleriyle mülkiyet hakkının ihlal edildiğine ilişkin iddiaları kabul edilebilir bulunmuştur. [2]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının hem kamulaştırmasız el atma hem de tazminatın değer kaybına uğratılması nedenleriyle ihlal edildiğine karar verilmiştir. [2]\n* Kararın bir örneği, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere Kocaeli 2. Asliye Hukuk Mahkemesine (E.2021/144, K.2022/270) gönderilmiştir. [2]\n* Başvurucuya net 50.000 TL manevi tazminat ödenmesine, tazminata ilişkin diğer taleplerin reddine karar verilmiştir. [2]\n* Toplam 43.518,70 TL yargılama giderinin başvurucuya ödenmesine ve kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri. [1, 2]\n* **Kanun Maddeleri:** 4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu ile 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [1, 2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2024/62784. [1]\n\n### Karar Tarihi\n10/2/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

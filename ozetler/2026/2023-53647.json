@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/53647",
+ "karar_dosyasi": "kararlar/2026/2023-53647.md",
+ "kaynak_sha256": "0b100e5d897a1d92a9e31ad204ed8bb78b3055f23ecdf13d559aa7adb53c5998",
+ "karar_tarihi": "2026-05-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; devletin millî güvenliğine karşı faaliyette bulunduğuna karar verilen Fetullahçı Terör Örgütü ve/veya Paralel Devlet Yapılanması (FETÖ/PDY) ile irtibatlı ve iltisaklı olduğu değerlendirilen kamu görevlisinin olağanüstü hal kanun hükmünde kararnamesi (OHAL KHK'sı) ile kamu görevinden çıkarılması nedeniyle özel hayata saygı hakkının; açılan iptal davasının kesinleşmiş bir ceza mahkemesi kararı olmadan reddedilmesi nedeniyle de masumiyet karinesinin ihlal edildiği iddialarına ilişkindir. [2, 10]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan yargılama neticesinde oybirliğiyle şu hüküm kurulmuştur:\n* Özel hayata saygı hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Masumiyet karinesinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Anayasa'nın 15. maddesiyle birlikte değerlendirildiğinde, Anayasa'nın 20. maddesinde güvence altına alınan özel hayata saygı hakkının **İHLAL EDİLMEDİĞİNE**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** karar verilmiştir. [7]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 15. Maddesi** (Olağanüstü hallerde temel hak ve hürriyetlerin kullanılmasının durdurulması ve sınırlandırılması)\n* **Anayasa'nın 20. [3, 5, 7, 10] Maddesi** (Özel hayata saygı hakkı)\n* **Anayasa'nın 129. [7, 9] Maddesi** (Kamu görevlilerinin sadakat yükümlülüğü)\n* **6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. [4] Maddesinin (2) Numaralı Fıkrası** (Adli yardım ve yargılama giderlerinden muafiyet) [7]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/53647. [1]\n\n### Karar Tarihi\n18/5/2026. [1, 7]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c8",
+  "c10",
+  "c9",
+  "c12",
+  "c17",
+  "c15",
+  "c16",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

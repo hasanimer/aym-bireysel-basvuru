@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/8448",
+ "karar_dosyasi": "kararlar/2025/2021-8448.md",
+ "kaynak_sha256": "b3221fbb38df005554f7c5f3fcbbd066f9cf27a66fb91d3c3d5b6f25b8eb0900",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvurunun konusu; kamulaştırmasız el atma sebebine dayalı ecrimisil davasında hükmedilen bedelin değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna oybirliğiyle karar verilmiştir. [1, 2]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine oybirliğiyle karar verilmiştir. [1, 2]\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Kulp Asliye Hukuk Mahkemesine (E.2011/93, K.2016/88) gönderilmesine oybirliğiyle karar verilmiştir. [2]\n* Başvurucuların tazminat talebinin reddine oybirliğiyle karar verilmiştir. [1, 2]\n* Toplam 40.487,60 TL yargılama giderinin (487,60 TL harç ve 40.000 TL vekâlet ücreti) başvuruculara müştereken ödenmesine oybirliğiyle karar verilmiştir. [2]\n* Ödemelerin, kararın tebliğini takiben başvurucuların Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme olması halinde yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan maddeler\n* Anayasa'nın 35., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [1, 2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2021/8448. [1]\n\n### Karar tarihi\n23/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

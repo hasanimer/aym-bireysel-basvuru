@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2024/51057",
+ "karar_dosyasi": "kararlar/2026/2024-51057.md",
+ "kaynak_sha256": "ddf54fb73a685409a8ae870ae903e43674584712e49d06775c289c1a9dc808f6",
+ "karar_tarihi": "2026-02-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, kamulaştırmasız el atma karşılığında hükmedilen tazminatın enflasyon karşısında değer kaybına uğratılmasıdır. [1]\n\n### Sonuç\n* Başvurucuların mülkiyet hakkının ihlal edildiğine ilişkin iddiasının kabul edilebilir olduğuna karar verilmiştir. [2]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine karar verilmiştir. [1, 2]\n* Kararın bir örneği, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Şanlıurfa 1. Asliye Hukuk Mahkemesine (E.2022/2362, K.2023/2782) gönderilmiştir. [2]\n* Başvurucuların tazminat talepleri reddedilmiştir. [1, 2]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvuruculara müştereken ödenmesine karar verilmiştir. [2]\n* Karar oybirliğiyle alınmıştır. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2024/51057. [1]\n\n### Karar Tarihi\n11/2/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

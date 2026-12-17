@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2022/94675",
+ "karar_dosyasi": "kararlar/2026/2022-94675.md",
+ "kaynak_sha256": "53705cef4c7b85eb15aa9e65a610ba000dffd94ea22df079d31b2ff22c040f98",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; alkollü araç kullandığı gerekçesiyle hakkında idari para cezası uygulanan ve sürücü belgesi geri alınan başvurucunun, kolluk görevlilerince yapılan alkol ölçümünün hatalı olduğunu ve aynı gün iki farklı hastanede kan numunesiyle yapılan ölçüm sonuçlarının dikkate alınması gerektiğini belirterek yaptığı itirazların sulh ceza hâkimliğince karşılanmaması nedeniyle gerekçeli karar hakkının ve adil yargılanma hakkının diğer güvencelerinin ihlal edildiği iddialarına ilişkindir. [3, 4, 5]\n\n### Sonuç\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Diğer ihlal iddiasının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Türkiye Cumhuriyeti Anayasası'nın 36. maddesi.\n* 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu'nun 48. maddesinin beşinci fıkrası. [5, 4]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/94675. [1]\n\n### Karar Tarihi\n21/7/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c3",
+  "c2",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

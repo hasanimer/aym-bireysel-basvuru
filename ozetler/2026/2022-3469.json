@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/3469",
+ "karar_dosyasi": "kararlar/2026/2022-3469.md",
+ "kaynak_sha256": "d78ca337b2ef2f2fdf80c5cda5ebd0fad0f8e8d6606593b77b6595109403dc52",
+ "karar_tarihi": "2026-05-20",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu, başvurucunun bulundurduğu yayınlardan dolayı terör örgütüne yardım etme suçundan mahkûm edilmesi nedeniyle ifade özgürlüğünün ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından verilen hüküm ve sonuçlar şu şekildedir:\n* İfade özgürlüğünün ihlal edildiğine ilişkin iddianın **kabul edilebilir** olduğuna,\n* Diğer ihlal iddialarının (kötü muamele yasağının ihlali iddiası süre aşımı nedeniyle) **kabul edilemez** olduğuna,\n* Anayasa’nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **ihlal edildiğine**,\n* Adil yargılanma hakkının ihlal edildiğine ilişkin iddiaların **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin ifade özgürlüğü ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Şanlıurfa 6. [2, 9] Ağır Ceza Mahkemesine **gönderilmesine**,\n* Başvurucuya net **50.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine,\n* Toplam **40.487,60 TL yargılama giderinin** başvurucuya ödenmesine,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\nKararda dayanılan anayasal ve yasal maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 26. maddesi, 148. ve 153. maddeleri. [6, 2]\n* **Kanun Maddeleri:** 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri; 5237 sayılı Türk Ceza Kanunu'nun 220. maddesinin (7) numaralı fıkrası. [2, 6, 10]\n\n### Bölüm/Genel Kurul\nBaşvuru, Anayasa Mahkemesi **Birinci Bölüm** tarafından incelenmiş ve karara bağlanmıştır. [1]\n\n### Başvuru No\nBaşvuru numarası **2022/3469**'dur. [1]\n\n### Karar Tarihi\nKarar tarihi **20/5/2026**'dır. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c13",
+  "c7",
+  "c8",
+  "c11",
+  "c9",
+  "c6",
+  "c10",
+  "c12",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/17277",
+ "karar_dosyasi": "kararlar/2026/2022-17277.md",
+ "kaynak_sha256": "390d14c864eae7d2319c46a2996b036b03d8c23e6971c9c214ef0760555a2c94",
+ "karar_tarihi": "2026-01-28",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvurunun konusu, ceza infaz kurumu görevlilerinin söz ve tutumları nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [3] Başvurucu; ceza infaz kurumunda görevli memurların kasıtlı ve sistematik baskılarına, hakaretlerine (\"Şerefsiz\", \"saygısız\" vb. ifadeler) maruz kaldığını, hedef seçildiğini, bu durumun psikolojik olarak yıpranmasına yol açtığını, ayrıca soruşturma ve kovuşturma süreçlerinin etkili yürütülmediğini ileri sürmüştür. [6]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **KABULÜNE**,\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* 6100 sayılı Kanun'un 339. maddesinin (2) numaralı fıkrası uyarınca başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 17. maddesi (maddi ve manevi varlığın korunması ve geliştirilmesi hakkı ile işkence, eziyet ve insan haysiyetiyle bağdaşmayan muamele yasağı) ve Anayasa'nın 15. maddesi. [5, 6]\n* **Kanun Maddeleri:** 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası. [5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/17277**. [1]\n\n### Karar Tarihi\n**28/1/2026**. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

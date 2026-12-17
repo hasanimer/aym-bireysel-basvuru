@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/47243",
+ "karar_dosyasi": "kararlar/2026/2022-47243.md",
+ "kaynak_sha256": "7a70caf5cf0eab93fbc6dcde5b035630612505f06f9d82bf10f8c850ee687269",
+ "karar_tarihi": "2026-10-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık konusu**\nKadastro tespitine itiraz davasında adli yardım talebinin reddedilmesi üzerine eksik harcın ödenmemesi nedeniyle davanın açılmamış sayılmasına karar verilmesi suretiyle adil yargılanma hakkı kapsamında mahkemeye erişim hakkı ve mülkiyet hakkının ihlal edildiği iddialarıdır. [1]\n\n**Sonuç**\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının ihlal edildiğine,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın incelenmesine gerek olmadığına,\n* Kararın bir örneğinin mahkemeye erişim hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ordu Kadastro Mahkemesine gönderilmesine,\n* Başvurucuların tazminat taleplerinin reddine,\n* 664,10 TL harcın başvuruculara müştereken, 40.000 TL vekâlet ücretinin ise başvurucu Murat Azaklı’ya ödenmesine,\n* Ödemelerin kararın tebliğini takiben başvurucuların Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme halinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [6]\n\n**Dayanılan maddeler**\n* Anayasa'nın 13., 36., 148. ve 153. maddeleri,\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri,\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'nin 334., 336. ve 337. maddeleri ile geçici 3. maddesi,\n* 3402 sayılı Kadastro Kanunu'nun 1., 25., 28., 29., 30. ve 36. maddeleri,\n* 1086 sayılı mülga Hukuk Usulü Muhakemeleri Kanunu'nun 438/7., 440/III-1, 2, 3, 4, 465 ve 469. maddeleri. [5, 6, 4, 7, 8, 10, 9]\n\n**Bölüm/Genel Kurul**\nBirinci Bölüm. [1]\n\n**Başvuru no**\n2022/47243. [1]\n\n**Karar tarihi**\n14/10/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c17",
+  "c14",
+  "c15",
+  "c16",
+  "c22",
+  "c20",
+  "c9",
+  "c10",
+  "c21"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/56577",
+ "karar_dosyasi": "kararlar/2026/2022-56577.md",
+ "kaynak_sha256": "15eb624737c2cf8f0ae7c2172dc0de6846fabf213a83d0a2417398da7bb92351",
+ "karar_tarihi": "2026-04-09",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; başvurucunun yargılandığı mahkemede basit yargılama usulüne karşı mahkemenin hatasından dolayı karara itiraz etmesi üzerine yasal indirimden faydalanamaması nedeniyle hakkaniyete uygun yargılanma hakkının ihlal edildiği iddiasıdır. [1] Ayrıca başvuruda adil yargılanma hakkı kapsamında; yetersiz gerekçe ile karar verilmesi nedeniyle gerekçeli karar hakkının, delillerin toplanmaması ve bir kısım talebinin reddedilmesi nedeniyle silahların eşitliği ve çelişmeli yargılama ilkelerinin, kısa kararın kendisine tebliğ edilememesi nedeniyle savunma hakkının ve yargılamanın yenilenmesi talebine cevap verilmemesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiaları da uyuşmazlık kapsamındadır. [1, 2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde oybirliğiyle şu kararlar verilmiştir:\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Anayasa’nın 36. maddesinde güvence altına alınan hakkaniyete uygun yargılanma hakkının **ihlal edilmediğine**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (adil yargılanma hakkı / hakkaniyete uygun yargılanma hakkı güvencesi) ve Anayasa'sının 148. maddesinin dördüncü fıkrası. [2, 3]\n* **Kanun Maddeleri:** 5271 sayılı Ceza Muhakemesi Kanunu’nun 231. maddesinin (11) numaralı fıkrası, 251. maddesi, 251. maddesinin (3) numaralı fıkrası, 252. maddesinin (2) numaralı fıkrası. [1, 4]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/56577. [1]\n\n### Karar Tarihi\n9/4/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

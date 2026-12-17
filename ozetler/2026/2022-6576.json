@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/6576",
+ "karar_dosyasi": "kararlar/2026/2022-6576.md",
+ "kaynak_sha256": "01c112a87e90294742619b69bad5f2f6e439a3e9f31c88b2d38887795438d99b",
+ "karar_tarihi": "2026-02-24",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n**Başvuru no**\n* 2022/6576 [1]\n\n**Karar tarihi**\n* 24/2/2026 [1, 4]\n\n**Bölüm/Genel Kurul**\n* Genel Kurul [1]\n\n**Uyuşmazlık konusu**\n* Kanunda kabahat olarak sayılmayan bir fiilden dolayı (başvurucuya ait taşıma belgesinin geri alınmasına ilişkin) idari yaptırım uygulanması nedeniyle suçta ve cezada kanunilik ilkesinin ihlal edildiği iddiasıdır. [1, 2, 4]\n\n**Dayanılan maddeler**\n* Anayasa'nın 11., 38., 90., 138., 148., 152., 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri\n* 4925 sayılı Kanun'un 26. maddesi, 27. maddesinin ikinci fıkrası ve 34. maddesinin birinci fıkrasının (b) bendi [2, 3, 4, 5, 7]\n\n**Sonuç**\n* Adli yardım talebinin kabulüne oybirliğiyle karar verilmiştir. [4]\n* Suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna oybirliğiyle karar verilmiştir. [4]\n* Anayasa'nın 38. maddesinde güvence altına alınan suçta ve cezada kanunilik ilkesinin ihlal edildiğine oy çokluğuyla karar verilmiştir. [4]\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına oybirliğiyle karar verilmiştir. [4]\n* Kararın bir örneğinin, yeniden yargılama yapılmak üzere İstanbul 6. İdare Mahkemesine (E.2020/1866, K. 2021/293) gönderilmesine oy çokluğuyla karar verilmiştir. [4]\n* Kararın bir örneğinin bilgi ve takdiri için Türkiye Büyük Millet Meclisine bildirilmesine oy çokluğuyla karar verilmiştir. [4, 5]\n* Başvurucunun tazminat taleplerinin reddine karar verilmiştir. [4]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [4]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c19",
+  "c20",
+  "c21",
+  "c22",
+  "c27",
+  "c30",
+  "c23",
+  "c28",
+  "c25"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

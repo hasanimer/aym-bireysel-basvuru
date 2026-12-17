@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/9515",
+ "karar_dosyasi": "kararlar/2026/2023-9515.md",
+ "kaynak_sha256": "18fac5b3c966802cf2c97255c6b803e247496d2112d2192050dd4ce4186b13f0",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "İşte belirtilen kaynaklar çerçevesinde hazırlanan yanıt:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; alkollü araç kullanma gerekçesiyle başvurucuya uygulanan idari para cezası ve sürücü belgesinin iki yıl süreyle geri alınması işlemlerine karşı yapılan iptal başvurusunun, başvuru dilekçesinin 5326 sayılı Kabahatler Kanunu'ndaki şartları taşımadığı gerekçesiyle usulden reddedilmesi ve bu nedenle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere Küçükçekmece 1. [4, 6] Sulh Ceza Hâkimliğine (2022/8012 D.İş) **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine**,\n* Kararın **oy birliğiyle** verildiğine hükmedilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 2. maddesi, 13. maddesi, 36. maddesi, 148. ve 153. maddeleri. [3, 9, 4, 6]\n* **Kanun Maddeleri:** 5326 sayılı Kabahatler Kanunu'nun 27. ve 28. maddeleri; 2918 sayılı Karayolları Trafik Kanunu'nun 48. maddesi; 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2, 3, 5, 7, 6, 4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1, 6]\n\n### Başvuru No\n**2023/9515**. [1]\n\n### Karar Tarihi\n**21/7/2026**. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c6",
+  "c10",
+  "c3",
+  "c4",
+  "c9",
+  "c7",
+  "c5",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

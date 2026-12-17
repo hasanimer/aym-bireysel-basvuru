@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2023/28304",
+ "karar_dosyasi": "kararlar/2026/2023-28304.md",
+ "kaynak_sha256": "0f66d931b6aa806c489eacb2abfc8b33154f8d74956660d410c0398c9647ef8f",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda sunulmuştur:\n\n**Uyuşmazlık konusu**\n* Başvuru, kamudan birtakım bilgilerin (Birleşmiş Milletler nezdinde yapılan evrensel periyodik incelemeye esas olmak üzere Türkiye'nin sunduğu raporun hazırlanması sırasında danışılan sivil toplum örgütleri hakkında bilgi edinme talebinin) verilmesi talebinin reddedilmesi nedeniyle ifade özgürlüğünün ihlal edildiği iddiasına ilişkindir. [2]\n\n**Sonuç**\n* İfade özgürlüğünün ihlal edildiğine ilişkin iddianın konu bakımından yetkisizlik nedeniyle **kabul edilemez olduğuna** ve yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [8]\n\n**Dayanılan maddeler**\n* Türkiye Cumhuriyeti Anayasası'nın 26. ve 74. maddeleri.\n* 4982 sayılı Bilgi Edinme Hakkı Kanunu'nun 1., 2., 5. ve 26. maddeleri.\n* 5982 sayılı Kanun'un 8. maddesi. [3, 4, 5, 6]\n* Avrupa İnsan Hakları Sözleşmesi'nin (AİHS) 10. maddesi. [5]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru no**\n* 2023/28304. [1]\n\n**Karar tarihi**\n* 22/7/2026. [1, 8]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c5",
+  "c6",
+  "c4",
+  "c3",
+  "c7",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

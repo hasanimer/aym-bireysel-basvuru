@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/75838",
+ "karar_dosyasi": "kararlar/2026/2022-75838.md",
+ "kaynak_sha256": "c96639866d19038fde36906716c43dace555c0b6130702a9098b6a1be463aeeb",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; idarenin genel sağlığın korunması (COVID-19 salgınının önlenmesi) amacıyla il genelinde tüm toplantı, eylem, etkinlik ve yürüyüşleri yasaklaması nedeniyle başvurucunun toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiği iddiasına ilişkindir. [1, 2]\n\n### Sonuç\n* Toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle,\n* Anayasa'nın 34. maddesinde güvence altına alınan toplantı ve gösteri yürüyüşü düzenleme hakkının **İHLAL EDİLDİĞİNE** oy çokluğuyla,\n* Başvurucuya net **50.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine,\n* Toplam **40.664,10 TL yargılama giderinin** başvurucuya ödenmesine,\n* Kararın bir örneğinin bilgi için Edirne İdare Mahkemesine ve Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\nKararda atıf yapılan ve dayanılan anayasal ve yasal maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 13. ve 34. maddeleri. [2, 4]\n* **2911 Sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu:** 17. ve 19. maddeleri. [1, 6, 7]\n* **1593 Sayılı Umumi Hıfzıssıhha Kanunu:** 27., 72. ve 77. maddeleri. [1, 5, 6, 7]\n* **5442 Sayılı İl İdaresi Kanunu:** 11. maddesinin (A) ve (C) fıkraları. [1, 5, 7]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/75838. [1]\n\n### Karar Tarihi\n21/7/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c7",
+  "c5",
+  "c4",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

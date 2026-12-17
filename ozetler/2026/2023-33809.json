@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2023/33809",
+ "karar_dosyasi": "kararlar/2026/2023-33809.md",
+ "kaynak_sha256": "a95a85c00fafcfa763c8bc365a99bde23eab4aa0ba9fd639ba5506d8e69e8e11",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru, iş sözleşmesi feshedilen başvurucunun sendikal tazminat talebinin reddedilmesi nedeniyle sendika hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu, iş sözleşmesinin sendikal nedenlerle sonlandırıldığını ileri sürerek işe iade ve sendikal tazminat talepli dava açmıştır. [1]\n\n**Sonuç**\n* Sendika hakkının ihlal edildiğine ilişkin iddianın KABUL EDİLEBİLİR OLDUĞUNA,\n* Anayasa'nın 51. maddesinde güvence altına alınan sendika hakkının İHLAL EDİLDİĞİNE,\n* Kararın bir örneğinin sendika hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Aliağa 1. [2] İş Mahkemesine (E.2022/152, K.2022/626) GÖNDERİLMESİNE,\n* Başvurucuya net 50.000 TL manevi tazminat ÖDENMESİNE, maddi tazminat talebi dâhil diğer tazminat taleplerinin REDDİNE,\n* Toplam 41.480,40 TL yargılama giderinin başvurucuya ÖDENMESİNE,\n* Kararın bir örneğinin Adalet Bakanlığına GÖNDERİLMESİNE OYBİRLİĞİYLE karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 51. maddesi,\n* Anayasa'nın 148. ve 153. maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri,\n* 18/10/2012 tarihli ve 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu'nun 25. maddesi. [2, 4]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2023/33809. [1]\n\n**Karar Tarihi**\n* 21/7/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c3",
+  "c2",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

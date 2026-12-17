@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2024/6818",
+ "karar_dosyasi": "kararlar/2026/2024-6818.md",
+ "kaynak_sha256": "a786262e3e163b70e8270a3448df0dcf1e1a924a0bbfe6f8a2e723159efe0df0",
+ "karar_tarihi": "2026-10-07",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru, başvurucu hakkında düzenlenen müddetnamede yer alan bazı mahkeme kararlarındaki tekerrür hükümlerinin iptal edilmesine veya infazının durdurulmasına karar verilmiş olmasına rağmen, bu durumun infaz savcılığı ve infaz hâkimliği tarafından dikkate alınmaması ve müddetnameye yapılan itirazın reddedilmesi nedeniyle suçta ve cezada kanunilik ilkesinin ihlal edildiği iddiasına ilişkindir. [2, 3, 9]\n\n**Sonuç**\n* Suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna oybirliğiyle karar verilmiştir. [4]\n* Anayasa'nın 38. maddesinde güvence altına alınan suçta ve cezada kanunilik ilkesinin ihlal edildiğine oybirliğiyle karar verilmiştir. [4]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Patnos İnfaz Hâkimliğine (E.2023/2567, K.2023/3215) gönderilmesine oybirliğiyle karar verilmiştir. [4]\n* Başvurucunun tazminat talebinin reddine oybirliğiyle karar verilmiştir. [4]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [4]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 38., 138., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 5237 sayılı Türk Ceza Kanunu'nun 58. maddesi.\n* 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 107. ve 108. maddeleri. [3, 4, 5, 7, 8, 9]\n\n**Bölüm/Genel Kurul**\nAnayasa Mahkemesi Birinci Bölüm. [1]\n\n**Başvuru No**\n2024/6818. [1]\n\n**Karar Tarihi**\n7/10/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c6",
+  "c9",
+  "c3",
+  "c4",
+  "c7",
+  "c5",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

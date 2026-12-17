@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2018/11963",
+ "karar_dosyasi": "kararlar/2026/2018-11963.md",
+ "kaynak_sha256": "3fc627590257e63aeaba5a34bf55883b29d73d4020e037183db1ddb80111549c",
+ "karar_tarihi": "2026-06-30",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu, ceza infaz kurumunda bulunan başvurucuların abone oldukları gazetelerin kendilerine verilmemesi nedeniyle ifade özgürlüklerinin ihlal edildiği iddiasına ilişkindir. [1, 3]\n\n### Sonuç\n* Başvuruların birleştirilmesine,\n* Belirtilen başvurular yönünden adli yardım taleplerinin kabulüne,\n* İfade özgürlüğünün ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün ihlal edildiğine,\n* Kararın bir örneğinin, ifade özgürlüğünün ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Bolu İnfaz Hâkimliğine gönderilmesine,\n* Başvuruculara net 20.000 TL manevi tazminatın ayrı ayrı ödenmesine, tazminata ilişkin diğer taleplerin reddine,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2, 3, 6]\n\n### Dayanılan Maddeler\n* Anayasa'nın 26. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 3., 62. ve 69. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri [2, 3, 6, 1, 5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi İkinci Bölüm. [1]\n\n### Başvuru No\n2018/11963 (2018/11989, 2018/11992, 2018/12812, 2018/19037 ve 2018/22597 numaralı başvurular ile birleştirilmiştir). [1, 2, 3]\n\n### Karar Tarihi\n30/6/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c2",
+  "c4",
+  "c3",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

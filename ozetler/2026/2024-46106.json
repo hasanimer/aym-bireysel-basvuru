@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2024/46106",
+ "karar_dosyasi": "kararlar/2026/2024-46106.md",
+ "kaynak_sha256": "2b1994b66bdc873298e10043138e6715abf175253d13708d7c676a211320113b",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru; başvurucu hakkında sınır dışı etme kararı verilmesi nedeniyle yaşam hakkının, kötü muamele yasağının, aile hayatına saygı hakkının ve sınır dışı etme davasında bazı usul güvencelerine aykırı davranılması nedeniyle de adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Başvurunun feragat nedeniyle **düşmesine**,\n* Sınır dışı etme işlemine ilişkin verilen tedbir kararının **sonlandırılmasına**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına**,\n* Kararın bir örneğinin İçişleri Bakanlığı Göç İdaresi Başkanlığı ve Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [1, 2]\n\n### Dayanılan maddeler\n* 4/4/2013 tarihli ve 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu'nun 4. maddesi, 54. maddesinin (1) numaralı fıkrasının (d) bendi, 55. maddesinin (1) numaralı fıkrasının (a) bendi ve 57. maddesi.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. maddesinin (5) numaralı fıkrası. [1]\n* Anayasa Mahkemesi İçtüzüğü'nün 73. maddesi ile 80. maddesinin (1) ve (2) numaralı fıkraları.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [1, 2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2024/46106. [1]\n\n### Karar tarihi\n3/3/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/81860",
+ "karar_dosyasi": "kararlar/2026/2022-81860.md",
+ "kaynak_sha256": "fcfeb89a02fcae7452ae1d8dbd11e34fd8814493dcd238ecc62437ed37c4bfbb",
+ "karar_tarihi": "2026-01-08",
+ "birim": "Genel Kurul",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvurunun konusu, denetimli serbestlik tedbiriyle tahliye talebinin reddedilmesi nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu, İnfaz Hâkimliğince iyi hâlli olduğuna ilişkin İdare ve Gözlem Kurulu kararının kaldırılması suretiyle denetimli serbestlik tedbirinden yararlanmasının engellendiğini ileri sürmüştür. [2]\n\n**Sonuç**\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oy çokluğuyla karar verilmiştir. [3]\n* Adli yardım talebi kabul edilen başvurucunun, yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13. maddesi, 14. maddesi ve 19. maddesi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası.\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 89. maddesi ve 105/A maddesi.\n* 4675 sayılı İnfaz Hâkimliği Kanunu'nun 4. maddesi ve 5. maddesi. [10, 5, 3, 4, 8, 6, 7]\n\n**Bölüm/Genel Kurul**\n* Genel Kurul. [1]\n\n**Başvuru No**\n* 2022/81860. [1]\n\n**Karar Tarihi**\n* 8/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c13",
+  "c17",
+  "c14",
+  "c22",
+  "c20",
+  "c27",
+  "c30",
+  "c25",
+  "c21"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

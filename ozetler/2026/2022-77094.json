@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/77094",
+ "karar_dosyasi": "kararlar/2026/2022-77094.md",
+ "kaynak_sha256": "b715fc56820d3a1cb3c81628e8f2ba588e09bdf2fa5ad0759379d9244bef6686",
+ "karar_tarihi": "2026-03-12",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Başvuru No\nBaşvuru numarası 2022/77094'tür. [1]\n\n### Karar Tarihi\nKarar tarihi 12/3/2026'dır. [1, 2]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi İkinci Bölüm tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; başvurucunun askerî disiplin cezasına (hizmete kısmi süreli devam ve uyarma cezaları) karşı açtığı davanın, yargı yolunun kapalı olduğu gerekçesiyle incelenmeksizin reddedilmesi nedeniyle adil yargılanma hakkı ile eşitlik ilkesinin ihlal edildiği iddialarına ilişkindir. [1, 3]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 36., 129., 148. ve 153. maddeleri. [3, 5, 6]\n* **Kanun Maddeleri:** \n  * 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu'nun 15., 17. ve 43. maddeleri.\n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 45. maddesi.\n  * 7329 sayılı Kanun'un 17. maddesi.\n  * 4709 sayılı Kanun'un 14. maddesi.\n  * 1602 sayılı mülga Askeri Yüksek İdare Mahkemesi Kanunu'nun 21. maddesi. [1, 2, 3, 7]\n\n### Sonuç\nAnayasa Mahkemesi tarafından verilen hüküm ve sonuçlar şu şekildedir:\n* Başvuruların birleştirilmesine,\n* Başvurunun konu bakımından yetkisizlik nedeniyle kabul edilemez olduğuna,\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c2",
+  "c3",
+  "c5",
+  "c6",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

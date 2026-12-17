@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/61108",
+ "karar_dosyasi": "kararlar/2026/2021-61108.md",
+ "kaynak_sha256": "509b84232a88dcec9d2b9b44fd8412329f7c86bf72a9d5281fa401f56b5df223",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan bilgiler aşağıdadır:\n\n**Uyuşmazlık Konusu**\n* Başvurucunun adli yardım talebinin reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiası ve bireysel başvuru harcının verilen kesin sürede yatırılmaması nedeniyle oluşan usul eksikliğidir. [1, 2]\n\n**Sonuç**\n* Başvurunun, bildirilen eksikliğin (başvuru harcının) süresinde giderilmemesi nedeniyle **REDDİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 47. maddesinin (2), (3) ve (6) numaralı fıkraları ile 49. maddesinin (7) numaralı fıkrası,\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 115. maddesinin (2) numaralı fıkrası, 336. maddesinin (2) numaralı fıkrası ve 344. maddesi,\n* Anayasa Mahkemesi İçtüzüğü'ün 66. maddesi. [3, 1, 2]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/61108. [1]\n\n**Karar Tarihi**\n* 17/6/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

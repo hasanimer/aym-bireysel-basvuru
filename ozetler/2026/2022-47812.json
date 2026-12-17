@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/47812",
+ "karar_dosyasi": "kararlar/2026/2022-47812.md",
+ "kaynak_sha256": "cb8198e4837fddfebcbe9ba75559f29b5a3f541e01dd1b25d36a5c66c4cf5fdc",
+ "karar_tarihi": "2026-01-29",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; Dokuz Eylül Üniversitesi Rektörlüğü Hukuk Müşavirliğinde avukat olarak görev yapan başvurucuya, yürütülmesi gereken iş ve işlemlerde gerekli özen ve dikkati göstermediği gerekçesiyle disiplin hükümlerinin uygulanacağı yönünde yapılan uyarının (19/3/2021 tarihli işlem) iptali istemiyle açılan davanın, idari davaya konu olabilecek kesin ve yürütülmesi zorunlu (icrai) bir işlem bulunmadığı gerekçesiyle incelenmeksizin reddedilmesidir. [1, 4]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki kararlar verilmiştir:\n* Kamuya açık belgelerde başvurucunun kimliğinin gizli tutulması talebinin **kabulüne**,\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **ihlal edildiğine**,\n* Diğer ihlal iddialarının **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin mahkemeye erişim hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İzmir 6. [2] İdare Mahkemesine (E.2021/745, K.2021/1589) **gönderilmesine**,\n* 664,10 TL harçtan oluşan yargılama giderinin başvurucuya **ödenmesine**,\n* Ödemenin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, ödemede gecikme olması hâlinde yasal **faiz uygulanmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine**. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13., 36., 125., 148. ve 153. maddeleri. [2, 3, 4, 8]\n* **Kanun Maddeleri:** 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. ve 15. maddeleri (özellikle 15. maddesinin birinci fıkrasının (b) bendi) ile 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [1, 4, 8]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/47812. [1]\n\n### Karar Tarihi\n29/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c2",
+  "c4",
+  "c3",
+  "c5",
+  "c6",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

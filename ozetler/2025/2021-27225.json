@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2021/27225",
+ "karar_dosyasi": "kararlar/2025/2021-27225.md",
+ "kaynak_sha256": "a6f4c627b45c9c88c6fe9c8f19f31f275c4366e99b464785d315821bb37eadf8",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\nUyuşmazlık konusu; kesinleşmiş bir mahkeme hükmünün eksik uygulanması nedeniyle adil yargılanma hakkı kapsamında kararın icrası hakkının ihlal edildiği iddiasıdır. [2] Başvurucu, 2007-2011 yılları arasında eksik ödenen vekâlet ücretlerinin ödenmesine ilişkin kesinleşmiş mahkeme kararının, kadrosunun başka bir birimde olduğu 29/11/2010-16/6/2011 dönemi yönünden idarece uygulanmaması ve bu işleme karşı açılan davada Bölge İdare Mahkemesince davanın reddedilmesi nedeniyle kesinleşmiş mahkeme kararının gereği gibi uygulanmadığını ileri sürmüştür. [2, 6, 7]\n\n**Sonuç**\n* Adil yargılanma hakkı kapsamında kararın icrası hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle karar verilmiştir. [3]\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamında kararın icrası hakkının **İHLAL EDİLDİĞİNE** oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara Bölge İdare Mahkemesi 7. İdari Dava Dairesine iletilmek üzere Ankara 8. İdare Mahkemesine **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [3]\n* 487,60 TL harçtan oluşan yargılama giderinin başvurucuya **ÖDENMESİNE** oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 138., 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri [3, 7, 5]\n\n**Bölüm/Genel Kurul**\nAnayasa Mahkemesi Birinci Bölüm [1, 4]\n\n**Başvuru No**\n2021/27225 [1]\n\n**Karar Tarihi**\n24/12/2025 [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c7",
+  "c4",
+  "c5",
+  "c3",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

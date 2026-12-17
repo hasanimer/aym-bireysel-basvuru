@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2023/33504",
+ "karar_dosyasi": "kararlar/2026/2023-33504.md",
+ "kaynak_sha256": "dac2fbd0ee063dae74043979d658653260c142a6f08e92a611959f5757e4d4d5",
+ "karar_tarihi": "2026-09-24",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru, ceza davasında sanığın (başvurucunun) yokluğunda yapılan duruşma sonrasında mahkûmiyet kararı verilmesi nedeniyle savunma için gerekli zaman ve kolaylıklara sahip olma hakkının ihlal edildiği iddiasına ilişkindir. [2] Başvuruda ayrıca adil yargılanma hakkının farklı güvencelerinin (hakkaniyete uygun yargılanma hakkı, silahların eşitliği, çelişmeli yargılama ile tanık dinletme ve sorgulama hakkı) ihlal edildiği iddiaları da uyuşmazlık konusunu oluşturmaktadır. [2, 4]\n\n### Sonuç\n* Savunma için gerekli zaman ve kolaylıklara sahip olma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle karar verilmiştir. [4]\n* Diğer ihlal iddialarının açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle karar verilmiştir. [4]\n* Başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 36. Maddesi**\n* **5271 sayılı Ceza Muhakemesi Kanunu'nun 252. ve 253. [5] Maddeleri**\n* **7201 sayılı Tebligat Kanunu'nun 20. ve 21. [2, 3] Maddeleri**\n* **6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. [2, 3, 6] Maddesinin (2) Numaralı Fıkrası**\n* **Avrupa İnsan Hakları Sözleşmesi'nin 6. [4] Maddesinin (3) Numaralı Fıkrasının (b) Bendi** [5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2023/33504**. [1]\n\n### Karar Tarihi\n**24/9/2026**. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c7",
+  "c4",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

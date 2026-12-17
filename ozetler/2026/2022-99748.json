@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/99748",
+ "karar_dosyasi": "kararlar/2026/2022-99748.md",
+ "kaynak_sha256": "89c1f2e22af1ba413c0a09b3eaf1fa8bc147993a82ec318819afff95259601c5",
+ "karar_tarihi": "2026-04-08",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvuru, kamulaştırma bedelinin düşük belirlenmesi ve bu bedelin enflasyon karşısında değer kaybına uğratılması nedenleriyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Kamulaştırma bedelinin düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Kamulaştırma bedelinin değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının kamulaştırma bedelinin değer kaybına uğratılması nedeniyle **ihlal edildiğine**,\n* Kararın bir örneğinin mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** Bursa Bölge Adliye Mahkemesi 8. [2] Hukuk Dairesine iletilmek üzere Gelibolu Asliye Hukuk Mahkemesine gönderilmesine,\n* Başvurucunun tazminat talebinin **reddine**,\n* Toplam 40.664,10 TL yargılama giderinin başvurucuya **ödenmesine**,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2, 3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/99748. [1]\n\n### Karar Tarihi\n8/4/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c4",
+  "c2",
+  "c3",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/109260",
+ "karar_dosyasi": "kararlar/2025/2022-109260.md",
+ "kaynak_sha256": "8ee0f0262196ec6b58282d2046fff7a41cd4288d1bddb666db3806a416bc4b74",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvuru; istinaf başvurusunun süresinde yapılmadığı gerekçesiyle incelenmemesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu, istinaf süresinin gerekçesi açıklanmayan kararın tefhim edildiği tarihten başlatılarak istinaf talebinin süre aşımı gerekçesiyle reddedilmesi nedeniyle adil yargılanma hakkı ve bu kapsamda gerekçeli karar hakkının ihlal edildiğini ileri sürmüştür. [3]\n\n### Sonuç\nBaşvurunun süre aşımı nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** ve yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 2004 sayılı İcra ve İflas Kanunu'nun 365. maddesinin (1) ve (3) numaralı fıkraları\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 346. maddesi ve 353/1(b)-1. maddesi\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 47. maddesinin (5) numaralı fıkrası\n* Anayasa Mahkemesi İçtüzüğü'nin 64. maddesinin (1) numaralı fıkrası [1, 2, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/109260. [1]\n\n### Karar Tarihi\n24/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

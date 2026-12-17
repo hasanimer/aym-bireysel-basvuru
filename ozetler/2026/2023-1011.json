@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/1011",
+ "karar_dosyasi": "kararlar/2026/2023-1011.md",
+ "kaynak_sha256": "69d809e2f531297681dda8ca0a2119eb43c7e10d0c950eafa6534f031569332a",
+ "karar_tarihi": "2026-04-02",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvuru No\n2023/1011 [1]\n\n### Karar Tarihi\n2/4/2026 [1, 3]\n\n### Bölüm/Genel Kurul\nGenel Kurul [1]\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; devletin millî güvenliğine karşı faaliyette bulunduğuna karar verilen Fetullahçı Terör Örgütü ve/veya Paralel Devlet Yapılanması (FETÖ/PDY) ile iltisak ve irtibatının olduğu değerlendirilen kamu görevlisinin, olağanüstü hâl kanun hükmünde kararnamesinin ekli listesinde ismine yer verilmek suretiyle meslekten çıkarılması nedeniyle özel hayata saygı hakkının; kesinleşmiş bir ceza mahkemesi kararı olmadan kamu görevinden çıkarma kararı verilmesi nedeniyle de masumiyet karinesinin ihlal edildiği iddialarına ilişkindir. [1]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13., 15., 20., 36., 38., 118. ve 129. maddeleri. [4, 6, 8, 9, 10]\n* **Kanun Maddeleri:** 7086 sayılı Olağanüstü Hal Kapsamında Bazı Tedbirler Alınması Hakkında Kanun Hükmünde Kararnamenin Kabul Edilmesine Dair Kanun’un 1. maddesinin (1) ve (2) numaralı fıkraları. [6]\n\n### Sonuç\n* Özel hayata saygı hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** karar verilmiştir. [4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c68",
+  "c65",
+  "c69",
+  "c66",
+  "c52",
+  "c70",
+  "c67",
+  "c55",
+  "c51"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

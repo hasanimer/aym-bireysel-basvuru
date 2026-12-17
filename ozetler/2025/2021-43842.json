@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2021/43842",
+ "karar_dosyasi": "kararlar/2025/2021-43842.md",
+ "kaynak_sha256": "e89a6149bae2c7704188fbd5c1da169234a2c03a498c2ce46cc2317b2a59619d",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru, mahpusun tutulduğu ceza infaz kurumunun fiziki koşullarının (koğuşun çok kalabalık olması, asgari yaşam koşullarının sağlanamaması, kişisel alan eksikliği ve barınma şartları) yetersizliği nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [3, 4]\n\n**Sonuç**\n* Başvurucunun adli yardım talebinin kabulüne karar verilmiştir. [2, 4]\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna karar verilmiştir. [2, 4]\n* Anayasa'nın 17. maddesinin üçüncü fıkrasında güvence altına alınan kötü muamele yasağının ihlal edildiğine karar verilmiştir. [2, 6]\n* Başvurucuya net 10.131 TL manevi tazminat ödenmesine karar verilmiştir. [2]\n* Ödemenin, kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına; gecikme olması hâlinde yasal faiz uygulanmasına karar verilmiştir. [2]\n* Kararın bir örneğinin bilgi için Kocaeli İnfaz Hâkimliğine, Kocaeli 1. Ağır Ceza Mahkemesine ve Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 17. maddesi (özellikle birinci fıkrası ve üçüncü fıkrası). [4, 6]\n* Anayasa'nın 15. maddesi. [4]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1, 3]\n\n**Başvuru No**\n* 2021/43842. [1]\n\n**Karar Tarihi**\n* 23/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c2",
+  "c5",
+  "c3",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/38876",
+ "karar_dosyasi": "kararlar/2026/2022-38876.md",
+ "kaynak_sha256": "b9c4eff1ff9e51226f94208eec011b6eb07ee6b69fbd5e2af54031430cd4d181",
+ "karar_tarihi": "2026-04-21",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun işçilik alacaklarının ödenmesi istemiyle açtığı alacak davasının, sosyal medya hesabından yaptığı paylaşımlar gerekçe gösterilerek reddedilmesi nedeniyle ifade özgürlüğünün ihlal edildiği iddiasına ilişkindir. [1, 6]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde oybirliğiyle şu kararlar verilmiştir:\n* İfade özgürlüğünün ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **ihlal edilmediğine**,\n* Adli yardım talebi kabul edilmiş olan başvurucunun, yargılama giderlerini ödemekten **tamamen muaf tutulmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [3]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan anayasa ve kanun maddeleri şunlardır:\n* **Anayasa'nın 26. Maddesi** (Düşünceyi açıklama ve yayma hürriyeti)\n* **4857 sayılı İş Kanunu'nun 18. ve 25. [3, 6] Maddeleri**\n* **6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. [5, 9] Maddesinin (2) numaralı fıkrası, 192., 204. ve 303. Maddeleri** [3, 8]\n\n### Bölüm/Genel Kurul\nBaşvuru, Anayasa Mahkemesi **Birinci Bölüm** tarafından incelenmiş ve karara bağlanmıştır. [1]\n\n### Başvuru No\nBaşvuru numarası **2022/38876**'dır. [1]\n\n### Karar Tarihi\nKarar tarihi **21/4/2026**'dır. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c13",
+  "c20",
+  "c4",
+  "c16",
+  "c14",
+  "c15",
+  "c9",
+  "c3",
+  "c18"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

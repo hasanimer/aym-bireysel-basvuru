@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/81816",
+ "karar_dosyasi": "kararlar/2026/2022-81816.md",
+ "kaynak_sha256": "88b1291d7a646134216be8cd44ab2bb64667b40af610e090d0f856971563de65",
+ "karar_tarihi": "2026-04-09",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun, beyanları belirleyici ölçüde mahkûmiyet hükmüne esas alınan tanık N.D.nin duruşmada kendisi tarafından sorgulanmasına imkân verilmemesi nedeniyle adil yargılanma hakkı kapsamındaki tanık sorgulama hakkının ihlal edildiği iddiasına ilişkindir. [4, 5]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde şu kararlar verilmiştir:\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Tanık sorgulama hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**, diğer ihlal iddialarının ise kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki tanık sorgulama hakkının **ihlal edildiğine**,\n* Adil yargılanma hakkına ilişkin diğer ihlal iddialarının **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin, tanık sorgulama hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **İstanbul 32. [2] Ağır Ceza Mahkemesine gönderilmesine**,\n* Başvurucunun maddi ve manevi tazminat taleplerinin **reddine**,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine**,\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\nKararda dayanılan Anayasa ve kanun maddeleri şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 36. [2, 5], 148. ve 153. maddeleri. [2]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri ile 5271 sayılı Ceza Muhakemesi Kanunu' s 210. ve 217. maddeleri. [2, 6, 8]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **Birinci Bölüm** tarafından verilmiştir. [1]\n\n### Başvuru No\nBaşvuru numarası **2022/81816**'dır. [1]\n\n### Karar Tarihi\nKarar tarihi **9/4/2026**'dır. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c13",
+  "c5",
+  "c2",
+  "c7",
+  "c11",
+  "c8",
+  "c9",
+  "c3",
+  "c12"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

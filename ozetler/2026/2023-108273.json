@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2023/108273",
+ "karar_dosyasi": "kararlar/2026/2023-108273.md",
+ "kaynak_sha256": "ade0ac10a9d9717ac43fc76eb8599e1db4b5a97af46b3eead59bdfabc1e3cfe5",
+ "karar_tarihi": "2026-04-09",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuruların konusu; terör örgütüne üye olma suçundan verilen mahkûmiyet kararlarında, başvurucuların karar sonucunu değiştirebilecek nitelikteki esaslı iddialarının (özellikle ByLock programının örgütsel iletişim amacıyla kullanılmadığına dair iddiaların) karşılanmaması nedeniyle gerekçeli karar hakkının ve Anayasa'da güvence altına alınan diğer hak ve özgürlüklerin ihlal edildiği iddialarıdır. [1, 3]\n\n### Sonuç\n* Kamuya açık belgelerde kimliklerinin gizlenmesi talebinde bulunan başvurucuların bu talepleri kabul edilmiştir. [4]\n* Adli yardım talebinde bulunan başvurucuların adli yardım talepleri kabul edilmiştir. [4, 5]\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddia kabul edilebilir bulunmuş ve Anayasa'nın 36. maddesinde düzenlenen adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine** karar verilmiştir. [4]\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın, başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [2, 4]\n* Diğer ihlal iddialarının, kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [2, 4]\n* Suçta ve cezada kanunilik ilkesi ile adil yargılanma hakkı kapsamındaki silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddiaların **incelenmesine gerek olmadığına** karar verilmiştir. [3, 4]\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** ilgili mahkemelere gönderilmesine karar verilmiştir. [4]\n* Başvurucuların maddi ve manevi tazminat talepleri **reddedilmiştir**. [2, 4]\n* Vekille temsil edilen başvuruculara vekâlet ücreti ve harçların ödenmesine, ödemelerin gecikmesi durumunda yasal faiz uygulanmasına ve kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. (Adil yargılanma / Gerekçeli karar hakkı), 38. (Suçta ve cezada kanunilik ilkesi), 148. ve 153. maddeleri. [2, 3, 4]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/108273**. [1]\n\n### Karar Tarihi\n**9/4/2026**. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c3",
+  "c5",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

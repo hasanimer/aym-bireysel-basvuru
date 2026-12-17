@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/62842",
+ "karar_dosyasi": "kararlar/2026/2021-62842.md",
+ "kaynak_sha256": "f8223f7ae0cb326fae387aa06c2dfac1c5f86d63a79639caeb8593fb8b642ab7",
+ "karar_tarihi": "2026-03-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; ceza infaz kurumunda tutulan bir hükümlüye kamu görevlileri tarafından gereksiz yere güç uygulanması, sakalının kesilmesi, kıyafetleri çıkarılıp elleri ve ayakları bağlanarak özel bir odada (yumuşak oda) tutulması ve bu iddialarla ilgili etkili bir soruşturma yürütülmemesi nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [4]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [3]\n* İnfaz koruma memurları tarafından cop kullanılarak sürüklenme ve sakalın zorla kesilmesi nedeniyle kötü muamele yasağının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [3]\n* Hukuka aykırı şekilde travma ve doku hasarı önleyici yumuşak odada tutulma nedeniyle kötü muamele yasağının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** karar verilmiştir. [3]\n* Anayasa’nın 17. maddesinde güvence altına alınan eziyet yasağının maddi ve usul boyutlarının **ihlal edildiğine** karar verilmiştir. [3]\n* Kararın bir örneğinin, eziyet yasağının usul boyutunun ihlalinin sonuçlarının ortadan kaldırılması için yeniden soruşturma yapılmak üzere Eskişehir Cumhuriyet Başsavcılığına **gönderilmesine** karar verilmiştir. [3]\n* Başvurucuya net **100.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine karar verilmiştir. [3]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesi (maddi ve manevi varlığın korunması ve geliştirilmesi hakkı, işkence, eziyet ve kötü muamele yasağı). [9, 10]\n* Anayasa'nın 15., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un 43/2. maddesinin (d) bendi. [9, 10, 6]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/62842**. [1]\n\n### Karar Tarihi\n**11/3/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c13",
+  "c2",
+  "c4",
+  "c3",
+  "c9",
+  "c8",
+  "c10",
+  "c12"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

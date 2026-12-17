@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/107936",
+ "karar_dosyasi": "kararlar/2026/2022-107936.md",
+ "kaynak_sha256": "425abc441f56c638d6a11dbb388750e7016a74c30c198bf964955ec00e34f5fd",
+ "karar_tarihi": "2026-09-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; idarenin yasaklama kararına uyulmayarak bildiri dağıtıldığından bahisle başvurucular hakkında idari para cezası uygulanması nedeniyle toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından verilen kararlar şu şekildedir:\n* Başvuruların birleştirilmesine,\n* Başvurucu Emin Ertuş'un adli yardım talebinin kabulüne,\n* Toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 34. maddesinde güvence altına alınan toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiğine,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Hakkâri Sulh Ceza Hâkimliğine gönderilmesine,\n* Başvurucuların tazminat taleplerinin reddine,\n* Belirlenen yargılama giderlerinin başvuruculara ödenmesine ve gecikme halinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [3, 4]\n\n### Dayanılan Maddeler\nKararda dayanılan anayasal ve yasal maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 34. [3, 4], 148. ve 153. maddeleri. [3]\n* **Kanun Maddeleri:** \n  * 2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu'nun 17. ve 19. maddeleri.\n  * 5442 sayılı İl İdaresi Kanunu'nun 11. maddesinin (A) ve (C) fıkraları.\n  * 5326 sayılı Kabahatler Kanunu'nun 32. maddesi.\n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2, 5, 3]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **İkinci Bölüm** tarafından verilmiştir. [1]\n\n### Başvuru No\nBaşvuru numarası **2022/107936**'dır. [1]\n\n### Karar Tarihi\nKarar tarihi **3/9/2026**'dır. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c6",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/18962",
+ "karar_dosyasi": "kararlar/2026/2021-18962.md",
+ "kaynak_sha256": "d1ed2b013903f3513a5b25b186e2d9e04e5b18bbd0c5c3e73ea85c3fc4111f8d",
+ "karar_tarihi": "2026-11-04",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Sunulan karar metnine dayanarak başvurunun detayları aşağıda başlıklar halinde belirtilmiştir:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; ceza davasında sanığın ses ve görüntü aktarımı suretiyle duruşmaya uzaktan katılımının (SEGBİS) sağlanması nedeniyle duruşmada hazır bulunma hakkının ihlal edildiği iddiası, etkin pişmanlık hükümlerinden faydalanan bazı sanıkların beyanlarının ve ByLock verilerinin hükme esas alınması nedeniyle hakkaniyete uygun yargılanma hakkının ihlal edildiği iddiası, bazı delillerin toplanmaması ve hakkındaki suçlamalara ilişkin belgelerin kendisine tebliğ edilmemesi nedeniyle silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiği iddialarıdır. [2, 4]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **KABULÜNE**,\n* Duruşmada hazır bulunma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Diğer ihlal iddialarının açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi,\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası,\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 196. maddesi. [6, 4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/18962**. [1]\n\n### Karar Tarihi\n**4/11/2026**. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c8",
+  "c11",
+  "c10",
+  "c9",
+  "c7",
+  "c4",
+  "c6",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

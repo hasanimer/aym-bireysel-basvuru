@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/24174",
+ "karar_dosyasi": "kararlar/2026/2021-24174.md",
+ "kaynak_sha256": "6a12592eb63cf468aa8ce274329edeaa0757117c047174627fffb544d5841932",
+ "karar_tarihi": "2026-04-22",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun cinsiyet temelli ayrımcılık yapıldığı iddiasına karşı etkili bir soruşturma yapılmaması nedeniyle özel hayata saygı hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu, kadın olması sebebiyle işten çıkarıldığını ve bu duruma yönelik şikayeti hakkında eksik inceleme ile kovuşturmaya yer olmadığına dair karar verildiğini ileri sürmüştür. [1, 2]\n\n### Sonuç\n* Özel hayata saygı hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oy çokluğuyla karar verilmiştir. [3]\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 5. maddesi\n* Anayasa'nın 10. maddesi (Karşıoy gerekçesinde değinilmiştir)\n* Anayasa'nın 12. maddesi\n* Anayasa'nın 20. maddesi\n* 5237 sayılı Türk Ceza Kanunu'nun 122. maddesi [2, 3, 1]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/24174. [1]\n\n### Karar Tarihi\n22/4/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c5",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

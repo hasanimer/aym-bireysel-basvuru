@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2023/12526",
+ "karar_dosyasi": "kararlar/2026/2023-12526.md",
+ "kaynak_sha256": "90d0c1fe5a2dba18687c81203f0f7f78d845f900843790e40014f2f45b4b8775",
+ "karar_tarihi": "2026-09-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak oluşturulan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; ceza infaz kurumunda bulunan başvurucunun, kurumu ziyaret eden TBMM İnsan Hakları Komisyonu üyelerine yüksek sesle hitap ederek dile getirdiği ifadeler ve iddialar nedeniyle disiplin cezasıyla (1 gün hücreye koyma) cezalandırılmasının ifade özgürlüğünü ihlal ettiği iddiasına ilişkindir. [3, 4, 5, 6]\n\n### Sonuç\n* İfade özgürlüğünün ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Bolu İnfaz Hâkimliğine** (E.2022/5328, K.2022/5680) gönderilmesine oybirliğiyle karar verilmiştir. [2]\n* Başvurucuya net **20.000 TL manevi tazminat ödenmesine**, maddi zarara ilişkin bilgi ve belge sunulmadığından maddi tazminat talebinin ise **reddine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin **Adalet Bakanlığına** gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 26. maddesi (İfade özgürlüğü), 148. maddesi ve 153. maddesi. [2]\n* **Kanun Maddeleri:** \n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 37., 43. maddesinin (2) numaralı fıkrasının (d) bendi ve 48. maddesinin (2) numaralı fıkrası.\n  * 5/12/1990 tarihli ve 3686 sayılı İnsan Haklarını İnceleme Komisyonu Kanunu. [2, 4, 6, 7, 5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2023/12526**. [1]\n\n### Karar Tarihi\n**3/9/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c2",
+  "c4",
+  "c6",
+  "c3",
+  "c5",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

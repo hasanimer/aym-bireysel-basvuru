@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2023/101056",
+ "karar_dosyasi": "kararlar/2026/2023-101056.md",
+ "kaynak_sha256": "dda6bac8ade8e8264efe5877d16041f07fd6fb0c19ee48533742b9a229460667",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru, haksız fiilden kaynaklanan tazminat davalarında ihtiyati haciz kararı verilmesi ve ihtiyati haczin uzun süredir devam etmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [3]\n\n**Sonuç**\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın KABUL EDİLEBİLİR OLDUĞUNA,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının İHLAL EDİLMEDİĞİNE,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten TAMAMEN MUAF TUTULMASINA OYBİRLİĞİYLE karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 35. maddesi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası.\n* 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanunu'nun 257. maddesi, 259. maddesinin birinci fıkrası ve 264. maddesinin üçüncü fıkrası.\n* 12/4/1991 tarihli ve 3713 sayılı Terörle Mücadele Kanunu'nun 20/A maddesi. [2, 5, 3, 4]\n\n**Bölüm/Genel Kurul**\nİkinci Bölüm. [1]\n\n**Başvuru No**\n2023/101056. [1]\n\n**Karar Tarihi**\n21/7/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c2",
+  "c4",
+  "c5",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

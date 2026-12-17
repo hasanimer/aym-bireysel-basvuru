@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2023/33119",
+ "karar_dosyasi": "kararlar/2026/2023-33119.md",
+ "kaynak_sha256": "e77056cbff6cdea0201946419e87287d53b90f37a600439a16f131a35731dd13",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvuru; kamulaştırma bedelinin taşınmazın kültürel varlığına ilişkin eskilik, enderlik ve sanat değeri dikkate alınmaksızın düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [2] Başvurucu, maliki olduğu tarihi Pamukhan'da bulunan taşınmazın yapı değeri tespit edilirken 2863 sayılı Kanun'un 15. maddesinin birinci fıkrasının (d) bendi gereğince enderlik, eskilik ve sanat değerinin dikkate alınmadığını, bu durumun taşınmazın gerçek değerinin tespit edilmesini engellediğini ve mülkiyet ile adil yargılanma haklarının ihlal edildiğini ileri sürmüştür. [4]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirmeler neticesinde oybirliğiyle şu hüküm kurulmuştur:\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara Bölge Adliye Mahkemesi 14. [5] Hukuk Dairesine iletilmek üzere Kayseri 8. Asliye Hukuk Mahkemesine **gönderilmesine**,\n* Başvurucunun tazminat taleplerinin **reddine**,\n* Toplam 41.480,40 TL yargılama giderinin başvurucuya **ödenmesine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13., 35. ve 46. maddeleri. [3] Ayrıca gerekçede Anayasa'nın 90. ve 152. maddelerine de değinilmiştir. [5]\n* **Kanun Maddeleri:** \n  * 21/7/1983 tarihli ve 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu'nun 15. maddesi (özellikle birinci fıkrasının (d) bendi).\n  * 4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu'nun 11. maddesinin birinci fıkrasının (h) bendi.\n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. maddesi. [2, 3, 4, 5, 6]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/33119. [1]\n\n### Karar Tarihi\n6/5/2026. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c5",
+  "c4",
+  "c6",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

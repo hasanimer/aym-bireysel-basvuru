@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/12376",
+ "karar_dosyasi": "kararlar/2025/2023-12376.md",
+ "kaynak_sha256": "0b6329e36513bc4ee3cf167a98ad10fa95169f53f35b3d2b6c9810f9389cab43",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; devletin millî güvenliğine karşı faaliyette bulunduğuna karar verilen Fetullahçı Terör Örgütü ve/veya Paralel Devlet Yapılanmasıyla (FETÖ/PDY) iltisaklı ve irtibatlı olduğu değerlendirilen emekli kamu görevlisinin (emniyet teşkilatı personelinin), olağanüstü hâl kanun hükmünde kararnamesinin ekli listesinde ismine yer verilmek suretiyle rütbesinin geri alınması nedeniyle özel hayata saygı hakkının; kesinleşmiş bir ceza mahkemesi kararı olmadan rütbenin alınmasına karar verilmesi nedeniyle masumiyet karinesinin; açılan iptal davasının uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1, 5]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **KABULÜNE**,\n* Özel hayata saygı hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Masumiyet karinesinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Anayasa'nın 15. maddesiyle birlikte değerlendirildiğinde Anayasa’nın 20. maddesinde güvence altına alınan özel hayata saygı hakkının **İHLAL EDİLMEDİĞİNE**,\n* Başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE**,\n* Kararın **OYBİRLİĞİYLE** verildiğine hükmedilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 15. maddesi, 20. maddesi ve 129. maddesi. [5, 7, 2, 3, 8, 10, 9, 4]\n* **Kanun Maddeleri:** 7086 sayılı Kanun'un 1. ve 3. maddeleri; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası; 6384 sayılı Kanun'un geçici 2. maddesi; 7445 sayılı Kanun'un 40. maddesi. [2, 5, 6, 10, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/12376. [1]\n\n### Karar Tarihi\n24/12/2025. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c44",
+  "c47",
+  "c40",
+  "c32",
+  "c42",
+  "c35",
+  "c26",
+  "c31",
+  "c34"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

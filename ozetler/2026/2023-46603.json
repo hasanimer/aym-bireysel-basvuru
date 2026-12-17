@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2023/46603",
+ "karar_dosyasi": "kararlar/2026/2023-46603.md",
+ "kaynak_sha256": "92410ab44ed51b6362049f8a4b49c22d49630d9dc809db1d28ae13a89804cf7c",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvurunun konusu, başvurucunun mahsup talebinin reddedilmesi nedeniyle kişi hürriyeti ve güvenliği hakkı ile adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [2, 6] Başvurucu, Cumhurbaşkanı'na hakaret suçundan verilen hükmün infazı kapsamında ceza infaz kurumunda geçirdiği sürenin (24/11/2017-29/1/2019), kesinleşen terör örgütü propagandası yapma suçundan verilen hapis cezası süresinden mahsup edilmesi talebinin reddedilmesini uyuşmazlık konusu yapmıştır. [2, 6]\n\n**Sonuç**\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [4]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 19. maddesi\n* 5237 sayılı Türk Ceza Kanunu'nun 63. maddesi\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 100. maddesi ve 286. maddesinin (3) numaralı fıkrası\n* 7188 sayılı Kanun'un 29. ve 31. maddeleri\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası [6, 2, 5, 4]\n\n**Bölüm/Genel Kurul**\nİkinci Bölüm. [1]\n\n**Başvuru No**\n2023/46603. [1]\n\n**Karar Tarihi**\n3/3/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c6",
+  "c5",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

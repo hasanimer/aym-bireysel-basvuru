@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2022/55740",
+ "karar_dosyasi": "kararlar/2026/2022-55740.md",
+ "kaynak_sha256": "0f39b90d9a7bda3b0766dd357007b356b5ba72a3d534fc0d24c7edeebba81c8b",
+ "karar_tarihi": "2026-10-06",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; beraat kararı verilen bir eylem hakkında ikinci kez yargılama yapılmasından dolayı aynı fiil nedeniyle yeniden yargılanmama veya cezalandırılmama ilkesinin ihlal edildiği iddiasına ilişkindir. [3]\n\n### Sonuç\nAnayasa Mahkemesi, başvurucuların başvuru sürecindeki yeni ve önemli gelişmeler (mükerrer davanın reddine dair kesinleşen karar) hakkında mahkemeyi bilgilendirmeyerek doğru bir kanaat oluşturulmasını engellediklerini ve başvuru hakkını kötüye kullandıklarını tespit etmiştir. [5] Bu gerekçelerle:\n* Başvurunun başvuru hakkının kötüye kullanılması nedeniyle **REDDİNE**,\n* Yargılama giderlerinin başvurucular üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un **51. maddesi**. [5]\n* Anayasa Mahkemesi İçtüzüğü'nün **83. maddesi** ve **59. maddesinin (5) numaralı fıkrası**.\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun **223/7** ve **308/A maddeleri**.\n* 5237 sayılı Türk Ceza Kanunu'nun **236. maddesi**. [5, 2, 3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/55740 (2022/55798 ve 2022/55746 numaralı başvurular ile birleştirilmiştir). [1, 3]\n\n### Karar Tarihi\n6/10/2026. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

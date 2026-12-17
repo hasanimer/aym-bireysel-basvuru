@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2023/53137",
+ "karar_dosyasi": "kararlar/2026/2023-53137.md",
+ "kaynak_sha256": "a25bc71638897f9d32bb6eb02006157b3116bdd2bd1a97ae606e7f7b872b6a5c",
+ "karar_tarihi": "2026-04-09",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; kamulaştırma bedelinin düşük belirlenmesi, enflasyon karşısında değer kaybına uğraması ve yargılamanın uzun sürmesi nedenleriyle mülkiyet hakkı ile adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Başvuruların birleştirilmesine karar verilmiştir. [2, 3]\n* Kamulaştırma bedelinin düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [2, 3]\n* Kamulaştırma bedelinin değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** karar verilmiştir. [2, 4]\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [2, 4]\n* Kararın bir örneğinin, mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mercilere **gönderilmesine** karar verilmiştir. [2, 4]\n* Başvurucuların tazminat taleplerinin **reddine** karar verilmiştir. [2, 4]\n* Belirlenen yargılama giderlerinin başvuruculara ödenmesine ve gecikme halinde yasal faiz uygulanmasına karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri. [3, 4]\n* **Kanun Maddeleri:** \n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 6384 sayılı Tazminat Komisyonunun Görevleri ile Çalışma Usul ve Esasları Hakkında Kanun'un 5/A maddesi ve geçici 3. maddesi (7499 sayılı Kanun ile yapılan değişiklikler dahil). [4]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/53137. [1]\n\n### Karar Tarihi\n9/4/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

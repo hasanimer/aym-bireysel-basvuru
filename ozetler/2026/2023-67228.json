@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2023/67228",
+ "karar_dosyasi": "kararlar/2026/2023-67228.md",
+ "kaynak_sha256": "6b7caa281740f0037016b4b52c8edc97edd90251cc0c96db5b4dca7f6e2f6a4e",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kamulaştırma işleminde kamu yararı bulunmaması, kamulaştırma bedelinin düşük belirlenmesi, bu bedelin değer kaybına uğratılması ve yargılamanın uzun sürmesi nedenleriyle mülkiyet hakkı ile makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Kamulaştırma işleminde kamu yararı bulunmaması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Kamulaştırma bedelinin düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Kamulaştırma bedelinin değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İzmir 10. [2] Asliye Hukuk Mahkemesine **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* Belirlenen yargılama giderinin başvurucuya **ödenmesine** oybirliğiyle karar verilmiştir.\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi, 46. maddesi, 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 45. maddesinin (2) numaralı fıkrası, 50. ve 66. maddeleri.\n* 9/1/2013 tarihli ve 6384 sayılı Tazminat Komisyonunun Görevleri ile Çalışma Usul ve Esasları Hakkında Kanun'un (7499 sayılı Kanun'la eklenen) 5/A maddesi ve geçici 3. maddesi. [2, 4, 3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/67228. [1]\n\n### Karar Tarihi\n10/2/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

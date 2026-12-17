@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/28857",
+ "karar_dosyasi": "kararlar/2026/2021-28857.md",
+ "kaynak_sha256": "0b41a0de6cd4cb435f62ddcc3b830d008ac4b3d3ef419cf45cd5310e5515917b",
+ "karar_tarihi": "2026-09-02",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; bir yol çalışmasında patlayıcı madde kullanılması nedeniyle meydana gelen yaralanma olayı ve bu olaya ilişkin açılan tazminat davasının yargı yolu, husumet ve zamanaşımı gerekçeleriyle kısmen reddedilmesidir. [1] Başvurucu bu nedenlerle mahkemeye erişim ve yaşam hakkının; yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiğini ileri sürmüştür. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirmeler neticesinde oybirliğiyle şu hüküm ve sonuçlara varılmıştır:\n*   **Mahkemeye Erişim Hakkı Yönünden:** \n    *   Tazminat davasının yargı yolunun caiz olmaması ve husumet yokluğu nedeniyle reddedilmesi yönünden yapılan başvuru, açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez** bulunmuştur. [6]\n    *   Tazminat davasının ıslaha konu edilen kısmının zamanaşımı gerekçesiyle reddedilmesi yönünden yapılan başvuru **kabul edilebilir** bulunmuş ve Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **ihlal edildiğine** karar verilmiştir. [6]\n*   **Makul Sürede Yargılanma Hakkı Yönünden:** Başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez** bulunmuştur. [6]\n*   **Yaşam Hakkı Yönünden:** \n    *   Çatalpınar Belediye Başkanlığı ve Belediye Başkanı M.E. yönünden başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez** bulunmuştur. [6]\n    *   Davalı H.K. yönünden ise mahkemeye erişim hakkının ihlali nedeniyle yeniden yargılama yapılacağından, bu aşamada **incelenmesine gerek olmadığına** karar verilmiştir. [6, 8]\n*   **Giderim ve Diğer Hususlar:** \n    *   Kararın bir örneği, ihlalin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere Fatsa 2. Asliye Hukuk Mahkemesine gönderilmiştir. [6]\n    *   Başvurucunun tazminat talepleri reddedilmiştir. [6]\n    *   Toplam 40.487,60 TL yargılama giderinin (487,60 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine karar verilmiştir. [6]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan anayasal ve kanuni maddeler şunlardır:\n*   **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (Adil yargılanma ve mahkemeye erişim hakkı kapsamında), Anayasa'nın 141. maddesinin son fıkrası, Anayasa'nın 148. ve 153. maddeleri. [6, 7, 9, 8]\n*   **Kanun Maddeleri:** \n    *   818 sayılı mülga Borçlar Kanunu'nun 60. maddesi.\n    *   6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n    *   6384 sayılı Kanun (7499 sayılı Kanun ile yapılan değişiklikler dahil). [2, 8, 9]\n\n### Bölüm/Genel Kurul\nBaşvuru, Anayasa Mahkemesi **Birinci Bölüm** tarafından incelenmiş ve karara bağlanmıştır. [1]\n\n### Başvuru No\nBaşvuru numarası **2021/28857**'dir. [1]\n\n### Karar Tarihi\nKarar tarihi **2/9/2026**'dır. [1, 3, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c17",
+  "c12",
+  "c14",
+  "c19",
+  "c21",
+  "c16",
+  "c20",
+  "c18",
+  "c13"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

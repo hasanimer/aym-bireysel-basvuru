@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2018/19594",
+ "karar_dosyasi": "kararlar/2026/2018-19594.md",
+ "kaynak_sha256": "4e162d786aeafb91a2d4a3fda2a959f12da456467e54fad8748b12aa563fe34a",
+ "karar_tarihi": "2026-05-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; ön alım hakkına dayalı tapu iptal ve tescil davasının başında belirlenen ön alım bedelinin (şufa bedelinin), on yılı aşan dava süreci neticesinde aynen ödenmesine karar verilmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasıdır. [1, 2] Başvurucu ayrıca, taşınmazda fiilî taksim bulunduğu hâlde aksi yöndeki bilirkişi raporuna dayanılarak fiilî taksim bulunmadığına karar verilmesinin de hukuka aykırı olduğunu ileri sürmüştür. [1, 2]\n\n### Sonuç\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **İHLAL EDİLMEDİĞİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 5. maddesi\n* Anayasa'nın 35. maddesi\n* Anayasa'nın 46. maddesi\n* 4721 sayılı Türk Medeni Kanunu'nun 732., 733. ve 734. maddeleri [2, 3, 6, 5, 4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2018/19594**. [1]\n\n### Karar Tarihi\n**18/5/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c6",
+  "c4",
+  "c5",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

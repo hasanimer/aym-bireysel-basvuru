@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/5705",
+ "karar_dosyasi": "kararlar/2026/2022-5705.md",
+ "kaynak_sha256": "32581f3c8c692618b6a36ddcb555f30837828014f32966d93b1f9bf994813461",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; gözaltında tutulan şüphelinin fiziksel saldırıya uğraması ve bu olay hakkında etkili bir ceza soruşturması yürütülmemesi nedeniyle insan haysiyetiyle bağdaşmayan muamele yasağının ihlal edildiği iddiasıdır. [4] Başvurucu, gözaltına alındıktan sonra polis aracı içinde sözlü şiddete ve tehdide maruz kaldığını, polis merkezinde ise çay ocağı benzeri bir yerde darp edildiğini, kafasına silah dipçiğiyle vurulduğunu ve gerçeğe aykırı düzenlenen adli muayene raporunun kendisine zorla imzalatılmaya çalışıldığını iddia etmiştir. [4, 5]\n\n### Sonuç\nAnayasa Mahkemesi tarafından aşağıdaki kararlar verilmiştir:\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 17. maddesinin üçüncü fıkrasında güvence altına alınan insan haysiyetiyle bağdaşmayan muamele yasağının maddi ve usul boyutlarının **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden soruşturma yapılmak üzere Adana Cumhuriyet Başsavcılığına (Sor. [3, 5] No: 2020/54535) **gönderilmesine**,\n* Başvurucuya net 75.000 TL manevi tazminat ile 40.000 TL vekâlet ücretinden oluşan yargılama giderinin **ödenmesine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 5. maddesi, 15. maddesi, 17. maddesinin birinci ve üçüncü fıkraları, 148. ve 153. maddeleri. [6, 5, 3]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1, 2]\n\n### Başvuru No\n2022/5705. [1]\n\n### Karar Tarihi\n5/5/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c6",
+  "c2",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

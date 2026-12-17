@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/15664",
+ "karar_dosyasi": "kararlar/2026/2022-15664.md",
+ "kaynak_sha256": "0e66d66b2128818d5247c28e6dc2ec96c8aa9854e3338f00ec896248a6ce1b31",
+ "karar_tarihi": "2026-06-30",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucuların babası olan R.T.nin tutukluyken kanser hastalığı nedeniyle vefat etmesi dolayısıyla yaşam hakkı ile kötü muamele yasağının ihlal edildiği iddialarına ilişkindir. [2] Başvurucular; R.T.nin hayati riske rağmen tahliye edilmediğini, yatarak tedavi görmesi gerekirken her gün hastaneye götürülüp getirildiğini, hayatını tek başına idame ettirememesine rağmen ek bir tedbir alınmadığını, ailesinden uzakta bir infaz kurumuna nakledildiğini, nakillerden aileye bilgi verilmediğini, yargılamanın uzun sürdüğünü, infaz kurumundaki kötü koşullar nedeniyle hayatını kaybettiğini, kamu görevlileri hakkında etkili bir soruşturma yürütülmeden takipsizlik kararı verildiğini ve R.T.nin insan haysiyeti ile bağdaşmayan bir muameleye tabi tutulduğunu ileri sürmüşlerdir. [3]\n\n### Sonuç\nAnayasa Mahkemesi, yaşam hakkı ile kötü muamele yasağının ihlal edildiğine ilişkin iddiaların açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** ve yargılama giderlerinin başvurucular üzerinde **bırakılmasına** oybirliğiyle karar vermiştir. [7]\n\n### Dayanılan Maddeler\n* Anayasa'nın yaşam hakkını güvence altına alan ve kötü muamele yasağını teminat altına alan **17. maddesi**. [3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2022/15664**. [1]\n\n### Karar Tarihi\n**30/6/2026**. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c5",
+  "c3",
+  "c4",
+  "c6",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

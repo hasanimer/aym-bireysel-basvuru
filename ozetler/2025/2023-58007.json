@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2023/58007",
+ "karar_dosyasi": "kararlar/2025/2023-58007.md",
+ "kaynak_sha256": "a1984f9145c3d4142f1be4e93006edf939ed47d0df1a388ec7e6c68079a57015",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru, tutuklama tedbirinin hukuki olmaması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir. [2] Ayrıca başvurucu, örgütlenme hürriyeti kapsamında kalan eylemlerinin tutukluluğuna dayanak kılındığını belirterek kişi hürriyeti ve güvenliği hakkıyla bağlantılı olarak örgütlenme hürriyetinin de ihlal edildiğini ileri sürmüştür. [9]\n\n### Sonuç\n* Tutuklamanın hukuki olmaması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Diğer ihlal iddialarının (örgütlenme hürriyetinin ihlal edildiği iddiası) **İNCELENMESİNE GEREK OLMADIĞINA**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA**,\n* Kararın **OYBİRLİĞİYLE** verildiğine hükmedilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13. ve 19. maddeleri.\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 100. maddesi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [4, 9, 2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2023/58007**. [1]\n\n### Karar Tarihi\n**23/12/2025**. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c9",
+  "c7",
+  "c6",
+  "c5",
+  "c3",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

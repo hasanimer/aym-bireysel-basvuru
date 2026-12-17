@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2018/12568",
+ "karar_dosyasi": "kararlar/2026/2018-12568.md",
+ "kaynak_sha256": "aec7f9c76bef4d08cb92cf6a06443c109bf254e5936d07712fe47c7f3336f3e5",
+ "karar_tarihi": "2026-04-09",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucuların terör örgütüne üye olma suçundan verilen mahkûmiyet kararlarında, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların (özellikle ByLock programının örgütsel iletişimi sağlamak amacıyla kullanıldığına dair iddialar ve itirazlar) karşılanmaması nedeniyle gerekçeli karar hakkının ve Anayasa'da güvence altına alınan diğer hak ve özgürlüklerin ihlal edildiği iddialarına ilişkindir. [1, 3]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde oybirliğiyle şu hükümler kurulmuştur:\n* Adli yardım talebinde bulunan başvurucuların adli yardım taleplerinin **kabulüne**,\n* Kamuya açık belgelerde kimliklerinin gizlenmesini talep eden başvurucuların bu taleplerinin **kabulüne**,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine**,\n* Suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin, gerekçeli karar hakkı ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mahkemelere **gönderilmesine**,\n* Başvurucuların maddi ve manevi tazminat taleplerinin **reddine**,\n* Vekille temsil edilen başvuruculara vekâlet ücreti ile harçların ödenmesine ve gecikme durumunda yasal faiz uygulanmasına karar verilmiştir. [2, 3, 4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (Adil yargılanma hakkı / Gerekçeli karar hakkı), Anayasa'nın 38. maddesi (Suçta ve cezada kanunilik ilkesi), Anayasa'nın 148. ve 153. maddeleri. [2, 3, 4]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2018/12568. [1]\n\n### Karar Tarihi\n9/4/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

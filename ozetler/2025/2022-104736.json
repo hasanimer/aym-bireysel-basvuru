@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/104736",
+ "karar_dosyasi": "kararlar/2025/2022-104736.md",
+ "kaynak_sha256": "782f8bf10464b311cbdfe4a065950ad429b4157f70d99fb5b0edee328d40d439",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvurucuların bedelini ödeyerek satın aldıkları ateşli silahların ruhsatlarının iptal edilmesi ve herhangi bir giderim yolu, tazminat veya üçüncü kişilere devir imkânı tanınmaksızın doğrudan mülkiyetinin kamuya geçirilmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasıdır. [1, 2]\n\n### Sonuç\n* Başvuruların birleştirilmesine,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine,\n* Diğer ihlal iddialarının (gerekçeli karar hakkı ile suçta ve cezada kanunilik ilkesi) incelenmesine gerek olmadığına,\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mahkemelere gönderilmesine,\n* Başvurucuların tazminat taleplerinin reddine,\n* Belirlenen harç ve vekalet ücretlerinin başvuruculara ödenmesine, ödemede gecikme olması halinde yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [3, 2]\n\n### Dayanılan maddeler\n* Anayasa'nın 35. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri\n* 12/4/1991 tarihli ve 3713 sayılı Terörle Mücadele Kanunu’nun ek 4. maddesi\n* 25/7/2018 tarihli ve 7145 sayılı Kanun'un 12. maddesi [2, 3, 1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2022/104736. [1]\n\n### Karar tarihi\n24/12/2025. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

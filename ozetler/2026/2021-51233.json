@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/51233",
+ "karar_dosyasi": "kararlar/2026/2021-51233.md",
+ "kaynak_sha256": "f0054f1368dba12d189d3142cf6f3d158e140521b58280611c791867b9b7ef93",
+ "karar_tarihi": "2026-09-16",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; kamu kurumlarında açılan sınavlarda başarılı olan veya ataması yapıldıktan sonra güvenlik soruşturması ve arşiv araştırması olumsuz sonuçlandığı gerekçesiyle atamaları yapılmayan ya da atamaları iptal edilen başvurucuların, kişisel verilerinin güvenlik soruşturması ve arşiv araştırmasına esas alınması nedeniyle kişisel verilerin korunmasını isteme hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucuların adli yardım taleplerinin **KABULÜNE**,\n* Başvurucuların kamuya açık belgelerde kimliklerinin gizli tutulması talebinin **KABULÜNE**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Kişisel verilerin korunmasını isteme hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa’nın 20. maddesinde güvence altına alınan kişisel verilerin korunmasını isteme hakkının **İHLAL EDİLDİĞİNE**,\n* Diğer ihlal iddialarının **İNCELENMESİNE GEREK OLMADIĞINA**,\n* Kararın bir örneğinin yeniden yargılama yapılmak üzere ilgili mahkemelere **GÖNDERİLMESİNE**,\n* Başvurucuların tazminat taleplerinin **REDDİNE**,\n* Yargılama giderleri ve vekalet ücretlerinin başvuruculara **ÖDENMESİNE**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [2, 3, 4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13., 20., 128., 148. ve 153. maddeleri. [2, 4]\n* **Kanun Maddeleri:** \n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun’un 50. ve 66. maddeleri.\n  * 6384 sayılı Kanun'un geçici 2. maddesi (7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik çerçevesinde). [2]\n  * Mülga 4045 sayılı Güvenlik Soruşturması, Bazı Nedenlerle Görevlerine Son Verilen Kamu Personeli ile Kamu Görevine Alınmayanların Haklarının Geri Verilmesine ve 1402 Numaralı Sıkıyönetim Kanununda Değişiklik Yapılmasına İlişkin Kanun.\n  * 657 sayılı Kanun’un 48. maddesinin birinci fıkrasının (A) bendinin (8) numaralı alt bendi (7070 sayılı Kanun'un 60. maddesi ile eklenen).\n  * 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu. [4, 5]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/51233. [1]\n\n### Karar Tarihi\n16/9/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

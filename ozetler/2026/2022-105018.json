@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/105018",
+ "karar_dosyasi": "kararlar/2026/2022-105018.md",
+ "kaynak_sha256": "7dc4712881806b5601af7c42439964bffcb5570cc5807ef77dadaee920ffe4a7",
+ "karar_tarihi": "2026-09-24",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Yalnızca belirtilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; terör örgütü üyeliği suçuyla ilgili olarak yapılan yargısal yorumların öngörülebilir olmaması ve mahkûmiyet kararında esas olarak suç oluşturmayan bazı eylemlere de dayanılması nedeniyle suçta ve cezada kanunilik ilkesinin ihlal edildiği iddiasına ilişkindir. [2] Ayrıca başvurucunun soruşturma ve kovuşturma evrelerindeki işlemler nedeniyle gerekçeli karar hakkı, silahların eşitliği, çelişmeli yargılama ilkesi, özel hayata saygı hakkı ile kişisel verilerin korunmasını isteme hakkı gibi diğer temel haklarının ihlal edildiğine dair şikâyetleri de uyuşmazlık kapsamındadır. [2, 4, 6]\n\n### Sonuç\n* Suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Anayasa'nın 38. maddesinde güvence altına alınan suçta ve cezada kanunilik ilkesinin **İHLAL EDİLMEDİĞİNE**,\n* Başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 38. maddesi\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası\n* 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanunu'nun 2. maddesi [3, 4, 5, 8]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/105018. [1]\n\n### Karar Tarihi\n24/9/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c10",
+  "c11",
+  "c8",
+  "c6",
+  "c3",
+  "c7",
+  "c5",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

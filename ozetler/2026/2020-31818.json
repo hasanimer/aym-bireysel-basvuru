@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2020/31818",
+ "karar_dosyasi": "kararlar/2026/2020-31818.md",
+ "kaynak_sha256": "6ba2f9195aecd821ebd939fb2712d2d31bd5ef2440e14db73752169857c5b60c",
+ "karar_tarihi": "2026-09-16",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvurucunun, WhatsApp adlı mesajlaşma programını kullanarak yaptığı yazışmaların işveren tarafından incelenmesi ve bu yazışmalar gerekçe gösterilerek iş akdinin feshedilmesi nedeniyle kişisel verilerin korunmasını isteme hakkı ile haberleşme hürriyetinin ihlal edildiği iddialarıdır. [4]\n\n**Sonuç**\n* Kişisel verilerin korunmasını isteme hakkı ile haberleşme hürriyetinin ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa'nın 20. maddesinde güvence altına alınan kişisel verilerin korunmasını isteme hakkı ile Anayasa'nın 22. maddesinde güvence altına alınan haberleşme hürriyetinin **İHLAL EDİLMEDİĞİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa’nın 20. maddesi\n* Anayasa’nın 22. maddesi\n* 4857 sayılı İş Kanunu'nun 18. maddesi\n* 4857 sayılı İş Kanunu'nun 25. maddesi [3, 5, 2, 4]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2020/31818. [1]\n\n**Karar Tarihi**\n* 16/9/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c7",
+  "c2",
+  "c6",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

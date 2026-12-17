@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2021/42825",
+ "karar_dosyasi": "kararlar/2026/2021-42825.md",
+ "kaynak_sha256": "c14e6f9efb158fa7fcad72cdb457081f4c9f8fcd035077beadb8ad02655b1fb8",
+ "karar_tarihi": "2026-07-01",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Belirtilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; kesinleşen mahkeme kararının icra edilmemesi nedeniyle kararın icrası hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu, lehine verilen kesinleşmiş yargı kararının idare tarafından süresi içinde uygulanmadığını ve bu durumun adil yargılanma hakkı kapsamındaki kararın icrası hakkını ihlal ettiğini ileri sürmüştür. [3, 4]\n\n### Sonuç\nKararın icrası hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** ve yargılama giderlerinin başvurucu üzerinde bırakılmasına **oybirliğiyle** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (hak arama özgürlüğü ve adil yargılanma hakkı) ve Anayasa'nın 138. maddesi (mahkeme kararlarına uyma zorunluluğu). [3]\n* **Kanun Maddeleri:** 2577 sayılı İdari Yargılama Usulü Kanunu'nun 28. maddesi ve 6384 sayılı Tazminat Komisyonunun Görevleri ile Çalışma Usul ve Esasları Hakkında Kanun'un geçici 2. maddesi (7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik dahil). [4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/42825**. [1]\n\n### Karar Tarihi\n**1/7/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

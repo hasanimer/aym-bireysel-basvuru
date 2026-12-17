@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2023/54151",
+ "karar_dosyasi": "kararlar/2025/2023-54151.md",
+ "kaynak_sha256": "e4af149dcc0f46c180baf193f41e5b7b61ed49bca5c4c018a1bbdb626cc2d050",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kamu kurumlarından olan alacağın değer kaybına uğratılması veya uğratılarak ödenmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\n* Başvurucuların mülkiyet hakkının ihlal edildiğine ilişkin iddiasının kabul edilebilir olduğuna oybirliğiyle karar verilmiştir. [2]\n* Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine oybirliğiyle karar verilmiştir. [1, 2]\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili Asliye Hukuk Mahkemelerine gönderilmesine karar verilmiştir. [2]\n* Başvurucuların tazminat taleplerinin reddine karar verilmiştir. [2]\n* Belirlenen yargılama giderlerinin başvuruculara müştereken ödenmesine ve ödemede gecikme olması halinde yasal faiz uygulanmasına karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi (Mülkiyet hakkı)\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri [1, 2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/54151** (2023/74282 sayılı başvuru, konu yönünden irtibatı nedeniyle bu başvuru ile birleştirilmiştir). [1]\n\n### Karar Tarihi\n**24/12/2025**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

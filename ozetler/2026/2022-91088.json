@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/91088",
+ "karar_dosyasi": "kararlar/2026/2022-91088.md",
+ "kaynak_sha256": "26ce0124a331117370306d21ebc5b278677f34ecfd18a94bb78662486647614a",
+ "karar_tarihi": "2026-05-20",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru; idari para cezasının iptal edilmesi talebiyle sulh ceza hâkimliğine yapılan başvuruda, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların (prefinansman kredisine dönüşen döviz tutarının istisna sınırları içinde kaldığı yönündeki itirazların) karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [3, 7]\n\n### Sonuç\n* Kamuya açık belgelerde başvurucunun kimliğinin gizli tutulması talebinin **kabulüne**,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine**,\n* Adil yargılanma hakkı ile suçta ve cezada kanunilik ilkesine yönelik ihlal iddialarının incelenmesine gerek olmadığına,\n* Kararın bir örneğinin gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İstanbul Anadolu 2. [4] Sulh Ceza Hâkimliğine **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* Toplam 40.664,10 TL yargılama giderinin başvurucuya **ödenmesine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan maddeler\n* Anayasa'nın 2. maddesi, 13. maddesi, 36. maddesi, 38. maddesi, 148. ve 153. maddeleri.\n* 20/2/1930 tarihli ve 1567 sayılı Türk Parasının Kıymetini Koruma Hakkında Kanun'un 3. maddesinin birinci fıkrası.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 5237 sayılı Türk Ceza Kanunu'nun 7. maddesinin (2) numaralı fıkrası.\n* 5326 sayılı Kabahatler Kanunu'nun 5. maddesinin (1) numaralı fıkrası. [9, 10, 4, 5, 6, 8, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2022/91088. [1]\n\n### Karar tarihi\n20/5/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c8",
+  "c7",
+  "c5",
+  "c6",
+  "c9",
+  "c12",
+  "c10"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

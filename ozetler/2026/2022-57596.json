@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/57596",
+ "karar_dosyasi": "kararlar/2026/2022-57596.md",
+ "kaynak_sha256": "a537688526601bb27bae0a33af58fc65a135904b013075568edfc9dc9eba93d6",
+ "karar_tarihi": "2026-04-08",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıdadır:\n\n### Başvurunun Konusu\nBaşvuru, karar sonucunu etkileyecek nitelikteki esaslı iddiaların kararda karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [2] Ayrıca başvurucunun soruşturma ve kovuşturma evrelerinde gerçekleştirilen işlemler nedeniyle başka temel haklarının ihlal edildiğine ilişkin şikâyetleri de bulunmaktadır. [2]\n\n### Sonuç\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir** olduğuna oybirliğiyle karar verilmiştir. [3]\n* Diğer ihlal iddialarının (makul sürede yargılanma hakkı, suçta ve cezada kanunilik ilkesi, müdafi yardımından yararlanma hakkı, yargılamanın sonucu itibarıyla adil olmadığı iddiası, silahların eşitliği ve çelişmeli yargılama ilkeleri) kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez** olduğuna oybirliğiyle karar verilmiştir. [3]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edilmediğine** oybirliğiyle karar verilmiştir. [3]\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 141. maddesi\n* 5237 sayılı Türk Ceza Kanunu'nun (TCK) 39/2-c maddesi\n* 5237 sayılı Türk Ceza Kanunu'nun (TCK) 309. maddesi\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun (CMK) 302/2. maddesi [3, 8, 10, 5, 9]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi İkinci Bölüm. [1]\n\n### Başvuru No\n2022/57596. [1]\n\n### Karar Tarihi\n8/4/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c11",
+  "c3",
+  "c7",
+  "c5",
+  "c6",
+  "c9",
+  "c8",
+  "c10"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

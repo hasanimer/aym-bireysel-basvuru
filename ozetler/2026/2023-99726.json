@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2023/99726",
+ "karar_dosyasi": "kararlar/2026/2023-99726.md",
+ "kaynak_sha256": "c8b7389ded99c2e7c1c567dbc06c2897eadc490c1d82775f9beffbb324f4f5ab",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru, denetimli serbestlik yükümlülüklerine uyulmaması neticesinde başvurucunun açık ceza infaz kurumuna gönderilme kararı verilmesi nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir. [3] Başvurucu; yurt dışındaki kurulu düzeni ve yaşam koşulları nedeniyle kendisine yüklenen yükümlülükleri yerine getirmesinin fiilen imkânsız olduğunu, bu yükümlülüklerin revize edilmesi talebinin reddedildiğini, zorla çalıştırma yasağının, yerleşme ve seyahat hürriyetinin ile adil yargılanma hakkının ihlal edildiğini ileri sürmüştür. [3, 5] Anayasa Mahkemesi, başvurucunun tüm şikâyetlerini bir bütün olarak kişi hürriyeti ve güvenliği hakkı kapsamında incelemiştir. [5]\n\n**Sonuç**\n* Başvurunun açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle karar verilmiştir. [4]\n* Adli yardım talebi kabul edilen başvurucunun, yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** karar verilmiştir. [4]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 19. maddesi\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası [5, 4]\n\n**Bölüm/Genel Kurul**\nBirinci Bölüm. [1]\n\n**Başvuru No**\n2023/99726. [1]\n\n**Karar Tarihi**\n22/7/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c5",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/76842",
+ "karar_dosyasi": "kararlar/2026/2023-76842.md",
+ "kaynak_sha256": "dd666055fd712594ae907ce19750ba35a8311e2ff108ba30ae6ed067e8a53516",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; ulusal bir gazetede yayımlanan bir haberin başvurucunun şeref ve itibarını zedelediği iddiasıyla açılan manevi tazminat davasında, görevsizlik kararı sonrasında arabuluculuk anlaşamama tutanağının süresinde sunulmasına rağmen davanın dava şartı yokluğu gerekçesiyle usulden reddedilmesidir. [1, 2, 8, 10] Bu doğrultuda uyuşmazlığın özü, başvurucunun şeref ve itibarının korunması hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasına ilişkindir. [1, 4]\n\n### Sonuç\nAnayasa Mahkemesi oybirliğiyle şu sonuçlara varmıştır:\n* Şeref ve itibarın korunması hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 17. maddesiyle bağlantılı olarak 40. maddesinde güvence altına alınan etkili başvuru hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere **İstanbul 21. [3, 4] Asliye Ticaret Mahkemesine gönderilmesine**,\n* Başvurucuya net **50.000 TL manevi tazminat** ile toplam **42.220,60 TL yargılama giderinin ödenmesine** karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 17. maddesi (Kişinin dokunulmazlığı, maddi ve manevi varlığı) ve 40. maddesi (Temel hak ve hürriyetlerin korunması / Etkili başvuru hakkı). [3, 4] Ayrıca giderim bölümünde Anayasa'nın 148. ve 153. maddelerine dayanılmıştır. [3]\n* **Kanun Maddeleri:** 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/76842. [1]\n\n### Karar Tarihi\n22/7/2026. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c9",
+  "c12",
+  "c10",
+  "c6",
+  "c7",
+  "c4",
+  "c3",
+  "c11",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

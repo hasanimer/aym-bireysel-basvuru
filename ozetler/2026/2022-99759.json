@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/99759",
+ "karar_dosyasi": "kararlar/2026/2022-99759.md",
+ "kaynak_sha256": "3d18100ff133ba0abe2f4d794ab11f60f500b4f8394506ed42255b17e10d50b8",
+ "karar_tarihi": "2026-09-02",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Sunulan karar metnine dayanarak başvurunun detayları aşağıda başlıklar halinde belirtilmiştir:\n\n### Uyuşmazlık Konusu\nBaşvuru, devletin denetim ve gözetimi altındaki özel bir bakımevinde bulunan engelli bir bireyin ihmal sonucu ölümü hakkında etkili bir ceza soruşturması yürütülmemesi nedeniyle yaşam hakkının usul boyutunun ihlal edildiği iddiasına ilişkindir. [4, 5]\n\n### Sonuç\n* Yaşam hakkının usul boyutunun ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\nKarar metninde başvurucunun iddiaları kapsamında **Anayasa'nın yaşam hakkı ve adil yargılanma hakkı** ile ilgili maddelerine dayanılmıştır. [5]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1, 7]\n\n### Başvuru No\n2022/99759. [1]\n\n### Karar Tarihi\n2/9/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c5",
+  "c2",
+  "c4",
+  "c6",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

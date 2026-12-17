@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/55523",
+ "karar_dosyasi": "kararlar/2026/2021-55523.md",
+ "kaynak_sha256": "9857faa9c8500bda3bba8d782e8ea22ab2cb92eb09df23e5fba86271f9434c79",
+ "karar_tarihi": "2026-02-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Uyuşmazlık Konusu**\nKamu makamları tarafından öngörülebilir ve önlenebilir nitelikteki canlı bomba saldırısı sonucu meydana gelen ölüm ve bu olaydan doğan zararların tazmini talebiyle açılan davanın kısmen reddedilmesi nedeniyle yaşam hakkının ihlal edildiği iddiasıdır. [1]\n\n**Sonuç**\nAnayasa Mahkemesi tarafından başvurunun **DÜŞMESİNE** ve yargılama giderlerinin başvurucular üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [4]\n\n**Dayanılan Maddeler**\n*   Anayasa'nın 17. maddesi\n*   Anayasa Mahkemesi İçtüzüğü'nün 80. maddesinin (1) numaralı fıkrasının (ç) bendi\n*   2577 sayılı İdari Yargılama Usulü Kanunu'nun 13. maddesi\n*   5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun'un 9. maddesi\n*   Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik'in 21. maddesi [4, 3, 5]\n\n**Bölüm/Genel Kurul**\nİkinci Bölüm. [2]\n\n**Başvuru No**\n2021/55523. [2]\n\n**Karar Tarihi**\n18/2/2026. [2, 4]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c4",
+  "c5",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

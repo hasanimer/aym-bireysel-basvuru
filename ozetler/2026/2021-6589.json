@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2021/6589",
+ "karar_dosyasi": "kararlar/2026/2021-6589.md",
+ "kaynak_sha256": "f9219d0a51c4a1df081dc492681449d80224ae389a6820f420d5b47659bf66ef",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; başvurucunun maddi tazminat talebi miktarının artırılmasına ilişkin dilekçesi dikkate alınmadan karar verilmesi ve istinaf kararının kesin olması nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [2] Ayrıca başvurucu; bilirkişi incelemesi yaptırılmaması, ara kararı üzerine davalı idare tarafından gönderilen cevap ve eklerinin kendisine tebliğ edilmemesi nedeniyle silahların eşitliği ve çelişmeli yargılama ilkelerinin, idarenin kusurundan kaynaklandığını ileri sürdüğü maddi zararların yalnızca bir kısmının tazmin edilmesi nedeniyle de mülkiyet hakkının ihlal edildiğini iddia etmiştir. [4]\n\n### Sonuç\nAnayasa Mahkemesi Birinci Bölümü tarafından oybirliğiyle;\n* Başvurunun incelenmesinin sürdürülmesini haklı kılan bir neden kalmaması nedeniyle **DÜŞMESİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun’un 48. maddesinin (5) numaralı fıkrası. [4]\n* Anayasa Mahkemesi İçtüzüğü'nün 80. maddesinin (1) numaralı fıkrasının (ç) bendi. [4]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/6589. [1]\n\n### Karar Tarihi\n6/5/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

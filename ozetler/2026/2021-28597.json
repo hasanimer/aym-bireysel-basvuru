@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2021/28597",
+ "karar_dosyasi": "kararlar/2026/2021-28597.md",
+ "kaynak_sha256": "49ad365ce599c1b3bb569d7cdd1819517a82458ee1261b690c80569fad151b5c",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak başvurunun detayları aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvurunun konusu; işverenle güven ilişkisinin bozulduğu gerekçesiyle iş sözleşmesinin feshedilmesi üzerine açılan işe iade davasında, sonuca etkili iddianın kararda karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasıdır. [3]\n\n**Sonuç**\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının ihlal edildiğine oy çokluğuyla karar verilmiştir. [2]\n* Diğer ihlal iddiasının (masumiyet karinesi) incelenmesine gerek olmadığına oybirliğiyle karar verilmiştir. [2, 7]\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere İstanbul 17. İş Mahkemesine (E.2018/881, K.2020/466) gönderilmesine karar verilmiştir. [2]\n* Başvurucunun tazminat talebinin reddine karar verilmiştir. [2]\n* Toplam 40.487,60 TL yargılama giderinin (487,60 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36. maddesi. [2, 5, 7]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/28597. [1]\n\n**Karar Tarihi**\n* 5/5/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c2",
+  "c3",
+  "c4",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

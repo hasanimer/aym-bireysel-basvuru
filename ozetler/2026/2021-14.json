@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/14",
+ "karar_dosyasi": "kararlar/2026/2021-14.md",
+ "kaynak_sha256": "269dc7af2b72fb77e6f1626af8a18555e1b3c227d397848b1da570cb92747a6c",
+ "karar_tarihi": "2026-01-28",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, yargılama sürecinde parasal haklardan (iş sonu tazminatından) mahrum kalınması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1, 2]\n\n### Sonuç\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına karar verilmiştir. [2]\n* Başvurucunun makul sürede yargılanma hakkının ve eşitlik ilkesinin ihlal edildiği iddiaları ise daha önce Komisyon tarafından kabul edilemez bulunmuştur. [1]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun’un 47. maddesinin (3) numaralı fıkrası ile 48. maddesinin (1) ve (2) numaralı fıkraları. [3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/14. [1]\n\n### Karar Tarihi\n28/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

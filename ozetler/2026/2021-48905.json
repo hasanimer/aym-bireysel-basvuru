@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/48905",
+ "karar_dosyasi": "kararlar/2026/2021-48905.md",
+ "kaynak_sha256": "633051a9634df78a7c8c06ff7ee9c5497049922197e980ed7a7015dd4f9a816c",
+ "karar_tarihi": "2026-02-19",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Kamu kurum ve kuruluşlarında özel güvenlik görevlisi olanların sendika kurma haklarının bulunmadığına dair işlemin iptali talebiyle açılan davanın reddedilmesi nedeniyle sendika hakkının ihlal edildiği iddiası. [1]\n* Yargılamanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddiası. [1]\n\n**Sonuç**\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın, başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [2]\n* Sendika hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere kararın bir örneğinin Diyarbakır 3. İdare Mahkemesine gönderilmesine karar verilmiştir. [5]\n* Başvurucunun talebine bağlı kalınarak net **50.000 TL manevi tazminat** ödenmesine karar verilmiştir. [4]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 51. maddesi (Sendika hakkı ile ilgili). [6]\n* Anayasa'nın 90. maddesinin son fıkrası. [4]\n* Anayasa'nın 148. maddesi (Bireysel başvuru ve hak ihlallerini giderme yetkisi ile ilgili). [3, 4, 6]\n* Anayasa'nın 152. maddesi (Anayasaya aykırılığın diğer mahkemelerde ileri sürülmesi / itiraz başvurusu). [4, 5, 6, 7]\n* Anayasa'nın 153. maddesi.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 9/1/2013 tarihli ve 6384 sayılı Kanun'un geçici 2. maddesi (7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik kapsamında).\n* 10/6/2004 tarihli ve 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun.\n* 25/6/2001 tarihli ve 4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 15. maddesinin birinci fıkrasının (j) bendi. [3, 4, 6, 2, 1]\n\n**Bölüm/Genel Kurul**\n* Genel Kurul. [1]\n\n**Başvuru No**\n* 2021/48905. [1]\n\n**Karar Tarihi**\n* 19/2/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c13",
+  "c14",
+  "c23",
+  "c16",
+  "c21",
+  "c22",
+  "c17",
+  "c19"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

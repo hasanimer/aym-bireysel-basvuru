@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2023/95766",
+ "karar_dosyasi": "kararlar/2026/2023-95766.md",
+ "kaynak_sha256": "fe12ced9d6b4d7f56405c8769c4b12e113050d0ed931a8b25b216537c58094a6",
+ "karar_tarihi": "2026-09-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; haksız fiilden kaynaklanan tazminat davalarında ihtiyati haciz kararı verilmesi ve ihtiyati haczin uzun süredir devam etmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiası ile yargılamanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde şu hüküm ve sonuçlara varılmıştır:\n* Başvuruların birleştirilmesine,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* 2023/103872 ve 2023/103900 numaralı bireysel başvurular yönünden makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edilmediğine,\n* Adli yardım talebi kabul edilen başvurucuların yargılama giderlerini ödemekten tamamen muaf tutulmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi.\n* 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanunu'nun 257. ve 264. maddeleri.\n* 12/4/1991 tarihli ve 3713 sayılı Terörle Mücadele Kanunu'nun 20/A maddesi.\n* 9/1/2013 tarihli ve 6384 sayılı Tazminat Komisyonunun Görevleri ile Çalışma Usul ve Esasları Hakkında Kanun'un 5/A maddesi ve geçici 3. maddesi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası. [3, 2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/95766 (Bu başvuru ile birleştirilen diğer başvuru numaraları: 2023/97051, 2023/98770, 2023/98804, 2023/99202, 2023/99340, 2023/99360, 2023/99244, 2023/100011, 2023/103297, 2023/103872, 2023/103900, 2023/103611, 2023/104302, 2023/105726). [1, 6]\n\n### Karar Tarihi\n22/9/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c7",
+  "c5",
+  "c3",
+  "c4",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

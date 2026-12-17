@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/12001",
+ "karar_dosyasi": "kararlar/2026/2021-12001.md",
+ "kaynak_sha256": "f9a45eabf10eee3209f3bdcd81d42debf920bd5719873462f18e7795a0b7577d",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Kamulaştırmada yasal faiz bedeli ödemesinin kararın kesinleşmesi sonrasına bırakılması,\n* Kamulaştırma bedelinin enflasyon karşısında değer kaybına uğratılması,\n* Yargılamanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edilmesi,\n* Mahkeme kararlarının icra edilmemesi,\n* Aleyhe vekâlet ücretine hükmedilmesi. [1]\n\n**Sonuç**\n* Kamulaştırmada yasal faiz bedeli ödemesinin kararın kesinleşmesi sonrasına bırakılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna ve mülkiyet hakkının **İHLAL EDİLDİĞİNE**,\n* Kamulaştırma bedelinin değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna ve mülkiyet hakkının **İHLAL EDİLDİĞİNE**,\n* 2022/36035 numaralı başvuruda aleyhe vekâlet ücretine hükmedilmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna ve mülkiyet hakkının **İHLAL EDİLDİĞİNE**,\n* Mahkeme kararlarının icra edilmemesine ve makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddiaların başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Başvuruların **BİRLEŞTİRİLMESİNE**,\n* 2022/36035 numaralı başvurudaki adli yardım talebinin **KABULÜNE**,\n* Kararın bir örneğinin mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mercilere **GÖNDERİLMESİNE**,\n* Başvurucuların tazminat taleplerinin **REDDİNE**,\n* Belirlenen harç ve vekâlet ücretlerinin başvuruculara **ÖDENMESİNE** oybirliğiyle karar verilmiştir. [4]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri,\n* 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesi,\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri,\n* 6384 sayılı Avrupa İnsan Hakları Mahkemesine Yapılmış Bazı Başvuruların Tazminat Ödenmek Suretiyle Çözümüne Dair Kanun'un geçici 2. maddesi. [4, 7, 1, 5, 3]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/12001 (2021/12004, 2021/25797, 2022/13415, 2022/24962 ve 2022/36035 numaralı başvurular ile birleştirilmiştir). [1, 3]\n\n**Karar Tarihi**\n* 17/6/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c9",
+  "c10",
+  "c2",
+  "c6",
+  "c4",
+  "c7",
+  "c8",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

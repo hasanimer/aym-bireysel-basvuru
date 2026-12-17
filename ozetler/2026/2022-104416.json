@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/104416",
+ "karar_dosyasi": "kararlar/2026/2022-104416.md",
+ "kaynak_sha256": "34eac9e58383a6824771d24ad39978420dcdfa507838f5008df97954e319eb28",
+ "karar_tarihi": "2026-02-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; ceza infaz kurumu tarafından verilen disiplin cezasına (hücreye koyma cezası) karşı yapılan şikâyette, uyuşmazlığın esasına etkili iddiaların (özellikle cep telefonu kullanımının yasak olduğuna dair usulüne uygun bildirim yapılmadığı yönündeki esaslı iddiaların) ilgili ve yeterli gerekçeyle karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [2, 5, 6]\n\n### Sonuç\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **İHLAL EDİLDİĞİNE**,\n* Diğer ihlal iddialarının (eşitlik ilkesi ve bilgi edinme hakkı) **İNCELENMESİNE GEREK OLMADIĞINA**,\n* Kararın bir örneğinin gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Kahramanmaraş 1. [3, 6] İnfaz Hâkimliğine **GÖNDERİLMESİNE**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE**,\n* Kararın **OYBİRLİĞİYLE** verildiğine hükmedilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. [3, 5, 6], 148. ve 153. maddeleri. [3]\n* **Kanun Maddeleri:** \n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 22. [3, 6], 37. ve 44. maddesinin (3) numaralı fıkrasının (g) bendi. [2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/104416**. [1]\n\n### Karar Tarihi\n**11/2/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c6",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

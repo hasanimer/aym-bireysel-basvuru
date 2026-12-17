@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2021/42538",
+ "karar_dosyasi": "kararlar/2026/2021-42538.md",
+ "kaynak_sha256": "ade1574379a1c4148880e1757c9ff2f27b8e4ce5ee8168ca4ac9470fa112236f",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucu adına düzenlenen engelli sağlık kurulu raporuna istinaden yararlandığı özel tüketim vergisi (ÖTV) istisnası kapsamında aldığı taşıt nedeniyle, söz konusu raporun hastane arşiv ve Ulusal Veri Bankası kayıtlarında bulunamadığı gerekçesiyle adına tahakkuk ettirilen bir kat vergi ziyaı cezalı özel tüketim vergisi (ÖTV) ve katma değer vergisinin (KDV) iptali talebiyle açılan davaların reddedilmesidir. [2, 3] Başvurucu, bu davaların reddedilmesi nedeniyle adil yargılanma hakkı kapsamındaki hakkaniyete uygun yargılanma hakkının ihlal edildiğini ileri sürmüştür. [3, 5]\n\n### Sonuç\n* Başvuruların **birleştirilmesine**,\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki hakkaniyete uygun yargılanma hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, hakkaniyete uygun yargılanma hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Diyarbakır Vergi Mahkemesine (E.2019/1169, K.2020/1102; E.2019/1171, K.2020/1105) **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* Toplam 40.975,20 TL yargılama giderinin başvurucuya **ödenmesine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [4, 5, 6]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri\n* 6/6/2002 tarihli ve 4760 sayılı Özel Tüketim Vergisi Kanunu'un 7. maddesinin ikinci fıkrası [4, 6, 3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/42538 (2021/57660 numaralı başvuru ile birleştirilmiştir). [1, 5]\n\n### Karar Tarihi\n18/6/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c6",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

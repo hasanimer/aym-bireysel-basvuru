@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2024/21397",
+ "karar_dosyasi": "kararlar/2026/2024-21397.md",
+ "kaynak_sha256": "3b6cfb98452bcdaf327900fffab04c72008524d227f23f8c1ddb442391643eae",
+ "karar_tarihi": "2026-01-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "**Başvurunun Konusu**\n* Başvuru, yanıltıcı belgelerle üniversitenin lisans programına kaydolan başvurucunun kaydının iptal edilmesinin eğitim hakkını ihlal ettiği iddiasına ilişkindir. [1]\n\n**İhlal İddiaları**\n* Başvurucu; hangi belgelerin sahte olduğunun açıklanmadığını, sahtecilik suçundan yürütülen adli soruşturmada takipsizlik kararı verildiğini ancak bu evrakın Mahkemece dosyaya getirilmediğini ve bilirkişi incelemesi talebinin karşılanmadığını belirterek adil yargılanma hakkının ihlal edildiğini ileri sürmüştür. [2]\n* Üniversite tarafından tesis edilen ilişik kesme kararının sahte evrak sebebiyle verildiği belirtilmesine rağmen, yargılama makamlarınca farklı gerekçelerle davanın reddedilmesinin gerekçeli karar hakkını ihlal ettiğini iddia etmiştir. [2]\n* Kayıt tarihi itibarıyla yurt dışı öğrenci statüsüyle üniversiteye kaydolma hakkına sahip olduğunu, sonradan yapılan düzenlemelerin kendisine tatbik edilmesi suretiyle bu hakkının elinden alınmasının kazanılmış hakka saygı ilkesini ve eğitim hakkını ihlal ettiğini ileri sürmüştür. [2]\n\n**Hüküm ve Sonuç**\n* Eğitim hakkının ihlal edildiğine ilişkin iddianın KABUL EDİLEBİLİR OLDUĞUNA oybirliğiyle karar verilmiştir. [6]\n* Anayasa’nın 42. maddesinde güvence altına alınan eğitim hakkının İHLAL EDİLMEDİĞİNE oybirliğiyle karar verilmiştir. [6]\n* Yargılama giderlerinin başvurucu üzerinde BIRAKILMASINA oybirliğiyle karar verilmiştir. [6]\n* Kararın bir örneğinin Adalet Bakanlığına GÖNDERİLMESİNE oybirliğiyle karar verilmiştir. [6]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13. maddesi. [8]\n* Anayasa'nın 42. maddesi.\n* 2547 sayılı Yükseköğretim Kanunu'nun 45. maddesinin (f) bendi. [3, 6, 8, 5, 7]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2024/21397. [1]\n\n**Karar Tarihi**\n* 6/1/2026. [1, 2, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c11",
+  "c12",
+  "c15",
+  "c14",
+  "c17",
+  "c10",
+  "c13",
+  "c3",
+  "c16"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

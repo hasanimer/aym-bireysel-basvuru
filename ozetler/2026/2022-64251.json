@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2022/64251",
+ "karar_dosyasi": "kararlar/2026/2022-64251.md",
+ "kaynak_sha256": "0cda196301256734cd5d1231af8fcb041dffa1c6095c9977ad12b96696a8bd58",
+ "karar_tarihi": "2026-01-29",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık konusu\nBaşvuru, başvurucunun sürekli işçi kadrosunda çalıştırılma talebinin reddedilmesi nedeniyle adil yargılanma hakkı ve mülkiyet hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin kabulüne karar verilmiştir. [1]\n* Başvurunun süre aşımı nedeniyle kabul edilemez olduğuna karar verilmiştir.\n* 6100 sayılı Kanun'un 339. maddesinin (2) numaralı fıkrası uyarınca, tahsil edilmesi mağduriyete neden olacağından başvurucunun yargılama giderlerini ödemekten tamamen muaf tutulmasına oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan maddeler\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [1] \n*(Not: Sunulan metinde Anayasa'nın belirli bir maddesine doğrudan atıf yapılmamış, yalnızca \"adil yargılanma hakkı\" ve \"mülkiyet hakkı\" kavramlarına yer verilmiştir). [1]*\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2022/64251. [1]\n\n### Karar tarihi\n29/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/54992",
+ "karar_dosyasi": "kararlar/2026/2022-54992.md",
+ "kaynak_sha256": "43de04f11e7a133be0cd2f096a68d1fdc7c530c44d87d7ac6c15c1f39be8ebc7",
+ "karar_tarihi": "2026-09-15",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; başvurucunun işlettiği büfede saat 22.00'den sonra alkollü içecek satışı yapıldığına dair kolluk görevlilerince düzenlenen tutanağa dayanılarak idari para cezası uygulanması ve bu cezaya karşı yapılan iptal başvurusunun reddedilmesi olayına ilişkindir. [2] Başvurucu, deliller değerlendirilirken kolluk tutanağına aksi ispat edilemeyecek seviyede üstünlük tanınması nedeniyle silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğini ileri sürmüştür. [2]\n\n### Sonuç\n* Silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [4]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki silahların eşitliği ve çelişmeli yargılama ilkelerinin **ihlal edildiğine** oybirliğiyle karar verilmiştir. [4]\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına karar verilmiştir. [4]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere Ankara 1. Sulh Ceza Hâkimliğine gönderilmesine** karar verilmiştir. [4]\n* Başvurucunun tazminat talebinin **reddine** karar verilmiştir. [4]\n* Toplam 40.664,10 TL yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (adil yargılanma hakkı kapsamındaki silahların eşitliği ve çelişmeli yargılama ilkeleri), Anayasa'nın 148. ve 153. maddeleri. [4]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4] \n*(Ayrıca uyuşmazlığın arka planında 4250 sayılı Kanun'un 6. ve 7. maddeleri yer almaktadır). [2]*\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1, 6]\n\n### Başvuru No\n2022/54992. [1]\n\n### Karar Tarihi\n15/9/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c5",
+  "c6",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

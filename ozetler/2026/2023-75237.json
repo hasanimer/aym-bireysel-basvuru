@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2023/75237",
+ "karar_dosyasi": "kararlar/2026/2023-75237.md",
+ "kaynak_sha256": "e1db83a5a9945dae52c999ca642f2a35c379ae90cbedf1efe869709362198532",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurucunun, üniversite hastanesi otoparkında bir siyasi partiye ait bildiri dağıtması nedeniyle hakkında yürütülen disiplin soruşturması sonucunda uyarma cezası ile cezalandırılması ve bu disiplin cezasının iptali istemiyle açtığı davanın reddedilmesi üzerine, verilen disiplin cezasının ifade özgürlüğünü ihlal ettiği iddiasıdır. [1]\n\n### Sonuç\n* Başvurucunun ifade özgürlüğünün ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa’nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* İfade özgürlüğü ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere kararın bir örneğinin **Adana 2. İdare Mahkemesine gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n* Başvurucuya net **50.000 TL manevi tazminat ödenmesine**, maddi tazminat talebi dâhil olmak üzere tazminata ilişkin diğer taleplerin reddine oybirliğiyle karar verilmiştir. [2]\n* Toplam **42.220,60 TL yargılama giderinin** (2.220,60 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 26. maddesi, 148. maddesi ve 153. maddesi. [2, 3]\n* **Kanun Maddeleri:** 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun’un 50. ve 66. maddeleri; 2547 sayılı Yükseköğretim Kanunu'nun 54. maddesi ile 65. maddesinin (a) fıkrasının (9) numaralı bendi. [2, 1]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/75237**. [1]\n\n### Karar Tarihi\n**17/6/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

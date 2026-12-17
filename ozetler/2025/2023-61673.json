@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2023/61673",
+ "karar_dosyasi": "kararlar/2025/2023-61673.md",
+ "kaynak_sha256": "7c16537654f6b438a453fe1ce5e7923345a16572440e9ce9fab24845e1a88230",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kamulaştırma bedelinin değer kaybına uğratılması ve yargılamanın uzun sürmesi nedeniyle mülkiyet hakkı ile adil yargılanma hakkının ihlal edildiği iddialarıdır. [1]\n\n### Sonuç\n* Kamulaştırma bedelinin değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere kararın bir örneğinin ilgili mahkemelere **gönderilmesine**,\n* Başvurucuların tazminat taleplerinin **reddine**,\n* Toplam 41.480,40 TL yargılama giderinin başvuruculara **müştereken ödenmesine** oybirliğiyle karar verilmiştir. [2, 1]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi (Mülkiyet hakkı)\n* Anayasa'nın 148. ve 153. maddeleri\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri\n* 6384 sayılı Kanun'un 5/A maddesi ve geçici 3. maddesi [1, 2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/61673**. [1]\n\n### Karar Tarihi\n**24/12/2025**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

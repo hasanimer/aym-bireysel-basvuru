@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/71476",
+ "karar_dosyasi": "kararlar/2026/2023-71476.md",
+ "kaynak_sha256": "5a91d1145bd5c7d7e8aa2c8d309f6918b2a144ee0024b867efcf848df4d90eed",
+ "karar_tarihi": "2026-01-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlık konusu, sonuç, dayanılan maddeler, bölüm/genel kurul bilgisi, başvuru numarası ve karar tarihi aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvurucunun tutuklama tedbirinin hukuki olmaması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiası,\n* Daha önce yargılamasına başlanan eylemlerle ilgili olarak yeniden soruşturma açılması nedeniyle aynı fiilden dolayı birden fazla yargılanmama veya cezalandırılmama (ne bis in idem) ilkesinin ihlal edildiği iddiası. [2, 8, 5]\n\n**Sonuç**\n* Tutuklamanın hukuki olmaması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Aynı fiilden dolayı birden fazla yargılanmama veya cezalandırılmama ilkesinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 19. maddesinde güvence altına alınan kişi hürriyeti ve güvenliği hakkının **ihlal edildiğine**,\n* Başvurucuya net 250.000 TL manevi tazminat **ödenmesine**, tazminata ilişkin diğer taleplerin **reddine**,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine**,\n* Kararın bir örneğinin bilgi için Ankara 9. [3, 8, 5, 7] Sulh Ceza Hâkimliğine, Ankara Cumhuriyet Başsavcılığına ve Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13. maddesi,\n* Anayasa'nın 19. maddesi (özellikle 19. maddesinin birinci, ikinci ve üçüncü fıkraları),\n* Anayasa'nın 36. maddesi,\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 100. maddesi ve 101. maddesinin (3) numaralı fıkrası. [9, 3, 7, 8, 10, 5, 6]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2023/71476. [1]\n\n**Karar Tarihi**\n* 6/1/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c14",
+  "c3",
+  "c13",
+  "c4",
+  "c12",
+  "c8",
+  "c9",
+  "c10"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

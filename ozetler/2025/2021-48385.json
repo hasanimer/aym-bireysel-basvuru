@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/48385",
+ "karar_dosyasi": "kararlar/2025/2021-48385.md",
+ "kaynak_sha256": "48169d535506c95653ef402ccbc2b8bf980369f8e2f0f34b1bad47e152455cb1",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; açılan kamulaştırmasız el atma davasında başvurucular aleyhine yargılama gideri ve vekâlet ücretine hükmedilmesi nedeniyle mülkiyet hakkının, yargılamanın uzun sürmesi nedeniyle de adil yargılanma hakkının ihlal edildiği iddialarıdır. [1]\n\n### Sonuç\n*   Aleyhe yargılama gideri ve vekâlet ücretine hükmedilmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine oybirliğiyle karar verilmiştir. [1, 2]\n*   Mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere kararın bir örneğinin ilgili mahkemelere gönderilmesine karar verilmiştir. [2]\n*   Başvurucuların tazminat taleplerinin reddine karar verilmiştir. [1, 2]\n*   Toplam 40.487,60 TL yargılama giderinin başvuruculara müştereken ödenmesine hükmedilmiştir. [2]\n*   Adil yargılanma hakkı kapsamındaki makul sürede yargılanma hakkının ihlal edildiği iddiası ise başvuru yollarının tüketilmemesi nedeniyle kabul edilemez bulunmuştur. [1]\n\n### Dayanılan Maddeler\n*   Anayasa'nın 35. maddesi (Mülkiyet hakkı)\n*   Anayasa'nın 148. ve 153. maddeleri\n*   30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri [1, 2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/48385. [1]\n\n### Karar Tarihi\n24/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

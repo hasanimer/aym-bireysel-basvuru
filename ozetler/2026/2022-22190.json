@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/22190",
+ "karar_dosyasi": "kararlar/2026/2022-22190.md",
+ "kaynak_sha256": "b9895426b0381a4691608242d345e58d74546337ef10546474877c0958a4e90e",
+ "karar_tarihi": "2026-04-21",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru, idari mahkeme tarafından verilen iptal kararının Tazminat Komisyonu tarafından icra edilmemesi/yerine getirilmemesi nedeniyle mülkiyet hakkı ile makul sürede yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [1, 3]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir [2, III, A].\n* Başvurunun, başvuru hakkının kötüye kullanılması nedeniyle **reddine** karar verilmiştir [2, III, B].\n* Adli yardım talebi kabul edilen başvurucunun, yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir [2, III, C].\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 51. maddesi. [3]\n* Anayasa Mahkemesi İçtüzüğü'nün 83. maddesi [2, 15; 3, 11].\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası [2, III, C].\n* 17/7/2004 tarihli ve 5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun [1, 2; 2, 15].\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/22190. [1]\n\n### Karar Tarihi\n21/4/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

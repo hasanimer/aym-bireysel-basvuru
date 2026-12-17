@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2020/40106",
+ "karar_dosyasi": "kararlar/2026/2020-40106.md",
+ "kaynak_sha256": "b21f0541e3710c97245827d1c5c58a04ede13fc4dcf4274afd22c0c906022a6f",
+ "karar_tarihi": "2026-04-21",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Başvurunun Konusu**\n* Başvuru, üçüncü kişinin devretmeyi taahhüt ettiği taşınmaz üzerine taraf olmadığı davada konulan ihtiyati tedbir nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**İhlal İddiaları**\n* Başvurucu, taşınmaz üzerine konulan ihtiyati tedbirin kaldırılmaması nedeniyle taşınmazı satamamaktan ve inşaat faaliyetleri nedeniyle kullandığı kredi borçlarının faizini ödemek zorunda kalmaktan yakınarak mülkiyet hakkının ihlal edildiğini ileri sürmüştür. [3]\n\n**Hüküm ve Sonuç**\n* Adli yardım talebinin KABULÜNE,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle KABUL EDİLEMEZ OLDUĞUNA,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten TAMAMEN MUAF TUTULMASINA OYBİRLİĞİYLE karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 35. maddesi,\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası,\n* 22/11/2001 tarihli ve 4721 sayılı Türk Medenî Kanunu'nun 705. maddesinin birinci fıkrası. [3, 2]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2020/40106. [1]\n\n**Karar Tarihi**\n* 21/4/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

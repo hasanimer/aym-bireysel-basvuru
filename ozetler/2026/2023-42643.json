@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/42643",
+ "karar_dosyasi": "kararlar/2026/2023-42643.md",
+ "kaynak_sha256": "aa51b7509ff032c3d718015cbe50750a9217328e726047cb9298d119b0a389ea",
+ "karar_tarihi": "2026-09-02",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n**Başvuru no**\n* 2023/42643. [1]\n\n**Karar tarihi**\n* 2/9/2026. [1]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Uyuşmazlık konusu**\n* Başvuru, terör örgütüne üye olma suçundan verilen mahkûmiyet hükmünde başvurucunun karar sonucunu değiştirebilecek nitelikteki esaslı iddialarının karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [3] Başvurucu ayrıca; yasal saklama süresi geçmiş olan HTS kayıtlarına dayanılarak elde edilen ardışık arama kayıtlarının hukuka aykırı delil olduğunu, bu kayıtların bilirkişi raporlarıyla çeliştiğini, içeriği belirlenemeyen telefon görüşmelerinin suç sayılamayacağını, tanık dinletme ve sorgulama hakkı ile özel hayata saygı hakkının ihlal edildiğini ileri sürerek adil yargılanma hakkının ihlal edildiğini iddia etmiştir. [4, 6]\n\n**Dayanılan maddeler**\n* Anayasa'nın 36. maddesi (Adil yargılanma hakkı kapsamındaki gerekçeli karar hakkı yönünden). [4, 6]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri. [4]\n\n**Sonuç**\n* Başvurucunun adli yardım talebinin KABULÜNE,\n* Kamuya açık belgelerde başvurucunun kimliğinin gizli tutulması talebinin KABULÜNE,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın KABUL EDİLEBİLİR OLDUĞUNA,\n* Adil yargılanma hakkı kapsamındaki tanık dinletme ve sorgulama hakkı ile özel hayata saygı hakkının ihlal edildiğine ilişkin iddiaların başvuru yollarının tüketilmemesi ve kabul edilebilirlik kriterlerini karşılamaması nedenleriyle KABUL EDİLEMEZ OLDUĞUNA,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının İHLAL EDİLDİĞİNE,\n* Diğer ihlal iddialarının İNCELENMESİNE GEREK OLMADIĞINA,\n* Kararın bir örneğinin gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İstanbul 29. [4] Ağır Ceza Mahkemesine GÖNDERİLMESİNE,\n* Başvurucunun manevi tazminat talebinin REDDİNE,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ÖDENMESİNE oybirliğiyle karar verilmiştir. [4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c2",
+  "c12",
+  "c10",
+  "c9",
+  "c11",
+  "c3",
+  "c4",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

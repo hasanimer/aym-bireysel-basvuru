@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/99896",
+ "karar_dosyasi": "kararlar/2025/2022-99896.md",
+ "kaynak_sha256": "b8aab804332f9e7b6a4e98e2c970008c03b8b4198bc2098684764937ab96fddd",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan bilgiler aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; taşınmaz üzerindeki ihtiyati tedbirin uzun sürmesi nedeniyle mülkiyet hakkının, yargılamanın sonucunun adil olmaması nedeniyle hakkaniyete uygun yargılanma hakkının ve temyiz başvurularının gerekçesiz olarak reddedilmesi nedeniyle gerekçeli karar hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir** olduğuna,\n* Diğer ihlal iddialarının (gerekçeli karar hakkı ve hakkaniyete uygun yargılanma hakkı) kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez** olduğuna,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Başvuruculara net 70.000 TL manevi tazminatın müştereken ödenmesine, tazminata ilişkin diğer taleplerin reddine,\n* 664,10 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 40.664,10 TL yargılama giderinin başvuruculara müştereken ödenmesine,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2, 3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi (Mülkiyet hakkı). [2, 3]\n\n### Bölüm/Genel Kurul\n* Birinci Bölüm. [1]\n\n### Başvuru No\n* 2022/99896. [1]\n\n### Karar Tarihi\n* 24/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

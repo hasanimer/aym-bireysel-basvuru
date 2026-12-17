@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/15204",
+ "karar_dosyasi": "kararlar/2026/2021-15204.md",
+ "kaynak_sha256": "c8f226ba07287a8485f55f14da574e97dac9e64295c66e55c8727c69386c46d0",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru no**\n* 2021/15204. [1]\n\n**Karar tarihi**\n* 18/6/2026. [1]\n\n**Uyuşmazlık konusu**\n* Başvuru; güvenlik güçlerinin terörle mücadele kapsamında gerçekleştirdiği operasyon sırasında bir ölüm olayının meydana gelmesi ve bu konuya ilişkin etkili bir soruşturma yürütülmemesi nedeniyle yaşam hakkının ihlal edildiği iddiasına ilişkindir. [4]\n\n**Sonuç**\n* Başvurucu Adem Kameri yönünden yaşam hakkının ihlal edildiğine ilişkin iddianın başvuru hakkının kötüye kullanılması nedeniyle **reddine**,\n* Diğer başvurucular yönünden yaşam hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Avukat Deniz Işık'ın 2.000 TL disiplin para cezası ile **cezalandırılmasına**,\n* Kararın bir örneğinin Van Barosuna **gönderilmesine**,\n* Yargılama giderlerinin başvurucular üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [8]\n\n**Dayanılan maddeler**\n* Anayasa'nın 17. maddesi,\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 51. maddesi,\n* Anayasa Mahkemesi İçtüzüğü'nün 83. maddesi,\n* Türk Ceza Kanunu'nun (TCK) 64. maddesi. [7, 5, 8, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c8",
+  "c2",
+  "c9",
+  "c6",
+  "c10",
+  "c11",
+  "c5",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2020/11675",
+ "karar_dosyasi": "kararlar/2026/2020-11675.md",
+ "kaynak_sha256": "bc7dd1169ac51d5784895794c99b4ff391cfacd6f9e5d96faff7399bb54cdeb3",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; ceza infaz kurumunda tutulan ve açlık grevinde olan bir hükümözlünün sağlık durumuna rağmen tahliye edilmemesi ve rızasına aykırı şekilde zorla tıbbi müdahalede bulunulması nedenleriyle kötü muamele yasağının ihlal edildiği iddialarıdır. [1, 3, 4]\n\n### Sonuç\nBaşvurunun, geçerli bir mazeret gösterilmeksizin belirlenen kesin süre içerisinde gerekli ve temel nitelikteki eksik belgelerin tamamlanmaması nedeniyle **REDDİNE**; yargılama giderlerinin başvurucular üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [3, 5]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 47. maddesi. [4, 5]\n* Anayasa Mahkemesi İçtüzüğü'nin 66. maddesi. [3, 4]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [2]\n\n### Başvuru No\n2020/11675. [2]\n\n### Karar Tarihi\n3/3/2026. [2, 5]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/51426",
+ "karar_dosyasi": "kararlar/2026/2021-51426.md",
+ "kaynak_sha256": "a00c80935e80255ffce7e815b4d1b408d40b6cb169a41b5d90feedd9b66940af",
+ "karar_tarihi": "2026-05-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nUyuşmazlık konusu, Gecekondu Kanunu uyarınca tahsis edilen taşınmazın tahsis kararının iptal edilmesi nedeniyle rayiç bedelinin tahsili amacıyla açılan tazminat davasında, yargılamanın uzun sürmesi sebebiyle makul sürede yargılanma hakkının ihlal edildiği iddiasıdır. [1, 2]\n\n### Sonuç\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan maddeler\n* 775 sayılı Gecekondu Kanunu\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 45. ve 46. maddeleri\n* 6098 sayılı Türk Borçlar Kanunu'nun 183. maddesinin (1) numaralı fıkrası\n* 6384 sayılı Avrupa İnsan Hakları Mahkemesine Yapılmış Bazı Başvuruların Tazminat Ödenmek Suretiyle Çözümüne Dair Kanun'un geçici 2. maddesi (7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik) [1, 2, 3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2021/51426. [1]\n\n### Karar tarihi\n18/5/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

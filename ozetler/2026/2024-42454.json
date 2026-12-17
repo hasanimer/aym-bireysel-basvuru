@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2024/42454",
+ "karar_dosyasi": "kararlar/2026/2024-42454.md",
+ "kaynak_sha256": "851a17c969fc0b181e5233d6aeacaa74b1ec468e85d95171aa20599fc71305f0",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık konusu\nBaşvuru, kamulaştırma bedelinin düşük belirlenmesi ve bu bedelin enflasyon karşısında değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nBaşvurunun süre aşımı nedeniyle kabul edilemez olduğuna ve yargılama giderlerinin başvurucular üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan maddeler\nSunulan karar metninde, başvurunun süre aşımından reddine gerekçe olarak Anayasa Mahkemesinin \"Hüseyin Aşkan\" kararına atıfta bulunulmuş ve otuz günlük bireysel başvuru süresi kuralı esas alınmıştır. [1] Ancak metinde doğrudan atıf yapılan spesifik bir Anayasa veya kanun madde numarası yer almamaktadır. [1]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2024/42454. [1]\n\n### Karar tarihi\n10/2/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

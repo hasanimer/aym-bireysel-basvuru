@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/11089",
+ "karar_dosyasi": "kararlar/2026/2021-11089.md",
+ "kaynak_sha256": "2ebbb4451dc8ad35ef5028b07379f976155a2b36c47ce91d838b3551ae76cbc9",
+ "karar_tarihi": "2026-04-09",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan bilgiler aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; haksız gözaltına alma işlemlerinden doğan maddi ve manevi zararların tazmini istemiyle açılan davada yeterli tazminata hükmedilmemesi nedeniyle kişi hürriyeti ve güvenliği hakkı, mülkiyet hakkı ve adil yargılanma hakkı ile yargılamaların uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [2]\n\n### Sonuç\n* Başvurucunun kamuya açık belgelerde kimliğinin gizli tutulması talebinin **kabulüne** karar verilmiştir. [1, 3]\n* Kişi hürriyeti ve güvenliği hakkı, adil yargılanma hakkı, mülkiyet hakkı ve makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddialar yönünden başvurunun mükerrer başvuru niteliğinde olması nedeniyle **reddine** karar verilmiştir. [3]\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 114. maddesinin (1) numaralı fıkrasının ilgili kısmı, 115. maddesinin (2) numaralı fıkrası ve 339. maddesinin (2) numaralı fıkrası.\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 141.-144. maddeleri ile 141. maddesinin (1) numaralı fıkrasının (e) bendi. [3, 2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/11089. [1]\n\n### Karar Tarihi\n9/4/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

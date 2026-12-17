@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2023/104064",
+ "karar_dosyasi": "kararlar/2026/2023-104064.md",
+ "kaynak_sha256": "efd4f948add03cfa34d244c6ab5c1ac6da1b5c8e82b62dba44c854a5c789fe7f",
+ "karar_tarihi": "2026-03-04",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; ceza davasında hükmün açıklanmasının geri bırakılması (HAGB) kararı verilmesi ve müsadere kararlarının HAGB kararının kesinleştirilmesiyle birlikte infaz edilmesi nedeniyle adil yargılanma hakkı ile mülkiyet hakkının ihlal edildiği iddialarıdır. [1]\n\n### Sonuç\n* Başvuruların **birleştirilmesine**,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Adil yargılanma hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının ve Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlallerin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** ilgili mahkemelere gönderilmesine,\n* Başvurucuların tazminat taleplerinin **reddine**,\n* Belirlenen harç ve vekâlet ücretlerinin başvuruculara ödenmesine ve gecikme halinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine **oybirliğiyle** karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 35. maddesi (Mülkiyet hakkı) ve Anayasa'nın 36. maddesi (Adil yargılanma hakkı). [2, 5, 7, 8] Karar metninde ayrıca Anayasa'nın 17, 148 ve 153. maddelerine de atıfta bulunulmuştur. [5]\n* **Kanun Maddeleri:** 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 43, 50 ve 66. maddeleri; 5271 sayılı Ceza Muhakemesi Kanunu'nun 231, 272 ve 286. maddeleri; 7499 sayılı Kanun'un 15. maddesi; 5560 sayılı Kanun'un 23. maddesi. [3, 5, 6, 7, 8]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/104064**. [1, 2]\n\n### Karar Tarihi\n**4/3/2026**. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c5",
+  "c3",
+  "c8",
+  "c4",
+  "c6",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

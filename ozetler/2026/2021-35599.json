@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/35599",
+ "karar_dosyasi": "kararlar/2026/2021-35599.md",
+ "kaynak_sha256": "73c797558fd3b0d544cdb0c1b47f4b17b5d536394395e5014e9e56b35338e4a1",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda başvuruya ilişkin bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, ihtiyati tedbirin veya ihtiyati haczin uzun sürmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvuruların birleştirilmesine,\n* Kamuya açık belgelerde talepte bulunan başvurucunun kimliğinin gizli tutulması talebinin kabulüne,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine,\n* Başvuruculara ekli listede belirtilen miktarda manevi tazminat ödenmesine, maddi tazminat dâhil diğer tazminat taleplerinin reddine,\n* Ekli listede yer alan harçların ve vekâlet ücretinin başvuruculara ödenmesine,\n* Ödemelerin Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme olması hâlinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin bilgi için ilgili mahkemelere ve Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2, 1]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi. [1, 2]\n\n### Bölüm/Genel Kurul\n* İkinci Bölüm. [1]\n\n### Başvuru No\n* 2021/35599 (2023/23104, 2023/66631, 2023/69740, 2023/75988 ve 2023/85099 numaralı başvurular ile birleştirilmiştir). [1]\n\n### Karar Tarihi\n* 7/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

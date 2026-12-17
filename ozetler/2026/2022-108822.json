@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/108822",
+ "karar_dosyasi": "kararlar/2026/2022-108822.md",
+ "kaynak_sha256": "45903d27573546f8aa4b41e810bdb6d69604c7a3806e8ddcf5d1534937fafc1c",
+ "karar_tarihi": "2026-09-24",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru, ceza infaz kurumunda bulunan sanık tarafından hazırlanan dijital materyallerin (CD/DVD) sanığın avukatına ve yakınlarına verilmemesi nedeniyle savunma için gerekli zaman ve kolaylıklara sahip olma hakkı başta olmak üzere bazı temel hak ve özgürlüklerin ihlal edildiği iddialarına ilişkindir. [2, 4]\n\n### Sonuç\n* Başvurunun mükerrer başvuru olması nedeniyle **REDDİNE** karar verilmiştir. [4]\n* Adli yardım talebi kabul edilen başvurucunun, yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 59. ve 67/3. maddeleri.\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [2, 3, 4]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/108822. [1]\n\n### Karar Tarihi\n24/9/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

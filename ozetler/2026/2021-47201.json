@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2021/47201",
+ "karar_dosyasi": "kararlar/2026/2021-47201.md",
+ "kaynak_sha256": "e4feaa7c83a5571dafccf8c2667363cd06ac9bc895006f632629e089637e408e",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; başvurucunun kıymet takdirine itiraz davasında, keşif için gerekli olan gider avansının verilen kesin süre içinde yatırılmadığı gerekçesiyle davanın reddedilmesi nedeniyle mahkemeye erişim hakkının (adil yargılanma hakkının) ihlal edildiği iddiasına ilişkindir. [1, 3]\n\n### Sonuç\nBaşvurunun başvuru hakkının kötüye kullanılması nedeniyle **REDDİNE**, yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanunu'nun 128/a maddesi.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 51. maddesi. [1, 4, 3]\n* Anayasa Mahkemesi İçtüzüğü'nün 59. maddesinin (5) numaralı fıkrası ile 83. maddesi. [3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/47201. [1]\n\n### Karar Tarihi\n18/6/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

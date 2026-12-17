@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2023/101428",
+ "karar_dosyasi": "kararlar/2026/2023-101428.md",
+ "kaynak_sha256": "937ab5015f5842857170aa5f130d52491b6a0dc4396df960314d614e54b70ad0",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvurunun konusu; taşınmaza kamulaştırma yapılmadan el atılması, kamulaştırmasız el atma karşılığında hükmedilen tazminatın düşük belirlenmesi ve enflasyon karşısında değer kaybına uğratılması nedenleriyle mülkiyet hakkının; yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarıdır. [1]\n\n### Sonuç\n* Kamulaştırmasız el atma nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir** olduğuna ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3, 4]\n* Kamulaştırmasız el atma karşılığında hükmedilen tazminatın düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez** olduğuna oybirliğiyle karar verilmiştir. [3, 4]\n* Kamulaştırmasız el atma karşılığında hükmedilen tazminatın değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir** olduğuna ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3, 4]\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez** olduğuna oybirliğiyle karar verilmiştir. [2, 4]\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Pervari Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir. [4]\n* Başvuruculara net 50.000 TL manevi tazminatın müştereken ödenmesine, tazminata ilişkin diğer taleplerin reddine karar verilmiştir. [4]\n* Toplam 42.220,06 TL yargılama giderinin başvuruculara müştereken ödenmesine karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** 13., 35., 46., 148. ve 153. maddeler. [2, 3]\n* **Kanun Maddeleri:** \n  * 4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu.\n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 45., 50. ve 66. maddeleri.\n  * 9/1/2013 tarihli ve 6384 sayılı Kanun'un 5/A maddesi ve geçici 3. maddesi (7499 sayılı Kanun ile yapılan değişiklikler dahil). [3, 2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/101428. [1]\n\n### Karar Tarihi\n10/2/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

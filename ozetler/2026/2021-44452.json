@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/44452",
+ "karar_dosyasi": "kararlar/2026/2021-44452.md",
+ "kaynak_sha256": "6c3f34ffe29caf315969ab31e78baf75191788cf75ea6dd05fce6601cddd5def",
+ "karar_tarihi": "2026-09-02",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; 3713 sayılı Terörle Mücadele Kanunu'nun 20/A maddesi kapsamında uygulanan tasarruf yetkisinin kısıtlanmasına yönelik şerhin kaldırılmaması nedeniyle mülkiyet hakkının, adil yargılanma hakkının ve dilekçe hakkının ihlal edildiği iddialarına ilişkindir. [1, 3]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **KABULÜNE** karar verilmiştir. [2]\n* Başvurunun, başvuru hakkının kötüye kullanılması nedeniyle **REDDİNE** karar verilmiştir. [2]\n* Başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [2]\n* Başvurucu aleyhine disiplin para cezasına hükmedilmesine gerek görülmemiştir. [2]\n\n### Dayanılan Maddeler\n* 12/4/1991 tarihli ve 3713 sayılı Terörle Mücadele Kanunu'nun 20/A maddesi.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 51. maddesi. [1, 2, 3]\n* Anayasa Mahkemesi İçtüzüğü'nün 83. maddesi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [2, 3]\n\n*(Not: Metinde başvurucunun Anayasa'da güvence altına alınan adil yargılanma, mülkiyet ve dilekçe haklarının ihlal edildiğini ileri sürdüğü belirtilmekle birlikte, doğrudan dayanılan veya ihlal edildiği yönünde inceleme yapılan spesifik bir Anayasa madde numarasına yer verilmemiştir.) [1, 3]*\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/44452. [1]\n\n### Karar Tarihi\n2/9/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

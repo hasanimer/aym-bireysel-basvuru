@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2023/26564",
+ "karar_dosyasi": "kararlar/2026/2023-26564.md",
+ "kaynak_sha256": "94e9603a8fce9abd6b9c8b92182bf5d0e46e401478c8c69fe63bcbec5657a3eb",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; mahkûmiyet kararının olağanüstü kanun yolu incelemesinde kaldırılması sonrasında başvurucunun hukuka aykırı şekilde tutulmaya devam edilmesi, tutukluluğun makul süreyi aşması ve tutukluluk incelemesinin yapılmaması nedenleriyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddialarıdır. [3]\n\n### Sonuç\n*   Tutuklamanın hukuki olmaması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n*   Tutukluluğun makul süreyi aşması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n*   Tutukluluk incelemesinin yapılmamasından dolayı kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın konu bakımından yetkisizlik nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n*   6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası uyarınca adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n*   Türkiye Cumhuriyeti Anayasası'nın 19. maddesi\n*   12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası\n*   4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 108. maddesi ve 141. maddesi (özellikle 141. maddesinin 1 numaralı fıkrasının (a) bendi) [6, 7, 2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi İkinci Bölüm. [1]\n\n### Başvuru No\n2023/26564. [1]\n\n### Karar Tarihi\n21/7/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c2",
+  "c4",
+  "c3",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

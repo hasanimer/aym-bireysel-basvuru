@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2020/13281",
+ "karar_dosyasi": "kararlar/2026/2020-13281.md",
+ "kaynak_sha256": "36e511a27c234256867e5a19b56c2dc3117843cfca4686478c5812603c2fe984",
+ "karar_tarihi": "2026-01-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak başvurunun detayları aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; başvurucuların davanın ispatı için sundukları kira sözleşmesi aslının yargılama sürecinde (temyiz incelemesi sırasında) kaybedilmesi sonucunda ispat imkânının ortadan kaldırılması ve yargılamanın uzun sürmesi konularına ilişkindir. [3, 9] Başvurucular, bu durum nedeniyle mülkiyet hakkı ile bağlantılı olarak etkili başvuru hakkının ve makul sürede yargılanma hakkının ihlal edildiğini ileri sürmüştür. [3]\n\n### Sonuç\n* **Makul Sürede Yargılanma Hakkı Yönünden:** Başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez** olduğuna karar verilmiştir. [2, 9]\n* **Etkili Başvuru Hakkı Yönünden:** Mülkiyet hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir** olduğuna ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkı ile bağlantılı olarak Anayasa'nın 40. maddesinde düzenlenen etkili başvuru hakkının **ihlal edildiğine** karar verilmiştir. [5, 9]\n* **Giderim ve Tazminat:** İhlalin ve sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmasında hukuki yarar bulunmadığına, başvuruculara manevi zararları karşılığında net 75.000 TL manevi tazminatın müştereken ödenmesine ve toplam 41.340,70 TL yargılama giderinin başvuruculara müştereken ödenmesine oybirliğiyle karar verilmiştir. [9]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi (Mülkiyet Hakkı)\n* Anayasa'nın 40. maddesi (Etkili Başvuru Hakkı)\n* 9/1/2013 tarihli ve 6384 sayılı Kanun'un geçici 2. maddesi (28/3/2023 tarihli ve 7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik uyarınca) [5, 9, 2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2020/13281** (2020/13289 ve 2020/13292 numaralı başvurular bu dosya ile birleştirilmiştir). [1, 7]\n\n### Karar Tarihi\n**6/1/2026**. [1, 9]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c3",
+  "c6",
+  "c7",
+  "c4",
+  "c8",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

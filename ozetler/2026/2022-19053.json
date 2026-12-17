@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2022/19053",
+ "karar_dosyasi": "kararlar/2026/2022-19053.md",
+ "kaynak_sha256": "008798a82a88c8ca3e5d8d6519ecfa8d257bfd773aafd14c82d0361cb01ae688",
+ "karar_tarihi": "2026-06-30",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Başvurunun Konusu**\n* Başvuru, Anayasa Mahkemesinin daha önce verdiği ihlal kararının gereğinin yerine getirilmemesi nedeniyle eziyet yasağının ihlal edildiği iddiasına ilişkindir. [3]\n\n**İhlal İddiaları**\n* Başvurucu; Anayasa Mahkemesinin ihlal kararına rağmen suçun vasıflandırmasında hata yapıldığını, olayın sorumlusu olan kolluk görevlileri hakkında etkili bir ceza soruşturması yürütülmediğini ve Türk Ceza Kanunu'nun 66. maddesinin (5) numaralı fıkrasındaki düzenlemenin dikkate alınmadığını belirterek bu durumun cezasızlığa neden olduğunu iddia etmiş; eziyet yasağı ile etkili başvuru hakkının ihlal edildiğini ileri sürmüştür. [7]\n\n**Hüküm ve Sonuç**\n* Eziyet yasağının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oy çokluğuyla karar verilmiştir. [4]\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** karar verilmiştir. [4]\n\n**Dayanılan Maddeler**\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. maddesinin (2) numaralı fıkrası.\n* 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanunu'sının 66. maddesi (ve bu maddenin 1-e fıkrası ile 5 numaralı fıkrası) ve 256. maddesi. [2, 5, 7]\n* Anayasa'nın 17. maddesi. [5, 6]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2022/19053. [1]\n\n**Karar Tarihi**\n* 30/6/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c6",
+  "c7",
+  "c5",
+  "c4",
+  "c9",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

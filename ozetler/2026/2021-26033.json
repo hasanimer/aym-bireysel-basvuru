@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2021/26033",
+ "karar_dosyasi": "kararlar/2026/2021-26033.md",
+ "kaynak_sha256": "418ef2eea7d85ada567fcf6870746e0bce4030ad9cb2656a246bf04bb96fde10",
+ "karar_tarihi": "2026-04-08",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlık konusu, sonuç, dayanılan maddeler, bölüm, başvuru numarası ve karar tarihi bilgileri aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru, kararın sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [3] Başvuruda ayrıca mülkiyet hakkı ile başkaca temel hak ve özgürlüklerin ihlal edildiği iddiaları da uyuşmazlık konusu yapılmıştır. [3, 5]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde şu kararlar verilmiştir:\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** oybirliğiyle,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine** oy çokluğuyla,\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına oybirliğiyle,\n* Kararın bir örneğinin gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Samsun 3. [5] Ağır Ceza Mahkemesine gönderilmesine,\n* Başvurucunun tazminat talebinin reddine,\n* Belirlenen yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [5]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan anayasal ve yasal maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (adil yargılanma hakkı ve gerekçeli karar hakkı kapsamında), Anayasa'nın 148. ve 153. maddeleri. [4, 5, 9, 6]\n* **Kanun Maddeleri:** 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [6]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **İkinci Bölüm** tarafından verilmiştir. [1]\n\n### Başvuru No\nBaşvuru Numarası: **2021/26033**. [1]\n\n### Karar Tarihi\nKarar Tarihi: **8/4/2026**. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c9",
+  "c8",
+  "c7",
+  "c3",
+  "c4",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

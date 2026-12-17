@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/17717",
+ "karar_dosyasi": "kararlar/2026/2023-17717.md",
+ "kaynak_sha256": "39ca6f0a7b9ea9533ea3121a14c7588314f086b104306ee20627831f51c6e2fc",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak başvurunun detayları aşağıda başlıklar halinde sunulmuştur:\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi İkinci Bölüm. [1]\n\n### Başvuru no\n2023/17717. [1]\n\n### Karar tarihi\n7/1/2026. [1]\n\n### Uyuşmazlık konusu\nBaşvuru, beyanları belirleyici ölçüde hükme esas alınan tanığın başvurucu tarafından sorgulanmasına imkân verilmemesi nedeniyle tanık sorgulama hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n### Sonuç\n* Tanık sorgulama hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki tanık sorgulama hakkının **İHLAL EDİLDİĞİNE** oy çokluğuyla,\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına oybirliğiyle,\n* Kararın bir örneğinin tanık sorgulama hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 24. [3] Ağır Ceza Mahkemesine **GÖNDERİLMESİNE**,\n* Başvurucunun tazminat talebinin **REDDİNE** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan maddeler\n* Anayasa'nın 36. maddesi (Adil yargılanma hakkı kapsamındaki tanık sorgulama hakkı). [3, 8]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [8]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c9",
+  "c10",
+  "c4",
+  "c11",
+  "c3",
+  "c8",
+  "c5",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

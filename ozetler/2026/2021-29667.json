@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/29667",
+ "karar_dosyasi": "kararlar/2026/2021-29667.md",
+ "kaynak_sha256": "cf00d999c5e4ec94b925154476bb97b7a8cb6dcd8465234f130b9e69711b9c1c",
+ "karar_tarihi": "2026-04-30",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; Avrupa İnsan Hakları Mahkemesinin (AİHM) ihlal kararına dayanılarak yapılan yargılamanın yenilenmesi talebinin yerel mahkemece reddedilmesi nedeniyle başvurucuların ifade özgürlüğünün ihlal edildiği iddiasına ilişkindir. [1, 3]\n\n### Sonuç\nAnayasa Mahkemesi, Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün ihlal edildiğine karar vermiştir. [9] \n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 26. maddesi (Düşünceyi açıklama ve yayma hürriyeti) ve Anayasa'nın 148. maddesi (Anayasa Mahkemesinin görev ve yetkileri). [8, 9] Ayrıca ek gerekçelerde Anayasa'nın 152. maddesine de değinilmiştir. [7, 10]\n* **Kanun Maddeleri:** 5237 sayılı Türk Ceza Kanunu'nun 220. maddesinin (7) numaralı fıkrası, 5271 sayılı Kanun'un 311. maddesinin (1) numaralı fıkrasının (f) bendi ve Anayasa Mahkemesi İçtüzüğü'nün 80. maddesinin 1. fıkrasının (ç) bendi. [2, 4, 5, 9, 10]\n\n### Bölüm/Genel Kurul\nBaşvuru, Anayasa Mahkemesi **Genel Kurulu** tarafından incelenmiş ve karara bağlanmıştır. [1]\n\n### Başvuru No\nBaşvuru numarası **2021/29667**'dir. [1]\n\n### Karar Tarihi\nKarar tarihi **30/4/2026**'dır. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c16",
+  "c5",
+  "c15",
+  "c13",
+  "c12",
+  "c14",
+  "c6",
+  "c8",
+  "c11"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2018/11348",
+ "karar_dosyasi": "kararlar/2026/2018-11348.md",
+ "kaynak_sha256": "ff98e9dbad675d66be41dbcb8e7713f74a046a243ebc6926acf69829bac1ecb4",
+ "karar_tarihi": "2026-01-27",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; irtifak hakkı kurulmasına dair sözleşmenin iptal edilmesi ve taşınmazın üzerinde bulunan bina, yapı ve tesisler ile her türlü taşınır malın bedelsiz olarak Hazineye devredilmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1, 5]\n\n### Sonuç\nAnayasa Mahkemesi çoğunluğu tarafından, başvurucunun Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiği sonucuna ulaşılmış; ihlalin kanundan kaynaklandığı kabul edilerek durumun Türkiye Büyük Millet Meclisine (TBMM) bildirilmesine karar verilmiştir. [5] \n\n*(Not: Karşıoy kullanan üyelerden Yusuf Şevki Hakyemez giderim yönünden TBMM'ye bildirim yapılması yerine Anayasa'nın 152. maddesi uyarınca bizzat itiraz yolunun işletilmesi gerektiğini savunurken; Ömer Çınar ise başvurunun kabul edilemez bulunması gerektiği ve mülkiyet hakkının ihlal edilmediği yönünde görüş bildirmiştir). [5, 4]*\n\n### Dayanılan Maddeler\nKarar metninde doğrudan dayanılan ve atıfta bulunulan maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 35. maddesi (Mülkiyet hakkı), 40. maddesi, 148. maddesi ve 152. maddesi. [4, 5, 10, 6, 3, 8, 9]\n* **Kanun Maddeleri:** 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (6) numaralı fıkrası ile 50. maddesi. [2, 9, 10]\n* **KHK Maddeleri:** 667 sayılı KHK'nın 8. maddesi. [5]\n\n### Bölüm/Genel Kurul\nBaşvuru, İkinci Bölümün kararıyla **Genel Kurul**'a sevk edilmiş ve Genel Kurul tarafından karara bağlanmıştır. [1]\n\n### Başvuru No\nBaşvuru numarası **2018/11348**'dir. [1]\n\n### Karar Tarihi\nKarar tarihi **27/1/2026**'dır. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c20",
+  "c32",
+  "c38",
+  "c35",
+  "c9",
+  "c33",
+  "c30",
+  "c28",
+  "c27"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

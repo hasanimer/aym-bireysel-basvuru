@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/52413",
+ "karar_dosyasi": "kararlar/2026/2021-52413.md",
+ "kaynak_sha256": "03f54268f1658919608ba2471c944276d5f0b19bd13cb665e271e2ecbd9f41b9",
+ "karar_tarihi": "2026-01-29",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurucunun uyuşmazlık konusu iddiaları şunlardır:\n* Terör örgütü üyeliği suçu yönünden; duruşmada tanıklar H.K. ve Y.S.yi sorgulayamamış olması, içeriğinden haberdar olmadığı bir ifadenin aleyhine delil olarak hükme esas alınması ve işlendiği iddia edilen tarihte suç olarak düzenlenmeyen eylemlere dayalı olarak cezalandırılması nedeniyle suçta ve cezada kanunilik ilkesinin ihlal edilmesi. [8, 10, 4]\n* Resmî belgede sahtecilik suçu yönünden; adına sahte rapor düzenlendiği kabul edilen Ö. oğlu R.Ç.ye ait cep telefonunda ele geçirilen kısa mesaja (SMS) ilişkin dijital verinin yargılama sırasında kendisine okunmaması, içeriğine karşı diyeceklerinin sorulmaması ve bu verinin aleyhine delil olarak değerlendirilmesi; ayrıca tedavi için aile sağlığı merkezine gelen kişilerin muayene öncesi kimlik kontrolü ve kayıt işlemlerini yapan görevliler ile Ö. oğlu R.Ç.nin duruşmada hazır edilerek tanık sıfatıyla ifadelerinin alınması talebinin reddedilmesi. [1, 5, 9]\n* Diğer iddialar yönünden; kanuni hâkim güvencesi ile bağımsız ve tarafsız mahkemede yargılanma hakkının, gerekçeli karar hakkının, sözlü yargılanma hakkının, makul sürede yargılanma hakkının ihlal edildiği ve yargılamanın sonucu itibarıyla adil olmadığı iddiaları. [3]\n\n### Sonuç\nAnayasa Mahkemesi tarafından verilen hüküm ve sonuçlar şunlardır:\n* Terör örgütü üyeliği suçu yönünden tanık sorgulama hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**, ancak Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki tanık sorgulama hakkının **İHLAL EDİLMEDİĞİNE**,\n* Terör örgütü üyeliği suçu yönünden suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**, ancak Anayasa'nın 38. maddesinde güvence altına alınan suçta ve cezada kanunilik ilkesinin **İHLAL EDİLMEDİĞİNE**,\n* Resmî belgede sahtecilik suçu yönünden silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Resmî belgede sahtecilik suçu yönünden tanık dinletme hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* 2022/32503 numaralı bireysel başvuru dosyası yönünden yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA**,\n* 2021/52413 numaralı bireysel başvuru dosyası yönünden adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (Adil yargılanma hakkı / Tanık sorgulama hakkı kapsamında) ve Anayasa'nın 38. maddesi (Suçta ve cezada kanunilik ilkesi kapsamında). [3, 7]\n* **Kanun Maddeleri:** 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [3]\n\n### Bölüm/Genel Kurul\n* Anayasa Mahkemesi **İkinci Bölüm**. [2]\n\n### Başvuru No\n* **2021/52413** (Süresi içinde yapılan 2022/32503 numaralı başvuru ile birleştirilmiştir). [1, 2]\n\n### Karar Tarihi\n* **29/1/2026**. [2, 3]",
+ "kaynak_parcalar": [
+  "c9",
+  "c1",
+  "c24",
+  "c13",
+  "c20",
+  "c18",
+  "c19",
+  "c11",
+  "c22",
+  "c10"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2022/16996",
+ "karar_dosyasi": "kararlar/2026/2022-16996.md",
+ "kaynak_sha256": "6a75a689caebaa6f8560932c9d6319152bc7a24b483b559a5b2a68bb451735f9",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak talep edilen bilgiler aşağıda sunulmuştur:\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2022/16996. [1]\n\n### Karar tarihi\n21/7/2026. [1, 2]\n\n### Uyuşmazlık konusu\nBaşvuru; pasaporta konulan yurt dışı çıkış tahdidi/idari şerh işleminden kaynaklanan zararların tazmin edilmesi amacıyla açılan tazminat davasının reddedilmesi nedeniyle, özel hayata ve aile hayatına saygı hakkıyla bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucular, bu işlemler nedeniyle uğradıkları maddi ve manevi zararların giderilmemesini, yerleşme ve seyahat hürriyeti, adil yargılanma hakkı ile özel hayata saygı hakkının ihlal edildiğini ileri sürmüşlerdir. [3]\n\n### Dayanılan maddeler\n* Anayasa'nın 20. maddesi (Özel hayata ve aile hayatına saygı hakkı). [2, 5]\n* Anayasa'nın 40. maddesi (Etkili başvuru hakkı). [2, 5]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2]\n\n### Sonuç\n* Başvuruların birleştirilmesine,\n* Birinci başvurucunun kimliğinin gizli tutulması talebinin kabulüne,\n* Özel hayata ve aile hayatına saygı hakkıyla bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 20. maddesinde güvence altına alınan özel hayata ve aile hayatına saygı hakkıyla bağlantılı olarak Anayasa'nın 40. maddesinde teminat altına alınan etkili başvuru hakkının ihlal edildiğine,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili idare mahkemelerine (Ankara 10. [2, 3, 5] İdare Mahkemesi, Ankara 11. İdare Mahkemesi ve Ankara 18. İdare Mahkemesi) gönderilmesine,\n* Başvurucuların tazminat talebinin reddine,\n* Belirlenen yargılama giderlerinin başvuruculara ödenmesine ve kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

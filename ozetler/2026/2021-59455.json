@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2021/59455",
+ "karar_dosyasi": "kararlar/2026/2021-59455.md",
+ "kaynak_sha256": "e2a7f8ad6ad2b864e98f612fa0bee2f67580385a8d48d31f1939872c14dfb748",
+ "karar_tarihi": "2026-02-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvuru, yargılamanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Başvurunun süre aşımı nedeniyle kabul edilemez olduğuna ve yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [1]\n\n**Dayanılan Maddeler**\n* Sunulan karar metninde, başvurunun süre aşımı nedeniyle kabul edilemez bulunmasına dayanak olarak Hüseyin Aşkan kararına atıf yapılmış ve otuz günlük bireysel başvuru süresi kuralı esas alınmıştır. [1] Ancak metinde doğrudan atıf yapılan spesifik bir Anayasa veya kanun madde numarası yer almamaktadır. [1]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/59455. [1]\n\n**Karar Tarihi**\n* 17/2/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

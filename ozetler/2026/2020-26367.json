@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/26367",
+ "karar_dosyasi": "kararlar/2026/2020-26367.md",
+ "kaynak_sha256": "ed1415347ab239bbe213b3b67165d4207aff0e02e20092b943a78a18f158a25d",
+ "karar_tarihi": "2026-09-16",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2020/26367**. [1]\n\n### Karar Tarihi\n**16/9/2026**. [1, 3, 5]\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; lehe olan deliller dikkate alınmadan gizli tanık beyanlarına dayanılarak eksik araştırma ve incelemeyle mahkûmiyet kararı verilmesi, gözaltına alındıkları andan itibaren peşinen suçlu ilan edilmeleri, istinaf ve temyiz incelemelerinde duruşmalı inceleme yapılmaması, kararların gerekçesiz olması ve yeniden yargılanma talebinin kabul görmemesi nedenleriyle adil yargılanma hakkı kapsamında bir kısım hakların ihlal edildiği iddiaları ile başkaca temel hak ve özgürlüklerin ihlal edildiği iddialarına ilişkindir. [1]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 36. Maddesi** (Adil yargılanma hakkı, sözlü yargılanma hakkı ve gerekçeli karar hakkı kapsamında). [4, 5, 6, 7, 8]\n* **Anayasa'nın 141. Maddesi** (Yargılamanın duruşmalı yapılması ilkesi ve gerekçeli karar hakkı kapsamında). [4, 8]\n* **Anayasa'nın 148. Maddesi**. [6, 7]\n* **Anayasa'nın 153. Maddesi**. [7]\n* **6216 Sayılı Kanun'un 50. ve 66. Maddeleri**. [7]\n* **6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 339. Maddesinin (2) Numaralı Fıkrası**. [5]\n\n### Sonuç\nAnayasa Mahkemesi Birinci Bölümü tarafından oybirliğiyle aşağıdaki hüküm kurulmuştur:\n* **Birleştirme Kararı:** Kişi ve konu yönünden hukuki irtibatları nedeniyle 2020/28767, 2020/19054, 2020/21839, 2021/40142 ve 2023/71749 numaralı bireysel başvuru dosyalarının 2020/26367 numaralı dosya ile birleştirilmesine,\n* **Adli Yardım:** Başvurucuların adli yardım talebinin kabulüne,\n* **Hakkaniyete Uygun Yargılanma Hakkı:** Başvurucular Mehmet Şah Yüce ve Hasan Uyanık yönünden hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* **Sözlü Yargılanma Hakkı:** Başvurucu Mehmet Şah Yüce yönünden sözlü yargılanma hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna, ancak Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki sözlü yargılanma hakkının **ihlal edilmediğine**,\n* **Gerekçeli Karar Hakkı:** \n  * Başvurucular Mehmet Şah Yüce ve Hasan Uyanık yönünden gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n  * Başvurucu Mazlum İçli yönünden gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna ve Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine**,\n* **Diğer İhlal İddiaları:** \n  * Başvurucular Mehmet Şah Yüce ve Hasan Uyanık yönünden kötü muamele yasağı, kişi hürriyeti ve güvenliği hakkı ile ayrımcılık yasağının ihlal edildiğine ilişkin diğer iddiaların kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n  * Başvurucu Mazlum İçli yönünden ise gerekçeli karar hakkının ihlaline karar verildiğinden, diğer ihlal iddialarının **incelenmesine gerek olmadığına**,\n* **Yeniden Yargılama:** Gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere kararın bir örneğinin **Ankara 2. [1, 5, 3, 6, 2, 8, 7] Ağır Ceza Mahkemesine** (E.2015/224, K.2017/82 ve E.2021/262, K.2021/342) gönderilmesine,\n* **Yargılama Giderleri:** Başvurucuların yargılama giderlerini ödemekten **tamamen muaf tutulmasına**,\n* Kararın bir örneğinin **Adalet Bakanlığına** gönderilmesine karar verilmiştir. [5, 7]",
+ "kaynak_parcalar": [
+  "c1",
+  "c25",
+  "c20",
+  "c22",
+  "c29",
+  "c21",
+  "c28",
+  "c26",
+  "c27",
+  "c24"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

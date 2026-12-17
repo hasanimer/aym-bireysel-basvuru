@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/53175",
+ "karar_dosyasi": "kararlar/2026/2021-53175.md",
+ "kaynak_sha256": "386ed41085ff2b2fa09e49de00b757051babeea5bb85a2f98469c11677a54437",
+ "karar_tarihi": "2026-10-06",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda hazırlanan bilgiler şu şekildedir:\n\n### Uyuşmazlık Konusu\nCeza infaz kurumunda barındırılan mahpusun, öğretmen olan eşinin ders programı nedeniyle sabah saatlerinde görüşe gelememesi gerekçesiyle görüş gün ve saatinin değiştirilmesi talebinde bulunması ve bu talebin reddedilmesi üzerine özel hayata ve aile hayatına saygı hakkının ihlal edildiği iddiasıdır. [1, 2]\n\n### Sonuç\n* Başvurunun süre aşımı nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Adli yardım talebi kabul edilen başvurucunun, yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 47. maddesinin (5) numaralı fıkrası. [2]\n* Anayasa Mahkemesi İçtüzüğü'nün 64. maddesinin (1) numaralı fıkrası.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/53175. [1]\n\n### Karar Tarihi\n6/10/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

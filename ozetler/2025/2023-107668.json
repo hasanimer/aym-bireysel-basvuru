@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2023/107668",
+ "karar_dosyasi": "kararlar/2025/2023-107668.md",
+ "kaynak_sha256": "157603cc155417fcaf9d1008bd1878d4c583a602c402d0bc3d8ab3d5aa1e844a",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvurunun konusu; taşınmaza kamulaştırma yapılmadan el atılması ve bunun karşılığında hükmedilen tazminatın düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [2] Başvurucular ayrıca adil yargılanma hakkının da ihlal edildiğini ileri sürmüştür. [3]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde:\n* Kamulaştırmasız el atma nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Kamulaştırmasız el atma karşılığında hükmedilen tazminatın düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Başvuruculara net 34.000 TL manevi tazminatın **müştereken ödenmesine**, tazminata ilişkin diğer taleplerin **reddine**,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvuruculara **müştereken ödenmesine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13., 35. ve 46. maddeleri.\n* 4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu. [3, 6]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/107668. [1]\n\n### Karar Tarihi\n23/12/2025. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c3",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

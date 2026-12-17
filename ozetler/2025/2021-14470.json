@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/14470",
+ "karar_dosyasi": "kararlar/2025/2021-14470.md",
+ "kaynak_sha256": "8cdde4ef5390c052a5d60e98cc3d8828e050461f66a156d98e4dd2e272b7f864",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler başlıklar halinde aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; dava konusu taşınmazlar üzerine ihtiyati haciz konulması ve bu ihtiyati haczin uzun sürmesi nedeniyle mülkiyet hakkının, yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddiaların başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [2, 3]\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3]\n* Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2, 3]\n* Başvuruculara net 5.000 TL manevi tazminatın müştereken ödenmesine, tazminata ilişkin diğer taleplerin reddine oybirliğiyle karar verilmiştir. [3]\n* 487,60 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 40.487,60 TL yargılama giderinin başvuruculara müştereken ödenmesine oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin bilgi için İstanbul 49. Asliye Hukuk Mahkemesine ve Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi (Mülkiyet hakkı kapsamında).\n* 9/1/2013 tarihli ve 6384 sayılı Avrupa İnsan Hakları Mahkemesine Yapılmış Bazı Başvuruların Tazminat Ödenmek Suretiyle Çözümüne Dair Kanun'un geçici 2. maddesi (28/3/2023 tarihli ve 7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik çerçevesinde). [2, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/14470**. [1]\n\n### Karar Tarihi\n**24/12/2025**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

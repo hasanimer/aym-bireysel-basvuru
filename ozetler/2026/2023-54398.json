@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2023/54398",
+ "karar_dosyasi": "kararlar/2026/2023-54398.md",
+ "kaynak_sha256": "27734a18709e35619f9b844e738d3a0efc56a23c3849264be6e717be5be903b1",
+ "karar_tarihi": "2026-04-22",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; başvurucunun işlettiği tekel büfesinde 18 yaşından küçüklere alkollü içecek satıldığı gerekçesiyle idari para cezası verilmesi üzerine, bu kararın kaldırılması amacıyla sulh ceza hâkimliğine yapılan başvuruda karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [2] Başvuruda ayrıca adil yargılanma hakkının farklı güvencelerinin ihlal edildiği iddiası da bulunmaktadır. [2]\n\n### Sonuç\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [5]\n* Diğer ihlal iddialarının (yargılamanın sonucunun adil olmadığı ve tanık dinletme hakkının ihlal edildiği iddiaları) açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [5]\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi (Adil yargılanma hakkı ve gerekçeli karar hakkı kapsamında).\n* 8/6/1942 tarihli ve 4250 sayılı İspirto ve İspirtolu İçkiler İnhisarı Kanunu'nun 6. maddesinin üçüncü fıkrası. [3, 2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/54398. [1]\n\n### Karar Tarihi\n22/4/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c3",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

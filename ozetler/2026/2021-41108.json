@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/41108",
+ "karar_dosyasi": "kararlar/2026/2021-41108.md",
+ "kaynak_sha256": "847557b0cc0b92d37fededb7e37353e43b5f978e1b0751869d960d8fdec988f2",
+ "karar_tarihi": "2026-04-21",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; ceza infaz kurumunda bulunan başvurucunun sevk edildiği hastanede ellerine takılı olan kelepçe çıkarılmaksızın tedavisinin yapılmış olması ve bu olay hakkında yürütülen ceza soruşturmasının etkili olmaması nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa'nın 17. maddesinde güvence altına alınan kötü muamele yasağının usul boyutunun **İHLAL EDİLDİĞİNE**,\n* Kararın bir örneğinin kötü muamele yasağının ihlalinin sonuçlarının ortadan kaldırılması için yeniden soruşturma yapılmak üzere **Isparta Cumhuriyet Başsavcılığına** (Sor. [2] No: 2021/3688) **GÖNDERİLMESİNE**,\n* Başvurucuya net **165.000 TL manevi tazminat ÖDENMESİNE**, tazminata ilişkin diğer taleplerin **REDDİNE**,\n* Ödemenin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, ödemede gecikme olması hâlinde yasal **FAİZ UYGULANMASINA**,\n* Kararın bir örneğinin **Adalet Bakanlığına GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 5. maddesi, 15. maddesi, 17. maddesi, 148. maddesi ve 153. maddesi. [5, 3, 2]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri ile 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 50. maddesi. [2, 4]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/41108. [1]\n\n### Karar Tarihi\n21/4/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

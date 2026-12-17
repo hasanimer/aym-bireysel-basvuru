@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/55709",
+ "karar_dosyasi": "kararlar/2026/2022-55709.md",
+ "kaynak_sha256": "cfe501e5adc7690bedc8210a39ff9b777f251a9c073166b4782d445d882d1874",
+ "karar_tarihi": "2026-01-29",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "İletilen karar metnine dayanarak hazırlanan yanıt aşağıda başlıklar halinde sunulmuştur:\n\n### Başvuru No\nBaşvuru numarası 2022/55709'dur. [1]\n\n### Karar Tarihi\nKarar tarihi 29/1/2026'dır. [1, 2]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi İkinci Bölüm tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucuların İstanbul Sözleşmesi'nden çıkılmasına ilişkin kararı protesto etmek ve basın açıklaması yapmak amacıyla katılmak istedikleri barışçıl eyleme kolluk görevlilerinin orantısız güç kullanarak müdahale etmesi, onları gözaltına alması, bu süreçte başvurucuların darbedilme, yakın mesafeden biber gazına maruz kalma, yerde sürüklenme, hakaret ve tehdit gibi kötü muamele iddiaları ile bu iddialara yönelik etkili bir ceza soruşturmasının yürütülmemesidir. [5, 10, 6]\n\n### İhlal İddiaları\nBaşvurucular;\n* Kolluk görevlilerinin müdahalesi sırasında darbedildiklerini, yakın mesafeden biber gazına maruz kaldıklarını, yerde sürüklendiklerini, gözaltı sürecinde şiddet, hakaret ve tehditlere maruz kaldıklarını ve bu şikâyetlerinin etkili bir şekilde soruşturulmadığını belirterek kötü muamele (işkence) yasağının ihlal edildiğini,\n* Barışçıl nitelikteki protesto ve basın açıklaması eylemine kolluk görevlilerinin orantısız güç kullanarak müdahale ettiğini ve kendilerini gözaltına aldığını belirterek toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiğini ileri sürmüşlerdir. [10, 5]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan maddeler şunlardır:\n* **Anayasa Maddeleri:** 5. madde, 17. maddesinin birinci ve üçüncü fıkraları, 34. maddesi, 148. ve 153. maddeleri. [3, 2, 6, 10, 5, 8]\n* **Kanun Maddeleri:** 6216 sayılı Kanun'un 50. ve 66. maddeleri; 2911 sayılı Kanun'un 6., 10. ve 22. maddeleri. [2, 5, 7, 9]\n\n### Sonuç\nAnayasa Mahkemesi oybirliğiyle şu kararları vermiştir:\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 17. maddesinin üçüncü fıkrasında güvence altına alınan kötü muamele yasağının usul boyutunun ihlal edildiğine,\n* Anayasa'nın 34. maddesinde güvence altına alınan toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiğine,\n* Kötü muamele yasağının usul boyutunun ihlalinin sonuçlarının ortadan kaldırılması için yeniden soruşturma yapılmak üzere kararın bir örneğinin Ankara Cumhuriyet Başsavcılığına (Sor. [2, 6, 8] No: 2021/133674) gönderilmesine,\n* Başvuruculara net 75.000 TL manevi tazminatın ayrı ayrı ödenmesine,\n* Toplam 40.664,10 TL yargılama giderinin başvuruculara müştereken ödenmesine,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar vermiştir. [2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c18",
+  "c9",
+  "c13",
+  "c12",
+  "c11",
+  "c15",
+  "c17",
+  "c14",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

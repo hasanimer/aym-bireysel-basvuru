@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/43306",
+ "karar_dosyasi": "kararlar/2026/2021-43306.md",
+ "kaynak_sha256": "0f09dfcf4a7dc7c01b6851e45c8a2b79af26267d36f22bfc823b3bb9c920efec",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n**Başvuru No**\n* 2021/43306 [1]\n\n**Karar Tarihi**\n* 18/6/2026 [1, 3]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm [1]\n\n**Uyuşmazlık Konusu**\n* Başvuru; Sayıştay Temyiz Kurulu karar düzeltme aşamasında üye hâkimin hazırladığı raporu heyete sunduğu, ancak bu görüşün tebliğ edilmemesi nedeniyle bağımsız ve tarafsız mahkemede yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [1] \n* Ayrıca, diğer sorumluların yargılamaya dâhil edilmesi talebinin dikkate alınmadan karar verilmesi nedeniyle hakkaniyete uygun yargılanma hakkının ihlal edildiği iddialarını da kapsamaktadır. [1]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 138., 139., 140. ve 148. maddeleri\n* 6085 sayılı Sayıştay Kanunu'nun 49. maddesi\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 36. maddesi [4, 5, 7, 8, 10]\n\n**Sonuç**\n* Adil yargılanma hakkı kapsamındaki bağımsız ve tarafsız mahkemede yargılanma hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [5]\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [5]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki bağımsız ve tarafsız mahkemede yargılanma hakkının **ihlal edilmediğine** Yıldız Seferinoğlu'nun karşıoyu ve oy çokluğuyla karar verilmiştir. [5]\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** karar verilmiştir. [5]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c10",
+  "c11",
+  "c13",
+  "c17",
+  "c12",
+  "c16",
+  "c18",
+  "c14",
+  "c15"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/46643",
+ "karar_dosyasi": "kararlar/2026/2022-46643.md",
+ "kaynak_sha256": "133b133bee2b3c1e75306087d7af5bfde636335c92b051df2a2160a3b4448030",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu, başvurucunun kıymet takdirine itiraz davasının esası incelenmeksizin aktif husumet yokluğu gerekçesiyle reddedilmesi nedeniyle mahkemeye erişim hakkının, hak arama hürriyetinin, adil yargılanma hakkının ve mülkiyet hakkının ihlal edildiği iddialarına ilişkindir. [1, 3]\n\n### Sonuç\nAnayasa Mahkemesi tarafından;\n* Başvurunun başvuru hakkının kötüye kullanılması nedeniyle **REDDİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanunu'nun 128/a maddesi.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 51. maddesi. [1, 3]\n* Anayasa Mahkemesi İçtüzüğü'nin 59. maddesinin (5) numaralı fıkrası ile 83. maddesi. [3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/46643. [1]\n\n### Karar Tarihi\n17/6/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

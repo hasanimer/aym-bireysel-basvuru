@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/61417",
+ "karar_dosyasi": "kararlar/2026/2021-61417.md",
+ "kaynak_sha256": "e8322332833c15c664d2b2d87bbd1f8b4a3eab4e7be0f717ec430c130aaa327b",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Uyuşmazlık konusu**\nAnkara Garı önünde 10/10/2015 tarihinde gerçekleşen canlı bomba saldırısı sonucu meydana gelen ölüm olayı ve bu olaydan doğan zararların tazmini talebiyle açılan tam yargı davasında, yeterli araştırma yapılmadan eksik manevi tazminata karar verilmesi ile davanın uzun sürmesidir. [1, 2] Başvurucular bu doğrultuda yaşam hakkı ve makul sürede yargılanma hakkının ihlal edildiğini ileri sürmüştür. [1, 2]\n\n**Sonuç**\n* Yaşam hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir** olduğuna,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez** olduğuna,\n* Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının maddi ve usul boyutlarının **ihlal edilmediğine**,\n* Yargılama giderlerinin başvurucular üzerinde bırakılmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan maddeler**\n* Anayasa'nın 17. maddesi\n* 9/1/2013 tarihli ve 6384 sayılı Kanun'un geçici 2. maddesi (28/3/2023 tarihli ve 7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik uyarınca) [2]\n\n**Bölüm/Genel Kurul**\nİkinci Bölüm. [1]\n\n**Başvuru no**\n2021/61417. [1]\n\n**Karar tarihi**\n3/3/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

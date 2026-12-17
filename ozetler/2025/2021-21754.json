@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/21754",
+ "karar_dosyasi": "kararlar/2025/2021-21754.md",
+ "kaynak_sha256": "0842631c3c20a20d5499b5e6bb7b16682a4d09f36d1e1ba3013b4748dbea6b0f",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; terör olaylarından (hendek olayları ve sokağa çıkma yasağı) kaynaklanan, başvurucunun uğradığı manevi zararın tazmin edilmesi talebiyle açılan tam yargı davasında, hukuk kurallarının hatalı uygulanması nedeniyle hakkaniyete uygun yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [1, 2]\n\n### Sonuç\n* Başvurucunun hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki hakkaniyete uygun yargılanma hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** Mardin 2. İdare Mahkemesine gönderilmesine karar verilmiştir. [3]\n* Başvurucunun tazminat talebinin **reddine** karar verilmiştir. [3]\n* Başvurucuya toplam 40.487,60 TL yargılama giderinin ödenmesine ve kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (adil yargılanma hakkı / hakkaniyete uygun yargılanma hakkı), Anayasa'nın 148. ve 153. maddeleri. [2, 3]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3] \n*(Ayrıca idare mahkemesi yargılamasında 5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun'a da değinilmiştir). [1]*\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/21754. [1]\n\n### Karar Tarihi\n23/12/2025. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

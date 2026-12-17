@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/102235",
+ "karar_dosyasi": "kararlar/2026/2022-102235.md",
+ "kaynak_sha256": "dd2d8b64f518e2ba74b727a5a42a6777b65d082f2bb62a9b5d04084f5bd54417",
+ "karar_tarihi": "2026-07-01",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nAnkara Garı önünde 10/10/2015 tarihinde gerçekleşen canlı bomba saldırısı sonucu meydana gelen ölüm ve bu olaydan doğan zararların tazmini talebiyle açılan tam yargı davasında, yeterli araştırma yapılmadan yetersiz manevi tazminata karar verilmesi nedeniyle yaşam hakkı başta olmak üzere anayasal hakların ihlal edildiği iddiaları ile tam yargı davasının uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddialarıdır. [1, 2]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Yaşam hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Anayasa’nın 17. maddesinde güvence altına alınan yaşam hakkının maddi ve usul boyutlarının **ihlal edilmediğine**,\n* Başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2, 3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesi\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası\n* 9/1/2013 tarihli ve 6384 sayılı Kanun'un geçici 2. maddesi (28/3/2023 tarihli ve 7445 sayılı Kanun’un 40. maddesi ile yapılan değişiklik uyarınca) [2, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/102235. [1]\n\n### Karar Tarihi\n1/7/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

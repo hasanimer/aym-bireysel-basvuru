@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/83527",
+ "karar_dosyasi": "kararlar/2025/2022-83527.md",
+ "kaynak_sha256": "31751e5b969bff0e410f72a34f9ad5b679bdb18f436ffbec23210a263b0668c9",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, kamulaştırmasız el atma karşılığında hükmedilen tazminatların enflasyon karşısında değer kaybına uğraması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucular Ahmet Demir, Burhan Demir ve Fatma Uysal tarafından yapılan başvurunun **işlemden kaldırılmasına** karar verilmiştir. [2, 3]\n* Diğer başvurucular yönünden kamulaştırmasız el atma karşılığında hükmedilen tazminatların değer kaybına uğraması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** karar verilmiştir. [2]\n* Kamulaştırmasız el atma karşılığında hükmedilen tazminatların değer kaybına uğratılması nedeniyle Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** karar verilmiştir. [2]\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Hatay 5. Asliye Hukuk Mahkemesine (E.2019/75, K.2020/246) **gönderilmesine** karar verilmiştir. [2]\n* 664,10 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 40.664,10 TL yargılama giderinin başvuruculara **müştereken ödenmesine** karar verilmiştir. [2]\n* Başvurucuların tazminat taleplerinin **reddine** karar verilmiştir. [2]\n* Ödemelerin kararın tebliğini takiben başvurucuların Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, ödemede gecikme olması hâlinde yasal faiz **uygulanmasına** karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası ile 50. ve 66. maddeleri. [2, 3]\n* Anayasa Mahkemesi İçtüzüğü'nin 84. maddesi.\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu’nun 26. maddesi. [3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/83527. [1]\n\n### Karar Tarihi\n24/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

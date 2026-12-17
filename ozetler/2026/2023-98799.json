@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/98799",
+ "karar_dosyasi": "kararlar/2026/2023-98799.md",
+ "kaynak_sha256": "1f862c94f805639d3d2958e0456820aaebb4f8e1f534de10aaa32bc35482db84",
+ "karar_tarihi": "2026-11-04",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvurular, haksız fiilden kaynaklanan tazminat davalarında ihtiyati haciz kararı verilmesi ve ihtiyati haczin uzun süredir devam etmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna oybirliğiyle karar verilmiştir. [10]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edilmediğine oybirliğiyle karar verilmiştir. [10]\n* Adli yardım talebi kabul edilen başvurucuların, tahsil edilmesi mağduriyetlerine neden olacağından yargılama giderlerini ödemekten tamamen muaf tutulmasına oybirliğiyle karar verilmiştir. [10]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [10]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 5. maddesi\n* Anayasa'nın 35. maddesi\n* 2004 sayılı İcra ve İflas Kanunu'nun 259. maddesi\n* 2004 sayılı İcra ve İflas Kanunu'nun 257. maddesi\n* 3713 sayılı Terörle Mücadele Kanunu'nun 20/A maddesi\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesi\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 389. maddesi\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi\n* 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun [3, 10, 2, 9, 4, 7, 6, 5]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2023/98799 (2023/99053, 2023/99530, 2023/104959 ve 2023/105639 numaralı bireysel başvuru dosyaları bu dosya ile birleştirilmiştir). [1]\n\n**Karar Tarihi**\n* 4/11/2026. [1, 10]",
+ "kaynak_parcalar": [
+  "c1",
+  "c15",
+  "c16",
+  "c4",
+  "c2",
+  "c9",
+  "c12",
+  "c19",
+  "c10",
+  "c20"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

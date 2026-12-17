@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2021/63822",
+ "karar_dosyasi": "kararlar/2026/2021-63822.md",
+ "kaynak_sha256": "065e305b7526c7d982497dff3ba5ca68c6a389a104088ebb35632220e46af0cb",
+ "karar_tarihi": "2026-04-08",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, deprem dolayısıyla kiracı olarak hak sahipliğinin iptal edilmesi nedeniyle mülkiyet hakkının, adil yargılanma hakkının ve eşitlik ilkesinin ihlal edildiği iddialarına ilişkindir. [1, 2]\n\n### Sonuç\n* Başvurunun, başvuru hakkının kötüye kullanılması nedeniyle **REDDİNE** oybirliğiyle karar verilmiştir.\n* 6216 sayılı Kanun'un 51. maddesi ve İçtüzük'ün 83. maddesi uyarınca başvurucu vekili Avukat Mustafa Yıldırım'ın 2.000 TL disiplin para cezası ile cezalandırılmasına karar verilmiştir. [3]\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 51. maddesi. [3, 4]\n* Anayasa Mahkemesi İçtüzüğü'nün 59. maddesinin (5) numaralı fıkrası ve 83. maddesi. [3, 4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/63822**. [1]\n\n### Karar Tarihi\n**8/4/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

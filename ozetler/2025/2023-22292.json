@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2023/22292",
+ "karar_dosyasi": "kararlar/2025/2023-22292.md",
+ "kaynak_sha256": "2116dbcf3d8dd3a00b89f67deba05fcc100efa9a18dc6372cbbdf182a8c67e49",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak oluşturulan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvurunun konusu; ihtiyati tedbirin uzun sürmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu ayrıca ihtiyati tedbir kararının hukuka aykırı olması ve tedbirin kaldırılmasına yönelik talebin gerekçesiz olarak reddedilmesi nedeniyle adil yargılanma hakkının da ihlal edildiğini ileri sürmüştür. [1]\n\n### Sonuç\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine oybirliğiyle karar verilmiştir. [2]\n* Başvurucuya net 50.000 TL manevi tazminat ödenmesine, tazminata ilişkin diğer taleplerin reddine oybirliğiyle karar verilmiştir. [2]\n* 1.480,40 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 41.480,40 TL yargılama giderinin başvurucuya ödenmesine oybirliğiyle karar verilmiştir. [2]\n* Ödemelerin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, ödemede gecikme olması hâlinde yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan maddeler\n* Anayasa'nın 35. maddesi. [1, 2]\n\n### Bölüm/Genel Kurul\n* Birinci Bölüm. [1]\n\n### Başvuru no\n* 2023/22292. [1]\n\n### Karar tarihi\n* 24/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

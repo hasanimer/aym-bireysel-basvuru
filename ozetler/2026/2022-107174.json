@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2022/107174",
+ "karar_dosyasi": "kararlar/2026/2022-107174.md",
+ "kaynak_sha256": "30546fa85363e1004a3a60f0ec9edef2ee6e1afb128cfe9014749679ba50e4f7",
+ "karar_tarihi": "2026-04-22",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "**Uyuşmazlık Konusu**\nCeza infaz kurumunda bulunan başvurucunun, süreli yayına (dergiye) erişim talebinin reddedilmesi nedeniyle ifade özgürlüğünün ihlal edildiği iddiasıdır. [1]\n\n**Sonuç**\n* İfade özgürlüğünün ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **ihlal edilmediğine**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 26. maddesi\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 3. ve 62. maddeleri [3, 4, 5]\n\n**Bölüm/Genel Kurul**\nİkinci Bölüm [1]\n\n**Başvuru No**\n2022/107174 [1]\n\n**Karar Tarihi**\n22/4/2026 [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c5",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

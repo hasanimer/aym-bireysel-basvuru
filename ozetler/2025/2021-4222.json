@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/4222",
+ "karar_dosyasi": "kararlar/2025/2021-4222.md",
+ "kaynak_sha256": "f93ca10286c7b3dc75e55a3843c50c04cdc11301593aa9a2ca0502e2678b08b2",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; mahkeme kararıyla tespit edilen ödül alacağının geç ödenmesi ve bu süreçte enflasyon karşısında yitirilen değerinin (değer kaybının) karşılanmaması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [2, 4]\n\n### Sonuç\n* Başvurucuların mülkiyet hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin, mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması amacıyla **yeniden yargılama yapılmak üzere** ilgili İdare Mahkemelerine (Ankara 14. İdare Mahkemesi, Ankara 13. İdare Mahkemesi ve Ankara 11. İdare Mahkemesi) gönderilmesine karar verilmiştir. [3]\n* Başvurucuların tazminat taleplerinin **reddine** karar verilmiştir. [3]\n* Belirlenen harç ve vekâlet ücreti tutarlarının başvuruculara ödenmesine, ödemelerin Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme halinde yasal faiz uygulanmasına karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 35. maddesi (Mülkiyet hakkı), Anayasa'nın 148. ve 153. maddeleri. [3, 4]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/4222** (2021/22704 ve 2021/61435 numaralı başvurular bu başvuru ile birleştirilmiştir). [1, 5]\n\n### Karar Tarihi\n**24/12/2025**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c5",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

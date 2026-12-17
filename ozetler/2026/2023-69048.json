@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/69048",
+ "karar_dosyasi": "kararlar/2026/2023-69048.md",
+ "kaynak_sha256": "15376c958753a7ff8f650fb66db9fff40574b7ea0e3e43b51b5dee6055037b37",
+ "karar_tarihi": "2026-09-24",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; mahkûmiyetin infazına ilişkin düzenlenen müddetnamede koşullu salıverilme tarihinin aleyhe değiştirilmesi nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde şu kararlar verilmiştir:\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 19. maddesinin sekizinci fıkrasının **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Bandırma İnfaz Hâkimliğine gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine**,\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 19. maddesi (özellikle ikinci ve sekizinci fıkraları), 148. ve 153. maddeleri. [3, 5, 9]\n* **Kanun Maddeleri:** \n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 16/5/2001 tarihli ve 4675 sayılı İnfaz Hâkimliği Kanunu'nun 6. maddesi.\n  * 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanunu'nun 58. maddesinin (9) numaralı fıkrası, 174. maddesinin (1) numaralı fıkrası ve 314. maddesinin (2) numaralı fıkrası.\n  * 12/4/1991 tarihli ve 3713 sayılı Terörle Mücadele Kanunu'nun 2, 3 ve 5. maddeleri.\n  * 10/7/1953 tarihli ve 6136 sayılı Kanun'un 13. maddesinin ikinci fıkrası.\n  * 5275 sayılı Kanun'un 107/4. maddesi. [3, 6, 10, 7, 8]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **İkinci Bölüm** tarafından verilmiştir. [1]\n\n### Başvuru No\nBaşvuru numarası **2023/69048**'dir. [1]\n\n### Karar Tarihi\nKarar tarihi **24/9/2026**'dır. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c14",
+  "c18",
+  "c2",
+  "c15",
+  "c8",
+  "c3",
+  "c6",
+  "c16",
+  "c17"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

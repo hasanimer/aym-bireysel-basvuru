@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/44582",
+ "karar_dosyasi": "kararlar/2026/2021-44582.md",
+ "kaynak_sha256": "08032414eeb6bcdb1d24a1f532e592f04c0d638e5ada396448bc15e63ef3ba30",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru, tazminat davasının süre aşımından reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Adli yardım talebinin kabulüne,\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının ihlal edildiğine,\n* Kararın bir örneğinin mahkemeye erişim hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İstanbul 10. [2] İdare Mahkemesine gönderilmesine,\n* Başvurucunun tazminat talebinin reddine,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13. [5], 36. [2, 5, 6], 40. [6, 8, 9], 148. ve 153. maddeleri,\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri,\n* 2577 sayılı İdari Yargılama Usulü Kanunu'nun 9. ve 13. maddeleri,\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'un 20. maddesi,\n* Avrupa İnsan Hakları Sözleşmesi'nin 6. maddesi. [4, 3, 5, 8, 7, 10]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/44582. [1]\n\n**Karar Tarihi**\n* 10/2/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c15",
+  "c13",
+  "c14",
+  "c11",
+  "c10",
+  "c2",
+  "c5",
+  "c12",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

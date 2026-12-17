@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/70336",
+ "karar_dosyasi": "kararlar/2026/2022-70336.md",
+ "kaynak_sha256": "bb87db2d4e39f6b80e174ad930733b0746850f744cf60d1fb3ed15b0f4898d5a",
+ "karar_tarihi": "2026-05-20",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık; ana muhalefet partisi olan başvurucunun, eski Hazine ve Maliye Bakanı olan davacı hakkında kurumsal sosyal medya hesabı üzerinden ve parti mensuplarının açıklamalarıyla Merkez Bankası rezervlerinin (128 milyar dolar) kullanımına ilişkin yaptığı paylaşımlar ve yayımladığı video nedeniyle aleyhine manevi tazminata hükmedilmesidir. [3, 7] Başvurucu, bu tazminat hükmü nedeniyle ifade özgürlüğünün; yargılama sürecinde delillerinin toplanmaması ve tanıklarının dinlenmemesi nedeniyle de silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğini ileri sürmüştür. [6, 9]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde:\n* İfade özgürlüğünün ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle,\n* Silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddianın **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle,\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **İHLAL EDİLMEDİĞİNE** oyçokluğuyla,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** karar verilmiştir. [6]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 26. maddesi ve 36. maddesi. [9, 6]\n* **Kanun Maddeleri:** 11/1/2011 tarihli ve 6098 sayılı Türk Borçlar Kanunu'nun 58. maddesi, 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 41. maddesinin birinci fıkrasının (b) ve (c) bentleri ile 353/1-b.1 maddesi ve 14/1/1970 tarihli ve 1211 sayılı Türkiye Cumhuriyet Merkez Bankası Kanunu. [9, 5, 1, 8]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [2]\n\n### Başvuru No\n**2022/70336**. [2]\n\n### Karar Tarihi\n**20/5/2026**. [2, 6]",
+ "kaynak_parcalar": [
+  "c7",
+  "c1",
+  "c2",
+  "c9",
+  "c4",
+  "c12",
+  "c10",
+  "c11",
+  "c8",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2021/55498",
+ "karar_dosyasi": "kararlar/2026/2021-55498.md",
+ "kaynak_sha256": "c98372be4046e381da3bb8853b9363848d671611b740a6f73c3784838e9d8caf",
+ "karar_tarihi": "2026-05-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Belirtilen karar metni doğrultusunda uyuşmazlığa ilişkin bilgiler başlıklar halinde aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; İzmir Barosuna kayıtlı bir avukat olan başvurucunun, yürüttüğü icra takibinde borçlunun anne ve babasının cep telefonlarına mesaj göndererek psikolojik baskı uyguladığı gerekçesiyle kendisine verilen uyarma cezasına karşı açtığı iptal davasında, sonuca etkili iddiasının kararda karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [3]\n\n### Sonuç\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [4]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [4]\n* Diğer ihlal iddiasının **incelenmesine gerek olmadığına** oybirliğiyle karar verilmiştir. [4]\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Ankara 16. İdare Mahkemesine gönderilmesine** oybirliğiyle karar verilmiştir. [4]\n* Başvurucunun tazminat talebinin **reddine** oybirliğiyle karar verilmiştir. [4]\n* Toplam 40.487,60 TL yargılama giderinin başvurucuya **ödenmesine** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (adil yargılanma hakkı kapsamındaki gerekçeli karar hakkı), Anayasa'nın 148. ve 153. maddeleri. [4, 5]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri, 1136 sayılı Kanun'un 157. maddesi. [4, 3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/55498. [1]\n\n### Karar Tarihi\n18/5/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c6",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

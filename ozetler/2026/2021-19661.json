@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2021/19661",
+ "karar_dosyasi": "kararlar/2026/2021-19661.md",
+ "kaynak_sha256": "a2aeec3a8312474db8c38e74a212bf00820975e614ac17b20275aa29bd1821c8",
+ "karar_tarihi": "2026-04-09",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; farklı sosyal güvenlik kurumlarına tabi hizmet süreleri birleştirilmek suretiyle emeklilik aylığı bağlanan başvuruculara, kamudaki görevlerinin kıdem tazminatına hak kazanma şartlarına uygun olarak sona ermediği gerekçesiyle emekli ikramiyesi ödenmemesidir. [1, 4] Başvurucular, hizmet süresi birleştirmesi yapmadan emekli olanlara herhangi bir şart aranmaksızın ikramiye ödenirken, kendilerine bu hakkın tanınmaması nedeniyle ayrımcılığa uğradıklarını ve mülkiyet hakları ile eşitlik ilkelerinin ihlal edildiğini ileri sürmüşlerdir. [4]\n\n### Sonuç\n* Mülkiyet hakkıyla bağlantılı olarak ayrımcılık yasağının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oy çokluğuyla,\n* Anayasa'nın 35. maddesinde düzenlenen mülkiyet hakkıyla bağlantılı olarak Anayasa'nın 10. maddesinde güvence altına alınan ayrımcılık yasağının **İHLAL EDİLDİĞİNE** oy çokluğuyla,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mahkemelere **GÖNDERİLMESİNE**,\n* Başvurucuların tazminat taleplerinin **REDDİNE**,\n* Başvuru harçları ile vekâlet ücretinin başvuruculara **ÖDENMESİNE** karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 10. maddesi (Ayrımcılık yasağı), Anayasa'nın 35. maddesi (Mülkiyet hakkı) ve Anayasa'nın 152. maddesi. [2, 3]\n* **Kanun Maddeleri:** 5434 sayılı Emekli Sandığı Kanunu (özellikle 89. maddesinin ikinci fıkrası), 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 4. maddesinin birinci fıkrasının (c) bendi ve 1475 sayılı İş Kanunu'nun 14. maddesi. [2, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/19661. [1]\n\n### Karar Tarihi\n9/4/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c4",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

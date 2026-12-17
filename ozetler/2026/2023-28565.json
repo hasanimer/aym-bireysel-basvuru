@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/28565",
+ "karar_dosyasi": "kararlar/2026/2023-28565.md",
+ "kaynak_sha256": "d1203ad85aae5b3fa0d71fb2ea328c2e1eb25f7255503543dcd96092912c52e3",
+ "karar_tarihi": "2026-01-29",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık, başvurucunun kapatılan bir şirkette çalışması nedeniyle alamadığı kıdem tazminatı, ihbar tazminatı, ücret alacağı ve yıllık izin ücretinden oluşan işçilik alacaklarının ödenmesi talebiyle yaptığı başvurunun reddedilmesi ve bu hususta açılan davalarda verilen yargı kararlarının icra edilmemesi ile yargılama sürecindeki usuli hak ihlali iddialarına ilişkindir. [3, 5, 9]\n\n### Sonuç\nAnayasa Mahkemesi, başvurucunun başvurunun değerlendirilmesi noktasında esaslı olan unsurlar hakkında bilgi vermediği, süreçte vuku bulan ve değerlendirmeyi etkileyecek nitelikteki yeni ve önemli gelişmeler (istinaf süreci ve yapılan ödemeler) hakkında bilgilendirme yapmayarak doğru bir kanaat oluşturulmasını engellediği gerekçesiyle;\n* Başvurunun başvuru hakkının kötüye kullanılması nedeniyle **REDDİNE**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar vermiştir. [10]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 51. maddesi. [9]\n* Anayasa Mahkemesi İçtüzüğü'nin 59. maddesinin (5) numaralı fıkrası ve 83. maddesi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [9, 10]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [2]\n\n### Başvuru No\n2023/28565. [2]\n\n### Karar Tarihi\n29/1/2026. [2]",
+ "kaynak_parcalar": [
+  "c9",
+  "c1",
+  "c2",
+  "c4",
+  "c3",
+  "c8",
+  "c5",
+  "c7",
+  "c10",
+  "c11"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

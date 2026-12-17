@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/101643",
+ "karar_dosyasi": "kararlar/2026/2022-101643.md",
+ "kaynak_sha256": "ef178a9472fba51e022584f714ff19c56eb42994d3754ad629fe27bb29d1094b",
+ "karar_tarihi": "2026-04-02",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, başvurucunun beraat ettiği bir davada tutuklu kaldığı sürelerin, daha sonra mahkûm olduğu başka bir davadaki hapis cezasından mahsup edilmesi talebinin reddedilmesi nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir. [1, 2]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** oybirliğiyle karar verilmiştir. [3]\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oy çokluğuyla karar verilmiştir. [3]\n* Anayasa'nın 19. maddesinde güvence altına alınan kişi hürriyeti ve güvenliği hakkının **ihlal edildiğine** oy çokluğuyla karar verilmiştir. [3]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Yozgat 1. İnfaz Hâkimliğine (E.2022/4101, K.2022/4327) **gönderilmesine** karar verilmiştir. [3]\n* Başvurucunun tazminat taleplerinin **reddine** karar verilmiştir. [3]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13., 19., 148. ve 153. maddeleri. [3, 5, 6, 10]\n* **Kanun Maddeleri:** 5237 sayılı Türk Ceza Kanunu'nun 63. maddesi, 765 sayılı mülga Türk Ceza Kanunu'nun 40. maddesi, 5271 sayılı Ceza Muhakemesi Kanunu'nun 141. maddesi ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4, 5, 7, 8, 9, 10]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Genel Kurul**. [1]\n\n### Başvuru No\n**2022/101643**. [1]\n\n### Karar Tarihi\n**2/4/2026**. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c12",
+  "c14",
+  "c8",
+  "c9",
+  "c10",
+  "c5",
+  "c15",
+  "c11"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

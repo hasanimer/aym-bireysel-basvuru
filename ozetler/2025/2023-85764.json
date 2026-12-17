@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2023/85764",
+ "karar_dosyasi": "kararlar/2025/2023-85764.md",
+ "kaynak_sha256": "c953eb061ecd25f65215719a99ab4801a1dac25504a99a7d2121fda181794a20",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; tutukluluk incelemelerinin hâkim/mahkeme önüne çıkarılmaksızın yapılması ve tutukluluğa itiraz incelemeleri sırasında alınan Cumhuriyet Başsavcılığı görüşünün başvurucuya bildirilmemesi/tebliğ edilmemesi nedenleriyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddialarıdır. [3, 4]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki kararlar verilmiştir:\n* Tutukluluk itiraz incelemesi sırasında alınan savcılık görüşünün bildirilmemesi dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın anayasal ve kişisel önemden yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Tutukluluk incelemelerinin hâkim/mahkeme önüne çıkarılmaksızın yapılması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\nKararda dayanılan kanun maddesi şudur:\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [2] \n*(Not: Metinde başvurucunun iddiaları kapsamında \"kişi hürriyeti ve güvenliği hakkı\" ile \"Anayasa\" ifadeleri geçmekle birlikte, doğrudan dayanak alınan spesifik bir Anayasa madde numarası metinde yer almamaktadır). [2, 3, 4]*\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **İkinci Bölüm** tarafından verilmiştir. [1]\n\n### Başvuru No\nBaşvuru numarası **2023/85764**'tür. [1]\n\n### Karar Tarihi\nKarar tarihi **23/12/2025**'tir. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

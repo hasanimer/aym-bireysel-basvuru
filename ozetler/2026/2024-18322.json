@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2024/18322",
+ "karar_dosyasi": "kararlar/2026/2024-18322.md",
+ "kaynak_sha256": "748fa3253aaea8c8661ccea508abc1ea775cb8208a4b248517763028270dc8b5",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kamulaştırma bedelinin düşük belirlenmesi ve kamulaştırma bedelinin tespiti davasında hükmedilen bedelin enflasyon karşısında değer kaybına uğratılması nedenleriyle mülkiyet hakkının ihlal edildiği iddialarıdır. [1]\n\n### Sonuç\n* Kamulaştırma bedelinin düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Kamulaştırma bedelinin değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Kamulaştırma bedelinin değer kaybına uğratılması nedeniyle Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Bulancak Asliye Hukuk Mahkemesine (E.2020/336, K.2021/645) **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* Toplam 43.518,70 TL yargılama giderinin (3.518,70 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya **ödenmesine**,\n* Ödemelerin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme olması halinde yasal **faiz uygulanmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2, 3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2024/18322**. [1]\n\n### Karar Tarihi\n**10/2/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

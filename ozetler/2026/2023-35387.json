@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2023/35387",
+ "karar_dosyasi": "kararlar/2026/2023-35387.md",
+ "kaynak_sha256": "f01364040888838289fa9b83fd4d4aa7e506b3229b2188b6881dc33b29657acf",
+ "karar_tarihi": "2026-09-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Sunulan karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvuru; ceza davasında karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiası ile adil yargılanma hakkının farklı güvencelerinin ihlal edildiği iddialarına ilişkindir. [2] \n* Somut olayda uyuşmazlık; başvurucunun maliki olduğu ve \"Sürdürülebilir Koruma ve Kontrollü Kullanım Alanı\" içinde bulunan taşınmaz üzerine izinsiz ve ruhsatsız olarak prefabrik yapı yapması nedeniyle imar kirliliğine neden olma ve 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu'na muhalefet suçlarından yargılanarak cezalandırılması, bu yargılamada yapı kayıt belgesinin bulunması gibi esaslı iddiaların gerekçeli kararda karşılanmadığı iddiası ve tanık dinletme hakkı, hakkaniyete uygun yargılanma hakkı ile suçta ve cezada kanunilik ilkesinin ihlal edildiği iddialarından oluşmaktadır. [2, 4, 5, 8, 3]\n\n**Sonuç**\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle karar verilmiştir. [3]\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle karar verilmiştir. [3]\n* Yargılama giderlerinin başvurucu üzerine **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36. maddesi.\n* 21/7/1983 tarihli ve 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu (özellikle 65. maddesi).\n* 3/5/1985 tarihli ve 3194 sayılı İmar Kanunu (özellikle geçici 16. maddesi).\n* 5237 sayılı Türk Ceza Kanunu'nun 44. maddesi ve 184/1. maddesi. [6, 2, 8, 5]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2023/35387. [1]\n\n**Karar Tarihi**\n* 22/9/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c8",
+  "c3",
+  "c5",
+  "c6",
+  "c4",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

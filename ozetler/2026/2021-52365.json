@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/52365",
+ "karar_dosyasi": "kararlar/2026/2021-52365.md",
+ "kaynak_sha256": "071e50fe2d5d3aae6d48cb3f2415922e8c51914afd928bf71b4ec78decc6bce0",
+ "karar_tarihi": "2026-01-28",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; tıbbi ihmal sonucu gerçekleştiği iddia edilen ölümden (hastaya HIV virüslü kan nakledilmesi ve sonrasında vefat etmesi) doğan zararların tazmini için açılan tam yargı davasının reddedilmesi nedeniyle yaşam hakkının ihlal edildiği iddiası ile davanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [4]\n\n### Sonuç\n* **Yaşam hakkının** (usul boyutunun) ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** ve Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının usul boyutunun **İHLAL EDİLDİĞİNE** oybirliğiyle karar verilmiştir. [3]\n* **Makul sürede yargılanma hakkının** ihlal edildiğine ilişkin iddianın, başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin, yaşam hakkı ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **İstanbul 5. İdare Mahkemesine GÖNDERİLMESİNE** karar verilmiştir. [3]\n* Başvurucuların tazminat taleplerinin **REDDİNE** karar verilmiştir. [3]\n* Toplam 40.487,60 TL yargılama giderinin başvuruculara **müştereken ödenmesine** karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 5., 17., 56., 148. ve 153. maddeleri. [7, 8]\n* **Kanun Maddeleri:** \n  * 5624 sayılı Kan ve Kan Ürünleri Kanunu.\n  * 6384 sayılı Avrupa İnsan Hakları Mahkemesine Yapılmış Bazı Başvuruların Tazminat Ödenmek Suretiyle Çözümüne Dair Kanun'un geçici 2. maddesi (7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik).\n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4, 7]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/52365**. [1]\n\n### Karar Tarihi\n**28/1/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c11",
+  "c2",
+  "c8",
+  "c4",
+  "c10",
+  "c7",
+  "c9",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

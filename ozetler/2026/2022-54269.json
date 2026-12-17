@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/54269",
+ "karar_dosyasi": "kararlar/2026/2022-54269.md",
+ "kaynak_sha256": "36e2c9d0c5d492ae6db150e24843ef776f829864a9370b72613041934ea3b83d",
+ "karar_tarihi": "2026-09-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; emniyet personeli olan başvurucunun görevden uzaklaştırıldığı sürenin fiilî hizmet süresinden sayılmamasına bağlı olarak askerlikten muaf tutulmamasına dair işleme karşı açtığı davada, benzer durumdaki davalardan farklı karar verilmesi ve hukuk kurallarının yorumunda hata yapılması nedeniyle hakkaniyete uygun yargılanma hakkının ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** oybirliğiyle karar verilmiştir. [2, 3]\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** Selahaddin Menteş'in karşıoyu ve **oy çokluğuyla** karar verilmiştir. [3]\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 36. Maddesi** (Adil yargılanma hakkı / Hak arama hürriyeti)\n* **Anayasa'nın 148. [3, 4, 5, 8] Maddesi**\n* **Anayasa'nın 2. [4] Maddesi** (Hukuk devleti ilkesi)\n* **6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. [8] Maddesinin (2) Numaralı Fıkrası** [3]\n\n### Bölüm/Genel Kurul\n* Birinci Bölüm. [1]\n\n### Başvuru No\n* 2022/54269. [1]\n\n### Karar Tarihi\n* 22/9/2026. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c14",
+  "c20",
+  "c16",
+  "c15",
+  "c12",
+  "c18",
+  "c17",
+  "c19",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

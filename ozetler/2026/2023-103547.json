@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2023/103547",
+ "karar_dosyasi": "kararlar/2026/2023-103547.md",
+ "kaynak_sha256": "cef1829bda154d1770242bb20bbb9b0d1472ade27d44ac96db8571460450fefa",
+ "karar_tarihi": "2026-01-29",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nTaşınmaza kamulaştırma yapılmadan el atılması nedeniyle mülkiyet hakkının ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna karar verilmiştir. [1]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine karar verilmiştir. [1]\n* Başvurucuya net 50.000 TL manevi tazminat ödenmesine, tazminata ilişkin diğer taleplerin reddine karar verilmiştir. [1]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [1]\n* Ödemelerin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, ödemede gecikme olması hâlinde yasal faiz uygulanmasına karar verilmiştir. [1]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13., 35. ve 46. maddeleri.\n* 4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu. [1]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/103547. [1]\n\n### Karar Tarihi\n29/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

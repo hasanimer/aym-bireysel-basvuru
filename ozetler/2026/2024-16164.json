@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2024/16164",
+ "karar_dosyasi": "kararlar/2026/2024-16164.md",
+ "kaynak_sha256": "8eb4b368eca366cdc528636a759035f76aab27ee7bce371a6cd750509eb1307f",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak uyuşmazlığa ilişkin bilgiler başlıklar halinde aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; iş sözleşmesi feshedilen başvurucunun sendikal tazminat talebinin reddedilmesi nedeniyle sendika hakkının ihlal edildiği iddiasına ilişkindir. [3]\n\n### Sonuç\n* Sendika hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 51. maddesinde güvence altına alınan sendika hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, sendika hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Bursa Bölge Adliye Mahkemesi 9. Hukuk Dairesine iletilmek üzere Bursa 10. İş Mahkemesine **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n* Başvurucuya net **50.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine oybirliğiyle karar verilmiştir. [2]\n* 3.518,70 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam **43.518,70 TL yargılama giderinin başvurucuya ödenmesine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 51. maddesi (sendika hakkı), Anayasa'nın 53. maddesi, Anayasa'nın 148. ve 153. maddeleri. [2, 4]\n* **Kanun Maddeleri:** 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu, 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2024/16164. [1]\n\n### Karar Tarihi\n21/7/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c2",
+  "c6",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

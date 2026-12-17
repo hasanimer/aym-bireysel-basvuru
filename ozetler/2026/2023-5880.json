@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2023/5880",
+ "karar_dosyasi": "kararlar/2026/2023-5880.md",
+ "kaynak_sha256": "d2cbc6510928435e8a2b1b325417daa041f1b6191f03c7970500393ea72dc59b",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvurucunun temyiz başvurusunun süre yönünden reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasıdır. [1]\n\n**Sonuç**\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının ihlal edildiğine oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, mahkemeye erişim hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Yargıtay 11. Hukuk Dairesine gönderilmek üzere Aydın 2. Asliye Hukuk Mahkemesine gönderilmesine oybirliğiyle karar verilmiştir. [2]\n* Toplam 41.480,40 TL yargılama giderinin (1.480,40 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine, ödemede gecikme olması halinde yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13., 36., 40., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesinin (2) numaralı fıkrası.\n* 18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesi (beşinci fıkrası). [2, 3, 4, 1]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2023/5880. [1]\n\n**Karar Tarihi**\n* 7/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

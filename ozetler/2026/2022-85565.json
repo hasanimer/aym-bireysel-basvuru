@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2022/85565",
+ "karar_dosyasi": "kararlar/2026/2022-85565.md",
+ "kaynak_sha256": "cc4ba8e7bd0e5d986c6388b08d605d5679a4d1499197300f1dc9a584a1635626",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; tutuklu olan başvurucunun durumunun ciddiyetinin tıbbi raporlarla sabit olmasına rağmen tahliye edilmemesi ve mevcut rahatsızlığının ceza infaz kurumu koşullarında kalmasına engel teşkil etmesi nedeniyle yaşam hakkı, kötü muamele yasağı ile kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddialarına ilişkindir. [1, 4]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Başvurunun başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Başvurucuların yakınının ölümü nedeniyle 30/9/2022 tarihinde verilen tedbir kararıyla ilgili olarak **değerlendirme yapılmasına gerek olmadığına**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* 16/5/2001 tarihli ve 4675 sayılı İnfaz Hâkimliği Kanunu.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [5]\n\n*(Not: Metinde iddia edilen hak ihlallerine ilişkin doğrudan bir Anayasa madde numarası belirtilmemiştir.)*\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [2]\n\n### Başvuru No\n2022/85565. [2]\n\n### Karar Tarihi\n18/6/2026. [2, 5]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

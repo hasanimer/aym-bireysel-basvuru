@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2021/22775",
+ "karar_dosyasi": "kararlar/2026/2021-22775.md",
+ "kaynak_sha256": "c70ee5993d7612af878078c5cad072d1e1366c1550f9a91443f425582e293edc",
+ "karar_tarihi": "2026-02-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvuru No\nBaşvuru numarası 2021/22775'tir. [1]\n\n### Karar Tarihi\nKarar tarihi 11/2/2026'dır. [1, 4]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi Birinci Bölümü tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; kolluk görevlisinin güç kullanımı sonucu meydana gelen ağır nitelikteki yaralanmadan kaynaklanan zararların tazmini talebiyle açılan tam yargı davasında hükmedilen tazminat miktarının yetersiz olması, bilirkişi raporu ve mahkeme kararlarına karşı yapılan itirazların tartışılmaması, yaralanan kişiye keyfî ve gerekçesiz şekilde kusur isnat edilerek tazminat miktarından kusur oranında indirim yapılması, yasal koşulları oluşmadığı hâlde aleyhe vekâlet ücretine hükmedilmesi ve yargılamanın uzun sürmesi nedeniyle yaşam hakkıyla bağlantılı etkili başvuru hakkı ve adil yargılanma hakkının ihlal edildiği iddialarıdır. [5]\n\n### Sonuç\nAnayasa Mahkemesi oybirliğiyle şu kararları vermiştir:\n* Başvurucuların adli yardım talebinin kabulüne karar verilmiştir. [4]\n* Başvurucu Seyfullah Turan yönünden yaşam hakkıyla bağlantılı etkili başvuru hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle kabul edilemez olduğuna karar verilmiştir. [4]\n* Tüm başvurucular yönünden makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna karar verilmiştir. [4]\n* Tüm başvurucular yönünden adil yargılanma hakkı kapsamındaki diğer ihlal iddialarının başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna karar verilmiştir. [4]\n* Adli yardım talebi kabul edilen başvurucuların yargılama giderlerini ödemekten tamamen muaf tutulmasına karar verilmiştir. [4]\n\n### Dayanılan Maddeler\nKararda dayanılan anayasal ve kanuni maddeler şunlardır:\n* **Anayasa:** 17. madde, 40. madde ve 148. maddenin üçüncü fıkrası. [8, 6, 4]\n* **Kanunlar:** \n  * 30/3/2011 tarihli ve 6216 sayılı Kanun'un 45. maddesinin (2) numaralı fıkrası.\n  * 9/1/2013 tarihli ve 6384 sayılı Kanun'un geçici 2. maddesi (28/3/2023 tarihli ve 7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik kapsamında).\n  * 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c4",
+  "c9",
+  "c2",
+  "c8",
+  "c5",
+  "c7",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

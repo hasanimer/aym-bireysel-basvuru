@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/20929",
+ "karar_dosyasi": "kararlar/2026/2022-20929.md",
+ "kaynak_sha256": "f396622be4e547c7e87527d16250307b3266e3a76af7b42d5ef8164341dfdf9c",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; ceza infaz kurumunda mahpus olarak bulunan başvurucunun, vefat eden babasının cenaze veya taziye törenine katılmasına izin verilmemesi nedeniyle özel hayata ve aile hayatına saygı hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Özel hayata ve aile hayatına saygı hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 20. maddesinde güvence altına alınan özel hayata ve aile hayatına saygı hakkının **ihlal edildiğine**,\n* Başvurucuya net 50.000 TL manevi tazminatın **ödenmesine**,\n* Kararın bir örneğinin bilgi için Ereğli (Konya) Cumhuriyet Başsavcılığı Muhabere Bürosu ile Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13. maddesi\n* Anayasa'nın 19. maddesi\n* Anayasa'nın 20. maddesi\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un 94. maddesinin (1) ve (2) numaralı fıkraları [2, 4, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/20929**. [1]\n\n### Karar Tarihi\n**22/7/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

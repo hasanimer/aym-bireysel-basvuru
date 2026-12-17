@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2023/87412",
+ "karar_dosyasi": "kararlar/2026/2023-87412.md",
+ "kaynak_sha256": "8c3bf72108063225378035f279a4e4cc8bc602c784afb61d07dc217a03906d69",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru; kamulaştırmasız el atma, kamulaştırmasız el atma tazminatının enflasyon karşısında değer kaybına uğratılması ve yargılamanın uzun sürmesi nedenleriyle mülkiyet hakkı ile adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n*   Kamulaştırmasız el atma nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3]\n*   Kamulaştırmasız el atma karşılığında hükmedilen tazminatın değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3]\n*   Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [2, 3]\n*   Mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması için kararın bir örneğinin yeniden yargılama yapılmak üzere Kayseri 3. Asliye Hukuk Mahkemesine (E.2022/258, K.2023/281) **gönderilmesine** karar verilmiştir. [3]\n*   Başvuruculara net 50.000 TL manevi tazminatın ve toplam 42.220,60 TL yargılama giderinin **müştereken ödenmesine**, diğer tazminat taleplerinin ise **reddine** karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n*   Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri.\n*   4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu.\n*   9/1/2013 tarihli ve 6384 sayılı Tazminat Komisyonunun Görevleri ile Çalışma Usul ve Esasları Hakkında Kanun'un 5/A maddesi ve geçici 3. maddesi.\n*   2/3/2024 tarihli ve 7499 sayılı Kanun.\n*   30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/87412. [1]\n\n### Karar Tarihi\n6/5/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

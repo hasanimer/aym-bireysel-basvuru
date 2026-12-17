@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2024/10746",
+ "karar_dosyasi": "kararlar/2026/2024-10746.md",
+ "kaynak_sha256": "af600949c0daa33ff5780a9a8d89ec5f190005713972924cc08bf40983ca92cf",
+ "karar_tarihi": "2026-10-07",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru, başvurucu hakkında düzenlenen müddetnameye yapılan itirazın reddedilmesi nedeniyle suçta ve cezada kanunilik ilkesinin ihlal edildiği iddiasına ilişkindir. [2] Başvurucu, nitelikli dolandırıcılık suçunun terör suçu kapsamında olmadığını ve suç örgütü faaliyeti çerçevesinde işlenmediğini belirterek infaz oranının 2/3 yerine 1/2 olarak uygulanması gerektiğini ileri sürmüştür. [5, 7]\n\n### Sonuç\nAnayasa Mahkemesi, suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar vermiştir. [9] Ayrıca, adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten tamamen muaf tutulmasına hükmedilmiştir. [9]\n\n### Dayanılan Maddeler\nKararda ve değerlendirmelerde atıfta bulunulan anayasal ve yasal düzenlemeler şunlardır:\n* **Anayasa:** 38. madde. [8]\n* **5237 Sayılı Türk Ceza Kanunu (TCK):** 6/1-j maddesi, 43. maddesinin (1) numaralı fıkrası, 58. maddesinin (9) numaralı fıkrası, 62. maddesinin (1) numaralı fıkrası, 158. maddesinin (1) numaralı fıkrasının (e) ve son bentleri, 314. maddesinin (2) numaralı fıkrası. [4, 6, 8]\n* **5275 Sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun:** 99. maddesi, 101. maddesi, 107. maddesinin (2) numaralı fıkrası, 107. maddesinin (4) numaralı fıkrası, 108. maddesi, Geçici 6. maddesi. [7, 8, 4, 9, 3]\n* **3713 Sayılı Terörle Mücadele Kanunu:** 3. ve 4. maddeleri, 5. maddesi, 17. maddesi. [5, 8, 6, 3, 7]\n* **7242 Sayılı Kanun:** 48, 49, 52 ve 65. maddeleri. [3, 7]\n* **6100 Sayılı Hukuk Muhakemeleri Kanunu:** 339. maddesinin (2) numaralı fıkrası. [9]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2024/10746. [1]\n\n### Karar Tarihi\n7/10/2026. [1, 9]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c6",
+  "c4",
+  "c7",
+  "c3",
+  "c5",
+  "c8",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

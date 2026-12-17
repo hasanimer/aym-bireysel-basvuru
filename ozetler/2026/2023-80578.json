@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2023/80578",
+ "karar_dosyasi": "kararlar/2026/2023-80578.md",
+ "kaynak_sha256": "cd100b22cc6d671a795d7a8b2490bde2912ede78801882b15723a5c8a3a56ba4",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru, manevi tazminat talebiyle açılan davada adli yardım talebinin reddedilmesi nedeniyle mahkemeye erişim hakkının (adil yargılanma hakkının) ihlal edildiği iddiasına ilişkindir. [1, 2]\n\n### Sonuç\n* Başvurunun incelenmesinin sürdürülmesini haklı kılan bir neden bulunmaması nedeniyle **DÜŞMESİNE** oybirliğiyle karar verilmiştir. [2]\n* Adli yardım talebi kabul edilen başvurucunun, tahsil edilmesi mağduriyetine neden olacağından yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 48. maddesinin (5) numaralı fıkrası. [2]\n* Anayasa Mahkemesi İçtüzüğü'nün 80. maddesinin (1) numaralı fıkrasının (ç) bendi ve (2) numaralı fıkrası.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (1) ve (2) numaralı fıkraları. [2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/80578. [1]\n\n### Karar Tarihi\n3/3/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

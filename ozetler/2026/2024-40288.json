@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2024/40288",
+ "karar_dosyasi": "kararlar/2026/2024-40288.md",
+ "kaynak_sha256": "d246c8df0aa028250064e41223b69f037348272be8df0cfce054eb3ad99e95a9",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; tutuklama tedbirinin hukuki olmaması nedeniyle kişi hürriyeti ve güvenliği hakkının, gösteri yürüyüşüne katılma şeklindeki eylemin tutuklamaya konu edilmesi nedeniyle de toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3]\n* Toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3]\n* Anayasa'nın 19. maddesinin üçüncü fıkrası bağlamında kişi hürriyeti ve güvenliği hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3]\n* Anayasa'nın 34. maddesinde güvence altına alınan toplantı ve gösteri yürüyüşü düzenleme hakkının **ihlal edildiğine** Ömer ÇINAR'ın karşıoyu ve oy çokluğuyla karar verilmiştir. [3]\n* Başvurucuya net **300.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine karar verilmiştir. [3]\n* **40.000 TL vekâlet ücretinden** oluşan yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [3]\n* Kararın bir örneğinin bilgi için İstanbul 25. Asliye Ceza Mahkemesine ve Adalet Bakanlığına gönderilmesine karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 19. maddesi (üçüncü fıkrası)\n* Anayasa'nın 34. maddesi\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 100. maddesi\n* 2911 sayılı Toplantı ve Gösteri Yürüyüşleri Hakkında Kanun'un 17. ve 22. maddeleri\n* İl İdaresi Kanunu\n* Avrupa İnsan Hakları Sözleşmesi'nin (AİHS) 11. maddesi (11/2. fıkrası) [3, 4, 6, 2, 5, 7]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2024/40288. [1]\n\n### Karar Tarihi\n10/2/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c5",
+  "c3",
+  "c7",
+  "c2",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/6606",
+ "karar_dosyasi": "kararlar/2026/2022-6606.md",
+ "kaynak_sha256": "3ffe1d781b8ddc220d32814993024201e29bbc34d9b8bb1d7124416e0c3ad62c",
+ "karar_tarihi": "2026-01-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru, Kara Kuvvetleri Komutanlığındaki görevden çıkarıldıktan sonra yapılan uçuş tazminatı talebinin reddine ilişkin işleme karşı açılan davanın süre aşımından reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Başvurucunun adli yardım talebinin **KABULÜNE**,\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **İHLAL EDİLEDİĞİNE**,\n* Kararın bir örneğinin mahkemeye erişim hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İstanbul 4. [4] İdare Mahkemesine (E.2021/1066, K.2021/924) **GÖNDERİLMESİNE**,\n* Başvurucunun tazminat talebinin **REDDİNE**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [4]\n\n**Dayanılan Maddeler**\n* Türkiye Cumhuriyeti Anayasası'nın 13. [2], 36. [2], 148. ve 153. maddeleri,\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 7., 10. ve 11. maddeleri,\n* 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 34. maddesi,\n* 28/2/1982 tarihli ve 2629 sayılı Uçuş, Paraşüt, Denizaltı, Dalgıç ve Kurbağa Adam Hizmetleri Tazminat Kanunu,\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4, 1, 8, 7]\n\n**Bölüm/Genel Kurul**\nBirinci Bölüm. [1]\n\n**Başvuru No**\n2022/6606. [1]\n\n**Karar Tarihi**\n14/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c3",
+  "c8",
+  "c6",
+  "c5",
+  "c7",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

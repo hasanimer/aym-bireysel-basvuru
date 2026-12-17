@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2021/2302",
+ "karar_dosyasi": "kararlar/2025/2021-2302.md",
+ "kaynak_sha256": "c5279ec50e92090a465e1fcf29368322f436409cb529a1589cc610511bce4e45",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucu Şirkete ait taşınmazın kamulaştırılması sürecinde kamulaştırma bedelinin düşük belirlendiği, kamulaştırma bedelinin tespiti ve tescil davasında hükmedilen bedelin enflasyon karşısında değer kaybına uğratıldığı ve aleyhe vekâlet ücretine hükmedildiği iddialarıyla mülkiyet hakkının ihlal edilmesidir. [2, 4]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Kamulaştırma bedelinin düşük belirlendiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Kamulaştırma bedelinin değer kaybına uğradığına ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Aleyhe vekâlet ücretine hükmedilmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Antalya 11. [3, 7] Asliye Hukuk Mahkemesine **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* Toplam 40.487,60 TL yargılama giderinin başvurucuya **ödenmesine** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri. [3, 5]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1, 6]\n\n### Başvuru No\n2021/2302. [1]\n\n### Karar Tarihi\n24/12/2025. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c7",
+  "c4",
+  "c5",
+  "c3",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

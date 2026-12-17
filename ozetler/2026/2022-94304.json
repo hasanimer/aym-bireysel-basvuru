@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/94304",
+ "karar_dosyasi": "kararlar/2026/2022-94304.md",
+ "kaynak_sha256": "72d5aeebc45f096e33b8e392d8914b605e22be31a60109e2d7abec24a21b9513",
+ "karar_tarihi": "2026-04-08",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun karar sonucunu değiştirebilecek nitelikteki esaslı iddialarının (sınav kitapçığının getirtilerek inceleme yapılmaması ve bilirkişi raporundaki tespitlerin soyut nitelikte olduğuna yönelik itirazlarının) karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiası ile kötü muamele yasağı, kişi hürriyeti ve güvenliği hakkı, adil yargılanma hakkı, hakkaniyete uygun yargılanma hakkı, tanık sorgulama hakkı, kanuni hâkim güvencesi, bağımsız ve tarafsız mahkemede yargılanma hakkı ve savunma hakkının ihlal edildiği iddialarıdır. [4, 5, 3]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde oybirliğiyle şu kararlar verilmiştir:\n* Başvurucunun adli yardım talebinin **KABULÜNE**,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** karar verilmiştir. [3, 6]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası.\n* 5237 sayılı Türk Ceza Kanunu'nun 158/1-e maddesi. [5, 3, 7]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/94304. [1]\n\n### Karar Tarihi\n8/4/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c7",
+  "c2",
+  "c6",
+  "c5",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

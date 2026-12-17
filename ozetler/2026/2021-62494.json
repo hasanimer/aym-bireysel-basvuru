@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/62494",
+ "karar_dosyasi": "kararlar/2026/2021-62494.md",
+ "kaynak_sha256": "3525d468a9439de62005d4bc965f8d0aeae85651c4c24286d350a6417385b4f4",
+ "karar_tarihi": "2026-01-29",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru, ceza infaz kurumunda oda penceresinin tel ile kapatılması nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle kabul edilemez olduğuna karar verilmiştir. [3]\n* Adli yardım talebi kabul edilen başvurucunun, yargılama giderlerini ödemekten tamamen muaf tutulmasına oybirliğiyle karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 15. maddesi. [2]\n* Anayasa'nın 17. maddesi (birinci ve üçüncü fıkraları).\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [2, 3]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/62494. [1]\n\n**Karar Tarihi**\n* 29/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

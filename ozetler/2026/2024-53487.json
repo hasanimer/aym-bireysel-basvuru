@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2024/53487",
+ "karar_dosyasi": "kararlar/2026/2024-53487.md",
+ "kaynak_sha256": "1edfb882d91d1cc946d8402f5203957ef5b777660046faaa8af89fcec68dfb29",
+ "karar_tarihi": "2026-01-28",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Başvuru Numarası**\n* 2024/53487. [1]\n\n**Karar Tarihi**\n* 28/1/2026. [1, 3]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Uyuşmazlık Konusu**\n* Tasarruf sahibi olan başvurucu tarafından şirkete yatırılan paranın iadesi talebiyle açılan davanın zamanaşımı gerekçesiyle reddedilmesi ve bu doğrultuda mahkemeye erişim hakkının ihlal edildiği iddiasıdır. [1]\n\n**Dayanılan Maddeler**\n* Türkiye Cumhuriyeti Anayasası'nın 2. maddesi, 13. maddesi, 36. maddesi, 148. maddesi, 152. maddesi ve 153. maddesi.\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 40. maddesi, 50. maddesi ve 66. maddesi.\n* 7194 sayılı Kanun'un 41. maddesi. [9, 6, 3, 8, 2, 5]\n* Hukuk Muhakemeleri Kanunu'nun (HMK) 353/1.b.1 maddesi.\n* 818 sayılı mülga Kanun'un 60. maddesi.\n* 765 sayılı mülga Kanun'un 102. ve 104. maddeleri. [2, 6]\n\n**Sonuç**\n* Başvurucunun mahkemeye erişim hakkının ihlal edildiğine ilişkin iddiasının kabul edilebilir olduğuna oybirliğiyle karar verilmiştir. [3]\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının ihlal edildiğine oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin, mahkemeye erişim hakkı ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere Yargıtay 11. Hukuk Dairesine iletilmesi için Konya 2. Asliye Ticaret Mahkemesine gönderilmesine karar verilmiştir. [3]\n* Başvurucunun maddi tazminat talebinin reddine karar verilmiştir. [3]\n* Belirlenen yargılama giderlerinin başvurucuya ödenmesine hükmedilmiştir. [3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c34",
+  "c28",
+  "c5",
+  "c30",
+  "c19",
+  "c29",
+  "c22",
+  "c33"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

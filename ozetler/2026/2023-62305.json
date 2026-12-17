@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2023/62305",
+ "karar_dosyasi": "kararlar/2026/2023-62305.md",
+ "kaynak_sha256": "90ef2dc9dd1e0e6ae9dfcb290ceea5fcdedf5a8e0fa546dc663a356717b60be6",
+ "karar_tarihi": "2026-02-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvurunun konusu; başvurucunun tahliye taleplerinin incelenmemesi ve tutukluluğunun makul süreyi aşması nedenleriyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddialarıdır. [1, 2]\n\n### Sonuç\n* Tutukluluğun makul süreyi aşması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Tahliye taleplerinin incelenmemesi dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan maddeler\n* Anayasa'nın 19. maddesinin sekizinci fıkrası\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 141. maddesi\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası [2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2023/62305. [1]\n\n### Karar tarihi\n17/2/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

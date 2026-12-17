@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/33955",
+ "karar_dosyasi": "kararlar/2026/2021-33955.md",
+ "kaynak_sha256": "17c1fd4f289a47f46f1ab32ee1f7209c56fe5787e5a31a659ab4b045746e98e5",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; güvenlik güçlerinin ateşli silah kullanımı sonucu bir ölüm olayının meydana gelmesi ve bu olay hakkında yürütülen ceza soruşturmasının etkisiz olması nedeniyle yaşam hakkının ve eşitlik ilkesinin ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Yaşam hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir** olduğuna,\n* Eşitlik ilkesinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez** olduğuna,\n* Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının usul boyutunun **ihlal edildiğine**,\n* Kararın bir örneğinin, yaşam hakkının usul boyutunun ihlalinin sonuçlarının ortadan kaldırılması için yeniden soruşturma yapılmak üzere Diyarbakır Cumhuriyet Başsavcılığına (Sor. [2] No: 2016/40852) **gönderilmesine**,\n* Başvuruculara net 200.000 TL manevi tazminatın ve toplam 40.487,60 TL yargılama giderinin **müştereken ödenmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 5. maddesi\n* Anayasa'nın 10. maddesi\n* Anayasa'nın 17. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri [5, 6, 2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/33955. [1]\n\n### Karar Tarihi\n5/5/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c15",
+  "c4",
+  "c7",
+  "c8",
+  "c14",
+  "c9",
+  "c5",
+  "c10",
+  "c13"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

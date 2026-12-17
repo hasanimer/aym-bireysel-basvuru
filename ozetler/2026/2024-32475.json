@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2024/32475",
+ "karar_dosyasi": "kararlar/2026/2024-32475.md",
+ "kaynak_sha256": "59006629141fca54890cc26c8ece5627e3158abe6c73fead941b558d555b6b6f",
+ "karar_tarihi": "2026-05-12",
+ "birim": "Genel Kurul",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; ilk derece mahkemesinin mahkûmiyet hükmüyle birlikte verdiği tutuklama kararının hukuki olmaması, tutukluluğa itiraz incelemesinin dosya üzerinden yapılması ve Cumhuriyet savcısının görüşünün bildirilmemesi, tutuklama kararı veren ve bu karara karşı itirazı inceleyen ağır ceza mahkemelerinin bağımsız ve tarafsız olmaması nedenleriyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddialarıdır. [1]\n\n### Sonuç\nAnayasa Mahkemesi oybirliğiyle şu kararları vermiştir:\n* Mahkûmiyete bağlı tutuklamanın hukuki olmaması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* İtiraz incelemesinin dosya üzerinden yapılması ve Cumhuriyet savcısının görüşünün bildirilmemesi sebebiyle kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Ağır ceza mahkemelerinin bağımsız ve tarafsız olmadığına yönelik diğer ihlal iddiasının açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar vermiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 19. maddesi (özellikle ikinci, üçüncü ve sekizinci fıkraları). [3, 4, 6, 8]\n* **Kanun Maddeleri:** 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 2., 33., 101., 104., 105., 267., 268., 270. ve 271. maddeleri. [4, 5, 10]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Genel Kurul**. [1, 2]\n\n### Başvuru No\n**2024/32475**. [1]\n\n### Karar Tarihi\n**12/5/2026**. [1, 2, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c7",
+  "c11",
+  "c4",
+  "c8",
+  "c9",
+  "c6",
+  "c10",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

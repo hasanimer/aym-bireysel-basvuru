@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2024/7896",
+ "karar_dosyasi": "kararlar/2026/2024-7896.md",
+ "kaynak_sha256": "dd6d5222aed38acb1f318bad5f2ff171bf87a13e90fe7e73796dd8df33691348",
+ "karar_tarihi": "2026-03-12",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; soruşturma aşamasında kamu görevlilerinin kötü muamelesine maruz bırakılma nedeniyle kötü muamele yasağının, tutuklama tedbirinin hukuki olmaması nedeniyle de kişi hürriyeti ve güvenliği hakkı ile adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1, 2]\n\n### Sonuç\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Tutuklamanın hukuki olmaması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesi\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 141. maddesinin (1) numaralı fıkrasının (a) bendi\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası [2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2024/7896. [1]\n\n### Karar Tarihi\n12/3/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

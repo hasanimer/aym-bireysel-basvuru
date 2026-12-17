@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/77032",
+ "karar_dosyasi": "kararlar/2026/2022-77032.md",
+ "kaynak_sha256": "cc20b69074c77ad509aa0fc433122931df20236c8caddb8f0fc73a191e143858",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; soruşturma dosyasında kısıtlılık kararı verilmesi dolayısıyla savunma yapılamaması nedeniyle kişi hürriyeti ve güvenliği hakkının, koruma tedbiri sebebiyle açılan tazminat davasının reddedilmesi nedeniyle de karar hakkının ihlal edildiği iddialarına ilişkindir. [3]\n\n### Sonuç\n* Soruşturma dosyasına erişimin kısıtlanması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın süre aşımı nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Karar hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki karar hakkının **İHLAL EDİLDİĞİNE**,\n* Diğer ihlal iddiasının **İNCELENMESİNE GEREK OLMADIĞINA**,\n* Kararın bir örneğinin karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Diyarbakır 2. [6] Ağır Ceza Mahkemesine **GÖNDERİLMESİNE**,\n* Başvurucunun tazminat talebinin **REDDİNE**,\n* Toplam 40.664,10 TL yargılama giderinin başvurucuya **ÖDENMESİNE**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [6]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 6216 sayılı Kanun'un 47., 50. ve 66. maddeleri\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 141., 142. ve 153. maddeleri [6, 7, 8, 5]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [2]\n\n### Başvuru No\n2022/77032. [2]\n\n### Karar Tarihi\n3/3/2026. [2]",
+ "kaynak_parcalar": [
+  "c7",
+  "c1",
+  "c2",
+  "c3",
+  "c8",
+  "c12",
+  "c10",
+  "c9",
+  "c4",
+  "c11"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

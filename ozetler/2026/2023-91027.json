@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/91027",
+ "karar_dosyasi": "kararlar/2026/2023-91027.md",
+ "kaynak_sha256": "359f2bbc5b024cc3329eccc0eafa3ebb8667f8fc889ac5e97427b9266c0fc2b3",
+ "karar_tarihi": "2026-01-08",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvuru, Anayasa Mahkemesinin ihlal kararına dayanılarak yapılan yeniden yargılama talebinin reddedilmesi nedeniyle ifade özgürlüğü ile toplantı ve gösteri yürüyüşü düzenleme hakkının ve bireysel başvuru hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Başvurunun kabul edilebilir olduğuna karar verilmiştir. [8]\n* Anayasa'nın 26. ve 34. maddelerinde güvence altına alınan ifade özgürlüğü ile toplantı ve gösteri yürüyüşü düzenleme hakkının ve Anayasa'nın 148. maddesinde teminat altına alınan bireysel başvuru hakkının ihlal edildiğine karar verilmiştir. [10]\n* Yeniden yargılama yapılmasında hukuki yarar bulunmadığından kararın ilgili mahkemeye bilgi amacıyla gönderilmesine karar verilmiştir. [10]\n* Başvurucuya net 100.000 TL manevi tazminat ödenmesine, maddi tazminat talebinin ise reddine karar verilmiştir. [10]\n* Gizlilik talebi kabul edilmiştir. [1]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 26. maddesi (Düşünceyi açıklama ve yayma hürriyeti), 34. maddesi (Toplantı ve gösteri yürüyüşü düzenleme hakkı), 40. maddesi (Etkili başvuru hakkı), 148. maddesi (Bireysel başvuru hakkı) ve 153. maddesi. [8, 7, 3, 9]\n* **Kanun Maddeleri:** 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 46, 48 ve 50. maddeleri. [2, 3, 6, 7]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi Genel Kurulu. [1]\n\n### Başvuru No\n2023/91027. [1]\n\n### Karar Tarihi\n8/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c16",
+  "c15",
+  "c5",
+  "c10",
+  "c7",
+  "c11",
+  "c6",
+  "c12",
+  "c13"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

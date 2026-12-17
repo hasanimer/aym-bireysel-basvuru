@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/11163",
+ "karar_dosyasi": "kararlar/2026/2020-11163.md",
+ "kaynak_sha256": "6912f6b251ffbf6cf79170c857c84036f8bab7bc9d22f794fb37efc3cf01ed59",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvurunun konusu, alacağın devri (alacak temlik) sözleşmesinin Enerji Piyasaları İşletme A.Ş. (EPİAŞ) kayıtlarına işlenmemesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1, 4]\n\n**Sonuç**\n* Başvuruların birleştirilmesine,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine,\n* Kararın bir örneğinin mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İstanbul 12. [4, 6, 5] İdare Mahkemesine (E.2018/245, K.2019/79) ile Ankara 7. İdare Mahkemesine (E.2020/1265, K.2020/1313) gönderilmesine,\n* 934,50 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 40.934,50 TL yargılama giderinin başvurucuya ödenmesine,\n* Ödemelerin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, ödemede gecikme olması hâlinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [4]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13. maddesi,\n* Anayasa'nın 35. maddesi,\n* Anayasa'nın 148. ve 153. maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri,\n* 818 sayılı mülga Borçlar Kanunu'nun 162. maddesi,\n* 6446 sayılı Elektrik Piyasası Kanunu'nun 11. maddesi,\n* Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliği'nin 138. maddesi. [7, 9, 4, 5, 6, 10, 3]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2020/11163 (2021/37622 numaralı bireysel başvuru dosyası ile birleştirilmiştir). [1, 2]\n\n**Karar Tarihi**\n* 5/5/2026. [1, 2, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c3",
+  "c13",
+  "c12",
+  "c7",
+  "c9",
+  "c8",
+  "c14",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

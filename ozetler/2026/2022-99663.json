@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/99663",
+ "karar_dosyasi": "kararlar/2026/2022-99663.md",
+ "kaynak_sha256": "79fd2838ae62e0d0417bf0112d6989690ecd9cfb6675a6b386a13047e9eb2bce",
+ "karar_tarihi": "2026-09-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; Diyarbakır, Mardin ve Van Büyükşehir Belediye Başkanlarının görevden alınması sebebiyle Adana Valiliği tarafından il genelinde düzenlenecek tüm eylem ve etkinliklerin on beş gün süreyle yasaklanması kararına karşı açılan yürütmenin durdurulması ve iptali davasının reddedilmesidir. [3] Başvurucular, idarenin bu yasaklama kararının ve davanın reddedilmesinin barışçıl toplantı ve gösteri yürüyüşü düzenleme haklarını ihlal ettiğini ileri sürmüşlerdir. [3]\n\n### Sonuç\n* Toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle,\n* Anayasa'nın 34. maddesinde düzenlenen toplantı ve gösteri yürüyüşü düzenleme hakkının **İHLAL EDİLDİĞİNE** oy çokluğuyla,\n* Silahların eşitliği ve çelişmeli yargılama ilkesinin ihlal edildiğine ilişkin iddianın **İNCELENMESİNE GEREK OLMADIĞINA** oybirliğiyle,\n* Diğer ihlal iddialarının (hükmün denetlenmesini talep etme hakkı ve makul sürede yargılanma hakkı) kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle,\n* Başvuruculara net 50.000 TL manevi tazminatın **AYRI AYRI**, net 734,25 TL maddi tazminatın **MÜŞTEREKEN ÖDENMESİNE**, tazminata ilişkin diğer taleplerin reddine,\n* Toplam 40.664,10 TL yargılama giderinin başvuruculara **MÜŞTEREKEN ÖDENMESİNE** karar verilmiştir. [3, 4]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 34. Maddesi** (Toplantı ve gösteri yürüyüşü düzenleme hakkı).\n* **5442 sayılı İl İdaresi Kanunu'nun 11. [3, 4, 9] Maddesi**.\n* **2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu'nun 17. [5, 9] Maddesi**. [5, 9]\n\n### Bölüm/Genel Kurul\n* Birinci Bölüm. [1, 2]\n\n### Başvuru No\n* 2022/99663. [1]\n\n### Karar Tarihi\n* 22/9/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c11",
+  "c10",
+  "c7",
+  "c12",
+  "c8",
+  "c9",
+  "c6",
+  "c13"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2020/35203",
+ "karar_dosyasi": "kararlar/2026/2020-35203.md",
+ "kaynak_sha256": "aea12c5afa3a4a0f7ca40e99cadf1dbfecda6bdad9a6d9ef53f2fac6f5075331",
+ "karar_tarihi": "2026-01-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu, başvurucuya ait taşınmaz üzerine konulan elkoyma (ihtiyati tedbir) tedbirinin kaldırılması talebinin mahkemece reddedilmesi nedeniyle başvurucunun mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1, 2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle şu kararlar verilmiştir:\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İstanbul Anadolu 5. [3] Ağır Ceza Mahkemesine gönderilmesine,\n* Toplam 40.446,90 TL yargılama giderinin (446,90 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine,\n* Ödemelerin Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme hâlinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 35. maddesi, 148. maddesi ve 153. maddesi. [6, 3, 8]\n* **Kanun Maddeleri:** \n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 5271 sayılı Ceza Muhakemesi Kanunu'nun 128. maddesi.\n  * 5237 sayılı Türk Ceza Kanunu'nun 247. maddesi (Zimmet). [3, 4, 5]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2020/35203. [1]\n\n### Karar Tarihi\n14/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c8",
+  "c2",
+  "c4",
+  "c5",
+  "c6",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

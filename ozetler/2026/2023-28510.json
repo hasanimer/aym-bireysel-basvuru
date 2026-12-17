@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2023/28510",
+ "karar_dosyasi": "kararlar/2026/2023-28510.md",
+ "kaynak_sha256": "1b4892cb85043473f844296613907ebdad46b78768a6e805388c2dd02fcd3363",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvurunun Konusu\nBaşvuru, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [3] Başvuruda ayrıca adil yargılanma hakkının farklı güvencelerinin ihlal edildiği iddiası da bulunmaktadır. [3]\n\n### İhlal İddiaları\nBaşvurucu tarafından ileri sürülen ihlal iddiaları şunlardır:\n* Karar sonucuna etki edecek esaslı iddialara gerekçede yer verilmemesi nedeniyle gerekçeli karar hakkının ihlal edildiği iddiası,\n* Yargılamanın sonucunun adil olmadığına ilişkin iddia,\n* Suçta ve cezada kanunilik ilkesinin ihlal edildiği iddiası,\n* Tanık sorgulama hakkının ihlal edildiği iddiası,\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiği iddiası,\n* Suç isnadına bağlı tutulduğu muhakeme süreci itibarıyla kişi özgürlüğü ve güvenliği hakkının ihlal edildiği iddiası,\n* Makul sürede yargılanma hakkının ihlal edildiği iddiası. [8, 4]\n\n### Hüküm ve Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki hüküm kurulmuştur:\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Adli yardım talebi kabul edilen başvurucunun, 6100 sayılı Kanun'un 339. maddesinin (2) numaralı fıkrası uyarınca yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar verilmiştir. [4]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan Anayasa ve kanun maddeleri şunlardır:\n* **Anayasa'nın 36. Maddesi** (Adil yargılanma hakkı ve gerekçeli karar hakkı kapsamında).\n* **12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası** (Yargılama giderlerinden muafiyet kapsamında). [6, 8, 4]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/28510. [1]\n\n### Karar Tarihi\n22/7/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c2",
+  "c9",
+  "c3",
+  "c8",
+  "c5",
+  "c7",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

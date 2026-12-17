@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2023/85650",
+ "karar_dosyasi": "kararlar/2025/2023-85650.md",
+ "kaynak_sha256": "51c47f5c8e628c493c912a1359ee66a87cc5240f8fe10c3925a877b9d1906ed7",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvuru, tapu iptali ve tescil davası kapsamında verilen ihtiyati tedbir kararının uzun süredir devam ediyor olması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurunun kabul edilebilir olduğuna karar verilmiştir. [1, 2]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine karar verilmiştir. [1, 2]\n* Başvuruculara net 80.000 TL manevi tazminatın müştereken ödenmesine, tazminata ilişkin diğer taleplerin reddine karar verilmiştir. [1, 2]\n* Başvurucular İlhan Hakkoymaz ve Mahmihri Sağlamer'e 2.220,60 TL harcın müştereken ödenmesine; Hacı Ali Hakkoymaz, Zeliha Çiftçi, Seher Evleksiz, Abdi Hakkoymaz ve Emre Hakkoymaz'a 2.220,60 TL harcın müştereken ödenmesine karar verilmiştir. [2]\n* 40.000 TL vekâlet ücretinin başvuruculara müştereken ödenmesine karar verilmiştir. [2]\n* Ödemelerin, kararın tebliğini takiben başvurucuların Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına; gecikme olması hâlinde yasal faiz uygulanmasına karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi. [1, 2]\n\n### Bölüm/Genel Kurul\n* Birinci Bölüm. [1]\n\n### Başvuru No\n* 2023/85650 (2023/90039 numaralı başvuru ile birleştirilmiştir). [1]\n\n### Karar Tarihi\n* 24/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

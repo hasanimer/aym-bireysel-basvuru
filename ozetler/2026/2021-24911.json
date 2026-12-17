@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/24911",
+ "karar_dosyasi": "kararlar/2026/2021-24911.md",
+ "kaynak_sha256": "2af3295e830c717c5a8c066fb33085362647a76a064ac69b3ea0059355bec8e4",
+ "karar_tarihi": "2026-09-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nArsa payı karşılığı inşaat sözleşmesinin feshi ile tapu iptali ve tescil istemli davada, başvurucu adına kayıtlı taşınmaz üzerindeki ihtiyati tedbirin uzun süre (yaklaşık dokuz yıl) devam etmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\n* İhtiyati tedbir kararının uzun sürmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Başvurucuya net **80.000 TL manevi tazminat ödenmesine**, maddi tazminat dahil diğer tazminat taleplerinin reddine karar verilmiştir. [1, 2]\n* Toplam **40.487,60 TL yargılama giderinin** (487,60 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine karar verilmiştir. [2]\n* Kararın bir örneğinin bilgi için Kayseri 2. Asliye Hukuk Mahkemesine ve Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi (Mülkiyet hakkı). [1, 2]\n\n### Bölüm/Genel Kurul\n* Birinci Bölüm. [1]\n\n### Başvuru No\n* 2021/24911. [1]\n\n### Karar Tarihi\n* 22/9/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

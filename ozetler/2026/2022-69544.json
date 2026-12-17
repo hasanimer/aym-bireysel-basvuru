@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/69544",
+ "karar_dosyasi": "kararlar/2026/2022-69544.md",
+ "kaynak_sha256": "b7e2d16fce571c65c09be75c802155c36569f5bb042af7f115f6ac9fbfa3d7db",
+ "karar_tarihi": "2026-04-22",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru, sulh ceza hâkimliğince idari para cezasına ilişkin itirazın reddine kesin olarak karar verilmesinin akabinde aynı sulh ceza hâkimliği tarafından görevsizlik kararı yönünden de itirazın reddine kesin olarak karar verilmesinin mahkemeye erişim hakkını ihlal ettiği iddiasına ilişkindir. [3]\n\n### Sonuç\nMahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** ve yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [6]\n\n### Dayanılan maddeler\n* Anayasa'nın 36. maddesi.\n* 24/3/2016 tarihli ve 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 4. maddesinin (2) numaralı fıkrasının (ç) bendi, 6. maddesinin (1) numaralı fıkrası, 12. maddesi ve 18. maddesinin (1) numaralı fıkrasının (b) bendi.\n* 5326 sayılı Kabahatler Kanunu'nun 17. maddesinin (2) numaralı fıkrası, 27. maddesinin (8) numaralı fıkrası ve 28. maddesinin (9) numaralı fıkrası. [6, 3, 4, 5]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [2]\n\n### Başvuru no\n2022/69544. [2]\n\n### Karar tarihi\n22/4/2026. [2]",
+ "kaynak_parcalar": [
+  "c5",
+  "c1",
+  "c2",
+  "c4",
+  "c3",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

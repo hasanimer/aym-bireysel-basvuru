@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/6231",
+ "karar_dosyasi": "kararlar/2026/2021-6231.md",
+ "kaynak_sha256": "a9d5e35b3ec247dd715e6de527c921e807261e1fe6e01f72244b725f5a8ffdac",
+ "karar_tarihi": "2026-01-29",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurucunun, ceza infaz kurumunda bulunduğu dönemde ziyaret gününün öğrenim gören çocuklarıyla görüşmesini sağlayacak şekilde (hafta sonuna) belirlenmesi talebinin reddedilmesi ve bu durumun aile hayatına saygı hakkını ihlal ettiği iddiasıdır. [1]\n\n### Sonuç\n* Başvurucunun aile hayatına saygı hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3]\n* Anayasa'nın 20. maddesinde güvence altına alınan aile hayatına saygı hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3]\n* Başvurucuya net **50.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine oybirliğiyle karar verilmiştir. [3]\n* 487,60 TL harçtan oluşan yargılama giderinin başvurucuya ödenmesine oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin bilgi için Kayseri 1. İnfaz Hâkimliğine, Kayseri 1. Ağır Ceza Mahkemesine ve Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 20. maddesi (Özel hayata ve aile hayatına saygı hakkı). [2, 3]\n* Anayasa'nın 41. maddesi. [2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/6231**. [1]\n\n### Karar Tarihi\n**29/1/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

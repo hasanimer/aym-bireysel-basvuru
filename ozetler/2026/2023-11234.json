@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2023/11234",
+ "karar_dosyasi": "kararlar/2026/2023-11234.md",
+ "kaynak_sha256": "09159ba88ab7185b439c04439d3459fdf52e537208626414abb31850dc07e9a0",
+ "karar_tarihi": "2026-09-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlık konusu, sonuç, dayanılan maddeler, bölüm, başvuru numarası ve karar tarihi bilgileri aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiası ile adil yargılanma hakkının farklı güvencelerinin ve diğer hakların (yargılamanın sonucunun adil olmaması, suçta ve cezada kanunilik ilkesi, eşitlik ilkesi, kişi hürriyeti ve güvenliği hakkı, özel hayata saygı hakkı, duruşmada hazır bulunma hakkı ve kötü muamele yasağı) ihlal edildiği iddialarına ilişkindir. [3, 4, 7]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Başvurucunun adli yardım talebinin **geçici olarak kabulüne**,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edilmediğine**,\n* Adli yardım talebinin kabulü ile geçici olarak muaf tutulan 1.480,40 TL harçtan ibaret yargılama giderinin başvurucudan **tahsiline**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [4, 5, 7]\n\n### Dayanılan Maddeler\nKararda dayanılan Anayasa ve kanun maddeleri şunlardır:\n* **Anayasa'nın 36. Maddesi** (Adil yargılanma hakkı ve gerekçeli karar hakkı kapsamında).\n* **6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. [4, 7] Maddesinin (1) Numaralı Fıkrası** (Adli yardım ve yargılama giderleri kapsamında).\n* **5237 sayılı Türk Ceza Kanunu (TCK) Maddeleri:** \n  * TCK'nın 24. maddesi (Yetkili amir tarafından verilen emrin ifası),\n  * TCK'nın 30. maddesi (Hata hükümleri),\n  * TCK'nın 39/2-c maddesi (Suçun işlenmesine yardım etme),\n  * TCK'nın 309. maddesi (Anayasal düzeni ortadan kaldırmaya teşebbüs).\n* **5271 sayılı Ceza Muhakemesi Kanunu (CMK) Maddeleri:**\n  * CMK'nın 216. ve 289/1-h maddeleri. [4, 5, 2, 6, 8, 9]\n\n### Bölüm/Genel Kurul\n* İkinci Bölüm. [1]\n\n### Başvuru No\n* 2023/11234. [1]\n\n### Karar Tarihi\n* 3/9/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c2",
+  "c9",
+  "c7",
+  "c4",
+  "c8",
+  "c5",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

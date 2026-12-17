@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2022/48",
+ "karar_dosyasi": "kararlar/2025/2022-48.md",
+ "kaynak_sha256": "457dcf99af5ed55fa3f502246011d7b1a902afea638c46bdab829abdb24839e3",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru, ihtiyati tedbirin uzun sürmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurunun süre aşımı nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucular üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un \"Bireysel başvuru usulü\" başlıklı **47. maddesinin (5) numaralı fıkrası**. [2]\n* Anayasa Mahkemesi İçtüzüğü'nin \"Başvuru süresi ve mazeret\" başlıklı **64. maddesinin (1) numaralı fıkrası**. [2]\n\n*(Not: Verilen metinde başvurucuların mülkiyet hakkı ihlali iddiasına değinilmekle birlikte, doğrudan dayanılan bir Anayasa maddesi numarasına yer verilmemiştir.)*\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2022/48**. [1]\n\n### Karar Tarihi\n**23/12/2025**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

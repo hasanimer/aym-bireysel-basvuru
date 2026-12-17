@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/106461",
+ "karar_dosyasi": "kararlar/2026/2022-106461.md",
+ "kaynak_sha256": "cd8f97866be4434438af40ae201d935d0f6a0a78e6facad56e5bcb0ba321428e",
+ "karar_tarihi": "2026-01-29",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; beyanları belirleyici ölçüde hükme esas alınan tanığın sanık tarafından duruşmada sorgulanmasına imkân verilmemesi nedeniyle tanık sorgulama hakkının ihlal edildiği iddiası ile soruşturma ve kovuşturma evrelerinde gerçekleştirilen işlemler nedeniyle başka temel hakların ihlal edildiğine ilişkin şikâyetlerdir. [4]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [3]\n* Suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ancak Anayasa'nın 38. maddesinde güvence altına alınan bu ilkenin **ihlal edilmediğine** karar verilmiştir. [3]\n* Tanık sorgulama hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ancak Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki tanık sorgulama hakkının **ihlal edilmediğine** karar verilmiştir. [3]\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [3]\n* Başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar verilmiştir. [3]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi (Adil yargılanma hakkı kapsamındaki tanık sorgulama hakkı). [3]\n* Anayasa'nın 38. maddesi (Suçta ve cezada kanunilik ilkesi).\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası.\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 206. (1) numaralı fıkrası, 210. ve 217. maddeleri.\n* 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanunu'nun 2. maddesi. [3, 5, 7, 9]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2022/106461**. [1]\n\n### Karar Tarihi\n**29/1/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c13",
+  "c2",
+  "c11",
+  "c12",
+  "c9",
+  "c4",
+  "c10",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

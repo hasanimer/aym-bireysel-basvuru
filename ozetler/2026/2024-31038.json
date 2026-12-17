@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2024/31038",
+ "karar_dosyasi": "kararlar/2026/2024-31038.md",
+ "kaynak_sha256": "108ae48052b0381c84fb7ee6889dfde298d3be477f0c7eaf4c6ded450ce07a77",
+ "karar_tarihi": "2026-03-04",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, başvurucunun tutuklanmasının hukuki olmaması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir. [1, 4]\n\n### Sonuç\n* Başvurucunun tutuklamanın hukuki olmaması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [7]\n* Anayasa’nın 19. maddesinin üçüncü fıkrası bağlamında kişi hürriyeti ve güvenliği hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [7]\n* Başvurucuya net **100.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin (maddi tazminat) reddine oybirliğiyle karar verilmiştir. [7]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine oybirliğiyle karar verilmiştir. [7]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 19. maddesinin üçüncü fıkrası**.\n* **5271 sayılı Ceza Muhakemesi Kanunu'nun 100. ve 101. maddeleri**.\n* **5237 sayılı Türk Ceza Kanunu'nun 158. maddesi**. [4, 7, 6, 8, 9, 10]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2024/31038**. [1]\n\n### Karar Tarihi\n**4/3/2026**. [1, 2, 7]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c6",
+  "c8",
+  "c2",
+  "c3",
+  "c10",
+  "c5",
+  "c9",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

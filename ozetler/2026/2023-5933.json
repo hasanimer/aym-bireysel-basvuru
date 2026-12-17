@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/5933",
+ "karar_dosyasi": "kararlar/2026/2023-5933.md",
+ "kaynak_sha256": "f04b8c1535cac8e0b163bdbc7d8de56eb30694c5d1d92925c67a5b9fd0b95335",
+ "karar_tarihi": "2026-01-27",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; kesinleşen mahkûmiyetlere ait koşullu salıverilme sürelerinin (infaz oranının) hatalı olarak 3713 sayılı Kanun kapsamında dörtte üç oranında belirlenmesi nedeniyle suçta ve cezada kanunilik ilkesinin, eşitlik ilkesinin, adil yargılanma hakkı ile kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddialarına ilişkindir. [1, 3, 5]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki kararlar verilmiştir:\n* Suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 38. maddesinde güvence altına alınan suçta ve cezada kanunilik ilkesinin **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Kırıkkale İnfaz Hâkimliğine** (E.2022/4403, K.2022/4585) gönderilmesine,\n* Başvurucunun tazminat talebinin **reddine**,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine**. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 38. maddesi, Anayasa'nın 148. ve 153. maddeleri. [2, 5, 8]\n* **Kanun Maddeleri:** 3713 sayılı Terörle Mücadele Kanunu'nun 3., 4. ve 17. maddeleri; 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 107. ve 108. maddeleri; 5237 sayılı Türk Ceza Kanunu'nun 43/1, 53/1-2-3, 58/9, 62, 283/1 maddeleri; 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi; 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [6, 10, 7, 8]\n\n### Bölüm/Genel Kurul\nGenel Kurul. [1]\n\n### Başvuru No\n2023/5933. [1]\n\n### Karar Tarihi\n27/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c19",
+  "c14",
+  "c2",
+  "c15",
+  "c17",
+  "c4",
+  "c18",
+  "c13",
+  "c16"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

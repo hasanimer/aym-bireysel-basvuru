@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/8412",
+ "karar_dosyasi": "kararlar/2026/2021-8412.md",
+ "kaynak_sha256": "96b53676b0319cd8239d35771e25bc73a5389d0f7a9cf9b1a36a4f8520fba52d",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak başvurunun detayları aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvuru, silahla yaralama olayına ilişkin etkili bir soruşturma yapılmaması nedeniyle yaşam hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu, ateşli silahla yaralanmasına rağmen etkili bir soruşturma yürütülmediğinden ve yargılama sürecinde yaşanan aşırı gecikmeler ile yargılama süresinin uzunluğundan şikayetçidir. [3, 4, 6]\n\n**Sonuç**\n* Yaşam hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir** olduğuna,\n* Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının usul boyutunun **ihlal edildiğine**,\n* Başvurucuya net **200.000 TL manevi tazminat ödenmesine**, maddi tazminat dahil diğer tazminat taleplerinin reddine,\n* Toplam **40.487,60 TL yargılama giderinin** (487,60 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine,\n* Kararın bir örneğinin bilgi için Bakırköy 4. [2, 6] Ağır Ceza Mahkemesine ve Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Türkiye Cumhuriyeti Anayasası'nın **5. maddesi** (\"Devletin temel amaç ve görevleri\"),\n* Türkiye Cumhuriyeti Anayasası'nın **17. maddesi** (\"Kişinin dokunulmazlığı, maddi ve manevi varlığı\" - Yaşam hakkı). [4, 2, 6]\n\n**Bölüm/Genel Kurul**\n* Anayasa Mahkemesi **İkinci Bölüm**. [1]\n\n**Başvuru No**\n* **2021/8412**. [1]\n\n**Karar Tarihi**\n* **18/6/2026**. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c17",
+  "c12",
+  "c13",
+  "c14",
+  "c16",
+  "c8",
+  "c9",
+  "c15",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2023/19920",
+ "karar_dosyasi": "kararlar/2025/2023-19920.md",
+ "kaynak_sha256": "907dee9bdcf592afd6e6f1c2fd73741b24b3d8876b348524822f226361220444",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvurunun konusu; beyanları belirleyici ölçüde hükme esas alınan tanığın başvurucu tarafından sorgulanmasına imkân verilmemesi nedeniyle tanık sorgulama hakkının ihlal edildiği iddiasına ilişkindir. [3]\n\n**Sonuç**\n* Tanık sorgulama hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki tanık sorgulama hakkının ihlal edildiğine,\n* Adil yargılanma hakkına ilişkin diğer ihlal iddialarının incelenmesine gerek olmadığına,\n* Kararın bir örneğinin tanık sorgulama hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 24. [2, 4] Ağır Ceza Mahkemesine (E.2017/115, K.2019/306) gönderilmesine,\n* Başvurucunun tazminat taleplerinin reddine,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2, 4]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36. maddesi,\n* Anayasa'nın 148. ve 153. maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri. [2, 4]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2023/19920. [1]\n\n**Karar Tarihi**\n* 24/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c9",
+  "c2",
+  "c8",
+  "c4",
+  "c5",
+  "c3",
+  "c7",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

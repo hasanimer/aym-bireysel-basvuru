@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2024/49239",
+ "karar_dosyasi": "kararlar/2026/2024-49239.md",
+ "kaynak_sha256": "95df1400c5fbf48f953a09e9eb7d2d4cabd59d5b1988f87724ad74ebe2d2ac23",
+ "karar_tarihi": "2026-09-15",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde yer almaktadır:\n\n**Uyuşmazlık konusu**\n* Başvuru, infaz hâkimliğince yapılan şikâyet incelemesi sırasında ceza infaz kurumunda duruşma yapılmasının duruşmada hazır bulunma hakkını ihlal ettiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Duruşmada hazır bulunma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle kabul edilemez olduğuna karar verilmiştir. [2]\n* Diğer ihlal iddialarının (müdafi yardımından yararlanma hakkı, tanık dinletme ve sorgulama hakkı, gerekçeli karar hakkı, hakkaniyete uygun yargılanma hakkı ve makul sürede yargılanma hakkı) kabul edilebilirlik kriterlerini karşılamaması veya başvuru yollarının tüketilmemesi gibi nedenlerle kabul edilemez olduğuna karar verilmiştir. [2]\n* Başvurucunun yargılama giderlerini ödemekten tamamen muaf tutulmasına oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan maddeler**\n* Anayasa'nın 36. maddesi.\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 42. maddesinin (2) numaralı fıkrasının (e) bendi ve 48. maddesinin (2) numaralı fıkrası.\n* 16/5/2001 tarihli ve 4675 sayılı İnfaz Hâkimliği Kanunu'nun 6. maddesinin ikinci fıkrası.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [4, 1, 2]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru no**\n* 2024/49239. [1]\n\n**Karar tarihi**\n* 15/9/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c3",
+  "c2",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

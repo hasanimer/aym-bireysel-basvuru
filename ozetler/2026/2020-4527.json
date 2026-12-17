@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2020/4527",
+ "karar_dosyasi": "kararlar/2026/2020-4527.md",
+ "kaynak_sha256": "01f34594d454b1c1e42b947c69705fb922e090e420948f5b5a1f504f792477ac",
+ "karar_tarihi": "2026-04-09",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık konusu\nBaşvuru, davanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [1]\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına karar verilmiştir. [1]\n\n### Dayanılan maddeler\n* 9/1/2013 tarihli ve 6384 sayılı Avrupa İnsan Hakları Mahkemesine Yapılmış Bazı Başvuruların Tazminat Ödenmek Suretiyle Çözümüne Dair Kanun'un geçici 2. maddesi.\n* 28/3/2023 tarihli ve 7445 sayılı Kanun'un 40. maddesi. [1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2020/4527. [1]\n\n### Karar tarihi\n9/4/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

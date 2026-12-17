@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/10415",
+ "karar_dosyasi": "kararlar/2026/2021-10415.md",
+ "kaynak_sha256": "f6f0245a6ab6c0b7b7df25936c26d31cf48131ea8b5b34911c131ad18492b82f",
+ "karar_tarihi": "2026-10-06",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak oluşturulan bilgiler aşağıdadır:\n\n**Uyuşmazlık Konusu**\n* Kadrosuzluktan dolayı emekli olan başvurucunun rütbesinin geri alınmasına bağlı olarak, daha önce yapılan ek ödemenin ve kadrosuzluk tazminatının kesilmesi ve geriye dönük olarak talep edilmesi nedeniyle mülkiyet hakkının, maddi ve manevi varlığın korunması ve geliştirilmesi hakkının, eşitlik ilkesinin, sosyal güvenlik hakkının ve hükmün denetlenmesini talep etme hakkının ihlal edildiği iddialarıdır. [1, 2, 3]\n\n**Sonuç**\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Diğer ihlal iddialarının (sosyal güvenlik hakkı ile hükmün denetlenmesini talep etme hakkı) konu bakımından yetkisizlik nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 15. ve 35. maddeleri.\n* 4/6/1937 tarihli ve 3201 sayılı Emniyet Teşkilat Kanunu'nun 55. maddesinin ondokuzuncu ve yirmi birinci fıkraları.\n* 3/10/2016 tarihli ve 675 sayılı Olağanüstü Hal Kapsamında Bazı Tedbirler Alınması Hakkında Kanun Hükmünde Kararname (675 sayılı KHK).\n* 8/6/1949 tarihli ve 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu'nun ek 81. maddesi. [3, 1]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/10415. [1]\n\n**Karar Tarihi**\n* 6/10/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

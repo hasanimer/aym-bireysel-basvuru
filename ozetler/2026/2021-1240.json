@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/1240",
+ "karar_dosyasi": "kararlar/2026/2021-1240.md",
+ "kaynak_sha256": "ff2ed52cbf60515f64ff6a5d4815dd1c9bafaefebb53fd4eb88bf67b5e8fe423",
+ "karar_tarihi": "2026-09-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; ön alım hakkına dayalı tapu iptal ve tescil davasında sonuca etki edebilecek esaslı iddiaların değerlendirilmemesi, kararlarda yeterli gerekçe bulunmaması, hatalı sonuca ulaşılması ve ön alım bedelinin nemalandırılmaması sonucunda enflasyon karşısında değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n### Sonuç\n* Davanın sonucuna etki edebilecek esaslı iddiaların değerlendirilmemesi, kararlarda yeterli gerekçe bulunmaması ve hatalı sonuca ulaşılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** oy çokluğuyla,\n* Ön alım bedelinin nemalandırılmaması sonucunda enflasyon karşısında değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oy birliğiyle,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ön alım bedelinin enflasyon karşısında değer kaybına uğratılması nedeniyle **ihlal edildiğine** oy birliğiyle,\n* Başvurucuya net **415.218,95 TL maddi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine,\n* Toplam **40.487,60 TL yargılama giderinin** (487,60 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine,\n* Ödemelerin Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme olması hâlinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri [4, 10, 5]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/1240. [1]\n\n### Karar Tarihi\n3/9/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c12",
+  "c11",
+  "c7",
+  "c5",
+  "c8",
+  "c10",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2023/54758",
+ "karar_dosyasi": "kararlar/2026/2023-54758.md",
+ "kaynak_sha256": "b181da028175aec02de1fd0dc15cf0c65be5dc28bb5d2d62d220de774afd814b",
+ "karar_tarihi": "2026-02-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; ceza infaz kurumunda fazladan kalındığı iddia edilen 1 günlük sürenin, hükmedilen kesinleşmiş hapis cezası süresinden mahsup edilmesi talebinin reddedilmesi nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu, tahliye kararının 5/8/2016 tarihinde verilmesine rağmen ceza infaz kurumundan 6/8/2016 tarihinde salıverildiğini belirterek bu sürenin mahsup edilmesini talep etmiş; ancak derece mahkemeleri başvurucunun sunduğu somut belgeleri değerlendirmeden, sadece ceza infaz kurumunun yazısına dayanarak talebi reddetmiştir. [1, 4]\n\n### Sonuç\n* Başvurucunun kamuya açık belgelerde kimliğinin gizli tutulması talebinin **kabulüne**,\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 19. maddesinde güvence altına alınan kişi hürriyeti ve güvenliği hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Erzurum 1. [3] İnfaz Hâkimliğine gönderilmesine**,\n* Başvurucunun tazminat taleplerinin **reddine**,\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 19. maddesi, Anayasa'nın 148. ve 153. maddeleri. [2, 3, 4]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri, 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanunu'nun 63. maddesi. [3, 4]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/54758. [1]\n\n### Karar Tarihi\n17/2/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

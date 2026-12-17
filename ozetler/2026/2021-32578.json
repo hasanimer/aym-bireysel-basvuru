@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/32578",
+ "karar_dosyasi": "kararlar/2026/2021-32578.md",
+ "kaynak_sha256": "d9ea971bb7b87d30423bb6fa876118ac455496e158a859648b399c5573737fc0",
+ "karar_tarihi": "2026-05-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde belirtilmiştir:\n\n**Uyuşmazlık Konusu**\n* Başvuru, nispi temyiz harcının verilen kesin süre içinde yatırılmadığı gerekçesiyle temyiz talebinin reddine karar verilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının ihlal edildiğine,\n* Diğer ihlal iddiasının (mülkiyet hakkı ihlali iddiası) incelenmesine gerek olmadığına,\n* Kararın bir örneğinin mahkemeye erişim hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Sakarya 3. [2, 7] Asliye Hukuk Mahkemesine (E.2014/582, K.2015/259 ek karar) gönderilmesine,\n* 487,60 TL harçtan oluşan yargılama giderinin başvurucuya ödenmesine,\n* Ödemenin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme olması halinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13. ve 36. maddeleri,\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 344. ve 366. maddeleri,\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri,\n* Anayasa'nın 148. ve 153. maddeleri. [2, 4, 6, 8, 7]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/32578. [1]\n\n**Karar Tarihi**\n* 18/5/2026. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c13",
+  "c7",
+  "c9",
+  "c4",
+  "c8",
+  "c12",
+  "c11",
+  "c5",
+  "c10"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

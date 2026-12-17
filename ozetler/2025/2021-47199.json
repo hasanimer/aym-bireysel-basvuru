@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2021/47199",
+ "karar_dosyasi": "kararlar/2025/2021-47199.md",
+ "kaynak_sha256": "d462c7b0444e4ed7768326db0a3371070fc6ad3ad4fa6b5502b0922a9c02c2c3",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık konusu\nBaşvuru, yargılamanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin kabulüne karar verilmiştir. [1]\n* Başvurucunun ölmesi ve mirasçılarının verilen süre içinde başvuruya devam etme iradelerini bildirmemesi nedeniyle başvurunun **düşmesine** karar verilmiştir. [1]\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten tamamen muaf tutulmasına karar verilmiştir. [1]\n\n### Dayanılan maddeler\n* Anayasa Mahkemesi İçtüzüğü'nün 80. maddesinin (1) numaralı fıkrasının (ç) bendi ve (2) numaralı fıkrası.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2021/47199. [1]\n\n### Karar tarihi\n24/12/2025. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

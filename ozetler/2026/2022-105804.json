@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2022/105804",
+ "karar_dosyasi": "kararlar/2026/2022-105804.md",
+ "kaynak_sha256": "1540e6a0fab8c0245296749d596abf65cfc3653b0fa0ddc44a5eaba0391f96d9",
+ "karar_tarihi": "2026-09-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvurucuların teknoloji ve tasarım öğretmenliğine atanma istemiyle yaptıkları başvuruların Millî Eğitim Bakanlığı tarafından reddedilmesi üzerine açtıkları iptal davalarının, idari yargı mercilerince süre aşımı gerekçesiyle reddedilmesidir. [1, 5] Başvurucular, kendileriyle benzer durumda olan kişilerin açtığı davalarda verilen iptal kararlarını emsal göstererek atamalarının yapılması talebiyle idareye başvurmuş; ancak açtıkları davalar süre aşımı yönünden reddedilmiştir. [1, 2]\n\n**Sonuç**\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Tespit edilen hak ihlalinin sonuçlarının ortadan kaldırılması için kararın bir örneğinin **yeniden yargılama yapılmak üzere** ilgili mahkemelere gönderilmesine karar verilmiştir. [2]\n* Mülkiyet hakkının ihlal edildiği iddiası yönünden ayrıca bir inceleme yapılmasına gerek olmadığına karar verilmiştir. [2]\n* Başvurucuların tazminat talebinin reddine, yargılama giderleri ile vekâlet ücretinin başvuruculara ödenmesine karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 36. maddesi ve 148. ile 153. maddeleri. [3, 2]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri ile 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 7., 10. ve 11. maddeleri. [2, 3, 5]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2022/105804. [1]\n\n**Karar Tarihi**\n* 3/9/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

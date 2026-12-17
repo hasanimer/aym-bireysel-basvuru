@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2024/14305",
+ "karar_dosyasi": "kararlar/2026/2024-14305.md",
+ "kaynak_sha256": "5dca8cfc53835e97ac086a0b95a65074208947e4ae2c0d781697ea19c1fe2f3b",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Belirtilen karar metni doğrultusunda talep edilen bilgiler şu şekildedir:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kamulaştırma bedelinin düşük belirlenmesi, enflasyon karşısında değer kaybına uğraması ve yargılamanın uzun sürmesi nedenleriyle mülkiyet hakkı ile adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Başvurucu Nesibe Büyük yönünden yapılan başvurunun başvuru hakkının kötüye kullanılması nedeniyle **reddine**,\n* Kamulaştırma bedelinin düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın diğer başvurucular yönünden açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Kamulaştırma bedelinin değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın diğer başvurucular yönünden **kabul edilebilir olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın diğer başvurucular yönünden başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Kamulaştırma bedelinin değer kaybına uğratılması nedeniyle diğer başvurucular yönünden mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Kemalpaşa 1. [4] Asliye Hukuk Mahkemesine **gönderilmesine**,\n* Diğer başvurucuların tazminat taleplerinin **reddine**,\n* Belirlenen yargılama giderinin diğer başvuruculara müştereken **ödenmesine**,\n* Avukat Suat Sert'in 2.000 TL disiplin para cezası ile **cezalandırılmasına** oybirliğiyle karar verilmiştir.\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan Anayasa ve kanun maddeleri şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri. [2, 4, 5]\n* **Kanun Maddeleri:** 6216 sayılı Kanun'un 50., 51. ve 66. maddeleri; 6384 sayılı Kanun'un 5/A maddesi ve geçici 3. maddesi; Anayasa Mahkemesi İçtüzüğü'nün 83. maddesi. [2, 3, 4]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2024/14305. [1]\n\n### Karar Tarihi\n17/6/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c5",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

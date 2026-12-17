@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2021/26636",
+ "karar_dosyasi": "kararlar/2026/2021-26636.md",
+ "kaynak_sha256": "003f90677a508f978d3a59ebaad9d578b17b344fab063f5ec2810e662ade5b4a",
+ "karar_tarihi": "2026-04-21",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; başvurucu hakkında silahlı terör örgütü üyeliği suçundan verilen mahkûmiyet kararı nedeniyle, adil yargılanma hakkı kapsamındaki hakkaniyete uygun yargılanma hakkının ihlal edildiği iddiasıdır. [4, 5] Başvurucu, davanın sonucuna etkili itiraz ve savunmalarına rağmen gerekli araştırmalar yapılmaksızın salt ByLock kullandığı iddiasıyla cezalandırıldığını ileri sürmüştür. [5]\n\n### Sonuç\n* Başvurucunun hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki hakkaniyete uygun yargılanma hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** Antalya 2. Ağır Ceza Mahkemesine (E.2016/223, K.2017/255) gönderilmesine karar verilmiştir. [3]\n* Başvurucunun tazminat talebinin **reddine** karar verilmiştir. [3]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi, 148. maddesi ve 153. maddesi. [3, 5]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/26636**. [1]\n\n### Karar Tarihi\n**21/4/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c8",
+  "c2",
+  "c4",
+  "c7",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

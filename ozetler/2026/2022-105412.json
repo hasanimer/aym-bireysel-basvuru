@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/105412",
+ "karar_dosyasi": "kararlar/2026/2022-105412.md",
+ "kaynak_sha256": "a6e104db6ab6cd199933baea9c6ff2258df9b4eb4439b5450f930fc94bff6931",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlık konusu, sonuç, dayanılan maddeler, bölüm/genel kurul bilgisi, başvuru numarası ve karar tarihi aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvurunun konusu; devletin istihbarat birimlerince cebren alıkonulma nedeniyle kişi hürriyeti ve güvenliği hakkının, alıkonulma sürecinde kötü muamele iddialarına ilişkin etkili bir ceza soruşturması yürütülmemesi ve kötü muamele görme riski bulunan ülkeye gizlice gönderilme nedeniyle kötü muamele yasağının ihlal edildiği iddialarına ilişkindir. [1]\n\n**Sonuç**\n* Adli yardım talebinin kabulüne,\n* Konu yönünden hukuki irtibat bulunması nedeniyle 2023/87389 numaralı başvuru ile 2022/105412 numaralı başvurunun birleştirilmesine ve incelemenin 2022/105412 numaralı başvuru üzerinden yürütülmesine,\n* Başvurunun kişi bakımından yetkisizlik nedeniyle oy çokluğuyla **kabul edilemez olduğuna**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten tamamen muaf tutulmasına karar verilmiştir. [4, 1, 5]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 15. maddesi,\n* Anayasa'nın 17. maddesi (özellikle birinci ve üçüncü fıkraları),\n* Anayasa'nın 148. maddesinin üçüncü fıkrası,\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun’un 45. maddesinin (1) numaralı fıkrası ve 46. maddesi,\n* Anayasa Mahkemesi İçtüzüğü'nün 61. maddesinin (1) numaralı fıkrası,\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası,\n* 4483 sayılı Kanun’un 4. maddesinin son fıkrası. [9, 3, 4, 7, 10, 8]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2022/105412 (2023/87389 numaralı başvuru ile birleştirilmiştir). [1]\n\n**Karar Tarihi**\n* 22/7/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c12",
+  "c13",
+  "c15",
+  "c14",
+  "c16",
+  "c17",
+  "c11",
+  "c18",
+  "c19"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

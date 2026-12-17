@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2023/11289",
+ "karar_dosyasi": "kararlar/2026/2023-11289.md",
+ "kaynak_sha256": "378ad3d25c7537ebb3e693af40a907449a6a80f07ace2e7b2fd0b5c72d432a36",
+ "karar_tarihi": "2026-03-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kamu görevinden (savcılık) çıkarılan başvurucunun, baro staj listesine avukat stajyeri olarak yazılma talebinin kabul edilmesinin ardından, bu işlemin yargı kararı ile iptal edilmesi nedeniyle özel hayata saygı hakkının ihlal edildiği iddiasıdır. [1] Başvurucu ayrıca çalışma hakkı, eğitim hakkı ve masumiyet karinesinin de ihlal edildiğini ileri sürmüştür. [3]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **KABULÜNE**,\n* Özel hayata saygı hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa’nın 20. maddesinde güvence altına alınan özel hayata saygı hakkının **İHLAL EDİLDİĞİNE**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 17. [2, 3] İdare Mahkemesine **GÖNDERİLMESİNE**,\n* Başvurucunun tazminat talebinin **REDDİNE**,\n* 40.000 TL vekâlet ücretinin başvurucuya **ÖDENMESİNE**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13. maddesi\n* Anayasa'nın 20. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 6216 sayılı Kanun'un 50. ve 66. maddeleri\n* 1136 sayılı Avukatlık Kanunu (Özellikle 5. maddesinin üçüncü fıkrası ve 74. maddesi) [3, 2, 4, 1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/11289. [1]\n\n### Karar Tarihi\n11/3/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

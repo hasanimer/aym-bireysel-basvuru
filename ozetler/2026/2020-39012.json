@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2020/39012",
+ "karar_dosyasi": "kararlar/2026/2020-39012.md",
+ "kaynak_sha256": "a489ad9c12883488cd9d043e7e4cb0b1d80582f6c587a1eb009ac51e54a82e10",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Enerji nakil hattı geçirilmek suretiyle kamulaştırmasız el atılan taşınmaza ilişkin açılan tazminat davasında, ağaç bedelinin düşük belirlenmesi ve başvurucu aleyhine vekâlet ücretine hükmedilmesi nedenleriyle mülkiyet ve adil yargılanma haklarının ihlal edildiği iddiasıdır. [2, 4]\n\n**Sonuç**\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Diğer ihlal iddiasının (aleyhe vekâlet ücretine yönelik iddianın) bu aşamada **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** Van Bölge Adliye Mahkemesi 1. [3] Hukuk Dairesine iletilmesi için Bahçesaray Asliye Hukuk Mahkemesine **gönderilmesine**,\n* Başvurucunun tazminat taleplerinin **reddine**,\n* Toplam 40.446,90 TL yargılama giderinin başvurucuya **ödenmesine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri,\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1, 5]\n\n**Başvuru No**\n* 2020/39012. [1]\n\n**Karar Tarihi**\n* 17/6/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c6",
+  "c4",
+  "c3",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

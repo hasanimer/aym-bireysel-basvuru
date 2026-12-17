@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/101350",
+ "karar_dosyasi": "kararlar/2026/2022-101350.md",
+ "kaynak_sha256": "613858b2ead95f61ebf247a1e65c291c07304ad4d60f9cc38996f4c32931fb2d",
+ "karar_tarihi": "2026-04-09",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\nUyuşmazlık; idari para cezasının iptal edilmesi talebiyle sulh ceza hâkimliğine yapılan başvuruda, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ve adil yargılanma hakkının farklı güvencelerinin ihlal edildiği iddiasına ilişkindir. [3]\n\n**Sonuç**\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Adil yargılanma hakkına ilişkin diğer şikâyetlerin **incelenmesine gerek olmadığına** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Menemen Sulh Ceza Hâkimliğine (2022/2726 D. İş) **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n* Toplam 40.664,10 TL yargılama giderinin (664,10 TL başvuru harcı ve 40.000 TL vekâlet ücreti) başvurucuya **ödenmesine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 3/7/2005 tarihli ve 5403 sayılı Toprak Koruma ve Arazi Kullanımı Kanunu'nun 21. maddesinin (a) bendi.\n* 5326 sayılı Kabahatler Kanunu’nun 28. maddesinin 8. fıkrasının (a) bendi. [2, 5, 3, 4]\n\n**Bölüm/Genel Kurul**\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n**Başvuru No**\n2022/101350. [1]\n\n**Karar Tarihi**\n9/4/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c2",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/88730",
+ "karar_dosyasi": "kararlar/2026/2022-88730.md",
+ "kaynak_sha256": "e1c7594a25c10905ad83a76f70abce09878e114f0d21a8b4f3b557d386e01f14",
+ "karar_tarihi": "2026-05-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; başvurucu hakkında anayasal düzeni ortadan kaldırmaya teşebbüs etme suçundan verilen mahkûmiyet kararı nedeniyle adil yargılanma hakkının, suçta ve cezada kanunilik ilkesinin, eşitlik ilkesinin ve çeşitli anayasal hakların ihlal edildiği iddialarıdır. [3, 4]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle şu kararlar verilmiştir:\n* Adil yargılanma hakkının, suçta ve cezada kanunilik ilkesi ile eşitlik ilkesinin ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Diğer ihlal iddialarının (kişi hürriyeti ve güvenliği hakkı, özel hayata ve aile hayatına saygı hakkı ile haberleşme hürriyeti) kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına karar verilmiştir. [4]\n\n### Dayanılan Maddeler\nKarar metninde doğrudan ihlal edildiği iddia edilen veya değerlendirmeye esas alınan spesifik Anayasa veya kanun madde numaralarına yer verilmemiştir. Metinde genel olarak \"Anayasa ve ilgili mevzuat hükümleri\", \"adil yargılanma hakkı\", \"suçta ve cezada kanunilik ilkesi\", \"eşitlik ilkesi\", \"kişi hürriyeti ve güvenliği hakkı\", \"özel hayata ve aile hayatına saygı hakkı\" ile \"haberleşme hürriyeti\" kavramlarına ve ilkelerine dayanılmıştır. [4, 3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/88730. [1]\n\n### Karar Tarihi\n18/5/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

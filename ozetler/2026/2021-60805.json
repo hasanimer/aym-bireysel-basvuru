@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/60805",
+ "karar_dosyasi": "kararlar/2026/2021-60805.md",
+ "kaynak_sha256": "ce32cf6f18ab746a5a20d79235000eaac96ea96ffe122b1c95c742530a78458c",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; 2015 yılında Ankara Garı önünde gerçekleştirilen canlı bomba saldırısı sonucu yaralanma olayının meydana gelmesi ve kusur sorumluluğu temelinde açılan tam yargı davasında, hizmet kusuruna ilişkin bir değerlendirme ile olaya dair yeterli inceleme yapılmadan karar verilmesidir. [1] Başvurucu, bu durumun yaşam hakkını ihlal ettiğini ileri sürmüştür. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde aşağıdaki kararlar verilmiştir:\n* Başvurucunun adli yardım talebi kabul edilmiştir. [1, 2]\n* Yaşam hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna karar verilmiştir. [2]\n* Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının usul boyutunun ihlal edildiğine karar verilmiştir. [1, 2]\n* Toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiğine ilişkin iddia hakkında inceleme yapılmasına gerek görülmemiştir. [1]\n* Kararın bir örneği, yaşam hakkının usul boyutunun ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 2. İdare Mahkemesine (E.2016/1547, K.2020/1193) gönderilmiştir. [2]\n* Başvurucunun tazminat talebi reddedilmiştir. [1, 2]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine ve gecikme durumunda yasal faiz uygulanmasına karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan Anayasa ve kanun maddeleri şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 17. maddesi (yaşam hakkı), 148. ve 153. maddeleri. [1]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [1]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **İkinci Bölüm** tarafından verilmiştir. [1]\n\n### Başvuru No\nBaşvuru numarası **2021/60805**'tir. [1]\n\n### Karar Tarihi\nKarar tarihi **3/3/2026**'dır. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

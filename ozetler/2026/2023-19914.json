@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2023/19914",
+ "karar_dosyasi": "kararlar/2026/2023-19914.md",
+ "kaynak_sha256": "8cab131facecbeb796d20cd2c066562f324d8ec2f52c2b02a4985662fbd54faf",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; mahpus olan başvurucunun, kendisiyle aynı ceza infaz kurumu yerleşkesinde mahpus olarak bulunan eşi ve ziyaretçi olarak gelen çocuklarıyla aynı anda görüşme yapabilme talebinin reddedilmesidir. [1, 3] Başvurucu, eşiyle görüştüğünde çocuklarıyla, çocuklarıyla görüştüğünde ise eşiyle görüşemediğini, bu durumun aile bütünlüğüne ve aile ilişkilerine zarar verdiğini, çocukların menfaatlerinin dikkate alınmadığını ileri sürmüştür. [1, 4]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [2, 4]\n* Aile hayatına saygı hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** karar verilmiştir. [2, 4]\n* Anayasa’nın 20. maddesinde güvence altına alınan aile hayatına saygı hakkının **ihlal edildiğine** karar verilmiştir. [2, 3]\n* Başvurucuya net **50.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer (maddi ve fazlaya dair manevi tazminat) taleplerin **reddine** karar verilmiştir. [2, 3]\n* Kararın bir örneğinin bilgi için Elmalı İnfaz Hâkimliği ile Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 20. Maddesi** (Aile hayatına saygı hakkı)\n* **Anayasa'nın 41. [2, 3] Maddesi** (Çocuğun yüksek yararı bağlamında atıf yapılmıştır) [3]\n\n### Bölüm/Genel Kurul\n* Birinci Bölüm. [1]\n\n### Başvuru No\n* 2023/19914. [1]\n\n### Karar Tarihi\n* 22/7/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

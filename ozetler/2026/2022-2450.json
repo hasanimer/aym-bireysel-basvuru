@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/2450",
+ "karar_dosyasi": "kararlar/2026/2022-2450.md",
+ "kaynak_sha256": "ec95564cc3bf10774157e71984a56f5ea6eb1cc42d681ace1ef3dd05a9e5c9fe",
+ "karar_tarihi": "2026-02-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak başvurunun detayları aşağıda başlıklar halinde sunulmuştur:\n\n### Başvuru No\nBaşvuru numarası 2022/2450'dir. [1]\n\n### Karar Tarihi\nKarar tarihi 17/2/2026'dır. [1, 2, 6]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi Birinci Bölüm tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nBaşvuru; tıbbi ihmal sebebiyle ölüm meydana gelmesi, olaya ilişkin açılan davanın uzun sürmesi ve kısmen reddedilmesi nedeniyle yaşam hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucular; yanlış ve geç teşhis nedeniyle yakınlarının hayatını kaybettiğini, açtıkları davanın uzun sürdüğünü ve haksız olarak kısmen reddedildiğini belirterek yaşam hakkı, hak arama hürriyeti, etkili başvuru hakkı, adil yargılanma, makul sürede yargılanma, hakkaniyete uygun yargılanma, sağlığın ve aile bütünlüğünün korunması haklarının ihlal edildiğini ileri sürmüşlerdir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 17. Maddesi:** Yaşam hakkının usul boyutu kapsamında dayanılan temel maddedir. [2, 5, 8]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde oybirliğiyle aşağıdaki hüküm kurulmuştur:\n* Başvurucuların adli yardım talebinin **kabulüne**,\n* Yaşam hakkı kapsamında koruma yükümlülüğünün (maddi boyutunun) ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Yaşam hakkının usul boyutunun ihlal edildiği iddiasının **kabul edilebilir olduğuna**,\n* Anayasa’nın 17. maddesinde güvence altına alınan yaşam hakkının usul boyutunun **ihlal edildiğine**,\n* Başvuruculara net 330.000 TL manevi tazminatın **müştereken ödenmesine**, tazminata ilişkin diğer taleplerin **reddine**,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvuruculara **müştereken ödenmesine**,\n* Kararın birer örneğinin bilgi için Van 1. [2, 6, 5, 8] İdare Mahkemesine ve Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c13",
+  "c6",
+  "c8",
+  "c9",
+  "c7",
+  "c4",
+  "c12",
+  "c11",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

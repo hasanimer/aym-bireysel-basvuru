@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/30893",
+ "karar_dosyasi": "kararlar/2026/2021-30893.md",
+ "kaynak_sha256": "81e59b936ab27e63642191277b587486f52652eb32121a978c9b9234b0305859",
+ "karar_tarihi": "2026-02-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvuru; başvurucuların Fetullahçı Terör Örgütü/Paralel Devlet Yapılanmasına (FETÖ/PDY) üye olma ve terör örgütüne bilerek ve isteyerek yardım etme suçlarından mahkûmiyetlerine karar verilen yargılamalarda, kararın sonucunu değiştirebilecek nitelikteki esaslı iddiaların (Bank Asya'daki hesap hareketlerinin rutin/mutat bankacılık işlemlerinden ibaret olduğu yönündeki savunmaların) karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [1, 2, 9, 10] \n* Ayrıca başvuruda; yargılamaların uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği, suç isnadına ve mahkûmiyete bağlı tutmanın hukuka aykırı olması nedenleriyle de kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiaları uyuşmazlık konusu yapılmıştır. [4]\n\n**Sonuç**\n* Kamuya açık belgelerde kimliklerinin gizlenmesi talebinde bulunan başvurucuların bu taleplerinin **kabulüne** karar verilmiştir. [6]\n* Adli yardım talebinde bulunan başvurucuların adli yardım taleplerinin **kabulüne** karar verilmiştir. [6]\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** karar verilmiştir. [6]\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın, başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [6]\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın, süre aşımı ve açıkça dayanaktan yoksun olması nedenleriyle **kabul edilemez olduğuna** karar verilmiştir. [6]\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine** karar verilmiştir. [6]\n* Başvurucuların değerlendirme konusu yapılmayan diğer ihlal iddialarının **incelenmesine gerek bulunmadığına** karar verilmiştir. [6]\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mahkemelere **gönderilmesine** karar verilmiştir. [6]\n* Başvurucuların tazminat taleplerinin **reddine** karar verilmiştir. [6]\n* Belirlenen vekâlet ücretleri ile harçların başvuruculara **ödenmesine**, ödemede gecikme olması halinde yasal **faiz uygulanmasına** karar verilmiştir. [6]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** 11/2/2026 tarihinde **oybirliğiyle** karar verilmiştir. [6]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36. maddesi (Adil yargılanma hakkı kapsamındaki gerekçeli karar hakkı). [6, 10]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/30893. [1]\n\n**Karar Tarihi**\n* 11/2/2026. [1, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c5",
+  "c10",
+  "c6",
+  "c11",
+  "c7",
+  "c8",
+  "c4",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

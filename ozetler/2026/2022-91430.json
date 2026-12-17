@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2022/91430",
+ "karar_dosyasi": "kararlar/2026/2022-91430.md",
+ "kaynak_sha256": "f1e79cb0d50aae7df03493864cc087b3f1863db31d77d50c543a06b9532348ba",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru; sınır dışı etme kararının aile bütünlüğünü bozması nedeniyle aile hayatına saygı hakkının, bu karara karşı açılan davanın haksız gerekçelerle reddedilmesi nedeniyle de adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1] Başvurucu, somut bir delil olmaksızın yalnızca Millî İstihbarat Teşkilatı raporuna istinaden suç isnadı yapıldığını, işlemediği bir suçtan dolayı mağduriyet yaşadığını ve sınır dışı edilmesi hâlinde altı yaşındaki çocuğunun ortada kalacağını ileri sürmüştür. [2]\n\n### Sonuç\nBaşvurucunun resmî makamlarca düzenlenen forma göre kendi rızasıyla menşe ülkesine gitmesi ve ülkesine dönüşünün iradesine aykırı olduğuna ilişkin bir iddia ileri sürmemesi nedeniyle sınır dışı etme kararının uygulanmasının söz konusu olmadığı belirtilmiştir. [2] Bu doğrultuda;\n* Başvurunun incelenmesinin sürdürülmesini haklı kılan bir neden bulunmaması nedeniyle **DÜŞMESİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan maddeler\n* 4/4/2013 tarihli ve 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu'nun 4. maddesi, 54. maddesinin (1) numaralı fıkrasının (b), (d) ve (k) bentleri, 55. maddesinin (1) numaralı fıkrasının (a) bendi ve 57. maddesi. [1]\n* Anayasa Mahkemesi İçtüzüğü'nün 80. maddesinin (1) ve (2) numaralı fıkraları. [2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2022/91430. [1]\n\n### Karar tarihi\n3/3/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

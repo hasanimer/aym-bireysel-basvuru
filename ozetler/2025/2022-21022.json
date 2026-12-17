@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/21022",
+ "karar_dosyasi": "kararlar/2025/2022-21022.md",
+ "kaynak_sha256": "1a851f9fb6770776c300e45961dbc63e0475b7cfc8958cdf842d14c48dd36908",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda hazırlanan bilgiler aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, kamulaştırmasız el atma karşılığında hükmedilen tazminatların enflasyon karşısında değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiği iddiaları ile makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Başvuruların birleştirilmesine karar verilmiştir. [2]\n* Başvurucu Rabia Karakurt yönünden başvuru işlemden kaldırılmıştır. [2]\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddia kabul edilebilir bulunmuştur.\n* 2022/21022 numaralı bireysel başvurudaki makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddia, başvuru yollarının tüketilmemesi nedeniyle kabul edilemez bulunmuştur. [2]\n* Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine karar verilmiştir. [2]\n* Kararın bir örneğinin, mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere ilgili mercilere gönderilmesine karar verilmiştir. [2]\n* Başvurucuların tazminat talepleri reddedilmiştir. [2]\n* Belirlenen başvuru harçları ile vekâlet ücretinin başvuruculara ödenmesine, ödemelerin Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına ve gecikme halinde yasal faiz uygulanmasına karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi. [2, 4]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası ile 50. ve 66. maddeleri. [4, 3]\n* Anayasa Mahkemesi İçtüzüğü'nün 84. maddesi.\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu’nun 26. maddesi.\n* 9/1/2013 tarihli ve 6384 sayılı Avrupa İnsan Hakları Mahkemesine Yapılmış Bazı Başvuruların Tazminat Ödenmek Suretiyle Çözümüne Dair Kanun'un geçici 2. maddesi (7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik). [3, 4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi Birinci Bölüm. [1]\n\n### Başvuru No\n2022/21022 (Bu başvuru ile birleştirilen diğer başvurular: 2022/38641, 2022/68732, 2023/29713, 2023/36612, 2024/27636). [1, 3]\n\n### Karar Tarihi\n24/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

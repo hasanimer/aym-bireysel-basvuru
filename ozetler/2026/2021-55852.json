@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2021/55852",
+ "karar_dosyasi": "kararlar/2026/2021-55852.md",
+ "kaynak_sha256": "b6cb022efea3cf1351cd33fafcde4cf3d54e0344e2f568c0d3c0ef55c74b1879",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Başvurunun Konusu\nBaşvuru, yurda yasa dışı yollarla giren bir göçmenin kaybolması hakkında başlatılan ceza soruşturmasının etkisiz yürütülmesi nedeniyle yaşam hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n### İhlal İddiaları\nBaşvurucu;\n* Yunan askerî makamları tarafından Meriç Nehri üzerinde geri itilen kardeşinin kaybolmasının ardından yaptığı ihbara rağmen soruşturma başlatılmaması ve yetkili mercilerin hareketsiz kalması,\n* Başlatılan soruşturmada delil araştırma talepleri karşılanmadan kovuşturmaya yer olmadığı kararı verilmesi,\n* Soruşturmanın özenli ve ivedi yürütülmemesi nedenleriyle yaşam hakkı ve kötü muamele yasağının usul boyutları ile etkili başvuru hakkının ihlal edildiğini ileri sürmüştür. [8]\n\n### Hüküm ve Sonuç\n* **Gizlilik Talebi:** Kamuya açık belgelerde başvurucunun kimliğinin gizli tutulması talebinin kabulüne oybirliğiyle karar verilmiştir. [3]\n* **Kabul Edilebilirlik:** Yaşam hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna oybirliğiyle karar verilmiştir. [3]\n* **İhlal Kararı:** Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının usul boyutunun ihlal edildiğine Ömer ÇINAR'ın karşıoyu ve oy çokluğuyla karar verilmiştir. [3]\n* **Yeniden Soruşturma:** Kararın bir örneğinin, yaşam hakkının usul boyutunun ihlalinin sonuçlarının ortadan kaldırılması için yeniden soruşturma yapılmak üzere İpsala Cumhuriyet Başsavcılığına (Sor. No: 2021/533) gönderilmesine karar verilmiştir. [3]\n* **Tazminat:** Başvurucuya net 50.000 TL manevi tazminat ödenmesine karar verilmiştir. [3]\n* **Yargılama Giderleri:** 487,60 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 40.487,60 TL yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [3]\n* **Ödeme Koşulları ve Faiz:** Ödemelerin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme olması halinde yasal faiz uygulanmasına karar verilmiştir. [3]\n* **Bildirim:** Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [3]\n\n### Dayanılan Anayasa ve Kanun Maddeleri\n* **Anayasa Maddeleri:** Anayasa'nın 17. maddesi, 148. maddesi ve 153. maddesi. [3, 6]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [6]\n\n### Genel Kurul veya Bölüm\nİkinci Bölüm. [1]\n\n### Başvuru Numarası\n2021/55852. [1]\n\n### Karar Tarihi\n7/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c7",
+  "c9",
+  "c8",
+  "c6",
+  "c4",
+  "c3",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

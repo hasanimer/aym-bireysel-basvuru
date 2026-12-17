@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/50281",
+ "karar_dosyasi": "kararlar/2026/2021-50281.md",
+ "kaynak_sha256": "84488bb15860dcc3fb232389766d8d602bcd6f9266a35cf972eff16aad18de95",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda başvurunun detayları şu şekildedir:\n\n### Uyuşmazlık Konusu\nYurt dışı borçlanma yoluyla yaşlılık aylığı bağlanmasına karar verilmesine ilişkin davada, başvurucunun dava dilekçesinde talep etmesine rağmen geriye dönük birikmiş aylıklarına faiz işletilmemesi ve bu nedenle yaşlılık aylığının değer kaybetmesi neticesinde mülkiyet hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasıdır. [3, 4, 5]\n\n### Sonuç\n* Mülkiyet hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkı ile bağlantılı olarak Anayasa'nın 40. maddesinde teminat altına alınan etkili başvuru hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* İhlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere kararın bir örneğinin Yargıtay 10. Hukuk Dairesine iletilmesi amacıyla Ankara 12. İş Mahkemesine **gönderilmesine** karar verilmiştir. [2]\n* Başvurucuya toplam **40.487,60 TL** yargılama giderinin (487,60 TL harç ve 40.000 TL vekâlet ücreti) ödenmesine ve gecikme halinde yasal faiz uygulanmasına karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 35. Maddesi** (Mülkiyet hakkı)\n* **Anayasa'nın 40. [2, 4, 5] Maddesi** (Etkili başvuru hakkı)\n* **Anayasa'nın 148. ve 153. [2, 4, 5] Maddeleri**\n* **6216 sayılı Kanun'un 50. ve 66. [5] Maddeleri**\n* **6100 sayılı Hukuk Muhakemeleri Kanunu'nun 26. [5] Maddesi**\n* **3201 sayılı Kanun** [5, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/50281**. [1]\n\n### Karar Tarihi\n**10/2/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

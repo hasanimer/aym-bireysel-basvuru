@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2024/38366",
+ "karar_dosyasi": "kararlar/2026/2024-38366.md",
+ "kaynak_sha256": "629dd63efeed5ae536c061b4b7e34f26591d95655eda6ea7a2ea5ec9b9c31b8f",
+ "karar_tarihi": "2026-09-02",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; ceza infaz kurumunda yapılan aramada ele geçen dokümanların içeriği sebebiyle başvurucuların disiplin cezasıyla (hücreye koyma cezası) cezalandırılması nedeniyle ifade özgürlüklerinin ihlal edildiği iddiasına ilişkindir. [3, 5, 7]\n\n### Sonuç\n* Başvurucuların ifade özgürlüğünün ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa’nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Bakırköy 4. İnfaz Hâkimliğine gönderilmesine karar verilmiştir. [2]\n* Başvuruculara ayrı ayrı net 20.000 TL manevi tazminat ödenmesine, tazminata ilişkin diğer taleplerin reddine karar verilmiştir. [2]\n* Belirlenen vekâlet ücretinden oluşan yargılama giderlerinin başvuruculara müştereken ve ayrı ayrı ödenmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 26. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 37. maddesi ile 44. maddesinin (3) numaralı fıkrasının (l) bendi\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri [2, 5, 7, 3, 6]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2024/38366** (Konu yönünden hukuki irtibat nedeniyle bu dosya ile birleştirilen diğer başvuru numaraları: 2024/38483, 2024/38501, 2024/44936, 2024/45150, 2024/45153, 2024/45947, 2024/45952, 2024/45957, 2024/50010, 2024/44146, 2024/47944, 2024/40323, 2024/43815, 2024/45685, 2024/46956, 2024/45666, 2024/45501, 2024/45252, 2024/46268, 2024/36188, 2024/44285, 2024/46493, 2024/46389). [4]\n\n### Karar Tarihi\n**2/9/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c2",
+  "c3",
+  "c4",
+  "c5",
+  "c7",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/32643",
+ "karar_dosyasi": "kararlar/2026/2021-32643.md",
+ "kaynak_sha256": "e4cecd2cdcf98f289e5c5b21cf04a0848bd3809f0b10bb08460f7f15876e3bf4",
+ "karar_tarihi": "2026-04-21",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Belirtilen karar metni doğrultusunda talep edilen bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kamulaştırmasız el atma karşılığında hükmedilen tazminatların enflasyon karşısında değer kaybına uğraması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucu Mustafa Yıldırım tarafından yapılan başvurunun **işlemden kaldırılmasına**,\n* Diğer başvurucular yönünden mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Kamulaştırmasız el atma karşılığında hükmedilen tazminatların değer kaybına uğratılması nedeniyle Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** Samsun Bölge İdare Mahkemesi 2. [2, 3] İdari Dava Dairesine iletilmek üzere Samsun 1. İdare Mahkemesine **gönderilmesine**,\n* Başvurucuların tazminat taleplerinin reddine,\n* Belirlenen yargılama giderlerinin diğer başvuruculara müştereken ödenmesine ve gecikme halinde yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 35. maddesi (mülkiyet hakkı), Anayasa'nın 148. ve 153. maddeleri. [2, 3]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Kanun'un 49. maddesinin (7) numaralı fıkrası, 50. ve 66. maddeleri; 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 26. maddesi. [3, 2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/32643**. [1]\n\n### Karar Tarihi\n**21/4/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

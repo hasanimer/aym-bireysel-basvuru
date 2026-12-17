@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/16339",
+ "karar_dosyasi": "kararlar/2026/2021-16339.md",
+ "kaynak_sha256": "40cfa484c470c2dbd8acfe05fcbb8ba5ed6244d0024850d8a29306014ce0fdfe",
+ "karar_tarihi": "2026-02-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nUyuşmazlık konusu, başvurucuların Samsun Büyükşehir Belediyesi ile imzaladıkları sözleşme uyarınca yürüttükleri yolcu taşımacılığına ilişkin hat kullanım hakkı sözleşmesinin, on yıllık çalışma süresinin dolduğu gerekçesiyle tek taraflı feshedilmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasıdır. [1, 2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından;\n* Başvuruların birleştirilmesine,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucular üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan maddeler\nKararda dayanılan ve atıfta bulunulan maddeler şunlardır:\n* Anayasa'nın 13. ve 35. maddeleri.\n* 8/9/1983 tarihli ve 2886 sayılı Devlet İhale Kanunu'nun 64. maddesi. [2, 1, 3]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **Birinci Bölüm** tarafından verilmiştir. [1]\n\n### Başvuru no\nBaşvuru numarası **2021/16339**'dur (2021/17411, 2021/18223, 2021/17413, 2021/17415, 2021/17416 numaralı başvurular bu başvuru ile birleştirilmiştir). [1, 2]\n\n### Karar tarihi\nKarar tarihi **17/2/2026**'dır. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

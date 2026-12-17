@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/21612",
+ "karar_dosyasi": "kararlar/2026/2021-21612.md",
+ "kaynak_sha256": "e519f715e929644e9f7c9cfbbccfc53e44e6dc323a3f299ae76d3c2035544afc",
+ "karar_tarihi": "2026-04-22",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun rütbesinin geri alınması sonrasında pilotluk lisansının iptal edilmesi nedeniyle mülkiyet hakkının, özel hayata saygı hakkının ve adil yargılanma hakkının ihlal edildiği iddiaları ile bu iptal işlemine karşı açtığı davanın reddedilmesine ilişkindir. [3, 4]\n\n### Sonuç\n* Başvurunun başvuru hakkının kötüye kullanılması nedeniyle **REDDİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* 375 sayılı KHK'nin geçici 35/D maddesi\n* 7145 sayılı Kanun'un 26. maddesi\n* 6216 sayılı Kanun'un 51. maddesi\n* Anayasa Mahkemesi İçtüzüğü'nün 59. maddesinin (5) numaralı fıkrası ve 83. maddesi [2, 3, 5]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/21612. [1]\n\n### Karar Tarihi\n22/4/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

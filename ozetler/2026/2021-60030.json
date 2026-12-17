@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2021/60030",
+ "karar_dosyasi": "kararlar/2026/2021-60030.md",
+ "kaynak_sha256": "7ceb2475e600d763d5a2283be0465f3df6dd5d97f21ba05a0ec3fce4481ece67",
+ "karar_tarihi": "2026-02-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda hazırlanan bilgiler aşağıdadır:\n\n### Uyuşmazlık konusu\nDevletin millî güvenliğine karşı faaliyette bulunduğuna karar verilen FETÖ/PDY ile irtibatlı ve iltisaklı olduğu değerlendirilen başvurucunun meslekten çıkarılması nedeniyle özel hayata saygı hakkının ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\nBaşvurunun süre aşımı nedeniyle **kabul edilemez olduğuna** ve yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan maddeler\nSunulan karar metninde, başvurunun süre aşımı nedeniyle kabul edilemez bulunmasına gerekçe olarak bireysel başvuru için öngörülen \"otuz günlük bireysel başvuru süresi\"ne değinilmiş; ancak Anayasa veya kanunların spesifik madde numaralarına açıkça yer verilmemiştir. [1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2021/60030. [1]\n\n### Karar tarihi\n17/2/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

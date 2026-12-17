@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/28423",
+ "karar_dosyasi": "kararlar/2026/2021-28423.md",
+ "kaynak_sha256": "e7669409075933eedefa50c7afde5b9a913b43b4dc3d2c07050e3e5c7c9c7968",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru; disiplin cezasına karşı yapılan şikâyete ilişkin infaz hâkimliği tarafından yapılan yargılamada yargılamanın sonucunu etkileyebilecek iddiaların değerlendirilmemesi nedeniyle gerekçeli karar hakkının, ring aracında kamera kaydı alınması nedeniyle de kötü muamele yasağının ihlal edildiği iddialarına ilişkindir. [1]\n\n**Sonuç**\n* Adli yardım talebinin KABULÜNE,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın KABUL EDİLEBİLİR OLDUĞUNA,\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle KABUL EDİLEMEZ OLDUĞUNA,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının İHLAL EDİLDİĞİNE,\n* Diğer ihlal iddiasının İNCELENMESİNE GEREK OLMADIĞINA,\n* Kararın bir örneğinin gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Kırıkkale İnfaz Hâkimliğine (E.2020/423, K.2020/565) GÖNDERİLMESİNE,\n* Başvurucunun tazminat talebinin REDDİNE,\n* Kararın bir örneğinin Adalet Bakanlığına GÖNDERİLMESİNE OYBİRLİĞİYLE karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 17. maddesi ve 36. maddesi. [3, 6, 4]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 6, 37, 42, 43 ve 116. maddeleri.\n* 7242 sayılı Kanun'un 23. maddesi. [3, 6, 7, 8, 9]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/28423. [1]\n\n**Karar Tarihi**\n* 18/6/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c11",
+  "c8",
+  "c6",
+  "c10",
+  "c9",
+  "c2",
+  "c5",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

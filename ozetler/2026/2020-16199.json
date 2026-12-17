@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2020/16199",
+ "karar_dosyasi": "kararlar/2026/2020-16199.md",
+ "kaynak_sha256": "13da2bd9326744e2d2161e4e07c76676b1a8d70a8fb059f83a9efe4591cb6c00",
+ "karar_tarihi": "2026-01-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru, makul sürede yargılanma hakkının ihlal edildiği iddiasıyla Adalet Bakanlığı İnsan Hakları Tazminat Komisyonuna yapılan başvurunun reddedilmesi nedeniyle, makul sürede yargılanma hakkıyla bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasına ilişkindir. [5]\n\n### Sonuç\n* Başvurucuların adli yardım taleplerinin ve kamuya açık belgelerde kimliklerinin gizli tutulması taleplerinin kabulüne karar verilmiştir. [2]\n* Makul sürede yargılanma hakkıyla bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna ve Anayasa'nın 36. maddesinde düzenlenen adil yargılanma hakkı kapsamındaki makul sürede yargılanma hakkı ile bağlantılı olarak Anayasa'nın 40. maddesinde düzenlenen etkili başvuru hakkının ihlal edildiğine karar verilmiştir. [2]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden inceleme yapmak üzere Adalet Bakanlığı İnsan Hakları Tazminat Komisyonu Başkanlığına gönderilmesine karar verilmiştir. [2]\n* Başvurucuların tazminat taleplerinin reddine karar verilmiştir. [2]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvuruculara müştereken ödenmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi (Adil yargılanma hakkı kapsamındaki makul sürede yargılanma hakkı). [2, 7]\n* Anayasa'nın 40. maddesi (Etkili başvuru hakkı).\n* 6384 sayılı Kanun'un geçici 2. maddesi. [2, 7, 4, 5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi Birinci Bölüm. [1]\n\n### Başvuru No\n2020/16199. [1]\n\n### Karar Tarihi\n6/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c3",
+  "c4",
+  "c2",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

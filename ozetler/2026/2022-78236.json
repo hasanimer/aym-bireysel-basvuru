@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/78236",
+ "karar_dosyasi": "kararlar/2026/2022-78236.md",
+ "kaynak_sha256": "2fe099051884a9715488e8b87c859c02e7b19b6f3a0e47447498cc1b21b122d0",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; kamudaki görevine iade edildikten sonra daha önceki yöneticilik görevine devam ettirilmesi talebinin reddine ilişkin işleme karşı açılan davada, sonuca etkili iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **İHLAL EDİLDİĞİNE**,\n* Kararın bir örneğinin gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İstanbul Bölge İdare Mahkemesi 7. [3] İdari Dava Dairesine iletilmek üzere İstanbul 3. İdare Mahkemesine **GÖNDERİLMESİNE**,\n* Toplam 40.664,10 TL yargılama giderinin başvurucuya **ÖDENMESİNE**,\n* Ödemede gecikme olması hâlinde yasal **FAİZ UYGULANMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [2]\n\n### Başvuru No\n2022/78236. [2]\n\n### Karar Tarihi\n3/3/2026. [2]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c6",
+  "c3",
+  "c5",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

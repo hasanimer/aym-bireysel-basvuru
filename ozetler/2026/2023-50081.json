@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/50081",
+ "karar_dosyasi": "kararlar/2026/2023-50081.md",
+ "kaynak_sha256": "7167644e59f1e279f5734312a6928ee5fa732c9e4fa67c74c332434bdfc58a62",
+ "karar_tarihi": "2026-09-02",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun mahkûmiyet hükmünde, karar sonucunu değiştirebilecek nitelikteki esaslı iddialarının (özellikle ardışık aranma kayıtlarının bilirkişi raporlarıyla çeliştiğine ve örgütsel saikle yapıldığına dair delil bulunmadığına yönelik savunmalarının) karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiası ile yeterli somut delil olmadan gerçekleştirilen tutuklamanın hukuka aykırı olduğu iddiasına ilişkindir. [4, 6, 7]\n\n### Sonuç\n*   Adli yardım talebinin **KABULÜNE**,\n*   Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n*   Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın süre aşımı nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n*   Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **İHLAL EDİLDİĞİNE**,\n*   Diğer ihlal iddialarının **İNCELENMESİNE GEREK OLMADIĞINA**,\n*   Kararın bir örneğinin gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Amasya 2. [3] Ağır Ceza Mahkemesine (E.2019/315, K.2020/30) **GÖNDERİLMESİNE**,\n*   Başvurucunun tazminat talebinin **REDDİNE**,\n*   Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE**,\n*   Kararın **OYBİRLİĞİYLE** verilmesine hükmedilmiştir. [3]\n\n### Dayanılan Maddeler\n*   Anayasa'nın 36., 148. ve 153. maddeleri.\n*   30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/50081. [1]\n\n### Karar Tarihi\n2/9/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c11",
+  "c2",
+  "c9",
+  "c8",
+  "c10",
+  "c4",
+  "c3",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2021/2710",
+ "karar_dosyasi": "kararlar/2026/2021-2710.md",
+ "kaynak_sha256": "5472f7d4136c928d7d6cc4420a5b93fb906903d217a66f1c9c09e5c06223bced",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun 2010 yılı Kamu Personeli Seçme Sınavı (KPSS) sorularını sınav öncesinde hileli hareketlerle ele geçirip sınavda yüksek başarı elde ederek TRT'ye memur olarak atanması ve bu yolla haksız kazanç sağlaması iddiasına dayanmaktadır. [3, 4, 7] Bu kapsamda, kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan verilen mahkûmiyet hükmü nedeniyle başvurucunun gerekçeli karar hakkı başta olmak üzere adil yargılanma hakkı ve diğer anayasal haklarının ihlal edildiği iddiaları uyuşmazlığın temelini oluşturmaktadır. [1, 4, 6]\n\n### Sonuç\n* Başvurucunun gerekçeli karar hakkının ihlal edildiğine ilişkin iddiası **kabul edilebilir** bulunmuştur. [5]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine** karar verilmiştir. [5]\n* Kararın bir örneği, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması amacıyla **yeniden yargılama yapılmak üzere** Ankara 2. Ağır Ceza Mahkemesine (E.2016/181, K.2019/464) gönderilmiştir. [5]\n* Başvurucunun tazminat talebi **reddedilmiştir**. [5]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine** karar verilmiştir. [5]\n* Karar **oybirliğiyle** alınmıştır. [5]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (adil yargılanma hakkı ve gerekçeli karar hakkı kapsamında) ve Anayasa'nın 141., 148. ve 153. maddeleri. [5, 6]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [5]\n* **Ceza Kanunu Maddeleri (İlk Derece Mahkemesi Kararında Geçen):** Türk Ceza Kanunu'nun (TCK) 158/1-e-son, 43/1, 52/2 ve 62. maddeleri. [3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [2]\n\n### Başvuru No\n**2021/2710**. [2]\n\n### Karar Tarihi\n**18/6/2026**. [2, 5]",
+ "kaynak_parcalar": [
+  "c6",
+  "c1",
+  "c5",
+  "c2",
+  "c9",
+  "c7",
+  "c4",
+  "c3",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

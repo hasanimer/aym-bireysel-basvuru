@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2022/65121",
+ "karar_dosyasi": "kararlar/2026/2022-65121.md",
+ "kaynak_sha256": "c60f5dd9efd64c93e65fc995b9b277821e6ee0a5c013427bb5e79fdcc6697557",
+ "karar_tarihi": "2026-02-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık; başvurucunun sözleşmesinin feshedilmesi sonrası yoksun kaldığı mali hakların (maaşlarının) yasal faiziyle birlikte ödenmesi talebiyle açtığı davada, davanın sonucuna etkili iddiaların kararda karşılanmaması ve yargılamanın makul sürede sonuçlandırılmaması iddialarına ilişkindir. [2]\n\n### Sonuç\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 130. maddesi\n* 22/5/2003 tarihli ve 4857 sayılı İş Kanunu'nun 25. maddesinin ikinci fıkrasının (e) ve (h) bentleri\n* 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu\n* 9/1/2013 tarihli ve 6384 sayılı Kanun'un geçici 2. maddesi (28/3/2023 tarihli ve 7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik uyarınca) [5, 2, 4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/65121**. [1]\n\n### Karar Tarihi\n**11/2/2026**. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c5",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

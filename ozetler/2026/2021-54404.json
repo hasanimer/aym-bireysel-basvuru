@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/54404",
+ "karar_dosyasi": "kararlar/2026/2021-54404.md",
+ "kaynak_sha256": "fadcead882ebf9d60a8c496af7269ce8b931259b92b5ee18b27156c7e2e6e4e4",
+ "karar_tarihi": "2026-03-04",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Uyuşmazlık Konusu**\n* Başvuru, yakalama ve gözaltı işlemleri uygulandığı sırada şüphelinin darbedilmesi ve bu olay hakkında etkili bir soruşturma yürütülmemesi nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [4, 7]\n* Anayasa’nın 17. maddesinin üçüncü fıkrasında güvence altına alınan kötü muamele yasağının usul boyutunun **ihlal edildiğine** oybirliğiyle karar verilmiştir. [4]\n* Kararın bir örneğinin, kötü muamele yasağının ihlalinin sonuçlarının ortadan kaldırılması için yeniden soruşturma yapılmak üzere **Gebze Cumhuriyet Başsavcılığına (Sor.2020/19797) gönderilmesine** oybirliğiyle karar verilmiştir. [4]\n* Başvurucuya net **50.000 TL manevi tazminat** ile 487,60 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam **40.487,60 TL yargılama giderinin ödenmesine** oybirliğiyle karar verilmiştir. [4]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 5. maddesi. [7, 8]\n* Anayasa'nın 17. maddesinin üçüncü fıkrası. [4, 7, 8]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/54404. [1]\n\n**Karar Tarihi**\n* 4/3/2026. [1, 2, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c9",
+  "c2",
+  "c13",
+  "c7",
+  "c6",
+  "c10",
+  "c11",
+  "c12",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

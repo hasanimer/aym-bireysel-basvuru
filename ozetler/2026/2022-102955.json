@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2022/102955",
+ "karar_dosyasi": "kararlar/2026/2022-102955.md",
+ "kaynak_sha256": "e207fb89007716e322a979d7638225ada525e4108012527a105bbebd830f4d9f",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Başvurunun Konusu\nBaşvuru; süreli olarak avukatlık mesleğinden çıkarma disiplin cezasına karşı açılan davada, kesin bir mahkûmiyet hükmü ile sonuçlanmayan ceza yargılamasının esas alınması ve gerekçeli kararda suçluluğu ima eden ifadeler kullanılması nedeniyle masumiyet karinesinin ihlal edildiği iddiasına ilişkindir. [2]\n\n### İhlal İddiaları\nBaşvurucu, hakkında hükmün açıklanmasının geri bırakılması (HAGB) kararı verilmesi ve kesinleşmiş bir mahkûmiyet hükmü bulunmaması nedeniyle avukatlığa engel bir durumun olmadığını, idari yargı mercilerinin HAGB'yi değerlendirme şekli sonucunda davasının reddedilmesiyle masumiyet karinesinin ihlal edildiğini ileri sürmüştür. [2, 5]\n\n### Hüküm ve Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki kararlar verilmiştir:\n* Masumiyet karinesinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 36. maddesi ile 38. maddesinin dördüncü fıkrasında güvence altına alınan masumiyet karinesinin **ihlal edildiğine**,\n* Kararın bir örneğinin, masumiyet karinesinin ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Ankara 4. [3] İdare Mahkemesine gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* Toplam 40.664,10 TL yargılama giderinin başvurucuya **ödenmesine**. [3]\n\n### Dayanılan Anayasa ve Kanun Maddeleri\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi ile 38. maddesinin dördüncü fıkrası. [3]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru Numarası\n2022/102955. [1]\n\n### Karar Tarihi\n3/3/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c5",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

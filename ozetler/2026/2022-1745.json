@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/1745",
+ "karar_dosyasi": "kararlar/2026/2022-1745.md",
+ "kaynak_sha256": "43ed217f677db476041a8934002025f49147d0924590543cef44add4217d137d",
+ "karar_tarihi": "2026-02-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; başvurucuların stajlarını tamamladıktan sonra mesleğe kabul edilip hâkim veya savcı olarak atanmalarının ardından, mesleğe kabul kararlarının Hâkimler ve Savcılar Yüksek Kurulu (HSK) tarafından kaldırılması işlemine karşı açtıkları iptal davalarının idare mahkemelerince \"yargı yolunun kapalı olduğu\" gerekçesiyle incelenmeksizin reddedilmesi ve yargılamaların uzun sürmesidir. [1, 3]\n\n### Sonuç\n* Başvuruculardan Habil Kahraman ve Mahmut Karababa'nın adli yardım talebinin **kabulüne**,\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **ihlal edildiğine**,\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına,\n* Kararın bir örneğinin, mahkemeye erişim hakkı ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere ilgili idare mahkemelerine **gönderilmesine**,\n* Başvurucuların tazminat taleplerinin **reddine**,\n* Belirlenen harç tutarları ile vekâlet ücretlerinin başvuruculara **ödenmesine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2, 4, 6, 3, 5]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi, 139. maddesi, 148. maddesi, 153. maddesi ve 159. maddesi. [2, 5, 3, 1]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri; 9/1/2013 tarihli ve 6384 sayılı Kanun (7499 sayılı Kanun ile değiştirilen hali). [3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/1745** (Konuları aynı olan diğer başvuru dosyaları bu dosya ile birleştirilmiştir). [1]\n\n### Karar Tarihi\n**17/2/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c5",
+  "c2",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

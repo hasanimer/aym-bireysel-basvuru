@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2024/69117",
+ "karar_dosyasi": "kararlar/2026/2024-69117.md",
+ "kaynak_sha256": "4cbfe640e2a7bceab7f732ed46723a25fa259c029f3f6dfe291abe08165b8e46",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; terör örgütüne üye olma suçundan verilen mahkûmiyet kararında, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların (özellikle ByLock programının örgütsel iletişimi sağlamak amacıyla kullanıldığına dair delillere ve yapılan değerlendirmelere yönelik itirazların) karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [1, 2] Ayrıca başvuruda; makul sürede yargılanma hakkı, silahların eşitliği, çelişmeli yargılama ile suçta ve cezada kanunilik ilkeleri başta olmak üzere başkaca temel hak ve özgürlüklerin de ihlal edildiği iddiaları uyuşmazlık konusunu oluşturmaktadır. [1, 2, 3]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirmeler neticesinde oybirliğiyle şu kararlar verilmiştir:\n* Adli yardım talebinde bulunan başvurucuların adli yardım taleplerinin kabulüne,\n* Kamuya açık belgelerde talepte bulunan başvurucuların kimliklerinin gizli tutulması taleplerinin kabulüne,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna ve Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının ihlal edildiğine,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle kabul edilemez olduğuna,\n* Suçta ve cezada kanunilik ilkesi ile adil yargılanma hakkı kapsamındaki silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddianın incelenmesine gerek olmadığına,\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mahkemelere gönderilmesine,\n* Başvurucuların maddi ve manevi tazminat taleplerinin reddine,\n* Vekille temsil edilen başvuruculara belirlenen vekâlet ücretleri ile harçların ödenmesine karar verilmiştir. [4, 3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (adil yargılanma hakkı kapsamındaki gerekçeli karar hakkı), Anayasa'nın 148. ve 153. maddeleri. [2, 4, 3]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2024/69117. [1]\n\n### Karar Tarihi\n3/3/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

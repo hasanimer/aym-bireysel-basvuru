@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/2307",
+ "karar_dosyasi": "kararlar/2026/2022-2307.md",
+ "kaynak_sha256": "fd91febe7dc377d7618c35dcebdc36e2f764c8ba1e7a2a88f28097a0e38c99ec",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Başvuru No\nBaşvuru numarası 2022/2307'dir. [1]\n\n### Karar Tarihi\nKarar tarihi 21/7/2026'dır. [1, 2]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi İkinci Bölüm tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, başvurucuların oğlunun infaz kurumunda intihar etmesi nedeniyle yaşam hakkının ihlal edildiği iddiasına ilişkindir. [1, 7] Başvurucular, oğullarının kendisine zarar vermesinin engellenmesi için gerekli tedbirlerin alınmadığını, ilk kez tutuklanan ve ağır ceza tehdidi altında olan bir kişinin tek kişilik odaya konulurken ayakkabı bağcıklarının alınmamasının ihmal olduğunu ve olaya ilişkin yürütülen soruşturmanın yetersiz olduğunu ileri sürmüşlerdir. [7]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan maddeler şunlardır:\n* **Anayasa'nın 5. maddesi** (\"Devletin temel amaç ve görevleri\" başlıklı). [7]\n* **Anayasa'nın 17. maddesi** (\"Kişinin dokunulmazlığı, maddi ve manevi varlığı\" başlıklı, yaşam hakkını güvence altına alan madde).\n* **6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası** (yargılama giderlerinden muafiyete ilişkin). [5, 7]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki hüküm kurulmuştur:\n* Başvurucuların adli yardım talebinin **KABULÜNE**,\n* Yaşam hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının **İHLAL EDİLMEDİĞİNE**,\n* Adli yardım talebi kabul edilen başvurucuların yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** karar verilmiştir. [5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c8",
+  "c9",
+  "c11",
+  "c2",
+  "c7",
+  "c10",
+  "c5",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

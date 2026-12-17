@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/92607",
+ "karar_dosyasi": "kararlar/2026/2022-92607.md",
+ "kaynak_sha256": "429f7c75c453b3f65a9ab562d254328743d8346a5a5fd2a94398361f0dcc0ee4",
+ "karar_tarihi": "2026-04-21",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; başvurucunun medyada yaptığı tıbbi içerikli (aşı uygulaması ile ilgili) açıklamalardan dolayı kendisine bir ay süreyle geçici olarak meslekten alıkoyma cezası verilmesi nedeniyle ifade özgürlüğünün ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun ifade özgürlüğünün ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, ifade özgürlüğü ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Ankara 14. İdare Mahkemesine gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n* Başvurucuya toplam **40.664,10 TL yargılama giderinin ödenmesine** ve ödemede gecikme olması durumunda yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 2. maddesi, 13. maddesi, 26. maddesi, 148. ve 153. maddeleri. [6, 7, 5, 2]\n* **Kanun ve Yönetmelik Maddeleri:** \n  * 23/1/1953 tarihli ve 6023 sayılı Türk Tabipleri Birliği Kanunu'nun 1. ve 39. maddeleri. [1, 4, 6, 7]\n  * Türk Tabipleri Birliği Disiplin Yönetmeliği'nin 5. maddesinin birinci fıkrasının (t) bendi.\n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [1, 4, 6]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/92607**. [1]\n\n### Karar Tarihi\n**21/4/2026**. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c3",
+  "c2",
+  "c4",
+  "c7",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

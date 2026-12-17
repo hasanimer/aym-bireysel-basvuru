@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/12624",
+ "karar_dosyasi": "kararlar/2026/2021-12624.md",
+ "kaynak_sha256": "77456632ce4dc08705965592ec97182acd6842da1d7d6783ea338f7f6a8f8742",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nCeza kovuşturması kapsamında uzun süreden beri silah üzerindeki elkoyma tedbirinin devam etmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\n* Başvurucu Erdoğan Kapıcıoğlu'nun mülkiyet hakkının ihlal edildiğine ilişkin iddiasının kabul edilebilir olduğuna karar verilmiştir. [1, 2]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine karar verilmiştir. [1, 2]\n* Başvurucu Erdoğan Kapıcıoğlu'na net 55.000 TL manevi tazminat ödenmesine, maddi tazminat dahil diğer tazminat taleplerinin reddine karar verilmiştir. [2]\n* 487,60 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 40.487,60 TL yargılama giderinin başvurucu Erdoğan Kapıcıoğlu'na ödenmesine karar verilmiştir. [2]\n* Ödemelerin, kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına; gecikme olması hâlinde yasal faiz uygulanmasına karar verilmiştir. [2]\n* Kararın bir örneğinin bilgi için Bakırköy 7. Ağır Ceza Mahkemesine (E.2010/279) ve Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddesi:** Anayasa'nın 35. maddesi. [1, 2]\n* **Kanun Maddeleri:** \n  * 5237 sayılı Türk Ceza Kanunu'nun 206. maddesi.\n  * 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'un 13. maddesi.\n  * 5271 sayılı Ceza Muhakemesi Kanunu'nun 128. maddesi. [1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/12624. [1]\n\n### Karar Tarihi\n22/7/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

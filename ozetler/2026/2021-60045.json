@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2021/60045",
+ "karar_dosyasi": "kararlar/2026/2021-60045.md",
+ "kaynak_sha256": "c4d74d1fce588e7bafe9b1d73d87023be3be7cd7a5e88fe1a826d1b5efacdd74",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvuru; ceza infaz kurumu nakil aracındaki olumsuz koşullar, adliye nezarethanesi ve nakil aracında kelepçeli olarak tutulma ile nakledilen ceza infaz kurumuna girişte uygulanan çıplak arama işlemi nedeniyle kötü muamele yasağının ve adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1, 2]\n\n### Sonuç\nAnayasa Mahkemesi oybirliğiyle şu kararları vermiştir:\n* Nakil aracındaki tutulma koşullarından dolayı kötü muamele yasağının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Kelepçeli tutulma ve bekletilmeden dolayı kötü muamele yasağının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Çıplak aramadan dolayı kötü muamele yasağının ihlal edildiğine ilişkin iddianın mükerrer başvuru olması nedeniyle **reddine**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar vermiştir. [5]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesi\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 114. maddesinin (1) numaralı fıkrası, 115. maddesinin (2) numaralı fıkrası ve 339. maddesinin (2) numaralı fıkrası [3, 4, 6, 5]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/60045. [1]\n\n### Karar Tarihi\n5/5/2026. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

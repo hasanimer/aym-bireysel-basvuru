@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2023/71367",
+ "karar_dosyasi": "kararlar/2025/2023-71367.md",
+ "kaynak_sha256": "15bd2cfa9342bc3d966bcc2ddaf2e735dfe13bed56048169496d425b75b77b9d",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; taşınmaza kamulaştırma yapılmadan el atılması ve kamulaştırmasız el atma karşılığında hükmedilen tazminatın enflasyon karşısında değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oy birliğiyle aşağıdaki kararlar verilmiştir:\n* Başvuruların birleştirilmesine,\n* Kamulaştırmasız el atma nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Kamulaştırmasız el atma karşılığında hükmedilen tazminatların enflasyon karşısında değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının hem kamulaştırmasız el atma nedeniyle hem de hükmedilen tazminatların enflasyon karşısında değer kaybına uğratılması nedeniyle ihlal edildiğine,\n* Kamulaştırmasız el atma karşılığında hükmedilen tazminatların enflasyon karşısında değer kaybına uğratılması nedeniyle oluşan ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere kararın ilgili mercilere gönderilmesine,\n* Başvuruculara belirlenen manevi tazminatın, başvuru harçlarının ve vekâlet ücretinin ödenmesine, tazminata ilişkin diğer taleplerin ise reddine,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri. [2, 3]\n* **Kanun Maddeleri:** 4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu ile 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3, 2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/71367. [1]\n\n### Karar Tarihi\n24/12/2025. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/60361",
+ "karar_dosyasi": "kararlar/2025/2021-60361.md",
+ "kaynak_sha256": "ac6a6ae867856440cb6ee58c0d25d8cfee8207b212985ea711ca3e2970fd3393",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru, bir sendika tarafından alınan grev kararının Bakanlar Kurulu tarafından ertelenmesi nedeniyle sendika hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Sendika hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa’nın 51. maddesinde güvence altına alınan sendika hakkının ihlal edildiğine,\n* Başvurucuya net 70.000 TL manevi tazminat ödenmesine,\n* 487,60 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 40.487,60 TL yargılama giderinin başvurucuya ödenmesine,\n* Ödemelerin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, ödemede gecikme olması hâlinde bu sürenin sona erdiği tarihten ödeme tarihine kadar geçen süre için yasal faiz uygulanmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2, 3]\n\n**Dayanılan Maddeler**\n* Türkiye Cumhuriyeti Anayasası'nın 13. [8], 51. [2, 3, 8], 53. ve 54. maddeleri,\n* 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu'nun 51. ve 63. maddeleri. [3, 4, 9, 10, 5, 8]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/60361. [1]\n\n**Karar Tarihi**\n* 24/12/2025. [1, 2, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c12",
+  "c6",
+  "c5",
+  "c2",
+  "c3",
+  "c9",
+  "c7",
+  "c11",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

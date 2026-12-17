@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2021/58113",
+ "karar_dosyasi": "kararlar/2026/2021-58113.md",
+ "kaynak_sha256": "38358f4c3df2d67c4a266680b806794c8eec3a5841eee734577724873829a900",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nUyuşmazlık konusu; beyanları belirleyici ölçüde hükme esas alınan bir tanığın (A.O.), başvurucu tarafından duruşmada sorgulanmasına imkân verilmemesi nedeniyle adil yargılanma hakkı kapsamındaki tanık sorgulama hakkının ihlal edildiği iddiasına ilişkindir. [4, 5]\n\n### Sonuç\n* Tanık sorgulama hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3, 5]\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki tanık sorgulama hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3, 9]\n* Diğer ihlal iddialarının (gerekçeli karar hakkı ile silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlali şikâyetlerinin) **incelenmesine gerek olmadığına** oybirliğiyle karar verilmiştir. [3, 9]\n* Kararın bir örneğinin, tanık sorgulama hakkının ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere Mersin 8. Ağır Ceza Mahkemesine** (E.2017/151, K.2018/140) gönderilmesine oybirliğiyle karar verilmiştir. [3]\n* Başvurucuya toplam **40.487,60 TL yargılama giderinin ödenmesine** ve gecikme halinde yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan maddeler\n* Anayasa'nın 36., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3, 5, 9]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2021/58113. [1]\n\n### Karar tarihi\n6/5/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c9",
+  "c2",
+  "c5",
+  "c6",
+  "c3",
+  "c7",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

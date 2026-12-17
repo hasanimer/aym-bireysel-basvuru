@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/62117",
+ "karar_dosyasi": "kararlar/2026/2021-62117.md",
+ "kaynak_sha256": "c7bd7f31317f62e74d035101114c038c665089dd68165fd5c730b0fdcdd8c8b2",
+ "karar_tarihi": "2026-03-12",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru; kamu makamları tarafından öngörülebilir ve önlenebilir nitelikte olduğu ileri sürülen bir canlı bomba saldırısı sonucu meydana gelen yaralanma nedeniyle yaşam hakkının ihlal edildiği iddiasına ilişkindir. [1] Ayrıca, idarenin hizmet kusuru nedeniyle açılan tam yargı davasında maddi tazminat talebinin reddedilmesi ve hükmedilen manevi tazminatın düşük olması nedeniyle hakkaniyete uygun yargılanma hakkının ihlal edildiği iddialarını da içermektedir. [1]\n\n**Sonuç**\n* Başvurucunun adli yardım talebinin **KABULÜNE**,\n* Yaşam hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* 6100 sayılı Hukuk Mukameleleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası uyarınca başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 148. maddesinin dördüncü fıkrası.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [7, 3]\n\n**Bölüm/Genel Kurul**\nAnayasa Mahkemesi İkinci Bölüm. [2]\n\n**Başvuru No**\n2021/62117. [2]\n\n**Karar Tarihi**\n12/3/2026. [2]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c10",
+  "c3",
+  "c5",
+  "c7",
+  "c9",
+  "c8",
+  "c4",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

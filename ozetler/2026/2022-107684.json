@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/107684",
+ "karar_dosyasi": "kararlar/2026/2022-107684.md",
+ "kaynak_sha256": "63979384ee86eec5f97aad03c20af9c8b169c0b0cf88f432fd30fb96aa3bbad3",
+ "karar_tarihi": "2026-02-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun gözaltı koruma tedbirinin haksızlığının yargılama neticesinde kesinleşen beraat kararı ile ortaya çıkmasına rağmen açtığı tazminat davasının reddedilmesi nedeniyle kişi hürriyeti ve güvenliği hakkı ile adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [3, 6]\n\n### Sonuç\nAnayasa Mahkemesi Birinci Bölümü tarafından oybirliğiyle aşağıdaki kararlar verilmiştir:\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 19. maddesinin üçüncü fıkrasıyla bağlantılı olarak dokuzuncu fıkrası bağlamındaki kişi hürriyeti ve güvenliği hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Diyarbakır Bölge Adliye Mahkemesi 9. [2, 6] Ceza Dairesine **gönderilmesine**,\n* Başvurucunun tazminat taleplerinin **reddine**,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 19. maddesi (özellikle üçüncü ve dokuzuncu fıkraları), 148. ve 153. maddeleri. [7, 2, 5, 6, 8]\n* **Kanun Maddeleri:** 5271 sayılı Ceza Muhakemesi Kanunu'nun 91. maddesi ve 141. maddesi (özellikle birinci fıkrasının \"e\" bendi); 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4, 5, 6]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/107684** (2022/109423 numaralı başvuru ile birleştirilmiştir). [1, 4]\n\n### Karar Tarihi\n**17/2/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c2",
+  "c3",
+  "c7",
+  "c4",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

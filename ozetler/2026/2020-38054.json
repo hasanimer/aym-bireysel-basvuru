@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/38054",
+ "karar_dosyasi": "kararlar/2026/2020-38054.md",
+ "kaynak_sha256": "3fba11544e6d46935ab62b07d2833ca9c46228a95384297dd78ab23ae8134711",
+ "karar_tarihi": "2026-09-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\nSatış vaadi sözleşmesine dayalı olarak taşınmazın tesciline hükmedilen mahkeme kararının, daha önce kesinleşen başka bir mahkeme kararı sebebiyle icra edilmemesi ve bu durumun kararın icrası hakkını ihlal ettiği iddiasıdır. [1]\n\n**Sonuç**\nAdil yargılanma hakkı kapsamındaki kararın icrası hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** ve yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n*   Anayasa'nın 36. ve 138. maddeleri.\n*   30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun’un 48. maddesinin (2) numaralı fıkrası.\n*   22/11/2001 tarihli ve 4721 sayılı Türk Medeni Kanunu'nun 705., 1009. ve 1026. maddeleri.\n*   12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 303. ve 375. maddeleri.\n*   11/1/2011 tarihli ve 6098 sayılı Türk Borçlar Kanunu'nun 237. maddesi. [4, 5, 9, 10]\n\n**Bölüm/Genel Kurul**\nBirinci Bölüm. [1]\n\n**Başvuru No**\n2020/38054 (2021/22708 numaralı bireysel başvuru dosyası ile birleştirilmiştir). [1]\n\n**Karar Tarihi**\n22/9/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c10",
+  "c14",
+  "c11",
+  "c12",
+  "c8",
+  "c13",
+  "c9",
+  "c5",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

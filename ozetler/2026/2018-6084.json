@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2018/6084",
+ "karar_dosyasi": "kararlar/2026/2018-6084.md",
+ "kaynak_sha256": "6a6184ff9d876eea440dbfde75944c2cea72d432865384d7da52f1a084326eca",
+ "karar_tarihi": "2026-05-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, ulusal radyo yayın lisansı talebinin idare tarafından reddedilmesi nedeniyle ifade ve basın özgürlüklerinin ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvuruların birleştirilmesine karar verilmiştir. [1]\n* İfade ve basın özgürlüklerinin ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna ve Anayasa'nın 26. ve 28. maddelerinde güvence altına alınan ifade ve basın özgürlüklerinin ihlal edildiğine oybirliğiyle karar verilmiştir. [1, 2]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için Radyo ve Televizyon Üst Kuruluna gönderilmesine, bilgi için de Türkiye Büyük Millet Meclisine gönderilmesine karar verilmiştir. [2]\n* Başvurucular Maksimum Radyo TV Yayıncılık Reklamcılık ve Tanıtım A.Ş. ile Promiks Prodüksiyon Radyo ve Televizyon Yayıncılığı A.Ş.ye ayrı ayrı net 50.000 TL manevi tazminat ödenmesine, maddi tazminat dâhil diğer tazminat taleplerinin reddine karar verilmiştir. [1, 2]\n* Belirlenen yargılama giderlerinin başvuruculara ödenmesine ve kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 26. ve 28. maddeleri. [1, 2]\n\n### Bölüm/Genel Kurul\n* İkinci Bölüm. [1]\n\n### Başvuru No\n* 2018/6084 (2019/1736, 2019/14938 ve 2019/37270 numaralı başvurular bu başvuru ile birleştirilmiştir). [1]\n\n### Karar Tarihi\n* 18/5/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

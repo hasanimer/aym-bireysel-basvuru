@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2020/25526",
+ "karar_dosyasi": "kararlar/2026/2020-25526.md",
+ "kaynak_sha256": "8a8ab80adfdcd48ce1a0e574190aff623ebb159e1150bdd2c88b36e2f4ee60e3",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; idarece usulüne uygun kamulaştırma bedeli ödenmeden taşınmaza el konulması nedeniyle mülkiyet hakkının, yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\nBaşvurunun süre aşımı nedeniyle **kabul edilemez olduğuna** ve yargılama giderlerinin başvurucular üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan Maddeler\nSunulan karar metninde, başvurunun esasına yönelik bir inceleme yapılmayıp süre aşımı nedeniyle kabul edilemezlik kararı verildiği için Anayasa veya kanunların esasa ilişkin belirli maddelerine değinilmemiştir. Yalnızca usule ilişkin olarak \"otuz günlük süre kuralı\" ve bu sürenin başlangıç/hesaplama yöntemleri üzerinde durulmuştur. [1]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2020/25526. [1]\n\n### Karar Tarihi\n5/5/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

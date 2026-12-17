@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/34954",
+ "karar_dosyasi": "kararlar/2026/2022-34954.md",
+ "kaynak_sha256": "3d4ca91e6bdeb392a06713b6dc0e23a2b1301b2c808fe0ca6cc90e47c8b0bb5e",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvurucuların menşe ülkesine sınır dışı edilmesinde sakınca bulunduğu değerlendirilmesine rağmen, gidecekleri güvenli üçüncü ülke belirlenmeksizin sınır dışı edilmelerine karar verilmesi ve bu süreçte kötü muamele riskine karşı koruyan etkili usul güvencelerinin sağlanmaması nedeniyle kötü muamele yasağının ihlal edildiği iddiasıdır. [1, 5]\n\n**Sonuç**\n* Başvuruların birleştirilmesine,\n* Adli yardım talebinin kabulüne,\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Diğer ihlal iddialarının (adil yargılanma hakkı ile yerleşme ve seyahat hürriyeti) konu bakımından yetkisizlik nedeniyle kabul edilemez olduğuna,\n* Anayasa'nın 17. maddesinin üçüncü fıkrasında güvence altına alınan kötü muamele yasağının ihlal edildiğine,\n* Aile hayatına saygı hakkının ihlal edildiğine ilişkin iddianın incelenmesine gerek olmadığına,\n* Kararın bir örneğinin kötü muamele yasağının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili yargı mercilerine gönderilmesine,\n* Sınır dışı etme kararıyla ilgili yargılama sonuçlanıncaya kadar başvurucuların sınır dışı edilmemesine,\n* Belirlenen vekâlet ücretinden oluşan yargılama giderinin ekli listenin 4. sırasında yer alan başvurucuya ödenmesine oybirliğiyle karar verilmiştir. [2, 4]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 17. maddesinin üçüncü fıkrası (Kötü muamele yasağı). [2, 5, 6]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri.\n* 4/4/2013 tarihli ve 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu'nun 4., 54., 55. ve 57. maddeleri. [4, 1]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2022/34954. [1]\n\n**Karar Tarihi**\n* 3/3/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c2",
+  "c6",
+  "c5",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

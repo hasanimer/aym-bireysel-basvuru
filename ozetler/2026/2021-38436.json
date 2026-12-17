@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/38436",
+ "karar_dosyasi": "kararlar/2026/2021-38436.md",
+ "kaynak_sha256": "bfd769c8b284e4fb1ae8033933d02d51258a2dbef6547af0cd0dd141a0936789",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; ihtiyati tedbirin uzun sürmesi nedeniyle mülkiyet hakkının, yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n*   **Birleştirme Kararı:** Aralarında bağlantı bulunması nedeniyle ekli listenin (B) sütununda yer alan başvuruların 2021/38436 numaralı başvuru ile birleştirilmesine karar verilmiştir. [1, 2]\n*   **Mülkiyet Hakkı Yönünden:** Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [1, 2] Başvuruculara ekli listenin (F) sütununda belirtilen miktarda manevi tazminat ödenmesine, maddi tazminat talebinin ise reddine karar verilmiştir. [2]\n*   **Makul Sürede Yargılanma Hakkı Yönünden:** Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın, başvuru yollarının (Tazminat Komisyonu) tüketilmemesi nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [1, 2]\n*   **Yargılama Giderleri:** Ekli listenin (E) sütununda belirtilen başvuru harçlarının ve (H) sütununda yer alan vekâlet ücretinin başvuruculara ödenmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n*   Anayasa'nın 35. maddesi (Mülkiyet hakkı).\n*   9/1/2013 tarihli ve 6384 sayılı Tazminat Komisyonunun Görevleri ile Çalışma Usul ve Esasları Hakkında Kanun (7499 sayılı Kanun ile yapılan değişiklik uyarınca). [1, 2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/38436** (ve birleştirilen başvurular). [1]\n\n### Karar Tarihi\n**7/1/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

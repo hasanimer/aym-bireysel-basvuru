@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2022/46516",
+ "karar_dosyasi": "kararlar/2026/2022-46516.md",
+ "kaynak_sha256": "7d2baece33fcb11699443b95d8dc99ffccb5db1b59607d7e56bc914544661624",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\nUyuşmazlık; başvurucunun sahibi ve mesul müdürü olduğu eczanenin ödemelerine Sosyal Güvenlik Kurumu (SGK) tarafından bloke konulması ve sonrasında açılan alacak ile tazminat davalarında, sonuca etkili iddiaların mahkeme kararlarında karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [2, 4]\n\n**Sonuç**\n* Başvuruların (2022/55511 ve 2022/46516) **birleştirilmesine**,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine**,\n* Diğer ihlal iddiasının (çalışma hakkı) **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara Batı 2. [3, 5] Asliye Hukuk Mahkemesi ile Ankara Batı 1. Asliye Hukuk Mahkemesine **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* Toplam 41.328,20 TL yargılama giderinin başvurucuya **ödenmesine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [5]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri [3, 5]\n\n**Bölüm/Genel Kurul**\nİkinci Bölüm. [1]\n\n**Başvuru No**\n2022/46516. [1]\n\n**Karar Tarihi**\n10/2/2026. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c6",
+  "c2",
+  "c9",
+  "c4",
+  "c3",
+  "c7",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

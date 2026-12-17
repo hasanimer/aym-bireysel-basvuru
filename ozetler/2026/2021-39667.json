@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2021/39667",
+ "karar_dosyasi": "kararlar/2026/2021-39667.md",
+ "kaynak_sha256": "5519fef50d2ec620ed9e03de94b017c235a22a5ba27b99dcd69c0ae88a08642c",
+ "karar_tarihi": "2026-04-22",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; idari para cezasının iptal edilmesi talebiyle sulh ceza hâkimliğine yapılan başvuruda, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ve adil yargılanma hakkının farklı güvencelerinin ihlal edildiği iddiasına ilişkindir. [3]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde oybirliğiyle şu kararlar verilmiştir:\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna karar verilmiştir. [2]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının ihlal edildiğine karar verilmiştir. [2, 6]\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına karar verilmiştir. [2, 6]\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere Diyarbakır 5. Sulh Ceza Hâkimliğine (2021/1405 D.İş) gönderilmesine karar verilmiştir. [2]\n* Başvurucunun tazminat talebinin reddine karar verilmiştir. [2, 6]\n* Toplam 40.487,60 TL (487,60 TL harç ve 40.000 TL vekâlet ücreti) yargılama giderinin başvurucuya ödenmesine ve ödemede gecikme olması durumunda yasal faiz uygulanmasına karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri\n* 20/2/1930 tarihli ve 1567 sayılı Türk Parasının Kıymetini Koruma Hakkında Kanun'un 3. maddesinin beşinci fıkrası\n* Kabahatler Kanunu'nun 28/8-a maddesi\n* Türk Parası Kıymetini Koruma Hakkında 32 Sayılı Karara İlişkin 2018/32-45 Sayılı Tebliğ'in 5/2. ve 13/3. maddeleri [2, 5, 6, 3, 4]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm [1, 4]\n\n### Başvuru No\n2021/39667 [1]\n\n### Karar Tarihi\n22/4/2026 [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c2",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

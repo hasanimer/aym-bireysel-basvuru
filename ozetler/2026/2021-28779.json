@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2021/28779",
+ "karar_dosyasi": "kararlar/2026/2021-28779.md",
+ "kaynak_sha256": "d01b22778108695e62bd99dcaffa2ea4eac7e8ad4020de896500d3fa4a6927d4",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun vefat eden başkomiser eşinin ölümünün görevinin sebep ve tesiriyle meydana geldiği ileri sürülerek, kendisine ödenmekte olan dul aylığının 5434 sayılı Kanun uyarınca vazife malullüğü aylığı olarak bağlanması talebiyle Sosyal Güvenlik Kurumuna yaptığı başvurunun reddedilmesi ve bu işlemin iptali talebiyle açılan davada verilen karar nedeniyle hakkaniyete uygun yargılanma hakkı ile mülkiyet hakkının ihlal edildiği iddialarıdır. [2, 4, 5]\n\n### Sonuç\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın konu bakımından yetkisizlik nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi\n* Anayasa'nın 148. maddesinin dördüncü fıkrası\n* 8/6/1949 tarihli ve 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu (özellikle mülga 44. ve 45. maddeleri) [5, 6, 2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/28779. [1]\n\n### Karar Tarihi\n21/7/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c6",
+  "c4",
+  "c5",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

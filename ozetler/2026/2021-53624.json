@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/53624",
+ "karar_dosyasi": "kararlar/2026/2021-53624.md",
+ "kaynak_sha256": "53298163623581a4cb42657f62fe4cd8988bc171a707b658d403b2c5a9555910",
+ "karar_tarihi": "2026-10-06",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun koronavirüs salgını döneminde üç kişilik ziyaretçi listesi oluşturma talebinin, altmış günlük kanuni süre içinde bildirilmediği gerekçesiyle reddedilmesi ve bu nedenle özel hayata saygı hakkının ihlal edildiği iddiasına ilişkindir. [1, 2]\n\n### Sonuç\n* Başvurucunun özel hayata saygı hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3]\n* Anayasa'nın 20. maddesinde güvence altına alınan özel hayata saygı hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3]\n* Başvurucuya net **50.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin bilgi için Bolvadin İnfaz Hâkimliğine ve Adalet Bakanlığına gönderilmesine karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 20. maddesi.\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 83. maddesi. [3]\n* Hükümlü ve Tutukluların Ziyaret Edilmeleri Hakkında Yönetmelik'in 9. maddesi. [1]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/53624**. [1]\n\n### Karar Tarihi\n**6/10/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

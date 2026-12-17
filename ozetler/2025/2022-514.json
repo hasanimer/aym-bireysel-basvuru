@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/514",
+ "karar_dosyasi": "kararlar/2025/2022-514.md",
+ "kaynak_sha256": "7e4f0f46db722f4428f819c288ac29819bbf06ad263da0ba9184f244a7d74788",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nKanser teşhisi konulan başvurucuya reçete edilen ilaç bedelinin Sosyal Güvenlik Kurumu (SGK) tarafından karşılanmasına yönelik olarak mahkemece verilen ihtiyati tedbir kararının uygulanmaması nedeniyle maddi ve manevi varlığın korunması ve geliştirilmesi hakkının ihlal edildiği iddiasıdır. [2]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [4]\n* Başvurunun incelenmesinin sürdürülmesini haklı kılan bir neden bulunmaması nedeniyle **düşmesine** karar verilmiştir. [4]\n* Başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa Mahkemesi İçtüzüğü'nün \"Düşme kararı\" başlıklı **80. maddesinin (1) numaralı fıkrasının (ç) bendi**.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun **339. maddesinin (2) numaralı fıkrası**. [4]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/514. [1]\n\n### Karar Tarihi\n23/12/2025. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

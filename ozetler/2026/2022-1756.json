@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/1756",
+ "karar_dosyasi": "kararlar/2026/2022-1756.md",
+ "kaynak_sha256": "48d535ea1b75c77ebbe4c9a124e9052c8a166fdd43b6d2475e10ec363278c113",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvuru No\n2022/1756. [1]\n\n### Karar Tarihi\n10/2/2026. [1]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Uyuşmazlık Konusu\nDevletin millî güvenliğine karşı faaliyette bulunduğuna karar verilen Fetullahçı Terör Örgütü ve/veya Paralel Devlet Yapılanması (FETÖ/PDY) ile irtibatlı ve iltisaklı olduğu değerlendirilen başvurucuların, olağanüstü hal (OHAL) döneminde kamu görevinden ya da meslekten çıkarılmaları ve buna bağlı olarak özel hayata saygı hakkı ile diğer temel hak ve hürriyetlerinin ihlal edildiği iddialarıdır. [1, 5]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 15. maddesi (olağanüstü hallerde temel hak ve özgürlüklerin kullanılmasının durdurulması ve sınırlandırılması) ve Anayasa'nın 20. maddesi (özel hayata saygı hakkı). [4]\n* **Kanun Maddeleri:** 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [2]\n\n### Sonuç\n* Başvuruların birleştirilmesine,\n* Kamuya açık belgelerde kimliğinin gizli tutulmasını talep eden başvurucunun bu talebinin kabulüne,\n* Özel hayata saygı hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle kabul edilemez olduğuna,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle kabul edilemez olduğuna,\n* Adli yardım talebi kabul edilen başvurucuların yargılama giderlerini ödemekten tamamen muaf tutulmasına, diğer başvurucuların yaptığı yargılama giderlerinin ise üzerlerinde bırakılmasına oybirliğiyle karar verilmiştir. [2, 7]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c2",
+  "c4",
+  "c3",
+  "c6",
+  "c7",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

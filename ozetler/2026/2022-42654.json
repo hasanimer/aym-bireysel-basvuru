@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/42654",
+ "karar_dosyasi": "kararlar/2026/2022-42654.md",
+ "kaynak_sha256": "ee740ffc1b85e850fd5bd44dff38361cf90d2a4a266d630b5bc67ad4357e791e",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak başvurunun detayları aşağıda başlıklar halinde belirtilmiştir:\n\n**Başvuru No**\n* 2022/42654 [1]\n\n**Karar Tarihi**\n* 3/3/2026 [1, 2]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm [1]\n\n**Uyuşmazlık Konusu**\n* Başvuru; bir grup eşliğinde dağıtılan bildirilere el konulması esnasında kolluk güçlerinin müdahalesiyle meydana gelen yaralanma ile gözaltı sırasında darbedilme olaylarına ilişkin yürütülen ceza soruşturmasının etkili olmaması nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 17. maddesinin üçüncü fıkrası\n* Anayasa'nın 5. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri [2, 4, 8]\n\n**Sonuç**\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 17. maddesinin üçüncü fıkrasında güvence altına alınan kötü muamele yasağının usul ve maddi boyutunun **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, kötü muamele yasağının ihlalinin sonuçlarının ortadan kaldırılması amacıyla **yeniden soruşturma yapılmak üzere** İstanbul Cumhuriyet Başsavcılığına (Sor. No: 2018/95924) gönderilmesine oybirliğiyle karar verilmiştir. [2]\n* Başvurucuya net **100.000 TL manevi tazminat** ödenmesine oybirliğiyle karar verilmiştir. [2]\n* 664,10 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam **40.664,10 TL yargılama giderinin başvurucuya ödenmesine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c13",
+  "c2",
+  "c12",
+  "c8",
+  "c10",
+  "c5",
+  "c9",
+  "c11",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

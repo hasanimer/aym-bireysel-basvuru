@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2022/21284",
+ "karar_dosyasi": "kararlar/2026/2022-21284.md",
+ "kaynak_sha256": "b0c2e89462a8471702f4667c3ac7cf89465168520a25103bd18b8fe340ed8b9e",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru; başvurucu hakkında alınan sınır dışı etme kararı nedeniyle kötü muamele yasağı, toplantı ve gösteri yürüyüşü düzenleme hakkı, masumiyet karinesi ile aile hayatına saygı hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin kabulüne karar verilmiştir. [1, 2]\n* Başvurunun niteliği gereği kamuya açık belgelerde başvurucunun kimliğinin gizli tutulmasına karar verilmiştir. [1, 2]\n* Başvurucu hakkındaki sınır dışı etme kararı Göç İdaresi tarafından kaldırıldığından ve başvurunun incelenmesinin sürdürülmesini haklı kılan bir neden bulunmadığından başvurunun **düşmesine** karar verilmiştir. [2]\n* Başvurucunun yargılama giderlerini ödemekten tamamen muaf tutulmasına oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan maddeler\n* 4/4/2013 tarihli ve 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu'nun 54. maddesinin (1) numaralı fıkrasının (d) bendi. [1]\n* Anayasa Mahkemesi İçtüzüğü'nün 80. maddesinin (1) ve (2) numaralı fıkraları.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2022/21284. [1]\n\n### Karar tarihi\n3/3/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2019/3783",
+ "karar_dosyasi": "kararlar/2026/2019-3783.md",
+ "kaynak_sha256": "ec77fc0ddd068b5d64c268cefec6ff284f9af80c9f69ff1ca63d65f902c2fe4d",
+ "karar_tarihi": "2026-01-29",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, yakalama ve gözaltında kolluk görevlileri tarafından yaralanma nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **KABULÜNE** oybirliğiyle karar verilmiştir. [3]\n* Kamuya açık belgelerde başvurucunun kimliğinin gizli tutulması talebinin **KABULÜNE** oybirliğiyle karar verilmiştir. [3]\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle karar verilmiştir. [3]\n* Anayasa'nın 17. maddesinin üçüncü fıkrasında güvence altına alınan kötü muamele yasağının usul boyutunun **İHLAL EDİLDİĞİNE** Ömer ÇINAR'ın karşıoyu ve oy çokluğuyla karar verilmiştir. [3]\n* Kararın bir örneğinin, kötü muamele yasağının usul boyutunun ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden soruşturma yapılmak üzere Ankara Cumhuriyet Başsavcılığına (Sor. No: 2018/16908) **GÖNDERİLMESİNE** karar verilmiştir. [3]\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 17. maddesinin üçüncü fıkrası ve Anayasa'nın 5. maddesi. [3, 7] Ayrıca giderim bölümünde Anayasa'nın 148. ve 153. maddelerine atıfta bulunulmuştur. [6]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [6]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2019/3783. [1]\n\n### Karar Tarihi\n29/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c13",
+  "c14",
+  "c15",
+  "c12",
+  "c9",
+  "c11",
+  "c4",
+  "c10"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

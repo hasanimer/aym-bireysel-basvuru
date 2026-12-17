@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2021/48078",
+ "karar_dosyasi": "kararlar/2026/2021-48078.md",
+ "kaynak_sha256": "b4e44d28ba9c5ff465adc4304c2fc8a0516139134c01db0bcf6b6aa05e964b8a",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru, kolluğun davranışları (fiziksel, sözlü ve psikolojik şiddet, elleri arkadan kelepçeli olarak saatlerce diz üstü bekletilme) ve olumsuz tutulma koşulları (yetersiz yiyecek ve içecek verilmesi, hijyen koşullarına uygun ortam sağlanmaması, yatma ve ısınma için gerekli malzemelerin verilmemesi, beton zeminde yatırılma) nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [3, 4, 5]\n\n**Sonuç**\n* Gözaltında tutulma koşullarından dolayı kötü muamele yasağının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Kolluk görevlilerinin kasıtlı eylemlerinden dolayı kötü muamele yasağının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [2, 4, 6]\n\n**Dayanılan Maddeler**\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [2]\n*(Not: Karar metninde başvurucunun kötü muamele yasağı ile bir kısım anayasal hakkının ihlal edildiğini ileri sürdüğü belirtilmiş ancak Anayasa'nın spesifik madde numaralarına yer verilmemiştir.) [4, 5, 6]*\n\n**Bölüm/Genel Kurul**\nİkinci Bölüm. [1]\n\n**Başvuru No**\n2021/48078. [1]\n\n**Karar Tarihi**\n18/6/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c2",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

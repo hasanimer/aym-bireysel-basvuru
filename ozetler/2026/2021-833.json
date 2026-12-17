@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/833",
+ "karar_dosyasi": "kararlar/2026/2021-833.md",
+ "kaynak_sha256": "bfa90be3a064153c53a11987d1f6c7214941b9521222d079d3646efa44728a0e",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Başvuru No\nBaşvuru numarası 2021/833'tür. [1]\n\n### Karar Tarihi\nKarar tarihi 6/5/2026'dır. [1, 2]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi Birinci Bölümü tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; haksız tahsil edildiği ileri sürülen Kültür ve Turizm Bakanlığı kesintisinin (kültür fonu kesintisi) iadesi davasında, önceki içtihatla çelişkili olacak şekilde uyuşmazlığın esasının incelenmemesidir. [1, 6] Başvurucu, ithal ettiği LED TV cinsi elektronik eşyaların kaydetme/çoğaltma özelliği bulunmadığı halde kendisinden haksız yere %2 oranında kültür fonu kesintisi yapıldığını ve bu tutarın iadesi talebiyle yaptığı başvurunun reddedilmesi üzerine açtığı davanın, gümrük mevzuatına tabi olduğu gerekçesiyle esası incelenmeksizin reddedildiğini belirterek mülkiyet ve mahkemeye erişim haklarının ihlal edildiğini ileri sürmüştür. [3, 6]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 35. maddesi (Mülkiyet hakkı) ve Anayasa'nın 40. maddesi (Temel hak ve hürriyetlerin korunması / Etkili başvuru hakkı). [2, 8] Ayrıca giderim bölümünde Anayasa'nın 148. ve 153. maddelerine dayanılmıştır. [2]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2]\n\n### Sonuç\n* Mülkiyet hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkı ile bağlantılı olarak Anayasa'nın 40. maddesinde düzenlenen etkili başvuru hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere Ankara 4. Vergi Mahkemesine** (E.2019/522, K.2019/640) gönderilmesine karar verilmiştir. [2]\n* Başvurucunun tazminat talebinin **reddine** karar verilmiştir. [2]\n* Toplam 40.446,90 TL yargılama giderinin (446,90 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine karar verilmiştir. [2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c22",
+  "c16",
+  "c10",
+  "c18",
+  "c2",
+  "c20",
+  "c17",
+  "c19",
+  "c21"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

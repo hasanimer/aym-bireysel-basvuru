@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/51434",
+ "karar_dosyasi": "kararlar/2026/2021-51434.md",
+ "kaynak_sha256": "f5962f13b6dc3574e2942b386b75ae74a5bf26dc0c12a320d5906a32a44a9ac0",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda hazırlanan bilgiler aşağıda sunulmuştur:\n\n**Uyuşmazlık konusu**\n* Başvuru, terör örgütü (FETÖ/PDY) üyesi olma suçundan mahkûm edilen başvurucunun çeşitli anayasal haklarının (adil yargılanma hakkına ilişkin güvenceler, suçta ve cezada kanunilik ilkesi, özel hayata ve aile hayatına saygı hakkı) ihlal edildiği iddiasına ilişkindir. [1, 2]\n\n**Sonuç**\n* Başvurucunun adli yardım talebinin KABULÜNE,\n* Kamuya açık belgelerde başvurucunun kimliğinin gizli tutulması talebinin KABULÜNE,\n* Başvurunun süre aşımı nedeniyle KABUL EDİLEMEZ OLDUĞUNA,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten TAMAMEN MUAF TUTULMASINA oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan maddeler**\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 47. maddesinin (5) numaralı fıkrası,\n* Anayasa Mahkemesi İçtüzüğü'nün 64. maddesinin (1) numaralı fıkrası,\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [2]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru no**\n* 2021/51434. [1]\n\n**Karar tarihi**\n* 5/5/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

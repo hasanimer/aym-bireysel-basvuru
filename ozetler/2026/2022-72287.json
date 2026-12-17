@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/72287",
+ "karar_dosyasi": "kararlar/2026/2022-72287.md",
+ "kaynak_sha256": "a18b34f3a5d09f5db90c558512dfd35d8ee31f304c900567eef36ad2eb202948",
+ "karar_tarihi": "2026-01-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık; trafik denetimi sırasında alkol ölçüm cihazını kullanmayı kabul etmediği gerekçesiyle başvurucuya idari para cezası verilmesi ve sürücü belgesine el konulması işlemlerine karşı yapılan itirazın reddedilmesidir. [3] Başvuru, bu süreçte deliller değerlendirilirken kolluk tutanağına aksi ispat edilemeyecek seviyede üstünlük tanınması nedeniyle adil yargılanma hakkı kapsamındaki silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiği iddialarına ilişkindir. [3]\n\n### Sonuç\n* Başvurucunun silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddiasının **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki silahların eşitliği ve çelişmeli yargılama ilkelerinin **İHLAL EDİLDİĞİNE**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Çeşme Sulh Ceza Hâkimliğine (D. [4] İş. 2021/1006) **GÖNDERİLMESİNE**,\n* Başvurucunun tazminat taleplerinin **REDDİNE**,\n* Belirlenen yargılama giderinin başvurucuya **ÖDENMESİNE**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36., 148. ve 153. maddeleri,\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri,\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 75. maddesi,\n* 2918 sayılı Karayolları Trafik Kanunu'nun 48/9. maddesi,\n* 5326 sayılı Kabahatler Kanunu'nun 15/2. maddesi. [4, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/72287. [1]\n\n### Karar Tarihi\n14/1/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c6",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

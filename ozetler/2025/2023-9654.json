@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2023/9654",
+ "karar_dosyasi": "kararlar/2025/2023-9654.md",
+ "kaynak_sha256": "2605e791ea2cd636e061239317fced6df56a4f29d0df558f724476cd75373256",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Uyuşmazlık konusu**\n* Başvurucuların bedelini ödeyerek satın aldıkları ateşli silahlarının ruhsatlarının iptal edilmesi ve herhangi bir giderim yolu, tazminat veya silahları üçüncü kişilere devretme imkânı tanınmaksızın mülkiyetinin doğrudan kamuya geçirilmesi nedeniyle mülkiyet hakkı, adil yargılanma hakkı ve masumiyet karinesinin ihlal edildiği iddialarıdır. [1, 3]\n\n**Sonuç**\n* Başvuruların birleştirilmesine,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine,\n* Diğer ihlal iddialarının (adil yargılanma hakkı ve masumiyet karinesi) incelenmesine gerek olmadığına,\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mahkemelere gönderilmesine,\n* Başvurucuların tazminat talebinin reddine,\n* Belirlenen harç miktarı ile vekâlet ücretlerinin başvuruculara ödenmesine ve gecikme halinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2, 3]\n\n**Dayanılan maddeler**\n* Anayasa'nın 35. maddesi,\n* Anayasa'nın 148. ve 153. maddeleri,\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri,\n* 3713 sayılı Terörle Mücadele Kanunu'nun ek 4. maddesi,\n* 7145 sayılı Kanun'un 12. maddesi. [2, 3, 1]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru no**\n* 2023/9654. [1, 3]\n\n**Karar tarihi**\n* 23/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

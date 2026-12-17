@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/68722",
+ "karar_dosyasi": "kararlar/2026/2023-68722.md",
+ "kaynak_sha256": "d53e383fa438539e56abb41852904373c80300fb354892bfde0aa81a8dfc0b1e",
+ "karar_tarihi": "2026-03-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu, başvurucunun nitelikli bomba atma fiilleri nedeniyle belirlenen infaz oranının daha sonra düzenlenen müddetnameyle aleyhine değiştirilmesi üzerine yaptığı itirazın reddedilmesi nedeniyle suçta ve cezada kanunilik ilkesinin ihlal edildiği iddiasına ilişkindir. [2, 5]\n\n### Sonuç\nAnayasa Mahkemesi oybirliğiyle şu kararları vermiştir:\n* Suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [10]\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [10]\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar verilmiştir. [10]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan anayasal ve yasal düzenlemeler şunlardır:\n* **Anayasa Maddesi:** Anayasa'nın 38. maddesi. [5, 8]\n* **Kanun Maddeleri ve Düzenlemeler:**\n  * 1/3/1926 tarihli ve 765 sayılı mülga Türk Ceza Kanunu'nun 168. maddesinin (2) numaralı fıkrası ile 264. maddesinin (6) ve (8) numaralı fıkraları.\n  * 12/4/1991 tarihli ve 3713 sayılı Terörle Mücadele Kanunu'nun 3., 4., 5., 17. ve 59. maddeleri.\n  * 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanunu'nun 7. maddesinin (3) numaralı fıkrası, 58. maddesinin (9) numaralı fıkrası, 170. maddesinin (1) numaralı fıkrasının (c) bendi ve 174. maddesinin (1) ve (2) numaralı fıkraları.\n  * 13/12/2004 tarihli ve 5275 sayılı Ceza ve Gevenlik Tedbirlerinin İnfazı Hakkında Kanun'un 107. maddesinin (2) ve (4) numaralı fıkraları ile 108. maddesinin (1) numaralı fıkrasının (d) bendi ve geçici 9. maddesi.\n  * 13/7/1965 tarihli ve 647 sayılı mülga Cezaların İnfazı Hakkında Kanun'un 19. maddesinin (1) numaralı fıkrası.\n  * 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası.\n  * 16/6/1983 tarihli ve 2845 sayılı mülga Devlet Güvenlik Mahkemelerinin Kuruluş ve Yargılama Usulleri Hakkında Kanun'un 9. maddesi.\n  * 671 sayılı Olağanüstü Hal Kapsamında Bazı Kurum ve Kuruluşlara İlişkin Düzenleme Yapılması Hakkında Kanun Hükmünde Kararname.\n  * 7242 sayılı Kanun'un 52. ve 53. maddeleri ile geçici 6. ve geçici 65. maddeleri.\n  * 5532 sayılı Kanun. [6, 7, 3, 8, 9, 4, 10]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/68722**. [1]\n\n### Karar Tarihi\n**11/3/2026**. [1, 10]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c5",
+  "c6",
+  "c7",
+  "c3",
+  "c10",
+  "c8",
+  "c9",
+  "c11"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

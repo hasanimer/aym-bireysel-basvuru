@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/56124",
+ "karar_dosyasi": "kararlar/2026/2021-56124.md",
+ "kaynak_sha256": "c67329825d9349f3ba4373a249b0775de7d0400a2faa30efe73a4cdda69ae244",
+ "karar_tarihi": "2026-07-01",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kamu makamları tarafından öngörülebilir ve önlenebilir nitelikteki canlı bomba saldırısı sonucu meydana gelen ölümden kaynaklanan zararların tazmini talebiyle açılan davanın kısmen reddedilmesi nedeniyle yaşam hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Yaşam hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının maddi ve usul boyutunun **ihlal edilmediğine**,\n* Yargılama giderlerinin başvurucular üzerinde **bırakılmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesi (Yaşam hakkı). [2, 3]\n\n### Bölüm/Genel Kurul\n* Birinci Bölüm. [1]\n\n### Başvuru No\n* 2021/56124. [1]\n\n### Karar Tarihi\n* 1/7/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/60816",
+ "karar_dosyasi": "kararlar/2026/2021-60816.md",
+ "kaynak_sha256": "df066b66c0dc88b4d77038eb5d5cd6a5607a627db02b6277fcd202828fd1e366",
+ "karar_tarihi": "2026-10-06",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Uyuşmazlık konusu**\n* Başvuru, telekomünikasyon yoluyla yapılan iletişimin tespitine ilişkin kayıtlara (HTS kayıtları/ankesörlü-sabit hat aramaları) dayalı olarak terör örgütüne üye olma suçundan verilen mahkûmiyet hükmünde, başvurucunun karar sonucunu değiştirebilecek nitelikteki esaslı iddialarının karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [4]\n\n**Sonuç**\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine** Ömer ÇINAR'ın karşıoyu ve oyçokluğuyla karar verilmiştir. [3]\n* Diğer ihlal iddialarının **incelenmesine gerek olmadığına** oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Düzce 2. Ağır Ceza Mahkemesine (E.2018/145, K.2019/349) **gönderilmesine** karar verilmiştir. [3]\n* Başvurucunun tazminat talebinin **reddine** karar verilmiştir. [3]\n* Toplam 40.487,60 TL yargılama giderinin başvurucuya **ödenmesine** karar verilmiştir. [3]\n\n**Dayanılan maddeler**\n* Anayasa'nın 36. maddesi. [3, 5, 8, 9]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [6]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru no**\n* 2021/60816. [1]\n\n**Karar tarihi**\n* 6/10/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c11",
+  "c2",
+  "c12",
+  "c10",
+  "c5",
+  "c7",
+  "c9",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

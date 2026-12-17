@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2023/101601",
+ "karar_dosyasi": "kararlar/2025/2023-101601.md",
+ "kaynak_sha256": "7cd2e0390ddeaff1af275292120b9659f3b804690a2177e89a0312322ad2dadd",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; haksız yakalama ve gözaltına alma işlemlerinden doğan manevi zararın tazmini istemiyle açılan davada yeterli tazminata hükmedilmemesi nedeniyle kişi hürriyeti ve güvenliği hakkının, yargılamaların uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Kamuya açık belgelerde talep eden başvurucuların kimliklerinin gizli tutulması taleplerinin **kabulüne**,\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 19. maddesinin dokuzuncu fıkrasının **ihlal edildiğine**,\n* Kararın bir örneğinin kişi hürriyeti ve güvenliği hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mahkemelere **gönderilmesine**,\n* Başvurucuların tazminat talebinin **reddine**,\n* Vekille temsil edilen başvuruculara vekâlet ücreti ile harçların **ödenmesine**,\n* Ödemelerin Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme halinde yasal **faiz uygulanmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* Anayasa'nın 19. maddesi (üçüncü fıkrasıyla bağlantılı olarak dokuzuncu fıkrası), 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri ile diğer kabul edilebilirlik kriterlerine ilişkin hükümleri.\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 141. maddesi.\n* 9/1/2013 tarihli ve 6384 sayılı Kanun'un 5/A maddesi ve geçici 3. maddesi. [4, 5, 3, 2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/101601. [1]\n\n### Karar Tarihi\n23/12/2025. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c5",
+  "c6",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

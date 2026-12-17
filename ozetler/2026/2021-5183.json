@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2021/5183",
+ "karar_dosyasi": "kararlar/2026/2021-5183.md",
+ "kaynak_sha256": "4157254cea4e5169a4c5cc375ed6b99213f578ecae0e6887235a45de67afbea0",
+ "karar_tarihi": "2026-02-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; memnu hakların iadesine ilişkin yapılan yargılamada davanın sonucuna etkili iddianın kararda karşılanmaması nedeniyle gerekçeli karar hakkının, kararda geçen ibare nedeniyle de masumiyet karinesinin ihlal edildiği iddialarına ilişkindir. [2]\n\n### Sonuç\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [6]\n* Masumiyet karinesinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [6]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [6]\n* Anayasa'nın 36. maddesi ile 38. maddesinin dördüncü fıkrasında güvence altına alınan masumiyet karinesinin **ihlal edildiğine** oybirliğiyle karar verilmiştir. [6]\n* Diğer ihlal iddialarının **incelenmesine gerek olmadığına** oybirliğiyle karar verilmiştir. [6]\n* Başvurucuya net **20.000 TL manevi tazminat ödenmesine** oybirliğiyle karar verilmiştir. [6]\n* 487,60 TL harçtan oluşan yargılama giderinin başvurucuya **ödenmesine** oybirliğiyle karar verilmiştir. [6]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 38. maddesinin dördüncü fıkrası\n* 5352 sayılı Adlî Sicil Kanunu'nun 13/A maddesi\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi [4, 5, 6, 2, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/5183**. [1]\n\n### Karar Tarihi\n**18/2/2026**. [1, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c5",
+  "c3",
+  "c4",
+  "c7",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

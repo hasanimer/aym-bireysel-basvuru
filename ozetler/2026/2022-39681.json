@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/39681",
+ "karar_dosyasi": "kararlar/2026/2022-39681.md",
+ "kaynak_sha256": "9604de56a846f05188c8001a3f7895cf99d5c9064b08631ef4d2636d6aff6665",
+ "karar_tarihi": "2026-05-20",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu, ifadeleri belirleyici ölçüde hükme esas alınan tanıkların sanık tarafından sorgulanmasına imkân verilmemesi nedeniyle tanık sorgulama hakkının ihlal edildiği iddialarına ilişkindir. [3, 4]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** oybirliğiyle karar verilmiştir. [3]\n* Tanık sorgulama hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3]\n* Anayasa'nın 36. maddesinde düzenlenen adil yargılanma hakkı kapsamındaki tanık sorgulama hakkının **ihlal edildiğine** oy çokluğuyla karar verilmiştir. [3]\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin tanık sorgulama hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Yalova 2. Ağır Ceza Mahkemesine gönderilmesine karar verilmiştir. [3]\n* Başvurucunun tazminat talebinin **reddine** karar verilmiştir. [3]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi. [3, 5]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 210. maddesi. [5, 10]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [2]\n\n### Başvuru No\n2022/39681. [2]\n\n### Karar Tarihi\n20/5/2026. [2, 3]",
+ "kaynak_parcalar": [
+  "c6",
+  "c1",
+  "c15",
+  "c2",
+  "c14",
+  "c7",
+  "c11",
+  "c10",
+  "c13",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

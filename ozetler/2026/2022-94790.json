@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2022/94790",
+ "karar_dosyasi": "kararlar/2026/2022-94790.md",
+ "kaynak_sha256": "f12bdcbaa6eafe3a77514931e2159ab461c46ba753dc851527c65e03aa6a8569",
+ "karar_tarihi": "2026-10-07",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru, başvurucunun baro levhasına yazılma talebinin mahkemece hakkındaki kovuşturma sonuçlanıncaya kadar bekletilmesine karar verilmesi nedeniyle özel hayata saygı hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin kabulüne karar verilmiştir. [1]\n* Başvurucunun gizlilik talebinin kabulüne ve kimlik bilgilerinin kamuya açık belgelerde gizli tutulmasına karar verilmiştir. [1]\n* Başvurucunun bireysel başvurusundan feragat etmesi nedeniyle başvurunun feragat nedeniyle **düşmesine** karar verilmiştir. [1]\n* Başvurucunun yargılama giderlerini ödemekten tamamen muaf tutulmasına oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. maddesinin (5) numaralı fıkrası. [1]\n* Anayasa Mahkemesi İçtüzüğü'nün 80. maddesinin (2) numaralı fıkrası.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2022/94790. [1]\n\n### Karar tarihi\n7/10/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

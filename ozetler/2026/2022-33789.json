@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/33789",
+ "karar_dosyasi": "kararlar/2026/2022-33789.md",
+ "kaynak_sha256": "15695e21c5983818070a953e880d32fa843085a230ca33bfa2b5ac98f8d045db",
+ "karar_tarihi": "2026-09-02",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu, taşınmazın tapu kütüğünün beyanlar hanesindeki \"Davalıdır.\" kaydının uzun sürmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu, bu kaydın taşınmaz üzerinde tasarrufta bulunulmasını engellediğini ve tasarruf yetkisinin ölçüsüz olarak sınırlandığını ileri sürmüştür. [2, 3]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **KABULÜNE** karar verilmiştir. [2]\n* Başvurunun, başvuru hakkının kötüye kullanılması nedeniyle **REDDİNE** karar verilmiştir. [2]\n* Başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 51. maddesi. [2]\n* Anayasa Mahkemesi İçtüzüğü'nün 59. maddesinin (5) numaralı fıkrası ve 83. maddesi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası. [2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/33789. [1]\n\n### Karar Tarihi\n2/9/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

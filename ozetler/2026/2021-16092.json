@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/16092",
+ "karar_dosyasi": "kararlar/2026/2021-16092.md",
+ "kaynak_sha256": "f204dbf6cc590e597c1b3e2e82523d4ca616a06e06e1448695c8e3625ba74074",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Uyuşmazlık Konusu**\n* Başvurucunun kamu görevinden uzaklaştırıldığı dönem için ek ders ücreti ile eğitim ve öğretime hazırlık ödeneğinin ödenmemesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasıdır. [1, 2]\n\n**Sonuç**\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın konu bakımından yetkisizlik nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oy çokluğuyla karar verilmiştir. [2, 5]\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* **Anayasa:** 35. madde. [2, 5, 8]\n* **Kanun:** 14/7/1965 tarihli ve 657 sayılı Devlet Memurları Kanunu'nun 89. maddesi, 137. maddesi, 141. maddesi, 143. maddesi, 147. maddesi ve ek 32. maddesi. [1, 7, 10]\n* **Avrupa İnsan Hakları Sözleşmesi:** Ek 1 No.lu Protokol'ün 1. maddesi. [9]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/16092. [1]\n\n**Karar Tarihi**\n* 7/1/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c11",
+  "c7",
+  "c5",
+  "c10",
+  "c12",
+  "c8",
+  "c6",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

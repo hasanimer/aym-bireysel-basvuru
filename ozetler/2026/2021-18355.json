@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2021/18355",
+ "karar_dosyasi": "kararlar/2026/2021-18355.md",
+ "kaynak_sha256": "543df918635b4e442872e9888683c532de03bfa2df40397230e23a6ede241105",
+ "karar_tarihi": "2026-01-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; başvurucunun gözaltında kötü muameleye maruz kalması ve bu konuda etkili bir ceza soruşturması yürütülmemesi, gözaltı tedbirinin hukuki olmaması ve yasal süreyi aşması, soruşturma sürecinde el konulan eşyaların iade edilmemesi ile oturduğu lojmandan ailesinin tahliye edilmesi, engelli çocuğunun tedavisinin aksatılması, diğer çocuğunun kreşten çıkarılması, eşinin kamu görevinden ihraç edilmesi ve mal varlığına el konulması gibi işlem ve eylemler nedeniyle haklarının ihlal edildiği iddialarına ilişkindir. [1, 2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki kararlar verilmiştir:\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Kötü muamele yasağı ve eşitlik ilkesinin ihlal edildiğine ilişkin iddiaların **süre aşımı nedeniyle kabul edilemez olduğuna**,\n* Kişi hürriyeti ve güvenliği, mülkiyet, özel hayata ve aile hayatına saygı haklarının ihlal edildiğine ilişkin iddiaların **başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar verilmiştir. [2, 4]\n\n### Dayanılan Maddeler\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun’un 47. maddesinin (1) ve (5) numaralı fıkraları. [2, 4]\n* Anayasa Mahkemesi İçtüzüğü'nün 59. maddesi ile 64. maddesinin (1) ve (2) numaralı fıkraları.\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 141. maddesi ve 141. maddesinin (1) numaralı fıkrasının (j) bendi. [4, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/18355. [1]\n\n### Karar Tarihi\n6/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

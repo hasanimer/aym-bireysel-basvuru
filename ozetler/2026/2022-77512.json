@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/77512",
+ "karar_dosyasi": "kararlar/2026/2022-77512.md",
+ "kaynak_sha256": "3e10598ce6cc7c10ecc721c2df6cfe1b87997154ed38ad45c0b09e34ee7a33e0",
+ "karar_tarihi": "2026-09-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru, alkollü araç kullanıldığı iddiasıyla uygulanan idari yaptırım kararının (idari para cezası ve sürücü belgesine 6 ay süreyle el konulması) iptali için yapılan başvuruda, başvurucunun usule ilişkin imkânlar noktasında dezavantajlı duruma düşürülmesi nedeniyle silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki silahların eşitliği ve çelişmeli yargılama ilkelerinin **ihlal edildiğine**,\n* Diğer ihlal iddialarının (kişi hürriyeti ve güvenliği hakkı ile mülkiyet hakkı) **kabul edilemez olduğuna**,\n* Suçta ve cezada kanunilik ilkesi ile etkili başvuru hakkının ihlal edildiğine ilişkin iddianın **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere Nazilli Sulh Ceza Hâkimliğine gönderilmesine**,\n* Başvurucunun tazminat taleplerinin **reddine**,\n* Toplam 40.664,10 TL yargılama giderinin başvurucuya **ödenmesine** oybirliğiyle karar verilmiştir. [2, 4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri [2, 4]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/77512. [1]\n\n### Karar Tarihi\n3/9/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

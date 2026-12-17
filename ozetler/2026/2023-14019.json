@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2023/14019",
+ "karar_dosyasi": "kararlar/2026/2023-14019.md",
+ "kaynak_sha256": "8a1fb357cd1175ac673465d89f5f909d1d9a2ba3605fcef96415d62d3e80ba9b",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; ceza davasında verilen görevsizlik kararına karşı yapılan itirazda, gerekçeli görevsizlik kararı başvurucuya tebliğ edilmeden itiraz merciinin itirazı karara bağlaması nedeniyle adil yargılanma hakkı kapsamındaki savunma için gerekli zaman ve kolaylıklara sahip olma hakkı ile mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1, 2]\n\n### Sonuç\nBaşvurunun incelenmesinin sürdürülmesini haklı kılan bir sebep kalmaması nedeniyle **DÜŞMESİNE** ve yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 48. maddesinin (5) numaralı fıkrası. [2]\n* Anayasa Mahkemesi İçtüzüğü'nün 80. maddesinin (1) numaralı fıkrasının (ç) bendi ve (2) numaralı fıkrası. [2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/14019. [1]\n\n### Karar Tarihi\n17/6/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

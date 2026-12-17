@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2020/3311",
+ "karar_dosyasi": "kararlar/2026/2020-3311.md",
+ "kaynak_sha256": "19ab18738d1636244e7982dd9e45503e72667d9196c1f375cd2625be5720cc12",
+ "karar_tarihi": "2026-09-02",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık; başvurucu şirkete ait D2 yetki belgeli araçla kapsam dışı (tarifesiz yolcu taşımacılığı yetkisi varken düzenli/bireysel) yolcu taşımacılığı yapıldığının tespit edilmesi üzerine, Karayolu Taşıma Yönetmeliği uyarınca 50 uyarma cezası verilmesi ve aracın yetki belgesi eki taşıt belgesinden resen düşürülmesi işlemlerine karşı açılan iptal davasının reddedilmesidir. [3, 6] Başvurucu, kanunda kabahat olarak sayılmayan bir fiilden dolayı idari yaptırım uygulanması nedeniyle suçta ve cezada kanunilik ilkesinin ihlal edildiğini ileri sürmüştür. [3, 5]\n\n### Sonuç\n* Başvurucunun suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddiasının **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa’nın 38. maddesinde güvence altına alınan suçta ve cezada kanunilik ilkesinin **İHLAL EDİLDİĞİNE**,\n* Diğer ihlal iddialarının **İNCELENMESİNE GEREK OLMADIĞINA**,\n* Kararın bir örneğinin suçta ve cezada kanunilik ilkesinin ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İstanbul 6. [4] İdare Mahkemesine **GÖNDERİLMESİNE**,\n* Başvurucunun tazminat talebinin **REDDİNE**,\n* Toplam 40.446,90 TL yargılama giderinin başvurucuya **ÖDENMESİNE**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE**,\n* Kararın **OYBİRLİĞİYLE** verildiğine hükmedilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 38., 148. ve 153. maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri,\n* 10/7/2003 tarihli ve 4925 sayılı Karayolu Taşıma Kanunu (özellikle 26. ve 34. maddeleri),\n* Karayolu Taşıma Yönetmeliği (özellikle 6. ve 30. maddeleri). [4, 5, 3, 6]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1, 2]\n\n### Başvuru No\n**2020/3311**. [1]\n\n### Karar Tarihi\n**2/9/2026**. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c7",
+  "c5",
+  "c3",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

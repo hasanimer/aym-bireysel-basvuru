@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2023/24616",
+ "karar_dosyasi": "kararlar/2026/2023-24616.md",
+ "kaynak_sha256": "2746a59b0463873d01d563102821f1e2c13a83d4841c1bd780980a56a658b016",
+ "karar_tarihi": "2026-01-13",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvurunun konusu, yurt dışında alınan lisans eğitimine ulusal düzeyde denklik tanınmasının seviye ve yeterlik belirleme sistemi kapsamında belirli koşullara tabi tutulması nedeniyle eğitim hakkının ihlal edildiği iddiasına ilişkindir. [3]\n\n**Sonuç**\nAnayasa Mahkemesi, eğitim hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** ve yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar vermiştir. [6]\n\n**Dayanılan Maddeler**\n*   30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 48. maddesinin (2) numaralı fıkrası.\n*   4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu'nun 7. maddesinin birinci fıkrasının (p) bendi.\n*   5/12/2017 tarihli ve 30261 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren Yurtdışı Yükseköğretim Diplomaları Tanıma ve Denklik Yönetmeliği'nin 3. maddesinin (1) numaralı fıkrasının (j) bendi ve 7. maddesinin (5) numaralı fıkrası.\n*   23/2/2006 tarihli ve 5463 sayılı Kanun ile iç hukuka dâhil edilen 11/4/1997 tarihli Avrupa Bölgesinde Yükseköğretimle İlgili Belgelerin Tanınmasına İlişkin Sözleşme (Lizbon Tanıma Sözleşmesi). [6, 7, 3, 5, 2]\n*   Anayasa'nın eğitim hakkını güvence altına alan ilgili hükümleri. [4, 7]\n\n**Bölüm/Genel Kurul**\nİkinci Bölüm. [1]\n\n**Başvuru No**\n2023/24616. [1]\n\n**Karar Tarihi**\n13/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c6",
+  "c3",
+  "c9",
+  "c7",
+  "c5",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

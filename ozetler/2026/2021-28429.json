@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2021/28429",
+ "karar_dosyasi": "kararlar/2026/2021-28429.md",
+ "kaynak_sha256": "d1d5a103e6fca06b03505a8e353adbcfde247f2af24943819082281e079accff",
+ "karar_tarihi": "2026-01-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n**Başvuru No**\n* 2021/28429. [1]\n\n**Karar Tarihi**\n* 6/1/2026. [1, 7]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Uyuşmazlık Konusu**\n* Başvuru; disiplin cezasına karşı infaz hâkimliğince yapılan yargılamada, başvurucunun duruşmada bizzat hazır bulunma talebinin reddedilerek Ses ve Görüntü Bilişim Sistemi (SEGBİS) vasıtasıyla duruşmaya uzaktan katılımının sağlanması nedeniyle adil yargılanma hakkı kapsamındaki duruşmada hazır bulunma hakkının ihlal edildiği iddiasına ilişkindir. [3, 6]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36. maddesi.\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 196. maddesi (özellikle dördüncü fıkrası) ve 309. maddesi.\n* 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 42/2-e ve 43/2-c maddeleri.\n* 4675 sayılı İnfaz Hâkimliği Kanunu'nun 6. maddesi (özellikle 6/2. maddesi).\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [4, 5, 6, 8, 9, 2, 3, 7]\n\n**Sonuç**\n* Başvurucunun adli yardım talebinin **KABULÜNE** oybirliğiyle karar verilmiştir. [7]\n* Adil yargılanma hakkı kapsamındaki duruşmada hazır bulunma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** Hasan Tahsin GÖKCAN ve Yusuf Şevki HAKYEMEZ'in karşıoyu ve **OYÇOKLUĞUYLA** karar verilmiştir. [7]\n* Başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [7]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c9",
+  "c6",
+  "c4",
+  "c7",
+  "c8",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

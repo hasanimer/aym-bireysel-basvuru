@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/41494",
+ "karar_dosyasi": "kararlar/2026/2023-41494.md",
+ "kaynak_sha256": "23cf098aa13eaf97e1709cac8f31fe27cbf3a8b0e5e61be1d436cd35e54f4113",
+ "karar_tarihi": "2026-09-24",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Belirtilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Başvuru No\nBaşvuru numarası 2023/41494'tür. [1]\n\n### Karar Tarihi\nKarar tarihi 24/9/2026'dır. [1, 3]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi İkinci Bölüm tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; beyanları belirleyici ölçüde hükme esas alınan tanığın başvurucu (sanık) tarafından duruşmada sorgulanmasına imkân verilmemesi nedeniyle tanık sorgulama hakkının, yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddiaları ile adil yargılanma hakkının farklı güvencelerinin ihlal edildiği iddialarına ilişkindir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 36. Maddesi** (Adil yargılanma hakkı kapsamındaki tanık sorgulama hakkı yönünden). [3, 6]\n* **Anayasa'nın 148. ve 153. Maddeleri** (Giderim ve yeniden yargılama yönünden). [3]\n* **6216 Sayılı Kanun'un 50. ve 66. Maddeleri** (Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun kapsamında yeniden yargılama yönünden). [3]\n* **5271 Sayılı Ceza Muhakemesi Kanunu'un 210. Maddesinin (1) Numaralı Fıkrası** (Değerlendirme kısmında atıf yapılan kanun maddesi). [9]\n\n### Sonuç\n* **Tanık sorgulama hakkının ihlal edildiğine** ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki **tanık sorgulama hakkının İHLAL EDİLDİĞİNE**,\n* **Makul sürede yargılanma hakkının ihlal edildiğine** ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Diğer ihlal iddialarının **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin tanık sorgulama hakkının ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere Adana 11. [3, 6] Ağır Ceza Mahkemesine GÖNDERİLMESİNE**,\n* Başvurucunun tazminat taleplerinin **REDDİNE**,\n* Toplam 41.480,40 TL yargılama giderinin başvurucuya **ödenmesine** ve gecikme halinde **yasal faiz uygulanmasına**,\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** oybirliğiyle karar verilmiştir. [3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c11",
+  "c7",
+  "c9",
+  "c10",
+  "c5",
+  "c6",
+  "c8",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

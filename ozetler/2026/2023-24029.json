@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2023/24029",
+ "karar_dosyasi": "kararlar/2026/2023-24029.md",
+ "kaynak_sha256": "8a791e83f92e9eba22095c1cde703b3e3fb76d1f08e440ffa29bd60c72c34914",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının, suç isnadına bağlı tutulduğu muhakeme süreci itibarıyla kişi hürriyeti ve güvenliği hakkının ve adil yargılanma hakkının farklı güvencelerinin ihlal edildiği iddialarına ilişkindir. [4]\n\n### Sonuç\n* Adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın süre aşımı nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine**,\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına,\n* Kararın bir örneğinin gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Balıkesir 2. [3, 5, 6] Ağır Ceza Mahkemesine gönderilmesine,\n* Başvurucunun tazminat taleplerinin reddine,\n* Yargılama giderinin başvurucuya ödenmesine oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3, 5, 6]\n* Türk Ceza Kanunu'nun (TCK) 314/2. maddesi. [7]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/24029**. [1]\n\n### Karar Tarihi\n**17/6/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c9",
+  "c2",
+  "c6",
+  "c8",
+  "c4",
+  "c3",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

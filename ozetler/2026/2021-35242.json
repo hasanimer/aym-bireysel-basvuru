@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/35242",
+ "karar_dosyasi": "kararlar/2026/2021-35242.md",
+ "kaynak_sha256": "74544d69248b40e0a82436074d9a7cf0cd28f649a788211a3e7b8d28324e685c",
+ "karar_tarihi": "2026-05-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; Anayasa Mahkemesinin daha önce vermiş olduğu ihlal kararının gereğinin yerine getirilmemesi nedeniyle başvurucuların ifade ve basın özgürlüklerinin ihlal edildiği iddiasına ilişkindir. [3] Başvurucular, RTÜK'ün gerekli idari düzenlemeleri yapmayarak 6112 sayılı Kanun'u etkin bir şekilde işletme yükümlülüğünü yerine getirmediğini, usulüne uygun bir sıralama ihalesi yapmamasının eşitsizliğe yol açtığını ve geçici rejimin kalıcı hale gelmesine neden olduğunu ileri sürmüşlerdir. [5] Ayrıca bazı başvurucular, yargılamaların uzun sürmesi nedeniyle makul sürede yargılanma haklarının da ihlal edildiğini iddia etmiştir. [2]\n\n### Sonuç\n*   Başvuruların **birleştirilmesine** karar verilmiştir.\n*   2022/50073 ve 2023/2280 numaralı başvurular yönünden makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın, başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [6, 2]\n*   İfade ve basın özgürlüklerinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 26. ve 28. maddelerinde güvence altına alınan ifade ve basın özgürlüklerinin **ihlal edildiğine** karar verilmiştir. [6]\n*   Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için **Radyo ve Televizyon Üst Kuruluna (RTÜK)** gönderilmesine karar verilmiştir. [2, 6]\n*   Kararın bir örneğinin bilgi için **Türkiye Büyük Millet Meclisine (TBMM)** gönderilmesine karar verilmiştir. [2, 6]\n*   Başvuruculara net 50.000 TL manevi tazminatın **ayrı ayrı ödenmesine**, maddi tazminat dahil diğer tazminat taleplerinin **reddine** karar verilmiştir. [2, 6]\n*   Belirlenen vekalet ücretleri ve harçların hükümde belirtilen başvuruculara ödenmesine karar verilmiştir. [6]\n*   Kararın bir örneğinin **Adalet Bakanlığına** gönderilmesine oybirliğiyle karar verilmiştir. [6]\n\n### Dayanılan Maddeler\n*   Anayasa'nın **26. maddesi** (İfade özgürlüğü). [6, 10]\n*   Anayasa'nın **28. maddesi** (Basın özgürlüğü).\n*   6384 sayılı Kanun'un geçici 2. maddesi (7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik uyarınca). [6, 10, 2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/35242** (2022/50073, 2023/2280, 2023/3570 ve 2023/3579 numaralı başvurular bu başvuru ile birleştirilmiştir). [1, 4, 6]\n\n### Karar Tarihi\n**18/5/2026**. [1, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c10",
+  "c2",
+  "c5",
+  "c7",
+  "c11",
+  "c3",
+  "c8",
+  "c4",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

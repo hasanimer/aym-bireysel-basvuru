@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/1862",
+ "karar_dosyasi": "kararlar/2026/2022-1862.md",
+ "kaynak_sha256": "c3c945880f12065433e634faf9e2b5a96c5d7b52ae5ab9af6130f1b0f1e02fee",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlık konusu, sonuç, dayanılan maddeler, bölüm, başvuru numarası ve karar tarihi bilgileri aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; başvurucunun sağlığı elverişli olmamasına rağmen ceza infaz kurumunda tutulması ve ihtiyaç duyduğu tıbbi cihaza (sağlık hizmetlerine) erişememesi nedeniyle kötü muamele yasağının ihlal edildiği iddiası ile tutuklamanın hukuka aykırı ve gerekçesiz olması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddialarına ilişkindir. [2]\n\n### Sonuç\n* Başvurucunun adli yardım talebi kabul edilmiştir. [3, 10]\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın **kabul edilebilir** olduğuna karar verilmiştir. [3]\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez** olduğuna karar verilmiştir. [3]\n* Anayasa'nın 17. maddesinde güvence altına alınan kötü muamele yasağının **ihlal edildiğine** karar verilmiştir. [3]\n* Anayasa Mahkemesi tarafından verilen tedbir kararının sonlandırılmasına karar verilmiştir. [3]\n* Başvurucuya net 165.000 TL manevi tazminat ödenmesine, maddi tazminat talebi dâhil diğer tazminat taleplerinin reddine karar verilmiştir. [3]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [3]\n* Kararın birer örneğinin bilgi için İstanbul 37. Ağır Ceza Mahkemesine, Silivri 5 No.lu L Tipi Kapalı Ceza İnfaz Kurumu Müdürlüğüne ve Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 15. maddesi\n* Anayasa'nın 17. maddesi (maddi ve manevi varlığın korunması ve geliştirilmesi hakkı ile kötü muamele yasağı) [7, 3, 5, 8]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2022/1862**. [1]\n\n### Karar Tarihi\n**21/7/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c10",
+  "c4",
+  "c9",
+  "c8",
+  "c6",
+  "c7",
+  "c3",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

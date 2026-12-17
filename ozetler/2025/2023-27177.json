@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2023/27177",
+ "karar_dosyasi": "kararlar/2025/2023-27177.md",
+ "kaynak_sha256": "8070a577ff3ea61c8fb1b6222b26c4b195dc1d258481eb9df75acb6446ef27e8",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, adli yardım talebinin reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **KABULÜNE**,\n* Başvurunun, ihlalin ve sonuçlarının ortadan kalkması nedeniyle **DÜŞMESİNE**,\n* Başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un **48. maddesinin (5) numaralı fıkrası**,\n* Anayasa Mahkemesi İçtüzüğü'nün **80. maddesinin (1) numaralı fıkrasının (c) bendi** ve **80. maddesinin (2) numaralı fıkrası**,\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun **339. maddesinin (2) numaralı fıkrası**. [2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/27177**. [1]\n\n### Karar Tarihi\n**24/12/2025**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

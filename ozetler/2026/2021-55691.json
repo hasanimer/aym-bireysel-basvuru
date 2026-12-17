@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/55691",
+ "karar_dosyasi": "kararlar/2026/2021-55691.md",
+ "kaynak_sha256": "43b2b2caf502e5abdff8d011ca7d9ffea3a24c16be7392d1ce064f17bc9b9c0a",
+ "karar_tarihi": "2026-03-12",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru, ceza infaz kurumunda oda değişikliğine ilişkin talebin reddedilmesi nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [2] Başvurucu, uzun süre aynı kişilerle ve belli bir suç grubuna ait mahpuslar için planlanmış bir odada barındırılmasının kötü muamele yasağını ihlal ettiğini ileri sürmüştür. [3]\n\n### Sonuç\nAnayasa Mahkemesi oybirliğiyle şu kararları vermiştir:\n* Başvurucunun adli yardım talebinin kabulüne karar verilmiştir. [3, 5]\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle kabul edilemez olduğuna karar verilmiştir. [5]\n* Başvurucunun yargılama giderlerini ödemekten tamamen muaf tutulmasına karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 15. Maddesi**\n* **Anayasa'nın 17. [3] Maddesi** (Birinci ve üçüncü fıkraları)\n* **6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. [3, 4] Maddesinin (2) Numaralı Fıkrası** [5]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/55691. [1]\n\n### Karar Tarihi\n12/3/2026. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/31220",
+ "karar_dosyasi": "kararlar/2026/2021-31220.md",
+ "kaynak_sha256": "f40729df9c114269507a2ccf5e865899d0d24e5ea7b71541237057ddabb80cd1",
+ "karar_tarihi": "2026-01-27",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan bilgiler aşağıdadır:\n\n### Bölüm/Genel Kurul\nGenel Kurul. [1]\n\n### Başvuru No\n2021/31220. [1]\n\n### Karar Tarihi\n27/1/2026. [1]\n\n### Uyuşmazlık Konusu\nBaşvurucunun açtığı davanın lehine sonuçlanmasına rağmen mahkemece lehine vekâlet ücretine hükmedilmemesi ve yargılama giderlerini ödemek zorunda bırakılması nedeniyle mahkemeye erişim hakkının (adil yargılanma hakkının) ihlal edildiği iddiasıdır. [1, 2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 36. maddesi, 148. maddesi ve 153. maddesi. [9, 3, 4, 5]\n* **Kanun Maddeleri:** 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 48. maddesinin (2) numaralı fıkrası, 50. ve 66. maddeleri; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 323. maddesinin birinci fıkrasının (ğ) bendi, 326. maddesi, 326/1. maddesi, 330. maddesi ve 370/2. maddesi; 2004 sayılı İcra ve İflas Kanunu'nun (İİK) 33. maddesi ve 89. maddesinin üçüncü fıkrası. [3, 5, 7, 8, 6]\n\n### Sonuç\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [5]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [5]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** Bakırköy 4. İcra Hukuk Mahkemesine (E.2021/72, K.2021/246) gönderilmesine oybirliğiyle karar verilmiştir. [5]\n* Başvurucunun maddi ve manevi tazminat taleplerinin **reddine** oybirliğiyle karar verilmiştir. [5]\n* Toplam 40.487,60 TL yargılama giderinin (487,60 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya **ödenmesine** oybirliğiyle karar verilmiştir. [5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c10",
+  "c12",
+  "c11",
+  "c16",
+  "c2",
+  "c4",
+  "c15",
+  "c13",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

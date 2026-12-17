@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2021/21767",
+ "karar_dosyasi": "kararlar/2026/2021-21767.md",
+ "kaynak_sha256": "0616ccc1a639b82bf586cc224eaf3352db3367ebe9f094efbb299b26e1cdf7d3",
+ "karar_tarihi": "2026-02-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık konusu\nBaşvuru, bir şirkete yatırılan paranın iadesi talebiyle açılan dava sırasında yapılan kanuni düzenleme sonucu alacağın tahsili imkânının ortadan kaldırılması nedeniyle mülkiyet hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nBaşvurucunun bireysel başvuru tarihinden sonra vefat etmesi ve başvurucu vekilinin mirasçıların başvuruya devam edip etmeyeceğine ilişkin müzekkereye cevap vermemesi nedeniyle başvurunun **işlemden kaldırılmasına** ve yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan maddeler\nKararda başvurucunun iddiaları kapsamında mülkiyet hakkı ve etkili başvuru hakkı ifade edilmiştir. [1] Mahkemenin değerlendirmesinde ise şu mevzuat hükümlerine dayanılmıştır:\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası,\n* Anayasa Mahkemesi İçtüzüğü'nün 84. maddesi,\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 26. maddesi. [1]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2021/21767. [1]\n\n### Karar tarihi\n18/2/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

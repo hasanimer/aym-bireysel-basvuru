@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2022/5501",
+ "karar_dosyasi": "kararlar/2026/2022-5501.md",
+ "kaynak_sha256": "97ba59bd18bfa4a820cda7c6756dffe63a24cd0a51862a237ce30a038698d97a",
+ "karar_tarihi": "2026-05-20",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru, kamu kurumundan olan para alacağının değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurunun **İŞLEMDEN KALDIRILMASINA** oybirliğiyle karar verilmiştir. [1]\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** karar verilmiştir. [1]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası,\n* Anayasa Mahkemesi İçtüzüğü'nyün 84. maddesi,\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 26. maddesi. [1]\n\n*(Not: Metinde ihlal iddiaları kapsamında Anayasa'nın mülkiyet hakkına ilişkin maddelerine atıfta bulunulmuş ancak doğrudan belirli bir Anayasa madde numarası belirtilmemiştir.) [1]*\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/5501. [1]\n\n### Karar Tarihi\n20/5/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

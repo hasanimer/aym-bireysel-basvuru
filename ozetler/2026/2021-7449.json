@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2021/7449",
+ "karar_dosyasi": "kararlar/2026/2021-7449.md",
+ "kaynak_sha256": "d19576cf9f0cf51cbee8dbbf84a28d54af7cd166c693ba243c5eedc2c3a00561",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; 30/8/2016 tarihi itibarıyla mezun olacak askerî öğrencinin, olağanüstü hal kanun hükmünde kararnamesi (669 sayılı KHK) gereğince nasbının yapılmaması üzerine açtığı davanın, Olağanüstü Hal İşlemleri İnceleme Komisyonuna gönderilmek yerine incelenmeksizin reddedilmesi (veya doğrudan davanın reddine karar verilmesi) nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1, 3, 4]\n\n### Sonuç\n* Başvurucunun mahkemeye erişim hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Diğer ihlal iddialarının **incelenmesine gerek olmadığına** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, mahkemeye erişim hakkının ihlalinin sonuçlarının ortadan kaldırılması için (7075 sayılı Kanun'un geçici 5. maddesi çerçevesinde oluşturulan başvuru yolu dikkate alınarak) yeniden yargılama yapılmak üzere **Ankara 23. İdare Mahkemesine gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n* Başvurucunun tazminat talebinin **reddine** oybirliğiyle karar verilmiştir. [2]\n* Toplam 40.487,60 TL yargılama giderinin başvurucuya **ödenmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 15., 36., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri.\n* 1/2/2018 tarihli ve 7075 sayılı Kanun'un 2. maddesi ile geçici 5. maddesi.\n* 669 sayılı KHK'nın 104. ve 105. maddeleri. [2, 3, 4, 1]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/7449**. [1]\n\n### Karar Tarihi\n**18/6/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

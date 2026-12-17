@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2022/98402",
+ "karar_dosyasi": "kararlar/2026/2022-98402.md",
+ "kaynak_sha256": "33ffadc0893c8b32490f8768712cc9e9a1bd4400a754cf4cc31babb5b7e86675",
+ "karar_tarihi": "2026-11-04",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık; başvurucu şirketin ihracat bedellerini yasal süresi içinde yurda getirmediğinden bahisle kesilen idari para cezasına yaptığı itirazın reddedilmesi üzerine, karar sonucunu değiştirebilecek nitelikteki esaslı iddialarının karşılanmaması nedeniyle gerekçeli karar hakkının, idari para cezasına yapılan itirazın reddi kararına esas alınan bilirkişi raporunun tebliğ edilmemesi nedeniyle savunma için gerekli zaman ve kolaylıklardan yararlanma hakkının ve adil yargılanma hakkının diğer güvencelerinin ihlal edildiği iddialarına ilişkindir. [2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle verilen karar neticesinde:\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Savunma için gerekli zaman ve kolaylıklardan yararlanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Diğer ihlal iddialarının açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* 20/2/1930 tarihli ve 1567 sayılı Türk Parasının Kıymetini Koruma Hakkında Kanun (özellikle 3. maddesinin üçüncü fıkrası)\n* Avrupa İnsan Hakları Sözleşmesi'nin 6. maddesinin (3) numaralı fıkrasının (b) bendi [3, 8, 2, 7]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/98402. [1]\n\n### Karar Tarihi\n4/11/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c8",
+  "c9",
+  "c4",
+  "c7",
+  "c6",
+  "c5",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

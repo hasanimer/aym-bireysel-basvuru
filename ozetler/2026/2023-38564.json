@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2023/38564",
+ "karar_dosyasi": "kararlar/2026/2023-38564.md",
+ "kaynak_sha256": "1d25c614e77ff628511c677c5986b70c476d298774fd12b5579126cb3886633f",
+ "karar_tarihi": "2026-01-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; kamu görevlisi olan başvurucunun, üyesi olduğu sendikanın kararına istinaden katıldığı protesto eylemi nedeniyle disiplin cezası (kınama cezası) ile cezalandırılması ve bu cezalandırma neticesinde sendika hakkının ihlal edildiği iddiasıdır. [1, 3, 6]\n\n### Sonuç\n* **Gerçek kişi başvurucu yönünden:** Sendika hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 51. maddesinde güvence altına alınan sendika hakkının **ihlal edildiğine** karar verilmiştir. [4]\n* **Tüzel kişi başvurucu yönünden:** Başvurunun kişi bakımından yetkisizlik nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [4]\n* **Giderim ve Tazminat:** Kararın bir örneğinin, sendika hakkının ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere Ankara 2. İdare Mahkemesine gönderilmesine; başvurucuya net 50.000 TL manevi tazminat ödenmesine ve toplam 41.480,40 TL yargılama giderinin başvurucuya ödenmesine oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 51. maddesi (Sendika hakkı), Anayasa'nın 148. ve 153. maddeleri. [4, 6]\n* **Kanun Maddeleri:** \n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 14/7/1965 tarihli ve 657 sayılı Devlet Memurları Kanunu'nun 125. maddesinin birinci fıkrasının (B) bendinin (d) alt bendi ve (D) bendinin (e) alt bendi. [4, 3, 6, 5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [2]\n\n### Başvuru No\n**2023/38564**. [2]\n\n### Karar Tarihi\n**6/1/2026**. [2, 4]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c4",
+  "c7",
+  "c3",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

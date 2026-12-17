@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/15459",
+ "karar_dosyasi": "kararlar/2026/2021-15459.md",
+ "kaynak_sha256": "2b8e9589cf98a485cf51fb29e7a9c82cc28011a46862b206a43ef1ef3b6fff2f",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; Mardin'in Midyat ilçesi Tulgalı köyünde bulunan taşınmazın yakınındaki dere yatağına arıtma tesisi yapılmaması ve kanalizasyon atığı şeklindeki kirli suyun akıtılması nedeniyle oluşan kötü koku, haşereler ve çevresel kirlilikten kaynaklı maddi ve manevi mağduriyetlerin giderilmesi talebiyle açılan tam yargı davasında, idare mahkemesince hükmedilen manevi tazminat kararının istinaf aşamasında kaldırılması ve yargılamanın uzun sürmesidir. [2, 4, 5, 6]\n\n### Sonuç\n*   **Özel hayata saygı hakkının ihlal edildiğine ilişkin iddianın** kabul edilebilir olduğuna OYBİRLİĞİYLE, ancak anılan hakkın **İHLAL EDİLMEDİĞİNE** Selahaddin Menteş'in karşıoyu ve OYÇOKLUĞUYLA,\n*   **Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın** başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** OYBİRLİĞİYLE,\n*   Yargılama giderlerinin başvurucu üzerinde bırakılmasına ve kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n*   Anayasa'nın 20. maddesi\n*   6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 13. maddesi\n*   9/1/2013 tarihli ve 6384 sayılı Kanun'un geçici 2. maddesi (28/3/2023 tarihli ve 7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik çerçevesinde)\n*   2872 sayılı Çevre Kanunu (ve bu Kanun'a 5491 sayılı Kanun ile eklenen geçici 4. madde)\n*   Su Kirliliği Kontrolü Yönetmeliği'nin 43. maddesi [2, 4, 5, 6, 7, 9]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi Birinci Bölüm. [1]\n\n### Başvuru No\n2021/15459. [1]\n\n### Karar Tarihi\n22/7/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c8",
+  "c10",
+  "c3",
+  "c9",
+  "c14",
+  "c6",
+  "c13",
+  "c12"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

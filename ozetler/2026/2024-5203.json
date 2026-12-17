@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2024/5203",
+ "karar_dosyasi": "kararlar/2026/2024-5203.md",
+ "kaynak_sha256": "a19b627b531e29b67e0cb29a505fcaf8b0c996d31ece12afa6d200ca9be1ba69",
+ "karar_tarihi": "2026-11-04",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru, başvurucunun sosyal medya hesabından yaptığı paylaşımlar nedeniyle terör örgütü propagandası yapma suçundan cezalandırılmasının ifade özgürlüğünü ihlal ettiği iddiasına ilişkindir. [3] Başvurucu ayrıca suçta ve cezada kanunilik ilkesi ile adil yargılanma hakkının (gerekçeli karar hakkı) ihlal edildiğini ileri sürmüştür. [4]\n\n### Sonuç\nAnayasa Mahkemesi;\n* İfade özgürlüğünün ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar vermiştir. [5]\n\n### Dayanılan Maddeler\n* Anayasa'nın 26. maddesi\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun’un 48. maddesinin (2) numaralı fıkrası\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası [5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2024/5203**. [1]\n\n### Karar Tarihi\n**4/11/2026**. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c6",
+  "c9",
+  "c8",
+  "c7",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

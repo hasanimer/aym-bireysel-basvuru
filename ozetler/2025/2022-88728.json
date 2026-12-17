@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/88728",
+ "karar_dosyasi": "kararlar/2025/2022-88728.md",
+ "kaynak_sha256": "8c1914aca642d46de03711d2ece04f8b80062bfc09ba6d81258daada5251606f",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; tapu iptali ve tescil davasında uygulanan ihtiyati tedbirin uzun sürmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiası ile adil yargılanma hakkı kapsamında başkaca temel hak ve özgürlüklerin ihlal edildiği iddialarına ilişkindir. [1] Başvurucu ayrıca, mal varlığına ihtiyati tedbir konulmasına neden olduğunu ileri sürdüğü kişiler hakkında ceza soruşturması yürütülmesini ve bu süreçte şüphelilerin mal varlığına tedbir uygulanmasını talep etmiştir. [3]\n\n### Sonuç\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Diğer ihlal iddialarının (üçüncü kişilerin cezalandırılmasına yönelik taleplerin adil yargılanma hakkının kapsamına girmemesi ve konu bakımından yetkisizlik nedeniyle) **KABUL EDİLEMEZ OLDUĞUNA**,\n* Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının **İHLAL EDİLDİĞİNE**,\n* Başvurucu tazminat talebinde bulunmadığından ihlalin tespitiyle yetinilmesine,\n* 664,10 TL harçtan oluşan yargılama giderinin başvurucuya **ÖDENMESİNE**,\n* Ödemenin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme olması hâlinde yasal **FAİZ UYGULANMASINA**,\n* Kararın bir örneğinin bilgi için Gaziantep 5. [2, 3] Asliye Hukuk Mahkemesine (E.2016/444) ve Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi (Mülkiyet hakkı)\n* Avrupa İnsan Hakları Sözleşmesi'nin 6. maddesi (Adil yargılanma hakkı kapsamı yönünden) [2, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/88728. [1]\n\n### Karar Tarihi\n24/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2019/14306",
+ "karar_dosyasi": "kararlar/2025/2019-14306.md",
+ "kaynak_sha256": "e9bb8894f6c6f3a86b79c1d3b9045d2805a3d7c1c3efd1a90fe37bb08bae0b53",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kamulaştırma bedelinin düşük belirlenmesi ve bu bedelin enflasyon karşısında değer kaybına uğratılması nedeniyle mülkiyet hakkının, yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [2]\n\n### Sonuç\nAnayasa Mahkemesi oybirliğiyle aşağıdaki kararları vermiştir:\n* Kamulaştırma bedelinin tespit ve tescil davası süreci yönünden makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın zaman bakımından yetkisizlik nedeniyle **kabul edilemez olduğuna**,\n* Komisyon kararı ile başlayan yargılama süreci yönünden makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Kamulaştırma bedelinin düşük belirlendiği iddiası yönünden mülkiyet hakkının ihlal edildiğine ilişkin iddianın zaman bakımından yetkisizlik nedeniyle **kabul edilemez olduğuna**,\n* Kamulaştırma bedelinin değer kaybına uğratıldığı iddiası yönünden mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** karar vermiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 46. Maddesi**\n* **6216 sayılı Kanun'un geçici 1. maddesinin (8) numaralı fıkrası**\n* **6384 sayılı Kanun** (ve bu Kanun'un geçici 2. maddesinde 7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik)\n* **Avrupa İnsan Hakları Sözleşmesi'nin 6. ve 8. maddeleri** ile **1 No.lu Ek Protokol'ün 1. maddesi** [2, 6]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2019/14306. [1]\n\n### Karar Tarihi\n23/12/2025. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c6",
+  "c5",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

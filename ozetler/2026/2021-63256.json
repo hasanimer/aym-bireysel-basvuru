@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/63256",
+ "karar_dosyasi": "kararlar/2026/2021-63256.md",
+ "kaynak_sha256": "78975f0cd2945e311f2a6af140c655a83140c02b5c42fec262dfa15be04baadd",
+ "karar_tarihi": "2026-03-04",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvurunun konusu; polis memurunun silahından çıkan kurşun sonucu meydana gelen yaralanmadan doğan zararların tazmini istemiyle açılan tam yargı davasının reddedilmesi nedeniyle yaşam hakkıyla bağlantılı etkili başvuru hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Başvurucunun adli yardım talebinin kabulüne,\n* Yaşam hakkıyla bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkıyla bağlantılı olarak Anayasa'nın 40. maddesinde güvence altına alınan etkili başvuru hakkının ihlal edildiğine,\n* Kararın bir örneğinin ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Kocaeli 1. [2, 4, 3, 8] İdare Mahkemesine gönderilmesine,\n* Başvurucunun tazminat taleplerinin reddine,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 17., 40., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu’nun 2. ve 13. maddeleri. [2, 5]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/63256. [1]\n\n**Karar Tarihi**\n* 4/3/2026. [1, 4, 8]",
+ "kaynak_parcalar": [
+  "c1",
+  "c12",
+  "c9",
+  "c7",
+  "c10",
+  "c8",
+  "c4",
+  "c11",
+  "c5",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

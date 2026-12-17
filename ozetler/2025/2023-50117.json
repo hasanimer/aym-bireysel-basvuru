@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2023/50117",
+ "karar_dosyasi": "kararlar/2025/2023-50117.md",
+ "kaynak_sha256": "6c5750c8a77c59faf6d3b0f3dfd38345c068d64ddc9926fa78a34ec67cbfddb5",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak uyuşmazlığa ilişkin bilgiler başlıklar halinde aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık, kapatılan Turgut Özal Üniversitesinde öğretim görevlisi olarak çalışmaktayken sözleşmesi feshedilen başvurucunun, tahsil edemediği yıllık izin ücreti alacaklarının ödenmesi talebiyle yaptığı idari başvurunun zımnen reddedilmesi üzerine açtığı tam yargı davasında; idari merci tarafından tesis edilmiş bir işlem bulunmadığı gerekçesiyle karar verilmesine yer olmadığına karar verilmesi ve bu suretle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [2, 5]\n\n### Sonuç\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle karar verilmiştir. [4]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **İHLAL EDİLDİĞİNE** oybirliğiyle karar verilmiştir. [4]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Ankara 11. İdare Mahkemesine GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [4]\n* 1.480,40 TL yargılama giderinin başvurucuya ödenmesine ve gecikme halinde yasal faiz uygulanmasına karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 2., 13., 36., 125., 148. ve 153. maddeleri. [4, 7, 8]\n* **Kanun ve KHK Maddeleri:** \n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 2577 sayılı İdari Yargılama Usulü Kanunu'nun 10. ve 11. maddeleri.\n  * 675 sayılı KHK'nın 16. maddesi (özellikle dördüncü fıkrası).\n  * 670 sayılı KHK'nın 5. maddesi.\n  * 4857 sayılı İş Kanunu. [4, 2, 5, 8, 9, 6]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/50117**. [1]\n\n### Karar Tarihi\n**24/12/2025**. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c9",
+  "c3",
+  "c5",
+  "c6",
+  "c8",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

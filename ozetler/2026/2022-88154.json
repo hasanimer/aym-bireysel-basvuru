@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/88154",
+ "karar_dosyasi": "kararlar/2026/2022-88154.md",
+ "kaynak_sha256": "eac8cb5a504a0f79047979b53b4b5fb558de82ed5bc3e5724cdace17cc1ff718",
+ "karar_tarihi": "2026-03-12",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru, başvurucuların açmış oldukları davalarda yaptıkları adli yardım taleplerinin reddedilmesi ve yargılama harçlarını yatırmamaları gerekçesiyle davalarının açılmamış sayılmasına karar verilmesi üzerine, mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Başvuruların birleştirilmesine,\n* 2022/88154 numaralı başvuruda başvurucunun adli yardım talebinin kabulüne,\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının ihlal edildiğine,\n* Diğer ihlal iddiasının (özel hayata ve aile hayatına saygı hakkı) incelenmesine gerek olmadığına,\n* Kararın bir örneğinin, mahkemeye erişim hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mahkemelere (Silivri 3. [2, 3] Asliye Hukuk Mahkemesi, Mersin 6. İcra Hukuk Mahkemesi ve İstanbul 6. Asliye Ticaret Mahkemesi) gönderilmesine,\n* Başvurucu İzzet Otyakmaz'ın tazminat talebinin reddine,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucular Muhammet Murat Başak ve Yunus Akgün'e ayrı ayrı ödenmesine oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Türkiye Cumhuriyeti Anayasası'nın 13., 36., 148. ve 153. maddeleri,\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334., 336. (özellikle 2 numaralı fıkrası) ve devamı maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2, 3, 1]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2022/88154 (2023/89043 ve 2024/15231 numaralı başvurular ile birleştirilmiştir). [1, 2]\n\n**Karar Tarihi**\n* 12/3/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c2",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

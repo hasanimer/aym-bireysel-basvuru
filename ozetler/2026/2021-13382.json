@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/13382",
+ "karar_dosyasi": "kararlar/2026/2021-13382.md",
+ "kaynak_sha256": "d791d732090d1b41b2dccf387105a0e11986e8c5c09ea8b16ca1ad7b62ec5daa",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru, FETÖ/PDY ile iltisakı ve irtibatı olduğu gerekçesiyle meslekten çıkarılan yargı mensubu başvurucunun, bu kararın iptali istemiyle açtığı davanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun kamuya açık belgelerde kimliğinin gizli tutulması talebinin **kabulüne** karar verilmiştir. [2]\n* Başvurunun, başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [1, 2]\n* Adli yardım talebi kabul edilmiş olan başvurucunun, yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 9/1/2013 tarihli ve 6384 sayılı Avrupa İnsan Hakları Mahkemesine Yapılmış Bazı Başvuruların Tazminat Ödenmek Suretiyle Çözümüne Dair Kanun'un geçici 2. maddesi (7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik uyarınca).\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [1, 2]\n\n*(Not: Sunulan kaynak metinde doğrudan Anayasa maddesi numarasına yer verilmemiştir.)*\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/13382**. [1]\n\n### Karar Tarihi\n**5/5/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

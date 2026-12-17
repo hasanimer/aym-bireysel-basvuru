@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2024/68088",
+ "karar_dosyasi": "kararlar/2026/2024-68088.md",
+ "kaynak_sha256": "b379d2d832e9b47d60a82aa35a84808913c1b104fcfca6e8262e630a7ef68a4e",
+ "karar_tarihi": "2026-02-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun 692 sayılı KHK ile kamu görevinden çıkarılması üzerine zatî demirbaş tabancasının İdare tarafından geri alınması, bu tabancanın kendisine iade edilmemesi veya avukat olan kızına devredilmesi için imkân tanınmaması (devir hakkı verilmemesi) nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde:\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Masumiyet karinesinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edilmediğine**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3, 4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi (Mülkiyet hakkı kapsamında).\n* 692 sayılı Olağanüstü Hal Kapsamında Bazı Tedbirler Alınması Hakkında Kanun Hükmünde Kararname (692 sayılı KHK).\n* 12/4/1991 tarihli ve 3713 sayılı Terörle Mücadele Kanunu'nun ek 4. maddesi. [3, 4, 1]\n* Mülga Emniyet Hizmetleri Sınıfı Personeline Görevlerinde Kullanılmak Üzere Bedeli Mukabili Zati Demirbaş Tabanca Satışına Dair Yönetmelik'in 11. ve 12. maddeleri. [1, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2024/68088. [1]\n\n### Karar Tarihi\n11/2/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

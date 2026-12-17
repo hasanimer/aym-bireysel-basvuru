@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/62678",
+ "karar_dosyasi": "kararlar/2026/2021-62678.md",
+ "kaynak_sha256": "2c6fc429b89aca0c03f3038c11a70d016ce9d2ef8b935aa87329952c788e9cdf",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; beyanları belirleyici olarak hükme esas alınan tanıkların başvurucu (sanık) tarafından duruşmada sorgulanmasına imkân verilmemesi nedeniyle tanık sorgulama hakkının, usule ilişkin imkanlar noktasında dezavantajlı duruma düşürülme nedeniyle de silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiği iddialarına ilişkindir. [2]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [3]\n* Tanık sorgulama hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oy çokluğuyla karar verilmiştir. [3]\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna** oy birliğiyle karar verilmiştir. [3]\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki tanık sorgulama hakkının **ihlal edildiğine** oy çokluğuyla karar verilmiştir. [3]\n* Adil yargılanma hakkının diğer güvenceleri ile suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddiaların **incelenmesine gerek olmadığına** oy birliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin, tanık sorgulama hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere (İlk Derece Sıfatıyla) **Yargıtay 3. Ceza Dairesine gönderilmesine** karar verilmiştir. [3]\n* Başvurucunun tazminat taleplerinin **reddine** karar verilmiştir. [3]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine** ve gecikme halinde yasal faiz uygulanmasına karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 36. maddesi** (Adil yargılanma hakkı ve tanık sorgulama hakkı kapsamında). [3, 8]\n* **Anayasa'nın 148. ve 153. maddeleri**.\n* **6216 sayılı Kanun'un 50. ve 66. maddeleri** (Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun).\n* **5271 sayılı Ceza Muhakemesi Kanunu'nun 210. maddesinin (1) numaralı fıkrası**. [4, 6]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/62678. [1]\n\n### Karar Tarihi\n6/5/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c13",
+  "c12",
+  "c7",
+  "c10",
+  "c15",
+  "c11",
+  "c14",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

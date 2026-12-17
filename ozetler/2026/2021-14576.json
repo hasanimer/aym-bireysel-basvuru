@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/14576",
+ "karar_dosyasi": "kararlar/2026/2021-14576.md",
+ "kaynak_sha256": "fe65ae6ecba103f8bb32119110b788fff6738a7b6707b27ea11540f1ce58c530",
+ "karar_tarihi": "2026-03-12",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Kademe ilerlemesinin durdurulması cezasının iptali talebiyle açılan davada, esasa etkili iddiaların (özellikle ceza zamanaşımı süresinin dolduğu ve disiplin cezası için de ihtar koşulunun aranması gerektiği yönündeki iddiaların) mahkemelerce karşılanmaması ve gerekçeli karar hakkının ihlal edildiği iddiasıdır. [4, 5, 7, 9]\n\n**Sonuç**\n* Başvurucunun adli yardım talebinin KABULÜNE,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın KABUL EDİLEBİLİR OLDUĞUNA,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının İHLAL EDİLDİĞİNE,\n* Kararın bir örneğinin gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Muğla 2. [3, 9, 7] İdare Mahkemesine GÖNDERİLMESİNE,\n* Başvurucunun tazminat talebinin REDDİNE,\n* Kararın bir örneğinin Adalet Bakanlığına GÖNDERİLMESİNE oybirliğiyle karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36. [3, 7, 9], 148. ve 153. maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [2]\n\n**Başvuru No**\n* 2021/14576. [2]\n\n**Karar Tarihi**\n* 12/3/2026. [2, 3]",
+ "kaynak_parcalar": [
+  "c4",
+  "c1",
+  "c11",
+  "c3",
+  "c2",
+  "c6",
+  "c10",
+  "c7",
+  "c5",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2023/61669",
+ "karar_dosyasi": "kararlar/2025/2023-61669.md",
+ "kaynak_sha256": "51ac1f3bcaf864aa7e392c0c672bf96149a43c2255cafdc8611d6d34ee68e4c8",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kamulaştırma bedelinin enflasyon karşısında değer kaybına uğratılması ile yargılamanın uzun sürmesi nedenleriyle mülkiyet hakkının ve adil yargılanma hakkının ihlal edildiği iddialarıdır. [1]\n\n### Sonuç\n* Kamulaştırma bedelinin enflasyon karşısında değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [1, 2]\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [1, 2]\n* Mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere kararın bir örneğinin Bursa 4. Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir. [2]\n* Toplam 41.480,40 TL yargılama giderinin başvuruculara müştereken ödenmesine hükmedilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 35. maddesi (mülkiyet hakkı), 148. ve 153. maddeleri. [1, 2]\n* **Kanun Maddeleri:** 6384 sayılı Kanun'un 5/A maddesi ve geçici 3. maddesi; 6216 sayılı Kanun'un 50. ve 66. maddeleri. [1, 2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/61669**. [1]\n\n### Karar Tarihi\n**24/12/2025**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

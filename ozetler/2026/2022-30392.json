@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/30392",
+ "karar_dosyasi": "kararlar/2026/2022-30392.md",
+ "kaynak_sha256": "5dba13761bf00bcf03f274442f6a375d5c26343b79423855e920e35ad78cb1e5",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvuru; gözaltında fiziksel ve sözlü şiddete maruz kalma, kelepçeli olarak nakledilme ve gözaltında kötü koşullarda tutulma nedenleriyle kötü muamele yasağının ihlal edildiği iddialarına ilişkindir. [2]\n\n### Sonuç\nAnayasa Mahkemesi oybirliğiyle şu kararları vermiştir:\n* Başvurucunun adli yardım talebinin kabulüne,\n* Gözaltında fiziksel ve sözlü şiddete maruz kalma nedeniyle kötü muamele yasağının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle kabul edilemez olduğuna,\n* Nakil sırasında kelepçeli tutulma nedeniyle kötü muamele yasağının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna,\n* Gözaltında kötü koşullarda tutulma nedeniyle kötü muamele yasağının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten tamamen muaf tutulmasına karar vermiştir. [3, 4, 8]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesi\n* Anayasa'nın 15. maddesi\n* Anayasa'nın 5. maddesi\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası [5, 6, 3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/30392. [1]\n\n### Karar Tarihi\n3/3/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c8",
+  "c4",
+  "c5",
+  "c6",
+  "c3",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

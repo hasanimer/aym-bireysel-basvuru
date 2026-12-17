@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2023/82002",
+ "karar_dosyasi": "kararlar/2026/2023-82002.md",
+ "kaynak_sha256": "67a43222f1c74d0c47cf96bee807de1e1d7fd6ddd421c91f92a6a95f2cddf424",
+ "karar_tarihi": "2026-04-22",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık; memuriyetinin sona ermesine neden olan ceza davasındaki hükmün yargılamanın yenilenmesi sonucu iptal edilerek hakkında beraat kararı verilen başvurucunun, kamu görevine yeniden atanma talebinin reddine ilişkin işlemin iptali amacıyla açtığı davanın reddedilmesi nedeniyle adil yargılanma hakkı, özel hayata saygı hakkı ve mülkiyet hakkının ihlal edildiği iddialarına ilişkindir. [2, 3]\n\n### Sonuç\nBaşvurunun süre aşımı nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** ve yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 47. maddesinin (5) numaralı fıkrası. [3]\n* Anayasa Mahkemesi İçtüzüğü'nün 64. maddesinin (1) numaralı fıkrası.\n* 14/7/1965 tarihli ve 657 sayılı Devlet Memurları Kanunu'nin 48. maddesinin birinci fıkrasının (A) bendinin beşinci alt bendi ve 98/b maddesi. [3, 2, 4]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/82002. [1]\n\n### Karar Tarihi\n22/4/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

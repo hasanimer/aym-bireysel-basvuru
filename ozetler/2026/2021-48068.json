@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/48068",
+ "karar_dosyasi": "kararlar/2026/2021-48068.md",
+ "kaynak_sha256": "f91ffcbe92e89595c6188e0ff4923e0621d750c912b5c9713d55c76aad3748b1",
+ "karar_tarihi": "2026-04-22",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlık konusu, sonuç, dayanılan maddeler, bölüm, başvuru numarası ve karar tarihi bilgileri aşağıda sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvuru, ölüm olayı üzerine başlatılan ceza soruşturmasında eksik inceleme neticesinde ası suretiyle intihar sonucuna ulaşılarak kovuşturmaya yer olmadığına karar verilmesi nedeniyle yaşam hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu; tanık beyanlarındaki çelişkilerin giderilmediğini, müteveffanın şifreli telefonunun ve SIM kartının başka bir kuruma gönderilerek incelenmediğini, şüphelinin telefonu üzerinde yeterli inceleme yapılmadığını ve soruşturmanın etkili şekilde yürütülmediğini ileri sürmüştür. [2, 6]\n\n**Sonuç**\n* Anayasa Mahkemesi, yaşam hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar vermiştir. [3]\n* Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının usul boyutunun **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin, yaşam hakkının usul boyutunun ihlalinin sonuçlarının ortadan kaldırılması için **yeniden soruşturma yapılmak üzere Konya Cumhuriyet Başsavcılığına** (Sor. No: 2021/12208) gönderilmesine karar verilmiştir. [3]\n* Başvurucuya net **10.000 TL manevi tazminat** ödenmesine karar verilmiştir. [3]\n* 487,60 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam **40.487,60 TL yargılama giderinin başvurucuya ödenmesine** karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 5. maddesi (\"Devletin temel amaç ve görevleri\"). [4]\n* Anayasa'nın 17. maddesi (\"Kişinin dokunulmazlığı, maddi ve manevi varlığı\" - Yaşam hakkı). [3, 4]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/48068. [1]\n\n**Karar Tarihi**\n* 22/4/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c10",
+  "c8",
+  "c2",
+  "c9",
+  "c6",
+  "c5",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2024/11230",
+ "karar_dosyasi": "kararlar/2026/2024-11230.md",
+ "kaynak_sha256": "2e97e5c42c84985891ac8ed1f13948ee542f14ea277d39eb71a07dd4337f3ab3",
+ "karar_tarihi": "2026-09-24",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; 5651 sayılı Kanun'un 8/A maddesi uyarınca internet siteleriyle ilgili erişimin engellenmesi ve/veya içeriğin çıkarılması kararları verilmesi nedeniyle başvurucuların ifade özgürlüğünün ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından aşağıdaki kararlar verilmiştir:\n* Başvuruların birleştirilmesine,\n* Talepte bulunan başvurucunun kamuya açık belgelerde kimliğinin gizli tutulması talebinin kabulüne,\n* İfade özgürlüğünün ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün ihlal edildiğine,\n* Kararın bir örneğinin ifade özgürlüğünün ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ekli listede gösterilen hâkimliklere gönderilmesine,\n* Başvuruculara net olarak ekli listede gösterilen miktarlarda manevi tazminat ödenmesine, maddi tazminat dahil diğer tazminat taleplerinin reddine,\n* Ekli listede gösterilen harç ve vekâlet ücretinden oluşan toplam yargılama giderinin başvuruculara ödenmesine,\n* Ödemelerin kararın tebliğini takiben başvurucuların Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme halinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [6]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 11., 13., 26., 90. (son fıkrası), 138. ve 152. maddeleri. [3, 4, 5, 6]\n* **Kanun Maddeleri:** \n  * 5651 sayılı Kanun'un 8/A ve 9. maddeleri.\n  * 6216 sayılı Kanun'un 50. maddesi.\n  * 5271 sayılı Kanun hükümleri. [1, 2, 5, 7, 3]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **İkinci Bölüm** tarafından verilmiştir. [1]\n\n### Başvuru No\nBaşvuru numarası **2024/11230**'dur. [1]\n\n### Karar Tarihi\nKarar tarihi **24/9/2026**'dır. [1, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c6",
+  "c2",
+  "c5",
+  "c7",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

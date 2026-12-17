@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/21462",
+ "karar_dosyasi": "kararlar/2026/2022-21462.md",
+ "kaynak_sha256": "90a74c0459c644dc76c241c8de5c18d54df61d93de944868931f1e493d0bda2a",
+ "karar_tarihi": "2026-09-16",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak başvurunun detayları aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık, COVID-19 aşısı yaptırmayan başvurucuya ceza infaz kurumunda açık ziyaret görüş hakkı verilmemesi nedeniyle özel hayata ve aile hayatına saygı hakkının ihlal edildiği iddiasına ilişkindir. [1, 2]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin kabulüne karar verilmiştir. [2, 3]\n* Aile hayatına saygı hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna karar verilmiştir. [3]\n* Anayasa’nın 20. maddesinde güvence altına alınan aile hayatına saygı hakkının ihlal edildiğine karar verilmiştir. [3]\n* Başvurucunun süresinde ileri sürülmeyen 100.000 TL'lik manevi tazminat talebinin reddine karar verilmiştir. [2, 3]\n* Kararın bir örneğinin bilgi için Bandırma İnfaz Hâkimliği ile Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13. maddesi (kanunilik ölçütü bağlamında). [2]\n* Anayasa'nın 20. maddesi (aile hayatına saygı hakkı bağlamında).\n* 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 83. maddesi. [2, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi Birinci Bölüm. [1]\n\n### Başvuru No\n2022/21462. [1]\n\n### Karar Tarihi\n16/9/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

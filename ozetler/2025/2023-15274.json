@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2023/15274",
+ "karar_dosyasi": "kararlar/2025/2023-15274.md",
+ "kaynak_sha256": "1628f25e49625dcaece2cb516e249dd95f6dab2d40b0af0103e9f4090b8ba386",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık konusu\nBaşvuru; ihtiyati tedbirin uzun sürmesi nedeniyle mülkiyet hakkının, vekâletnamesi olmayan kişinin dava dosyasına vekil olarak kaydedilmesi nedeniyle özel hayata ve aile hayatına saygı hakkının, yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\nBaşvurucunun bireysel başvuru tarihinden sonra vefat etmesi ve somut başvuruda ilkelerden ayrılmayı gerektiren bir durum bulunmaması gerekçesiyle başvurunun **işlemden kaldırılmasına** ve yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan maddeler\nKararda başvurunun usulü ve değerlendirilmesi kapsamında şu maddelere dayanılmıştır:\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası. [1]\n* Anayasa Mahkemesi İçtüzüğü'nün 84. maddesi.\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 26. maddesi. [1]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2023/15274. [1]\n\n### Karar tarihi\n23/12/2025. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

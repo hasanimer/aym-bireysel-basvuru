@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/48529",
+ "karar_dosyasi": "kararlar/2026/2021-48529.md",
+ "kaynak_sha256": "fcfb97dd783b4ac18a2de5f89c41dfae78043ad21c50cff1286bad561c3cc9c6",
+ "karar_tarihi": "2026-01-28",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; güvenlik güçlerince gerekli olmadığı hâlde silahlı güç kullanılması sonucu bir kişinin yaşamını yitirmesi ve bu olayla ilgili olarak etkili bir ceza soruşturması yürütülmemesi nedeniyle yaşam hakkının ihlal edildiği iddiasına ilişkindir. [1] Ayrıca başvurucuların, yakınlarının Kürt olması nedeniyle ve ayrımcı bir saikle öldürüldüğünü ileri sürerek yaşam hakkıyla bağlantılı olarak ayrımcılık yasağının ihlal edildiği yönündeki iddiaları da uyuşmazlığın bir diğer konusudur. [4]\n\n### Sonuç\nAnayasa Mahkemesi oybirliğiyle şu kararları vermiştir:\n* Yaşam hakkının ihlal edildiği iddiasının kişi bakımından yetkisizlik nedeniyle **kabul edilemez olduğuna**,\n* Yaşam hakkıyla bağlantılı olarak ayrımcılık yasağının ihlal edildiği iddiasının açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucular üzerinde **bırakılmasına** karar vermiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 5. maddesi** (\"Devletin temel amaç ve görevleri\")\n* **Anayasa'nın 17. maddesi** (\"Kişinin dokunulmazlığı, maddî ve manevî varlığı\" - Yaşam hakkı) [3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/48529**. [1]\n\n### Karar Tarihi\n**28/1/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c19",
+  "c21",
+  "c25",
+  "c18",
+  "c17",
+  "c23",
+  "c24",
+  "c20",
+  "c12"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

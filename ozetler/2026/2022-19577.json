@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2022/19577",
+ "karar_dosyasi": "kararlar/2026/2022-19577.md",
+ "kaynak_sha256": "007a3c0cbec57e867234da7e38aa3d7bea6975df414b8f190863e3fc91648ad9",
+ "karar_tarihi": "2026-05-20",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucu şirkete ait üremeye yardımcı tedavi (ÜYTE) merkezinde dondurulmuş şekilde saklanan embriyoların nakil sırasında kaybolduğu gerekçesiyle, kanuni dayanağı bulunmaksızın doğrudan yönetmelik hükmüne (Üremeye Yardımcı Tedavi Uygulamaları ve Üremeye Yardımcı Tedavi Merkezleri Hakkında Yönetmelik) dayanılarak idari para cezası uygulanmasıdır. [1, 5, 6, 7] Başvurucu, bu uygulamanın suçta ve cezada kanunilik ilkesini ihlal ettiğini ileri sürmüş; ayrıca adil yargılanma hakkının farklı güvencelerinin (gerekçeli karar hakkı) ihlal edildiğini iddia etmiştir. [1, 2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde oybirliğiyle şu kararlar verilmiştir:\n* Başvurucunun kamuya açık belgelerde kimliğinin gizli tutulması talebinin **kabulüne**,\n* Suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 38. maddesinde güvence altına alınan suçta ve cezada kanunilik ilkesinin **ihlal edildiğine**,\n* Adil yargılanma hakkına yönelik ihlal iddialarının **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 3. [3] Sulh Ceza Hâkimliğine **gönderilmesine**,\n* Başvurucunun tazminat taleplerinin **reddine**,\n* Toplam 40.664,10 TL yargılama giderinin başvurucuya **ödenmesine** karar verilmiştir. [3]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan anayasal ve kanuni maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 13., 38., 148. ve 153. maddeleri. [3, 4]\n* **Kanun Maddeleri:** \n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 30/3/2005 tarihli ve 5326 sayılı Kabahatler Kanunu'nun 4. maddesi.\n  * 7/5/1987 tarihli ve 3359 sayılı Sağlık Hizmetleri Temel Kanunu'nun 3. maddesinin birinci fıkrasının (b) bendi ile ek 11. maddesinin birinci fıkrası. [3, 8]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **Birinci Bölüm** tarafından verilmiştir. [1]\n\n### Başvuru No\nBaşvuru numarası **2022/19577**'dir. [1]\n\n### Karar Tarihi\nKarar tarihi **20/5/2026**'dır. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c9",
+  "c7",
+  "c2",
+  "c3",
+  "c8",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

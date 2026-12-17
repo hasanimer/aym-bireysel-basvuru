@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/102693",
+ "karar_dosyasi": "kararlar/2026/2022-102693.md",
+ "kaynak_sha256": "baadbf6c6f14bbcaf387838069153d9eed5c8b7b8ff78bf2ad58e23034e4bb51",
+ "karar_tarihi": "2026-09-16",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Uyuşmazlık; 5393 sayılı Belediye Kanunu'nun 45. maddesinin ikinci fıkrası uyarınca belediye başkanı görevden uzaklaştırılan davalı belediyede, belediye başkanına vekaleten atanan belediye başkanvekilinin belediye meclisini toplamadan, belediye encümeninin memur üyeleri ile birlikte daha önce üye olunan başvurucu sendika üyeliğinden ayrılma kararı alıp alamayacağına ilişkindir. [2] Başvurucu, bu ayrılma işleminin iptali talebiyle dava açmış ve işlemin dayanağı olan kanun hükmünün Anayasa'ya aykırı olduğunu ileri sürmüştür. [2]\n\n**Sonuç**\n* Başvurucunun gerekçeli karar hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [5]\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [5]\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere İzmir 4. İdare Mahkemesine gönderilmesine** oybirliğiyle karar verilmiştir. [5]\n* Toplam 40.664,10 TL yargılama giderinin başvurucuya **ödenmesine** ve kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [5]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36. maddesi (Adil yargılanma hakkı ve gerekçeli karar hakkı kapsamında). [5, 6]\n* Anayasa'nın 141. maddesi. [6]\n* Anayasa'nın 148. ve 153. maddeleri. [5]\n* Anayasa'nın 152. maddesi.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [7, 5]\n* *(Ayrıca başvurucu tarafından Anayasa'nın 2., 6., 11., 90. ve 127. maddelerine; kanun olarak da 5393 sayılı Belediye Kanunu'nun 31. ve 45. maddelerine dayanılmıştır). [1, 2, 6, 7]*\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [3]\n\n**Başvuru No**\n* 2022/102693. [3]\n\n**Karar Tarihi**\n* 16/9/2026. [3, 5]",
+ "kaynak_parcalar": [
+  "c3",
+  "c2",
+  "c1",
+  "c5",
+  "c7",
+  "c4",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

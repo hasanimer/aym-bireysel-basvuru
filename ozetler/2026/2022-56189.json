@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/56189",
+ "karar_dosyasi": "kararlar/2026/2022-56189.md",
+ "kaynak_sha256": "4f9a2cffa1d5e1bb14dc488dd0a4c1a41b9c3928f4fd8a747de11aed15f0e52b",
+ "karar_tarihi": "2026-01-13",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun iş akdinin emekliliğe ayrılma sebebiyle sonlandırılması üzerine işveren tarafından ödenen ek ödeme (iyi niyet tazminatı) üzerinden yapılan gelir vergisi kesintisinin iadesi istemiyle açtığı davanın reddedilmesidir. [3] Başvurucu, benzer iddialarla açılan diğer davalarda verilen kararların aksi yönünde bir sonuca ulaşılarak davasının reddedilmesi nedeniyle gerekçeli karar hakkının ihlal edildiğini ileri sürmüştür. [3]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [5]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [5]\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere İstanbul 14. Vergi Mahkemesine gönderilmesine** karar verilmiştir. [5]\n* Başvurucunun tazminat talebinin **reddine** karar verilmiştir. [5]\n* 664,10 TL harçtan oluşan yargılama giderinin başvurucuya ödenmesine ve gecikme halinde yasal faiz uygulanmasına karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (Adil yargılanma hakkı kapsamındaki gerekçeli karar hakkı), Anayasa'nın 148. ve 153. maddeleri. [5, 6]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [5]\n* *Metinde başvurucunun idari süreçte dayandığı kanunlar olarak ayrıca 213 sayılı Vergi Usul Kanunu'nun 122. ve 124. maddeleri ile 193 sayılı Gelir Vergisi Kanunu'nun 25. maddesi geçmektedir. [3]*\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2022/56189**. [1]\n\n### Karar Tarihi\n**13/1/2026**. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3",
+  "c7",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

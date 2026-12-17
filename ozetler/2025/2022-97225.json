@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/97225",
+ "karar_dosyasi": "kararlar/2025/2022-97225.md",
+ "kaynak_sha256": "6d8f3dc14c0d0ab84a81bbca673c7220bb5fc323bc96440f02d61d0dc6e9c721",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, kamulaştırmasız el atma tazminatının enflasyon karşısında değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucu Pakize Aydoğdu tarafından yapılan başvurunun **işlemden kaldırılmasına**,\n* Diğer başvurucular yönünden mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Kamulaştırmasız el atmadan kaynaklı olarak hükmedilen tazminatın değer kaybına uğratılması nedeniyle Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** Ankara Batı 2. [2, 3] Asliye Hukuk Mahkemesine (E.2021/222, K.2021/254) **gönderilmesine**,\n* Başvurucuların **tazminat taleplerinin reddine**,\n* Toplam 40.664,10 TL yargılama giderinin başvuruculara **müştereken ödenmesine** ve gecikme halinde yasal **faiz uygulanmasına** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35., 148. ve 153. maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası, 50. ve 66. maddeleri,\n* Anayasa Mahkemesi İçtüzüğü'nün 84. maddesi,\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu’nun 26. maddesi. [2, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/97225. [1]\n\n### Karar Tarihi\n24/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

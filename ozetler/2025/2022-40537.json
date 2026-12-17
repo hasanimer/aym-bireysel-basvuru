@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/40537",
+ "karar_dosyasi": "kararlar/2025/2022-40537.md",
+ "kaynak_sha256": "b2af890bf55724700b9c2a1f7f687591ffc43070c52d9a91cb4f077356a754fa",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvurunun konusu, ihtiyati tedbirin uzun sürmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucu Salih Salcan yönünden başvurunun **işlemden kaldırılmasına**,\n* Başvurucular Kadriye Doğan ve Seviye Salcan yönünden mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Başvurucular Kadriye Doğan ve Seviye Salcan'a net 70.000 TL manevi tazminatın **müştereken ödenmesine**, maddi tazminat dahil diğer tazminat taleplerinin **reddine**,\n* 664,10 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 40.664,10 TL yargılama giderinin başvurucular Kadriye Doğan ve Seviye Salcan'a **müştereken ödenmesine**,\n* Ödemelerin kararın tebliğini takiben Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme halinde yasal **faiz uygulanmasına**,\n* Kararın bir örneğinin bilgi için Bismil 1. [2, 3] Asliye Hukuk Mahkemesine ve Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan maddeler\n* Anayasa'nın 35. maddesi.\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası. [2, 3]\n* Anayasa Mahkemesi İçtüzüğü'nün 84. maddesi.\n* 2577 sayılı İdari Yargılama Usulü Kanunu'nun 26. maddesi. [3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2022/40537. [1]\n\n### Karar tarihi\n23/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

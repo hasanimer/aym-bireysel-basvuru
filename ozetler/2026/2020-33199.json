@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2020/33199",
+ "karar_dosyasi": "kararlar/2026/2020-33199.md",
+ "kaynak_sha256": "1b0b78c5ccb2e30c31d73d89f7dc488dc03cd2e5d6e9382814f2c98634014efb",
+ "karar_tarihi": "2026-07-01",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru, ceza yargılamasında tazmin yükümlülüğüne ilişkin hüküm kurulmaması ve buna bağlı olarak mal varlığı üzerindeki haczin uzun süre devam etmesi nedenleriyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [3]\n\n**Sonuç**\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucular üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* 4389 sayılı mülga Bankalar Kanunu'nun 15. maddesinin (3) numaralı fıkrası, 22. maddesinin üçüncü ve dördüncü fıkraları\n* 5411 sayılı Bankacılık Kanunu'nun Geçici 11. maddesi\n* 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un Mükerrer 35. maddesi\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 46. maddesi [4, 9, 7, 6]\n\n**Bölüm/Genel Kurul**\nBirinci Bölüm. [1]\n\n**Başvuru No**\n2020/33199. [1]\n\n**Karar Tarihi**\n1/7/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c9",
+  "c2",
+  "c4",
+  "c3",
+  "c7",
+  "c6",
+  "c8",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

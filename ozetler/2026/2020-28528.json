@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2020/28528",
+ "karar_dosyasi": "kararlar/2026/2020-28528.md",
+ "kaynak_sha256": "a6f78658fa6b6b78fced4a485bf0ee03c7d18bc87e8f6c6d28872ca1d531cefb",
+ "karar_tarihi": "2026-07-01",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; taşınmaza kamulaştırmasız el atılması, kamulaştırmasız el atma tazminatının düşük belirlenmesi ve hükmedilen tazminatın ödenmemesi nedenleriyle mülkiyet hakkının; yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n*   Başvurucu Ünal Çökmen yönünden başvurunun **işlemden kaldırılmasına**,\n*   Başvurucu Ahmet Kani Çökmen yönünden kamulaştırmasız el atma ve kamulaştırmasız el atma tazminatının düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddiaların süre aşımı nedeniyle **kabul edilemez olduğuna**,\n*   Başvurucu Ahmet Kani Çökmen yönünden kamulaştırmasız el atma karşılığında hükmedilen tazminatın ödenmemesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin başvurunun başvuru hakkının kötüye kullanılması nedeniyle **reddine**,\n*   Başvurucu Ahmet Kani Çökmen yönünden makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n*   Yargılama giderlerinin başvurucular üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n*   6216 sayılı Kanun'un 47. maddesinin (5) numaralı fıkrası, 49. maddesinin (7) numaralı fıkrası ve 51. maddesi. [3, 5]\n*   Anayasa Mahkemesi İçtüzüğü'nün 59. maddesinin (5) numaralı fıkrası, 83. maddesi ve 84. maddesi.\n*   6384 sayılı Kanun'un geçici 2. maddesi (7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik).\n*   2577 sayılı İdari Yargılama Usulü Kanunu’nun 26. maddesi. [3, 5, 2]\n\n*(Not: Verilen metinlerde iddiaların mülkiyet hakkı ve makul sürede yargılanma hakkına ilişkin olduğu belirtilmekle birlikte, doğrudan Anayasa'nın belirli bir madde numarasına atıf yapılmamıştır.)*\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2020/28528. [1]\n\n### Karar Tarihi\n1/7/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c3",
+  "c4",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

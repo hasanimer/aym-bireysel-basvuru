@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2023/25454",
+ "karar_dosyasi": "kararlar/2026/2023-25454.md",
+ "kaynak_sha256": "aa13242cdaa14b74cc6cf6dd5c391511fc565475e2655adc055f570bd9270790",
+ "karar_tarihi": "2026-04-21",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; başvurucunun kendisinin ve müdafiinin yokluğunda, bilirkişi raporuna ve esas hakkında sunulan mütalaaya karşı beyanda bulunmasına fırsat verilmeden karar verilmesi nedeniyle savunma için gerekli zaman ve kolaylıklara sahip olma hakkının ihlal edildiği iddiasıdır. [4, 5] Başvuruda ayrıca adil yargılanma hakkının farklı güvencelerinin (yargılamanın sonucunun adil olmadığı, gerekçeli karar hakkı, silahların eşitliği ve çelişmeli yargılanma hakkı), kişi özgürlüğü ve güvenliği hakkının, maddi ve manevi varlığın korunması ve geliştirilmesi hakkı ile mülkiyet hakkının ihlal edildiği iddiaları da uyuşmazlık konusu edilmiştir. [5, 7]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki şekilde hüküm kurulmuştur:\n* Savunma için gerekli zaman ve kolaylıklara sahip olma hakkının ihlal edildiğine ilişkin iddiaların açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına karar verilmiştir. [7]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 36. Maddesi** (Adil yargılanma hakkı, iddia ve savunma hakkı kapsamında dayanılmıştır). [4]\n* **Avrupa İnsan Hakları Sözleşmesi'nin 6. Maddesinin (3) Numaralı Fıkrasının (b) Bendi** (Savunmasını hazırlamak için gerekli zaman ve kolaylıklara sahip olma hakkı kapsamında atıfta bulunulmuştur). [4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/25454**. [1]\n\n### Karar Tarihi\n**21/4/2026**. [1, 7]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c4",
+  "c6",
+  "c2",
+  "c3",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

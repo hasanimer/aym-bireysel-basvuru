@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/73305",
+ "karar_dosyasi": "kararlar/2026/2022-73305.md",
+ "kaynak_sha256": "4202b5bc5715d0b085988dc5e140051a07240631c6f78b5233fcd988e1750482",
+ "karar_tarihi": "2026-05-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucuların 14 Mart Tıp Bayramı kapsamında Taksim Cumhuriyet Anıtı önünde düzenlemek istedikleri çelenk bırakma ve bildiri okuma etkinliğinin kolluk görevlilerince engellenmesi nedeniyle toplantı ve gösteri yürüyüşü düzenleme hakkı ile etkili başvuru hakkının ihlal edildiği iddialarına ilişkindir. [1, 4]\n\n### Sonuç\nToplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiğine ilişkin iddianın, başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** ve yargılama giderlerinin başvurucular üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'un 4. maddesinin son fıkrası** (İstanbul Valisi hakkındaki şikayetin işleme konulmaması kararına dayanak olarak belirtilmiştir). [1]\n*(Not: Karar metninde başvurucuların iddialarını dayandırdıkları doğrudan bir Anayasa maddesi numarasına yer verilmemiştir.)*\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2022/73305**. [1]\n\n### Karar Tarihi\n**18/5/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

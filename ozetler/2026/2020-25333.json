@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/25333",
+ "karar_dosyasi": "kararlar/2026/2020-25333.md",
+ "kaynak_sha256": "65288937d649e8b783d810911f91b8dc31768b897bbd6e074a0982a5619ce9a8",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak belirlenen başlıklar altındaki bilgiler şu şekildedir:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucu cemaat vakfının, 1936 Beyannamesi'nde kayıtlı olan ancak hâlihazırda İdare adına tescilli bulunan taşınmazın iadesi talebinin reddedilmesidir. [1, 5] Başvurucu, taşınmazın iade edilmemesi nedeniyle mülkiyet hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiğini ileri sürmüştür. [1, 5]\n\n### Sonuç\n* Mülkiyet hakkı ile bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkı ile bağlantılı olarak Anayasa'nın 40. maddesinde teminat altına alınan etkili başvuru hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **İstanbul 5. İdare Mahkemesine gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n* Toplam **40.446,90 TL yargılama giderinin** (446,90 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine, ödemede gecikme olması halinde yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 35. maddesi (Mülkiyet hakkı), 40. maddesi (Etkili başvuru hakkı), 148. ve 153. maddeleri. [2, 5]\n* **Kanun Maddeleri:** 6216 sayılı Kanun'un 45, 50, 66 ve 76. maddeleri ile geçici 1. maddesi; 5737 sayılı Kanun'un geçici 11. maddesi. [2, 3, 5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2020/25333**. [1]\n\n### Karar Tarihi\n**21/7/2026**. [1, 2, 8]",
+ "kaynak_parcalar": [
+  "c1",
+  "c22",
+  "c15",
+  "c5",
+  "c14",
+  "c18",
+  "c20",
+  "c13",
+  "c16",
+  "c17"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

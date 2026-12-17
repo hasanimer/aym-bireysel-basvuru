@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/57198",
+ "karar_dosyasi": "kararlar/2026/2021-57198.md",
+ "kaynak_sha256": "a5f477238affdd253e9c12ffb61bb06dc2486cf5e3afbc09ba3abe83d97b46e4",
+ "karar_tarihi": "2026-07-01",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun pasaportu üzerindeki tahdit kaydının kaldırılması talebiyle yaptığı başvurunun reddedilmesi işleminin iptali davasında, uyuşmazlığın esasına etkili iddiaların karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [3]\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** karar verilmiştir. [3]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine** karar verilmiştir. [3]\n* Diğer ihlal iddialarının **incelenmesine gerek olmadığına** karar verilmiştir. [3]\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Kayseri 1. İdare Mahkemesine (E.2020/831, K.2021/408) **gönderilmesine** karar verilmiştir. [3]\n* Başvurucunun tazminat talebinin **reddine** karar verilmiştir. [3]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine** karar verilmiştir. [3]\n* Karar **oybirliğiyle** verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13., 20., 23., 36., 141., 148., 152. ve 153. maddeleri. [2, 3, 4, 9]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 40., 50. ve 66. maddeleri; 5682 sayılı Pasaport Kanunu'nun 22. maddesi ve ek 7. maddesi; 7188 sayılı Kanun'un 2. maddesi; 6749 sayılı Kanun'un 5. maddesi. [2, 3, 6, 7, 10]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/57198. [1]\n\n### Karar Tarihi\n1/7/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c14",
+  "c15",
+  "c11",
+  "c9",
+  "c6",
+  "c13",
+  "c12",
+  "c10",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

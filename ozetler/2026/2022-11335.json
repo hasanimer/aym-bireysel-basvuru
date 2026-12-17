@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/11335",
+ "karar_dosyasi": "kararlar/2026/2022-11335.md",
+ "kaynak_sha256": "c6d2172c74046581fa58bcf7d280091f4c8c054b5b68751d3b53eea01afd0b02",
+ "karar_tarihi": "2026-01-28",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Belirtilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucu Şirketin işbaşı eğitim programından yararlanma talebiyle yaptığı başvurunun, şirket ortakları hakkında yürütülen ceza soruşturmaları gerekçe gösterilerek reddedilmesi üzerine açılan iptal davasının reddedilmesidir. [3] Başvurucu, bu davanın reddedilmesi nedeniyle gerekçeli karar hakkının, adil yargılanma hakkının, silahların eşitliği ve çelişmeli yargılama ilkesi ile masumiyet karinesinin ihlal edildiğini ileri sürmüştür. [3, 6]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde oybirliğiyle şu kararlar verilmiştir:\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine**,\n* Diğer ihlal iddiaları yönünden **inceleme yapılmasına gerek olmadığına**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mahkemelere **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* Belirlenen yargılama giderinin başvurucuya **ödenmesine** karar verilmiştir. [4, 6]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri [4, 6]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [2]\n\n### Başvuru No\n**2022/11335**. [2]\n\n### Karar Tarihi\n**28/1/2026**. [2, 4]",
+ "kaynak_parcalar": [
+  "c4",
+  "c1",
+  "c2",
+  "c7",
+  "c3",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

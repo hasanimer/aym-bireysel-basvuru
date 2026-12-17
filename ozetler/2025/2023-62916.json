@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/62916",
+ "karar_dosyasi": "kararlar/2025/2023-62916.md",
+ "kaynak_sha256": "0f89c91dbcb6207c4f4bc0bdba84530ea6db836bce8d849af99b75fff1c5c22c",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; tutuklama tedbirinin hukuki olmaması ve soruşturma dosyasına erişimin kısıtlanması nedenleriyle başvurucunun kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme sonucunda oybirliğiyle şu kararlar verilmiştir:\n* Tutuklamanın hukuki olmaması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Soruşturma dosyasına erişimin kısıtlanması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Soruşturma dosyasına erişimin kısıtlanması nedeniyle Anayasa'nın 19. maddesinin sekizinci fıkrası bağlamında kişi hürriyeti ve güvenliği hakkının **ihlal edildiğine**,\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına,\n* Başvurucuya net **30.000 TL manevi tazminat ödenmesine**, maddi tazminat dahil diğer tazminat taleplerinin reddine,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [3]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan anayasa ve kanun maddeleri şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 19. maddesinin üçüncü fıkrası ve 19. maddesinin sekizinci fıkrası. [5, 6, 3, 8]\n* **Kanun Maddeleri:** 5271 sayılı Ceza Muhakemesi Kanunu'nun 100. maddesi, 100. maddesinin (3) numaralı fıkrası, 153. maddesinin (2) numaralı fıkrası ve 153. maddesinin (4) numaralı fıkrası. [4, 6, 10]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **İkinci Bölüm** tarafından verilmiştir. [1]\n\n### Başvuru No\nBaşvuru numarası **2023/62916**'dır. [1]\n\n### Karar Tarihi\nKarar tarihi **23/12/2025**'tir. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c9",
+  "c14",
+  "c2",
+  "c11",
+  "c10",
+  "c8",
+  "c12",
+  "c7",
+  "c13"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

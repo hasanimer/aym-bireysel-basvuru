@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/109546",
+ "karar_dosyasi": "kararlar/2025/2022-109546.md",
+ "kaynak_sha256": "6ea5cabaae45b67b59594ec0d086badbe36468d6d3e0f1e9b8ed9ac4640fbc87",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; başvurucunun alkollü araç kullandığı gerekçesiyle hakkında düzenlenen idari para cezası ve sürücü belgesinin geri alınması işlemine karşı sulh ceza hâkimliğine yaptığı başvuruda, karar sonucunu değiştirebilecek nitelikteki esaslı iddialarının (özellikle sunduğu kamera görüntülerinin incelenmemesi ve tanığının dinlenmemesi) karşılanmaması nedeniyle gerekçeli karar hakkının ve adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [2, 4, 5, 6]\n\n### Sonuç\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Diğer ihlal iddialarının (çalışma hakkının ihlali iddiası) konu bakımından yetkisizlik nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **İHLAL EDİLDİĞİNE**,\n* Adil yargılanma hakkı ile suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın **İNCELENMESİNE GEREK OLMADIĞINA**,\n* Kararın bir örneğinin gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Mersin 2. [3, 6] Sulh Ceza Hakimliğine GÖNDERİLMESİNE**,\n* Başvurucunun tazminat taleplerinin **REDDİNE**,\n* Toplam 40.664,10 TL yargılama giderinin başvurucuya **ÖDENMESİNE** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 2918 sayılı Karayolları Trafik Kanunu'nun 48/5 ve 36/3-b maddeleri. [3, 6, 4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/109546**. [1]\n\n### Karar Tarihi\n**24/12/2025**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c6",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

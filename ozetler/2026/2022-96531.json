@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2022/96531",
+ "karar_dosyasi": "kararlar/2026/2022-96531.md",
+ "kaynak_sha256": "b5979ebae9ca60c143b410b6f4f952f5f4879de008dda078f4aad42354c8bf33",
+ "karar_tarihi": "2026-06-30",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; tutuklu olan başvurucunun sağlık durumunun ciddiyetinin tıbbi raporlarla sabit olmasına rağmen tahliye edilmemesi nedeniyle yaşam hakkı, kötü muamele yasağı ile kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Başvurucunun bireysel başvuru süreci devam ederken vefat etmesi ve somut başvuruda yerleşik ilkelerden ayrılmayı gerektiren bir durum bulunmaması nedeniyle başvurunun **işlemden kaldırılmasına**,\n* Başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [1, 2]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası,\n* Anayasa Mahkemesi İçtüzüğü'nün 84. maddesi,\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 26. maddesi,\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası,\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 16. maddesi. [2, 1]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/96531. [1]\n\n### Karar Tarihi\n30/6/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/17886",
+ "karar_dosyasi": "kararlar/2026/2022-17886.md",
+ "kaynak_sha256": "6bff6298081139df613a7964e2a82527ff61aca12ba215c4ba9c1e79bb0d2089",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan bilgiler aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; kolluk görevlileri tarafından toplumsal olaylara müdahale edilmesi sırasında atılan gaz fişeğinin göze isabet etmesi sonucu yaralanma meydana gelmesi ve bu olayla ilgili olarak Anayasa Mahkemesinin ihlal kararı sonrası etkili bir soruşturma yürütülmemesi nedeniyle eziyet yasağının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 17. maddesinin üçüncü fıkrasında güvence altına alınan eziyet yasağının maddi ve usul boyutunun **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Eziyet yasağının maddi ve usul boyutunun ihlalinin sonuçlarının ortadan kaldırılması için yeniden soruşturma yapılmak üzere kararın bir örneğinin **İstanbul Anadolu Cumhuriyet Başsavcılığına (Sor. No: 2017/78032) gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n* Başvurucuya net **540.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine oybirliğiyle karar verilmiştir. [2]\n* 664,10 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam **40.664,10 TL yargılama giderinin başvurucuya ödenmesine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesinin üçüncü fıkrası. [2, 6]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2022/17886**. [1]\n\n### Karar Tarihi\n**3/3/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c14",
+  "c2",
+  "c4",
+  "c9",
+  "c13",
+  "c12",
+  "c10",
+  "c3",
+  "c11"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

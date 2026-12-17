@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/73898",
+ "karar_dosyasi": "kararlar/2026/2022-73898.md",
+ "kaynak_sha256": "e4d95c066b221e3e55232000eb8855d4bd8e3f4db39ab3786f5c611e22255d9b",
+ "karar_tarihi": "2026-02-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak oluşturulan bilgiler aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; başvurucu hakkında disiplin cezasına karşı açılan iptal davasında hukuk kurallarının hatalı uygulanması nedeniyle hakkaniyete uygun yargılanma hakkının, kararda kullanılan ifadeler nedeniyle de masumiyet karinesinin ihlal edildiği iddialarına ilişkindir. [2] Somut olayda uyuşmazlık, sahte belge olayı kapsamında hangi süreler içinde disiplin cezası verilebileceği meselesidir. [8]\n\n### Sonuç\n* Kamuya açık belgelerde başvurucunun kimliğinin gizli tutulması talebinin **kabulüne**,\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki hakkaniyete uygun yargılanma hakkının **ihlal edildiğine**,\n* Diğer ihlal iddiasının (masumiyet karinesi) **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin yeniden yargılama yapılmak üzere ilgili mahkemelere **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* Toplam 40.664,10 TL yargılama giderinin başvurucuya **ödenmesine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [9]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 2547 sayılı Yükseköğretim Kanunu'nun 53., 53/A-n, 53/b-4-a ve 53/C maddeleri\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri [4, 7, 9, 3, 5, 6, 8]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/73898. [1]\n\n### Karar Tarihi\n11/2/2026. [1, 9]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c9",
+  "c3",
+  "c5",
+  "c7",
+  "c10",
+  "c11",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

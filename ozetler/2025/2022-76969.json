@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2022/76969",
+ "karar_dosyasi": "kararlar/2025/2022-76969.md",
+ "kaynak_sha256": "58fbc860410555aba18d2f764138d743fa431d8a285fcd25891a008a681d0df3",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru, başvurucunun kamudan olan alacağına ilişkin mahkeme kararının icra edilememesi ve alacağın enflasyon karşısında değer kaybına uğraması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun kimliğinin kamuya açık belgelerde gizli tutulması talebinin kabulüne karar verilmiştir. [1]\n* Başvurucunun 11/11/2025 tarihli dilekçesiyle bireysel başvurusundan feragat etmesi ve başvurunun incelenmesinin sürdürülmesini haklı kılan bir neden bulunmaması sebebiyle, başvurunun feragat nedeniyle **düşmesine** karar verilmiştir. [1]\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. maddesinin (5) numaralı fıkrası. [1]\n* Anayasa Mahkemesi İçtüzüğü'nün 80. maddesi. [1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/76969. [1]\n\n### Karar Tarihi\n24/12/2025. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

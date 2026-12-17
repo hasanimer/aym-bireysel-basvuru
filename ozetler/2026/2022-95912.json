@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2022/95912",
+ "karar_dosyasi": "kararlar/2026/2022-95912.md",
+ "kaynak_sha256": "96d947d7ec63e8d4ac5de5a34622845b5600b21d1d5325d1515735cab4ad7eee",
+ "karar_tarihi": "2026-05-20",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; trafik kazasından kaynaklanan maddi ve manevi tazminat davasında temyiz itirazları reddedilen davalıların karar düzeltme yoluna başvurmamaları nedeniyle şeklî anlamda kesin hüküm oluşmasına rağmen, bozma sonrası yapılan yargılamada kesin hükme saygı ilkesine aykırı olarak karar verilmesi suretiyle adil yargılanma hakkının (hakkaniyete uygun yargılanma hakkının) ihlal edildiği iddiasına ilişkindir. [2, 6]\n\n### Sonuç\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucular üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 2. maddesi (Hukuk devleti ilkesi)\n* Anayasa'nın 36. maddesi (Adil yargılanma hakkı)\n* Anayasa'nın 148. maddesinin dördüncü fıkrası\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun \"Kesin hüküm\" başlıklı 303. maddesi [8, 6]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\nBaşvuru Numarası: **2022/95912**. [1]\n\n### Karar Tarihi\nKarar Tarihi: **20/5/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c9",
+  "c5",
+  "c4",
+  "c6",
+  "c3",
+  "c7",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

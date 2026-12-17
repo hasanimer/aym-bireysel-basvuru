@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2022/35091",
+ "karar_dosyasi": "kararlar/2026/2022-35091.md",
+ "kaynak_sha256": "dd42f3c32f8b96bf09db62f92bd65d236b937b790cc5ac68ebe3ab7aa4cbcd59",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvurucunun, sürekli işçi kadrosuna geçme talebinin reddine ilişkin işleme karşı açtığı davanın süre aşımından reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\n* Başvurunun süre aşımı nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 47. maddesinin (5) numaralı fıkrası. [2]\n* Anayasa Mahkemesi İçtüzüğü'nün 64. maddesinin (1) numaralı fıkrası.\n* 20/11/2017 tarihli ve 696 sayılı Olağanüstü Hal Kapsamında Bazı Düzenlemeler Yapılması Hakkında Kanun Hükmünde Kararname'nin (696 sayılı KHK) 127. maddesi.\n* 27/6/1989 tarihli ve 375 sayılı Kanun Hükmünde Kararname'ye (375 sayılı KHK) eklenen geçici 23. ve 24. maddeler. [2, 1]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2022/35091. [1]\n\n### Karar tarihi\n10/2/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

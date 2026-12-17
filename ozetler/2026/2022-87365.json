@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/87365",
+ "karar_dosyasi": "kararlar/2026/2022-87365.md",
+ "kaynak_sha256": "b2936a9a6bf52f9055fe18e03b6b3e580c2a875f562aa82f80662c877e68fb41",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru, pasaport üzerindeki yurt dışı çıkış yasağı şerhi nedeniyle seyahat hürriyetinin ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Başvuruların birleştirilmesine,\n* Adli yardım talebinin kabulüne,\n* Seyahat hürriyetinin ihlal edildiğine ilişkin iddianın konu bakımından yetkisizlik nedeniyle kabul edilemez olduğuna,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten tamamen muaf tutulmasına oybirliğiyle karar verilmiştir. [2, 3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 23. maddesi ve 148. maddesinin üçüncü fıkrası,\n* Avrupa İnsan Hakları Sözleşmesi ve Sözleşme'ye Ek 4 Numaralı Protokol'ün 2. maddesi,\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 45. maddesinin (1) numaralı fıkrası,\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası,\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 109. maddesinin (3) numaralı fıkrasının (a) bendi. [2, 3, 1]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2022/87365 (Süresi içinde yapılan bu başvuru ile 2024/62210 numaralı başvuru birleştirilmiştir). [1, 3]\n\n**Karar Tarihi**\n* 18/6/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

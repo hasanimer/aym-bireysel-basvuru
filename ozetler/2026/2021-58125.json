@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/58125",
+ "karar_dosyasi": "kararlar/2026/2021-58125.md",
+ "kaynak_sha256": "1006c6f1cd9a9d2ed68b4f7a140e43095cc5997cad2d1db1a94764eaeb608418",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun ceza infaz kurumuna kabulü sırasında gerçekleştirildiği iddia edilen detaylı (çıplak) arama üzerine yapılan şikâyet dolayısıyla yürütülen ceza soruşturmasının etkili olmaması nedeniyle kötü muamele yasağının ihlal edildiği iddiasıdır. [3] Ayrıca, bireysel başvurunun süresinde yapılıp yapılmadığına ilişkin tebligat işlemlerinin geçerliliği ve öğrenme tarihi de uyuşmazlık konusunu oluşturmaktadır. [5, 6, 10]\n\n### Sonuç\nBaşvurunun süre aşımı nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** Engin YILDIRIM ve Yıldız SEFERİNOĞLU'nun karşıoyu ve OYÇOKLUĞUYLA karar verilmiştir. [6] Ayrıca, adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** karar verilmiştir. [6]\n\n### Dayanılan Maddeler\n*   **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (mahkemeye erişim hakkı) ve Anayasa'nın 141. maddesinin üçüncü fıkrası (yeterli gerekçe sunma yükümlülüğü). [5, 9]\n*   **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 47. maddesinin (5) numaralı fıkrası; 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası; 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu'nun 19. maddesi. [7, 6, 10]\n*   **Anayasa Mahkemesi İçtüzüğü:** İçtüzük'ün 64. maddesinin (1) numaralı fıkrası. [7]\n\n### Bölüm/Genel Kurul\nİKİNCİ BÖLÜM. [1]\n\n### Başvuru No\n2021/58125. [1]\n\n### Karar Tarihi\n18/6/2026. [1, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3",
+  "c9",
+  "c8",
+  "c5",
+  "c7",
+  "c10",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

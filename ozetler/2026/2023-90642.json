@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2023/90642",
+ "karar_dosyasi": "kararlar/2026/2023-90642.md",
+ "kaynak_sha256": "97b430b17b823829f2d98c9b82c8d10c3e1d40851f40bda87fc11273ec4ef5a7",
+ "karar_tarihi": "2026-02-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kamulaştırmasız el atma, kamulaştırmasız el atma tazminatının düşük belirlenmesi, bu tazminatın enflasyon karşısında değer kaybına uğraması ve yargılamanın uzun sürmesi nedenleriyle mülkiyet hakkı ile adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Kamulaştırmasız el atma nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir** olduğuna ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [4]\n* Kamulaştırmasız el atma karşılığında hükmedilen tazminatın değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir** olduğuna ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [4]\n* Kamulaştırmasız el atma tazminatının düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez** olduğuna oybirliğiyle karar verilmiştir. [4]\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez** olduğuna oybirliğiyle karar verilmiştir. [4]\n* Kamulaştırmasız el atma karşılığında hükmedilen tazminatın değer kaybına uğratılması nedeniyle mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere kararın bir örneğinin Dargeçit Asliye Hukuk Mahkemesine (E.2022/112, K.2022/397) **gönderilmesine** karar verilmiştir. [4]\n* Başvurucuya net 50.000 TL manevi tazminat **ödenmesine**, tazminata ilişkin diğer taleplerin **reddine** karar verilmiştir. [4]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine** karar verilmiştir. [4]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** 13. madde, 35. madde, 46. madde, 148. madde ve 153. madde. [3, 4, 2]\n* **Kanun Maddeleri:** \n  * 4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu.\n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 45. maddesinin (2) numaralı fıkrası, 50. ve 66. maddeleri.\n  * 9/1/2013 tarihli ve 6384 sayılı Kanun'un 5/A maddesi ve geçici 3. maddesi (7499 sayılı Kanun ile yapılan değişiklikler dahil). [3, 2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/90642. [1]\n\n### Karar Tarihi\n11/2/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

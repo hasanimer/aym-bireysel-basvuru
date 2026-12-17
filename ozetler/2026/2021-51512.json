@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/51512",
+ "karar_dosyasi": "kararlar/2026/2021-51512.md",
+ "kaynak_sha256": "c1a9d1d641f690051663fbe5cc5ea174b8568bbd4d25d81677b60252f1ca6bfa",
+ "karar_tarihi": "2026-01-28",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Başvuru No\n* 2021/51512 (2021/61775 başvuru numaralı bireysel başvuru dosyası ile birleştirilmiştir). [1, 3]\n\n### Karar Tarihi\n* 28/1/2026. [1, 2, 3]\n\n### Bölüm/Genel Kurul\n* Birinci Bölüm. [1]\n\n### Uyuşmazlık Konusu\n* Başvuru; kolluk görevlilerinin güç kullanması nedeniyle meydana gelen yaralanmalar, kolluk görevlilerinin hakaret ve tehdidi ile bu konu hakkında etkili bir ceza soruşturması yürütülmemesi nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Dayanılan Maddeler\n* Anayasa’nın 17. maddesi (özellikle üçüncü fıkrasında güvence altına alınan kötü muamele yasağı). [2, 5, 7]\n* Anayasa'nın 5. maddesi. [7]\n* Anayasa'nın 15., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 45., 50. ve 66. maddeleri. [5, 6]\n\n### Sonuç\n* **Birleştirme Kararı:** Başvuruların birleştirilmesine karar verilmiştir. [2]\n* **Birinci Başvurucu (Kevser Demir) Yönünden:** \n  * Kötü muamele yasağının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna karar verilmiştir. [2]\n  * Anayasa’nın 17. maddesinin üçüncü fıkrasında güvence altına alınan kötü muamele yasağının usul boyutunun ihlal edildiğine karar verilmiştir. [2]\n  * İhlalin sonuçlarının ortadan kaldırılması için yeniden soruşturma yapılmak üzere kararın bir örneğinin Diyarbakır Cumhuriyet Başsavcılığına (Sor. No: 2021/28242 ve 2021/30512) gönderilmesine karar verilmiştir. [2]\n  * Birinci başvurucuya net 100.000 TL manevi tazminat ödenmesine, maddi tazminat dahil diğer tazminat taleplerinin reddine karar verilmiştir. [2, 6]\n  * 487,60 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 40.487,60 TL yargılama giderinin birinci başvurucuya ödenmesine karar verilmiştir. [2]\n* **İkinci Başvurucu (Süleyman Demir) Yönünden:** \n  * Kötü muamele yasağının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna karar verilmiştir. [2, 6]\n  * İkinci başvurucunun yaptığı yargılama giderlerinin kendi üzerinde bırakılmasına karar verilmiştir. [2]\n* **Genel:** Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c14",
+  "c9",
+  "c2",
+  "c10",
+  "c13",
+  "c11",
+  "c6",
+  "c12",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

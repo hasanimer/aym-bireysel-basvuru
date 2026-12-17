@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/13043",
+ "karar_dosyasi": "kararlar/2026/2021-13043.md",
+ "kaynak_sha256": "62d2f064e3e22a441a5245cc2208dfef99ed5c438f3631a950d5719a0ec55f79",
+ "karar_tarihi": "2026-02-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru, mülke ulaşılamamasından kaynaklanan zararın tazmini için yapılan idari başvurunun süresinde görülmemesi nedeniyle mülkiyet hakkıyla bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin kabulüne karar verilmiştir. [2]\n* Başvurucunun bireysel başvuru tarihinden sonra vefat etmesi nedeniyle başvurunun **işlemden kaldırılmasına** karar verilmiştir. [1, 2]\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası. [2]\n* Anayasa Mahkemesi İçtüzüğü'nün 84. maddesi.\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 26. maddesi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası.\n* 17/7/2004 tarihli ve 5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun. [2, 1]\n\n*(Not: Metinde iddialarla ilgili olarak Anayasa'nın mülkiyet ve etkili başvuru hakkına ilişkin genel atıflar bulunmakla birlikte, doğrudan belirli bir Anayasa madde numarası zikredilmemiştir.) [1, 2]*\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/13043**. [1]\n\n### Karar Tarihi\n**17/2/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

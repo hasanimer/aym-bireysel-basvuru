@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2023/32293",
+ "karar_dosyasi": "kararlar/2026/2023-32293.md",
+ "kaynak_sha256": "e4a8d7d5e1a36a31793d7b16322a9eb991ca64993d3d7e9cadc4a1d6ea943d17",
+ "karar_tarihi": "2026-03-12",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; ünvan değişikliği sınav sonucuna yapılan itirazın reddine dair işleme karşı açılan davanın, sınavda başarılı olarak ataması yapılan kişiye (başvurucuya) ihbar edilmemesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1, 2]\n\n### Sonuç\n* Başvurunun, ihlalin ve sonuçlarının ortadan kalkması nedeniyle **DÜŞMESİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un **48. maddesinin (5) numaralı fıkrası**. [2]\n* Anayasa Mahkemesi İçtüzüğü'nün **80. maddesi**. [2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/32293. [1]\n\n### Karar Tarihi\n12/3/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

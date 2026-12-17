@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/23865",
+ "karar_dosyasi": "kararlar/2026/2020-23865.md",
+ "kaynak_sha256": "5d4bb22711db2a2cfc840be07bc1331a5abb3d6045fc6141913b2ac2d984e46f",
+ "karar_tarihi": "2026-03-04",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlık konusu, sonuç, dayanılan maddeler, bölüm, başvuru numarası ve karar tarihi bilgileri aşağıda sunulmuştur:\n\n**Başvuru No**\n* 2020/23865 [1]\n\n**Karar Tarihi**\n* 4/3/2026 [1]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm [1]\n\n**Uyuşmazlık Konusu**\n* Başvuru; tapu sicil müdürlüğünün ihtiyati tedbir şerhini işlememesi sonrasında aile konutu olarak kullanılan taşınmazın satılması nedeniyle mülkiyet hakkının, yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 35. maddesi\n* 4721 sayılı Türk Medenî Kanunu'nun 194. maddesi (özellikle 194/1), 240. maddesi, 254. maddesi, 279. maddesi, 652. maddesi, 1007. maddesi ve 1023. maddesi\n* 6098 sayılı Borçlar Kanunu'nun 146. maddesi\n* 6384 sayılı Avrupa İnsan Hakları Mahkemesine Yapılmış Bazı Başvuruların Tazminat Ödenmek Suretiyle Çözümüne Dair Kanun'un geçici 2. maddesi\n* 7445 sayılı Kanun'un 40. maddesi [5, 7, 8, 9, 10, 6, 2]\n\n**Sonuç**\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c21",
+  "c15",
+  "c17",
+  "c19",
+  "c20",
+  "c16",
+  "c18",
+  "c8",
+  "c12"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

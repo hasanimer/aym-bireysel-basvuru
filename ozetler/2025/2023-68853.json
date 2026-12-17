@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2023/68853",
+ "karar_dosyasi": "kararlar/2025/2023-68853.md",
+ "kaynak_sha256": "7578ed640cdf78a83720e55326f24b158ada7ac1e26d761e33ad2b23af28050e",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıdadır:\n\n**Uyuşmazlık konusu**\n* Terör örgütüne üye olma suçundan verilen mahkûmiyet kararlarında, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların (özellikle ByLock programının örgütsel iletişim amacıyla kullanılıp kullanılmadığına dair itirazların) karşılanmaması nedeniyle gerekçeli karar hakkının ve Anayasa'da güvence altına alınan diğer hak ve özgürlüklerin ihlal edildiği iddialarıdır. [1, 4]\n\n**Sonuç**\n* Adli yardım talebinde bulunan başvurucuların adli yardım taleplerinin kabulüne,\n* Kamuya açık belgelerde kimliklerinin gizlenmesi talebinde bulunan başvurucuların kimliklerinin gizli tutulması taleplerinin kabulüne,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Diğer ihlal iddialarının kabul edilemez olduğuna,\n* Anayasa'nın 36. maddesinde düzenlenen adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının ihlal edildiğine,\n* Suçta ve cezada kanunilik ilkesi ile adil yargılanma hakkı kapsamındaki silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddianın incelenmesine gerek olmadığına,\n* Kararın bir örneğinin gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mahkemelere gönderilmesine,\n* Başvurucuların tazminat (maddi ve manevi) taleplerinin reddine,\n* Vekâlet ücretleri, harçlar ve gecikme halinde uygulanacak yasal faiz ödemelerine ilişkin hükümlerin uygulanmasına oybirliğiyle karar verilmiştir. [3, 5, 2, 4]\n\n**Dayanılan maddeler**\n* Anayasa'nın 36. maddesi (Adil yargılanma hakkı / Gerekçeli karar hakkı),\n* Anayasa'nın 38. maddesi (Suçta ve cezada kanunilik ilkesi),\n* Anayasa'nın 148. ve 153. maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri. [3, 4, 2]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru no**\n* 2023/68853. [1]\n\n**Karar tarihi**\n* 24/12/2025. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c5",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

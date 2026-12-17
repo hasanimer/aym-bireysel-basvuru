@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2023/63228",
+ "karar_dosyasi": "kararlar/2026/2023-63228.md",
+ "kaynak_sha256": "2d152458382def83f93623f2bc4ac212049839290f0b1b312161b8f545239298",
+ "karar_tarihi": "2026-02-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kamulaştırmasız el atma karşılığında hükmedilen tazminatın düşük belirlenmesi, enflasyon karşısında değer kaybına uğraması ve yargılamanın uzun sürmesi nedenleriyle mülkiyet hakkı ile adil yargılanma hakkının ihlal edildiği iddialarıdır. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde oybirliğiyle şu hükümler kurulmuştur:\n* Başvurucu Keziban Karlapak yönünden yapılan başvurunun başvuru hakkının kötüye kullanılması nedeniyle **reddine**,\n* Başvurucular Ali Öztürk ile Fatma Ulaş yönünden başvuruların ölüm nedeniyle **işlemden kaldırılmasına**,\n* Diğer başvurucular yönünden; kamulaştırmasız el atma karşılığında hükmedilen tazminatın değer kaybına uğratılması nedeniyle mülkiyet hakkının **ihlal edildiğine**,\n* Kamulaştırmasız el atma karşılığında hükmedilen tazminatın düşük belirlenmesi nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Kararın bir örneğinin yeniden yargılama yapılmak üzere Ankara 4. [2] Asliye Hukuk Mahkemesine **gönderilmesine**,\n* Tazminat taleplerinin **reddine**,\n* Başvurucular vekili Avukat Şule Boyraz Toydaş'ın 2.000 TL disiplin para cezası ile **cezalandırılmasına**,\n* Toplam 42.220,60 TL yargılama giderinin diğer başvuruculara müştereken **ödenmesine** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan anayasal ve yasal maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri. [2, 4]\n* **Kanun ve İçtüzük Maddeleri:** 6216 sayılı Kanun'un 49. maddesinin (7) numaralı fıkrası, 50., 51. ve 66. maddeleri; Anayasa Mahkemesi İçtüzüğü'nün 83. ve 84. maddeleri; 2577 sayılı İdari Yargılama Usulü Kanunu'nun 26. maddesi; 6384 sayılı Kanun'un 5/A maddesi ve geçici 3. maddesi. [2, 5, 6, 4]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/63228. [1]\n\n### Karar Tarihi\n11/2/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c4",
+  "c5",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

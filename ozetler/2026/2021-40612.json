@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/40612",
+ "karar_dosyasi": "kararlar/2026/2021-40612.md",
+ "kaynak_sha256": "181ff1dc070a635e22417236dc50c1d6672a008af3ba43381dc1800afcb7010b",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; devletin millî güvenliğine karşı faaliyette bulunduğuna karar verilen FETÖ/PDY ile iltisakı ve irtibatı olduğu değerlendirilen yargı mensubu başvurucunun meslekten çıkarılması nedeniyle özel hayata saygı hakkının, kesinleşmiş bir ceza mahkemesi kararı olmadan kamu görevinden çıkarma kararı verilmesi nedeniyle masumiyet karinesinin ve açılan iptal davasının uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n*   **Birleştirme Kararı:** 2023/99882 numaralı bireysel başvuru dosyasının 2021/40612 numaralı dosya ile birleştirilmesine ve incelemenin bu dosya üzerinden yürütülmesine,\n*   **Gizlilik Talebi:** Başvurucunun kimliğinin gizli tutulması talebinin kabulüne,\n*   **Özel Hayata Saygı Hakkı:** İhlal edildiğine ilişkin iddianın kabul edilebilir olduğuna, ancak Anayasa'nın 15. maddesiyle birlikte değerlendirildiğinde özel hayata saygı hakkının **ihlal edilmediğine**,\n*   **Masumiyet Karinesi:** İhlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n*   **Makul Sürede Yargılanma Hakkı:** İhlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n*   **Yargılama Giderleri:** Yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [1, 7]\n\n### Dayanılan Maddeler\n*   Anayasa'nın 15. maddesi\n*   Anayasa'nın 20. maddesi\n*   Anayasa'nın 129. maddesinin birinci fıkrası\n*   28/3/2023 tarihli ve 7445 sayılı Kanun'un 40. maddesi ile değişik 9/1/2013 tarihli ve 6384 sayılı Kanun'un geçici 2. maddesi [5, 6, 7, 8, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/40612** (2023/99882 numaralı başvuru ile birleştirilmiştir). [1]\n\n### Karar Tarihi\n**18/6/2026**. [1, 2, 7]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c12",
+  "c15",
+  "c11",
+  "c10",
+  "c21",
+  "c19",
+  "c18",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

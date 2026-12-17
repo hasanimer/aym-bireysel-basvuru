@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2023/3109",
+ "karar_dosyasi": "kararlar/2025/2023-3109.md",
+ "kaynak_sha256": "95d404b20a52bd21d7bd32996f7f697386d7b261cb21ab88d4436187d09b0e43",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Uyuşmazlık Konusu**\n* Kamulaştırmasız el atma karşılığında hükmedilen tazminatın enflasyon karşısında değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiği iddiası,\n* Mahkeme kararının icra edilmemesi nedeniyle mülkiyet hakkı ile bağlantılı olarak kararın icrası hakkının ihlal edildiği iddiası. [1]\n\n**Sonuç**\n* Başvurucular Mehmet Mutlu ve Emine Hızır yönünden başvurunun **işlemden kaldırılmasına**,\n* Kamulaştırmasız el atma karşılığında hükmedilen tazminatın değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Kararın icrası hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mercilere **gönderilmesine**,\n* Başvurucuların tazminat talebinin **reddine**,\n* Belirlenen başvuru harçları ile vekâlet ücretinin başvuruculara **ödenmesine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3, 4, 2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 35. maddesi,\n* Anayasa'nın 148. ve 153. maddeleri,\n* 6216 sayılı Kanun'un 49. maddesinin (7) numaralı fıkrası, 50. ve 66. maddeleri,\n* 6384 sayılı Kanun'un geçici 2. maddesi (7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik),\n* 2577 sayılı İdari Yargılama Usulü Kanunu'nun 26. maddesi,\n* Anayasa Mahkemesi İçtüzüğü'nin 84. maddesi. [2, 3, 4]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2023/3109. [1]\n\n**Karar Tarihi**\n* 23/12/2025. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c4",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

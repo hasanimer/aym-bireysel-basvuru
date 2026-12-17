@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/52104",
+ "karar_dosyasi": "kararlar/2026/2021-52104.md",
+ "kaynak_sha256": "722e6592343c4a3b5db61a8a73c1b896cf6ab1a91ebebe86c14c0107a1d9c82c",
+ "karar_tarihi": "2026-03-04",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Belirtilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Başvuru No\nBaşvuru numarası 2021/52104'tür. [1]\n\n### Karar Tarihi\nKarar tarihi 4/3/2026'dır. [1, 2]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi Birinci Bölüm tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; polis memurunun ateşli silahla ateş etmesi sonucu meydana gelen yaralanmadan doğan zararların tazmini istemiyle açılan tam yargı davasının reddedilmesi nedeniyle yaşam hakkıyla bağlantılı etkili başvuru hakkının ihlal edildiği iddiası ile yargılama giderinin davacılar üzerinde bırakılması nedeniyle mahkemeye erişim hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 17. maddesi (yaşam hakkı), 40. maddesi (etkili başvuru hakkı) ve 148. ile 153. maddeleri. [4, 5, 7, 2]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 46. maddesi, 48. maddesinin (2) numaralı fıkrası, 50. ve 66. maddeleri; 2577 sayılı İdari Yargılama Usulü Kanunu'nun 2. ve 13. maddeleri; 2559 sayılı Kanun'un 1. maddesinin birinci fıkrası ile ek 4. maddesidir. [4, 6, 2, 5, 9]\n\n### Sonuç\n* **Adli Yardım ve Gizlilik:** Adli yardım talebi ile kamuya açık belgelerde başvurucuların kimliğinin gizli tutulması talebi kabul edilmiştir. [2]\n* **Kabul Edilebilirlik:** \n  * Başvurucu A.Y. yönünden yaşam hakkıyla bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna karar verilmiştir. [2]\n  * Diğer başvurucular yönünden yaşam hakkıyla bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın kişi bakımından yetkisizlik nedeniyle kabul edilemez olduğuna karar verilmiştir. [2, 4]\n  * Tüm başvurucular yönünden mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın anayasal ve kişisel önemden yoksun olması nedeniyle kabul edilemez olduğuna karar verilmiştir. [2, 6]\n* **İhlal Kararı:** Yaşam hakkıyla bağlantılı olarak Anayasa’nın 40. maddesinde güvence altına alınan etkili başvuru hakkının ihlal edildiğine karar verilmiştir. [2, 4]\n* **Yeniden Yargılama ve Tazminat:** Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Adana 2. İdare Mahkemesine gönderilmesine, başvurucu A.Y.nin tazminat taleplerinin ise reddine karar verilmiştir. [2]\n* **Yargılama Giderleri:** 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucu A.Y.ye ödenmesine oybirliğiyle karar verilmiştir. [2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c19",
+  "c12",
+  "c17",
+  "c14",
+  "c18",
+  "c15",
+  "c16",
+  "c10",
+  "c13"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

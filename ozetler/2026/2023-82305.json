@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2023/82305",
+ "karar_dosyasi": "kararlar/2026/2023-82305.md",
+ "kaynak_sha256": "83235e7d76149ed4e6b0e0b90b695c2cd89b29110dcdaef070d943ce72a4025a",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; tutuklama tedbirinin hukuki olmaması ve tutukluluğun makul süreyi aşması nedenleriyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n### Sonuç\n*   Tutuklamanın hukuki olmaması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n*   Tutukluluğun makul süreyi aşması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n*   Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n*   Anayasa'nın 13. ve 19. maddeleri\n*   5271 sayılı Ceza Muhakemesi Kanunu'nun 100. ve 141. maddeleri\n*   6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası\n*   Türk Ceza Kanunu'nun 40/2. maddesi [5, 2, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi İkinci Bölüm. [1]\n\n### Başvuru No\n2023/82305. [1]\n\n### Karar Tarihi\n3/3/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c5",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

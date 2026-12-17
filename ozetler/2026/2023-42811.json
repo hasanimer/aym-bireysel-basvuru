@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2023/42811",
+ "karar_dosyasi": "kararlar/2026/2023-42811.md",
+ "kaynak_sha256": "b6baccd346bc1ab90cbb72ecf19f50f1b739ea4abb024b08cb0b359664e6bcac",
+ "karar_tarihi": "2026-10-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; Yargıtay Cumhuriyet Başsavcılığı tarafından hazırlanan tebliğnameye karşı savunma hazırlamak için bilgisayar kullanma talebinin ceza infaz kurumu tarafından reddedilmesi nedeniyle savunma için gerekli zaman ve kolaylıklara sahip olma hakkının ihlal edildiği iddiasına ilişkindir. [3]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **KABULÜNE**,\n* Savunma için gerekli zaman ve kolaylıklara sahip olma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi,\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası,\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 297. maddesinin (3) numaralı fıkrası,\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 67. maddesinin (3) numaralı fıkrası. [5, 4, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/42811**. [1]\n\n### Karar Tarihi\n**14/10/2026**. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c5",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

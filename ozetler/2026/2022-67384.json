@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2022/67384",
+ "karar_dosyasi": "kararlar/2026/2022-67384.md",
+ "kaynak_sha256": "b7779b132f17a69f71ad707ac9d61127fd5c75f9a7ce6ac6bf7af66a9aff3d57",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık konusu**\n* Başvuru; fazla mesai alacağının ödenmesine karar verilmesi talebiyle açılan davanın kısmen reddedilmesi nedeniyle adil yargılanma hakkının, mülkiyet hakkının ve yargılamanın makul sürede bitirilmemesi nedeniyle ilgili hakların ihlal edildiği iddialarına ilişkindir. [1, 2]\n\n**Sonuç**\n* Başvurunun süre aşımı nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan maddeler**\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 47. maddesinin (5) numaralı fıkrası,\n* Anayasa Mahkemesi İçtüzüğü'nün 64. maddesinin (1) numaralı fıkrası. [2]\n*(Metinde ihlal iddialarına dayanak olarak doğrudan bir Anayasa madde numarası belirtilmemiştir.)*\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru no**\n* 2022/67384. [1]\n\n**Karar tarihi**\n* 7/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

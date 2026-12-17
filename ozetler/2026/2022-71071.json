@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/71071",
+ "karar_dosyasi": "kararlar/2026/2022-71071.md",
+ "kaynak_sha256": "8798ce27b9e109409ce76083af1d69d5e566a92e80255867c3684521767e9a7c",
+ "karar_tarihi": "2026-09-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru, ceza davasında esaslı iddia ve savunmaların gerekçede değerlendirilmemesi nedeniyle adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının ihlal edildiği iddiasına ilişkindir. [4, 5]\n\n**Sonuç**\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine**,\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına,\n* Kararın bir örneğinin gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 2. [3] Ağır Ceza Mahkemesine gönderilmesine,\n* Başvurucunun tazminat taleplerinin reddine,\n* Belirlenen yargılama giderinin başvurucuya ödenmesine oybirliğiyle karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36., 148. ve 153. maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n**Bölüm/Genel Kurul**\nAnayasa Mahkemesi Birinci Bölüm. [2]\n\n**Başvuru No**\n2022/71071. [2]\n\n**Karar Tarihi**\n22/9/2026. [2, 3]",
+ "kaynak_parcalar": [
+  "c5",
+  "c1",
+  "c8",
+  "c2",
+  "c6",
+  "c3",
+  "c7",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

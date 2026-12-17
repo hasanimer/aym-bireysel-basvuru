@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2021/5383",
+ "karar_dosyasi": "kararlar/2026/2021-5383.md",
+ "kaynak_sha256": "b6f84b7a831c192f38a914b08c98aeb5114e2820ffefdcf11ca01bb0c0a53af6",
+ "karar_tarihi": "2026-09-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvuru; kamulaştırma bedelinin bulunduğu banka hesabına ihtiyati tedbir konulması sonucunda bedelin ödenmemesi ve vadesiz mevduat hesabında bekletilerek değer kaybına uğratılması nedeniyle mülkiyet hakkının, yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [3]\n\n### Sonuç\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* 487,60 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 40.487,60 TL yargılama giderinin başvurucuya **ödenmesine**,\n* Kararın bir örneğinin bilgi için Osmaniye 6. [5, 7] Asliye Hukuk Mahkemesine (E.2026/161) ve Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi\n* 9/1/2013 tarihli ve 6384 sayılı Avrupa İnsan Hakları Mahkemesine Yapılmış Bazı Başvuruların Tazminat Ödenmek Suretiyle Çözümüne Dair Kanun'un geçici 2. maddesi (28/3/2023 tarihli ve 7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik uyarınca)\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 396. maddesi\n* 4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu'nun 18. maddesinin üçüncü fıkrası\n* 21/6/1987 tarihli ve 3402 sayılı Kadastro Kanunu'nun 22. maddesi [5, 7, 4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n2021/5383. [1]\n\n### Karar Tarihi\n3/9/2026. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3",
+  "c8",
+  "c6",
+  "c5",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

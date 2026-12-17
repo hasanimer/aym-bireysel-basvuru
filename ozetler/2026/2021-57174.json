@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2021/57174",
+ "karar_dosyasi": "kararlar/2026/2021-57174.md",
+ "kaynak_sha256": "a22bb38c235ae817f11660d4ac25ad63d2c6dd407a7d5f5d9a03aa7c1d3a6b18",
+ "karar_tarihi": "2026-04-21",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Bölüm/Genel Kurul\nAnayasa Mahkemesi Birinci Bölüm. [1]\n\n### Başvuru No\n2021/57174. [1]\n\n### Karar Tarihi\n21/4/2026. [1]\n\n### Uyuşmazlık Konusu\nBaşvuru, babasının gözaltına alınması ve tutuklanması sonrasında cihazlara bağlı olarak yaşamını sürdüren engelli çocuğun vefat etmesi nedeniyle yaşam hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Dayanılan Maddeler\n* Anayasa'nın yaşam hakkını güvence altına alan 17. maddesi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası. [3, 4, 2]\n\n### Sonuç\n* Yaşam hakkının ihlal edildiğine ilişkin iddianın süre aşımı nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle karar verilmiştir. [2, 4]\n* Adli yardım talebi kabul edilen başvurucunun, 6100 sayılı Kanun'un 339. maddesinin (2) numaralı fıkrası uyarınca yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

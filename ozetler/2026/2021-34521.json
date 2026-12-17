@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/34521",
+ "karar_dosyasi": "kararlar/2026/2021-34521.md",
+ "kaynak_sha256": "60a9661cdb2b77ad55f99ae9a38c29e1efb5b6f7647b9476d5dd3f8cda749ad5",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Başvuru No\n* 2021/34521. [1]\n\n### Karar Tarihi\n* 21/7/2026. [1, 4]\n\n### Bölüm/Genel Kurul\n* İkinci Bölüm. [1]\n\n### Uyuşmazlık Konusu\n* Başvurucuların, belediyelere kayyım atanmasına yönelik barışçıl bir toplantıya katılmalarının ardından kolluk görevlilerince güç kullanılarak gözaltına alınmaları, bu esnada orantısız güç kullanımı sonucu yaralanmaları, olayla ilgili etkili bir ceza soruşturması yürütülmemesi, gözaltındaki tutulma koşullarının yetersizliği ve uğranılan bedensel zararlar nedeniyle açılan tam yargı davalarının İdare Mahkemesince reddedilmesi konularındaki hak ihlali iddialarıdır. [10, 8, 4, 5, 3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** \n  * Anayasa'nın 17. maddesi (Kötü muamele / eziyet yasağı). [3, 4, 7]\n  * Anayasa'nın 40. maddesi (Etkili başvuru hakkı). [3, 4]\n  * Anayasa'nın 148. ve 153. maddeleri. [6]\n* **Kanun Maddeleri:**\n  * 5271 sayılı Ceza Muhakemesi Kanunu'nun 141. maddesi.\n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu. [2, 6]\n\n### Sonuç\n* **Birleştirme Kararı:** Başvuruların birleştirilmesine oybirliğiyle karar verilmiştir. [4]\n* **Kabul Edilemezlik Kararları:**\n  * Gözaltındaki tutulma koşulları nedeniyle kötü muamele yasağının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna oybirliğiyle,\n  * Toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna oybirliğiyle karar verilmiştir. [4]\n* **Kabul Edilebilirlik Kararları:**\n  * Kolluğun güç kullanması sonucu meydana gelen yaralanma nedeniyle kötü muamele yasağının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna oybirliğiyle,\n  * Kolluğun güç kullanması sonucu meydana gelen yaralanma nedeniyle eziyet yasağıyla bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna oybirliğiyle karar verilmiştir. [4]\n* **İhlal Kararları:**\n  * Anayasa'nın 17. maddesinde güvence altına alınan eziyet yasağının maddi boyutunun ihlal edildiğine oy çokluğuyla,\n  * Anayasa'ın 17. maddesinde güvence altına alınan eziyet yasağının usul boyutunun ihlal edildiğine oybirliğiyle,\n  * Anayasa'nın 17. maddesinde güvence altına alınan eziyet yasağıyla bağlantılı olarak Anayasa'nın 40. maddesinde teminat altına alınan etkili başvuru hakkının ihlal edildiğine oy çokluğuyla karar verilmiştir. [4]\n* **Yeniden İşlem Yapılması:**\n  * Eziyet yasağının ihlalinin sonuçlarının ortadan kaldırılması için yeniden soruşturma yapılmak üzere kararın bir örneğinin Diyarbakır Cumhuriyet Başsavcılığına gönderilmesine,\n  * Etkili başvuru hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere kararın bir örneğinin Diyarbakır 3. [4] İdare Mahkemesine gönderilmesine karar verilmiştir. [4]\n* **Tazminat ve Giderler:**\n  * Başvuruculara ayrı ayrı net 250.000 TL manevi tazminat ödenmesine, tazminata ilişkin diğer taleplerin reddine,\n  * 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvuruculara ayrı ayrı ödenmesine karar verilmiştir. [4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c17",
+  "c15",
+  "c19",
+  "c10",
+  "c18",
+  "c11",
+  "c8",
+  "c14",
+  "c16"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

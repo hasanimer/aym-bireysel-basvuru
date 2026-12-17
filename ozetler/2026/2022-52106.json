@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/52106",
+ "karar_dosyasi": "kararlar/2026/2022-52106.md",
+ "kaynak_sha256": "fbea4186157bf4a146e0a6188597caf43b7b9f1362e8fc30c18c0d2893f36e6f",
+ "karar_tarihi": "2026-01-13",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; başvurucunun sosyal medya hesabında dinî değerlere yönelik yayımlanan sözleri sebebiyle cezalandırılmasının ifade özgürlüğünü ihlal ettiği iddiası ile bozma kararı sonrası yapılan yargılamada ek savunma yapmak için duruşmaya katılımı beklenilmeksizin karar verilmesinin savunma için gerekli zaman ve kolaylıklara sahip olma hakkını ihlal ettiği iddialarına ilişkindir. [1, 4]\n\n### Sonuç\nAnayasa Mahkemesi oybirliğiyle şu kararları vermiştir:\n* İfade özgürlüğünün ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Savunma için gerekli zaman ve kolaylıklara sahip olma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Adli yardım talebi kabul edilmiş olan başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar vermiştir. [4]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan ulusal mevzuat ile Anayasa maddeleri şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 24. maddesi, 26. maddesi ve 38. maddesi. [6, 5]\n* **Kanun Maddeleri:** \n  * 5237 sayılı Türk Ceza Kanunu'nun 51. maddesi ve 216. maddesinin (2) numaralı fıkrası.\n  * 5271 sayılı Ceza Muhakemesi Kanunu'nun 251. maddesi ve 252. maddesi.\n  * 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası.\n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 48. maddesinin (2) numaralı fıkrası. [9, 3, 4, 5, 10]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/52106. [1]\n\n### Karar Tarihi\n13/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c8",
+  "c14",
+  "c3",
+  "c9",
+  "c10",
+  "c11",
+  "c5",
+  "c13"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

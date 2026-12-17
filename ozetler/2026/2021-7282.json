@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/7282",
+ "karar_dosyasi": "kararlar/2026/2021-7282.md",
+ "kaynak_sha256": "37ffbfb9eeb8b17f912897e09be705062aeaa2a6d7e7200059579dace955367b",
+ "karar_tarihi": "2026-07-01",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurucuların, vasisi oldukları kısıtlılar adına araç satın almak için mahkemelerden izin ve yetki verilmesi taleplerinin reddedilmesidir. [1] Başvurucular, bu ret kararları nedeniyle mülkiyet hakkının ihlal edildiğini ileri sürmüşlerdir. [1, 2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle şu kararlar verilmiştir:\n* Başvuruların konu yönünden hukuki irtibat nedeniyle birleştirilmesine,\n* 2021/21588 numaralı başvurudaki adli yardım talebinin kabulüne,\n* Başvuruların, başvurucuların şikayete konu kararlardan kişisel ve doğrudan etkilendiklerini ortaya koyamamaları gerekçesiyle **kişi bakımından yetkisizlik nedeniyle kabul edilemez olduğuna**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten tamamen muaf tutulmasına, diğer başvurularda ise yargılama giderlerinin başvurucular üzerinde bırakılmasına karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 35. Maddesi** (Mülkiyet hakkı kapsamında yapılan iddialar yönünden).\n* **6216 sayılı Kanun'un 46. [2] Maddesinin (1) Numaralı Fıkrası** (Bireysel başvuru hakkına sahip olanlar ve kişisel/doğrudan etkilenme şartı yönünden).\n* **6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. [2] Maddesinin (2) Numaralı Fıkrası** (Adli yardım kapsamında yargılama giderlerinden muafiyet yönünden). [2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/7282 (Bu başvuru ile birleştirilen diğer başvuru numaraları: 2021/21588, 2021/10344, 2021/31917, 2021/41342). [1, 2]\n\n### Karar Tarihi\n1/7/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

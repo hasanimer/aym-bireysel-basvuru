@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2021/42228",
+ "karar_dosyasi": "kararlar/2026/2021-42228.md",
+ "kaynak_sha256": "ec26736c97600789a332216516326ceb925b22a0e2f5a4c8122ac386ddd0f914",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; ceza infaz kurumunda bulunan başvuruculara verilen disiplin cezasına (üç ay süreyle ziyaretçi kabulünden yoksun bırakma) ilişkin infaz hâkimliğince yapılan inceleme sırasında duruşmada hazır bulunma talebinde bulunulmasına rağmen, yalnızca ses ve görüntü aktarımı yoluyla (SEGBİS) duruşmaya katılma imkânı verilmesi nedeniyle duruşmada hazır bulunma hakkının ihlal edildiği iddiasına ilişkindir. [2] Ayrıca başvurucuların, savcılık mütalaasının tebliğ edilmemesi, savunma istem yazılarının usulüne uygun istenmemesi, kamera kayıtlarının incelenmemesi ve hakkaniyetli bir yargılama yapılmaması gibi gerekçelerle diğer adil yargılanma hakkı ihlali iddiaları da uyuşmazlık kapsamındadır. [5]\n\n### Sonuç\n* Başvurucuların adli yardım taleplerinin **KABULÜNE**,\n* Duruşmada hazır bulunma hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Diğer ihlal iddialarının (silahların eşitliği, çelişmeli yargılama ve hakkaniyete uygun yargılanma hakkı ihlali iddiaları) kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki duruşmada hazır bulunma hakkının **İHLAL EDİLMEDİĞİNE**,\n* Adli yardım talebi kabul edilen başvurucuların yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 36. Maddesi** (Adil yargılanma hakkı kapsamındaki duruşmada hazır bulunma hakkı yönünden).\n* **12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası** (Yargılama giderlerinden muafiyet yönünden).\n* **13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 42. maddesinin (2) numaralı fıkrasının (e) bendi** (Disiplin cezasına dayanak olarak). [5, 6, 2]\n* **Ceza Muhakemesi Kanunu (CMK) 196/4 maddesi** (İnfaz Hâkimliği gerekçesinde SEGBİS kullanımı yönünden). [2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/42228**. [1]\n\n### Karar Tarihi\n**6/5/2026**. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c5",
+  "c7",
+  "c6",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

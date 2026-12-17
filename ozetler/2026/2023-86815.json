@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2023/86815",
+ "karar_dosyasi": "kararlar/2026/2023-86815.md",
+ "kaynak_sha256": "85da1c4b6d6576341f04f6f9d3a235c293ce55080673d378e5b0a4bf1bf17eff",
+ "karar_tarihi": "2026-03-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru; koşullu salıverilmenin geri alınması nedeniyle aynen çektirilecek hapis cezası süresinin yanlış belirlenmesi ve bu yanlışlık nedeniyle fazladan ceza infaz kurumunda kalınan sürenin mahsup edilmemesi gerekçesiyle kişi hürriyeti ve güvenliği hakkı ile suçta ve cezada kanunilik ilkesinin ihlal edildiği iddialarına ilişkindir. [2, 4]\n\n**Sonuç**\n* Kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [5]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 19. maddesi\n* 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanunu'nun 7. ve 63. maddeleri\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 107. maddesi\n* 14/4/2020 tarihli ve 7242 sayılı Kanun\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesi [4, 2, 6, 5]\n\n**Bölüm/Genel Kurul**\nBirinci Bölüm. [1]\n\n**Başvuru No**\n2023/86815. [1]\n\n**Karar Tarihi**\n11/3/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

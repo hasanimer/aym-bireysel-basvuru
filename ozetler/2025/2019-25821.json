@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2019/25821",
+ "karar_dosyasi": "kararlar/2025/2019-25821.md",
+ "kaynak_sha256": "e37ada7a12078de5e8defc4fcbcc96a7340194a2a7e33142ce8d394efe988285",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; organize sanayi bölgesinde faaliyet gösteren bir işyerinde meydana gelen patlamada ihmali olduğu ileri sürülen kamu kurumları (Çalışma ve Sosyal Güvenlik Bakanlığı, Bilim, Sanayi ve Teknoloji Bakanlığı, Ankara Büyükşehir Belediye Başkanlığı ile Yenimahalle Belediye Başkanlığı) aleyhine açılan tazminat (tam yargı) davasının reddedilmesi nedeniyle yaşam hakkının ihlal edildiği iddiasına ilişkindir. [1, 5]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde şu hüküm ve sonuçlara varılmıştır:\n* Yaşam hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle,\n* Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının usul boyutunun **ihlal edildiğine** oybirliğiyle,\n* Yaşam hakkının maddi boyutunun ihlal edildiğine ilişkin iddianın **incelenmesine gerek olmadığına** oyçokluğuyla,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 7. [4] İdare Mahkemesine gönderilmesine,\n* Başvurucuya net 30.000 TL manevi tazminat ödenmesine,\n* Toplam 40.364,60 TL yargılama giderinin başvurucuya ödenmesine,\n* Ödemede gecikme olması durumunda yasal faiz uygulanmasına karar verilmiştir. [4]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan Anayasa ve kanun maddeleri şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 5. maddesi, 17. maddesi, 148. maddesi ve 153. maddesi. [6, 10, 4, 9, 8]\n* **Kanun Maddeleri:** 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 3. maddesi ve 5216 sayılı Büyükşehir Belediyesi Kanunu'nun 7. maddesinin (j) bendi. [8, 5, 7]\n\n### Bölüm/Genel Kurul\nBaşvuru, Anayasa Mahkemesi **İkinci Bölüm** tarafından incelenmiş ve karara bağlanmıştır. [1]\n\n### Başvuru No\nBaşvuru numarası **2019/25821**'dir. [1]\n\n### Karar Tarihi\nKarar tarihi **23/12/2025**'tir. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c20",
+  "c26",
+  "c6",
+  "c21",
+  "c7",
+  "c25",
+  "c27",
+  "c28"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

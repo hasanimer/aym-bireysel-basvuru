@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/49022",
+ "karar_dosyasi": "kararlar/2025/2022-49022.md",
+ "kaynak_sha256": "7a78e52403dd85a458b9e2dca8ec411f024f5a76feeca4dc824950c89c4c15b7",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, başvurucunun sosyal medya hesabı üzerinden sarf ettiği sözler nedeniyle cezalandırılmasının ifade özgürlüğünü ihlal ettiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **ihlal edildiğine** karar verilmiştir. [3]\n* Başvurucunun kanuni hâkim güvencesi ve savunma hakkının ihlal edildiği yönündeki diğer iddialarının ayrıca incelenmesine gerek olmadığına karar verilmiştir. [3]\n* İhlalin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmasında** hukuki yarar ve zorunluluk bulunduğuna karar verilmiştir. [3]\n* Başvurucuya manevi zararları karşılığında net **34.000 TL manevi tazminat** ödenmesine karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 26. maddesi, 148. maddesi ve 153. maddesi. [6, 3, 4]\n* **Kanun Maddeleri:** 5237 sayılı Türk Ceza Kanunu'nun 301. maddesi ve 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri. [5, 6, 9, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2022/49022**. [1]\n\n### Karar Tarihi\n**23/12/2025**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c11",
+  "c17",
+  "c12",
+  "c20",
+  "c13",
+  "c15",
+  "c9",
+  "c19",
+  "c16"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

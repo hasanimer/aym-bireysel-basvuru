@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2023/107865",
+ "karar_dosyasi": "kararlar/2026/2023-107865.md",
+ "kaynak_sha256": "9ed52d616402b52c810b78357c93b7c965a8d92a75663a4ab0a63057741c8f2e",
+ "karar_tarihi": "2026-09-15",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; terör örgütüne üye olma suçundan verilen mahkûmiyet kararında, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların (özellikle ByLock programının örgütsel iletişimi sağlamak amacıyla kullanıldığına dair delillere ve değerlendirmelere yönelik itirazların) karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasıdır. [1, 2] Ayrıca başvuruda; makul sürede yargılanma hakkının, silahların eşitliği ve çelişmeli yargılama ilkelerinin, suçta ve cezada kanunilik ilkesinin ve başkaca temel hak ve özgürlüklerin ihlal edildiği iddiaları da uyuşmazlık konusu yapılmıştır. [1, 2, 3]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde şu kararlar verilmiştir:\n* Başvurucuların adli yardım talepleri ile kimliklerinin gizli tutulması talepleri **kabul edilmiştir**. [4]\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddia **kabul edilebilir bulunmuş** ve Anayasa'sının 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine** Ömer ÇINAR'ın karşıoyu ve oy çokluğuyla karar verilmiştir. [2, 4]\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın, başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** oy birliğiyle karar verilmiştir. [2, 4]\n* Diğer ihlal iddialarının, kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna** oy birliğiyle karar verilmiştir. [3, 4]\n* Suçta ve cezada kanunilik ilkesi ile silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddiaların **incelenmesine gerek olmadığına** oy birliğiyle karar verilmiştir. [3, 4]\n* Kararın bir örneğinin, gerekçeli karar hakkı ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** ilgili mahkemelere gönderilmesine karar verilmiştir. [3, 4]\n* Başvurucuların maddi ve manevi tazminat taleplerinin **reddine** karar verilmiştir. [3, 4]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan anayasal ve yasal maddeler şunlardır:\n* **Anayasa:** 36. madde, 148. madde ve 153. madde. [2, 4, 3]\n* **Kanun:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n### Bölüm/Genel Kurul\nBaşvuru, Anayasa Mahkemesi **İkinci Bölüm** tarafından incelenmiş ve karara bağlanmıştır. [1]\n\n### Başvuru No\nBaşvuru numarası **2023/107865**'tir (diğer başvurular bu numara altında birleştirilmiştir). [1]\n\n### Karar Tarihi\nKarar tarihi **15/9/2026**'dır. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2021/35827",
+ "karar_dosyasi": "kararlar/2026/2021-35827.md",
+ "kaynak_sha256": "60db024908a33891ceb5f0864d6ed3a0190005149c3e01688c5dad1ca05880e5",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru, başvurucunun izinsiz, mazeretsiz ve kesintisiz göreve gelmediği gerekçesiyle memurluktan çekilmiş sayılmasına karar verilmesi ve bu idari işlemin iptali istemiyle açtığı davanın reddedilmesi nedeniyle özel hayata saygı hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nBaşvurunun süre aşımı nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** ve yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan maddeler\n* 14/7/1965 tarihli ve 657 sayılı Devlet Memurları Kanunu'nun 94. maddesi. [1]\n*(Metinde başvurucunun Anayasa'da güvence altına alınan \"özel hayata saygı hakkının\" ihlal edildiğini ileri sürdüğü belirtilmekle birlikte, doğrudan dayanak alınan spesifik bir Anayasa madde numarasına yer verilmemiştir). [1]*\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2021/35827. [1]\n\n### Karar tarihi\n6/5/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/103029",
+ "karar_dosyasi": "kararlar/2026/2022-103029.md",
+ "kaynak_sha256": "c4bbfc6926c773cc5445da0532d963614b55cfaf3274d319b67d7c1c2ccb9255",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvurunun Konusu ve İhlal İddiaları\n* **Başvurunun Konusu:** Başvuru, güven ilişkisinin bozulduğu gerekçesiyle iş akdine son verilmesi nedeniyle özel hayata saygı hakkının ihlal edildiği iddiasına ilişkindir. [3]\n* **İhlal İddiaları:** Başvurucu; terör örgütüyle irtibat ve iltisakına dair yeterli araştırma yapılmadan ve hakkındaki soruşturmanın kovuşturmaya yer olmadığına dair karar ile sonuçlandığı gözetilmeden davasının reddedildiğini belirtmiştir. [7] Terör örgütü üyeliği ile itham edildiğini, SGK kayıtlarına işten çıkarma sebebi olarak \"OHAL/KHK\" şeklinde şerh düşüldüğünü, bu durumun kamuda ve özel sektörde iş bulmasını zorlaştırdığını, mesleki ve sosyal saygınlığı üzerinde ciddi sonuçlar doğurduğunu vurgulayarak özel hayata saygı hakkının, adil yargılanma hakkı ile etkili başvuru hakkının ihlal edildiğini ileri sürmüştür. [7] Ayrıca, suçlu olduğu algısı yaratacak şekilde dil kullanılması nedeniyle masumiyet karinesinin de ihlal edildiğini iddia etmiştir. [6]\n\n### Sonuç\n* Özel hayata saygı hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [4]\n* Anayasa'nın 20. maddesinde güvence altına alınan özel hayata saygı hakkının **ihlal edildiğine** oyçokluğuyla karar verilmiştir. [4]\n* Diğer ihlal iddiasının (masumiyet karinesi vb.) **incelenmesine gerek olmadığına** oybirliğiyle karar verilmiştir. [4, 6]\n* Kararın bir örneğinin, özel hayata saygı hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Diyarbakır 2. İş Mahkemesine (E.2021/637, K.2022/100) **gönderilmesine** karar verilmiştir. [4]\n* Başvurucuya toplam **40.664,10 TL yargılama giderinin ödenmesine** ve ödemede gecikme olması halinde yasal faiz uygulanmasına karar verilmiştir. [4]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 15. maddesi, Anayasa'nın 20. maddesi, Anayasa'nın 148. ve 153. maddeleri. [6, 8, 4]\n* **Kanun ve KHK Maddeleri:** 667 sayılı KHK'nın 4. maddesi ve 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3, 4, 6]\n\n### Bölüm/Genel Kurul\n* İkinci Bölüm. [1]\n\n### Başvuru No\n* 2022/103029. [1]\n\n### Karar Tarihi\n* 5/5/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c8",
+  "c6",
+  "c7",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/36524",
+ "karar_dosyasi": "kararlar/2026/2020-36524.md",
+ "kaynak_sha256": "0ee20736f765306b336557d594bcdd604f0449a8a855f636228dd28b03ae6460",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlığın konusu; turizm işletme belgeli tesisin yer aldığı kamu taşınmazının kesin tahsisinin iptal edilmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu, kesin tahsisin iptaline gerekçe gösterilen bungalov sayısının artırıldığı yönündeki iddiaların çekişmeli olduğunu, mahkemenin mahallinde keşif ve bilirkişi incelemesi yaptırmadığını ve idari tutanaklara üstünlük tanındığını ileri sürmüştür. [4]\n\n### Sonuç\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna oybirliğiyle** karar verilmiştir. [2]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine oy çokluğuyla** (Yıldız Seferinoğlu'nun karşıoyuyla) karar verilmiştir. [2]\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Antalya 3. İdare Mahkemesine (E.2020/141, K.2020/345) gönderilmesine** karar verilmiştir. [2]\n* Toplam **40.446,90 TL yargılama giderinin** (446,90 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine karar verilmiştir. [2]\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 35. maddesi, 148. maddesi ve 153. maddesi. [9, 2, 6, 3]\n* **Kanun Maddeleri:** 2634 sayılı Turizm Teşvik Kanunu ile 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4, 9, 10, 3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2020/36524. [1]\n\n### Karar Tarihi\n3/3/2026. [1, 2, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c19",
+  "c18",
+  "c13",
+  "c2",
+  "c14",
+  "c20",
+  "c16",
+  "c15",
+  "c17"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

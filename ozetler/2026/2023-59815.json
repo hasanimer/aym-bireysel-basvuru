@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/59815",
+ "karar_dosyasi": "kararlar/2026/2023-59815.md",
+ "kaynak_sha256": "eb7d91a3b7a48b6f98ba88ecf88a06fb06c3a294071022b5b1efd1775f766fc3",
+ "karar_tarihi": "2026-03-05",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu, polis meslek yüksekokulunda öğrenci olan başvurucu hakkında devam eden bir kovuşturma bulunduğundan bahisle okulla ilişiğinin kesilmesine karar verilmesi ve bu işlem nedeniyle eğitim hakkının ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\n* Eğitim hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle karar verilmiştir. [3]\n* Anayasa'nın 42. maddesinde güvence altına alınan eğitim hakkının **İHLAL EDİLDİĞİNE** oy çokluğuyla karar verilmiştir. [3]\n* Kararın bir örneğinin, eğitim hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Ankara 16. İdare Mahkemesine (E.2020/2029, K.2021/1023) GÖNDERİLMESİNE** karar verilmiştir. [3]\n* Başvurucuya net **50.000 TL manevi tazminat ÖDENMESİNE**, tazminata ilişkin diğer taleplerin reddine karar verilmiştir. [3]\n* 1.480,40 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam **41.480,40 TL yargılama giderinin başvurucuya ÖDENMESİNE** karar verilmiştir. [3]\n* Ödemelerin, kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına; gecikme olması hâlinde yasal **FAİZ UYGULANMASINA** karar verilmiştir. [3]\n* Kararın bir örneğinin **Adalet Bakanlığına GÖNDERİLMESİNE** karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 42. maddesi ve 132. maddesi. [2, 4, 3, 6, 10]\n* **Kanun Maddeleri:** 4652 sayılı Polis Yüksek Öğretim Kanunu'nun 10. maddesi, 15. maddesinin altıncı fıkrası ve 30. maddesinin birinci fıkrasının (f) bendi. [3, 7, 10, 6, 8, 5]\n\n### Bölüm/Genel Kurul\nGenel Kurul. [1]\n\n### Başvuru No\n2023/59815. [1]\n\n### Karar Tarihi\n5/3/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c11",
+  "c8",
+  "c4",
+  "c10",
+  "c12",
+  "c9",
+  "c2",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

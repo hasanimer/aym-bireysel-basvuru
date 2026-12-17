@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2023/10511",
+ "karar_dosyasi": "kararlar/2025/2023-10511.md",
+ "kaynak_sha256": "b0dd43f2f8f16a81e440b2450d3c112fc696d9fdf1e06d233748aa6666580e45",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kamulaştırmasız el atma karşılığında hükmedilen tazminatların enflasyon karşısında değer kaybına uğratılması ve belirli başvurularda (2023/84988 ve 2024/68301 numaralı başvurular) taşınmaza kamulaştırmasız el atılması nedenleriyle mülkiyet hakkının ihlal edildiği iddialarıdır. [1, 3]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki kararlar verilmiştir:\n* Belirtilen başvurulardaki adli yardım taleplerinin kabulüne,\n* Kamulaştırmasız el atma ve tazminatların değer kaybına uğratılması nedenleriyle mülkiyet hakkının ihlal edildiğine ilişkin iddiaların kabul edilebilir olduğuna,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine,\n* Tazminatların değer kaybına uğratılması nedeniyle oluşan ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere kararın ilgili mercilere gönderilmesine,\n* Belirlenen manevi tazminatların başvuruculara ödenmesine, diğer tazminat taleplerinin ise reddine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. [3], 35. [2, 3], 46. [3], 148. ve 153. maddeleri. [2]\n* **Kanun Maddeleri:** 4/11/1983 tarihli ve 2942 sayılı Kamulaştırma Kanunu ile 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3, 2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/10511 (Konu yönünden hukuki irtibat nedeniyle birleştirilen diğer başvurular bu başvuru üzerinden yürütülmüştür). [1]\n\n### Karar Tarihi\n24/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

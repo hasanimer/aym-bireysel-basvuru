@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/32091",
+ "karar_dosyasi": "kararlar/2026/2021-32091.md",
+ "kaynak_sha256": "b1b7001e5043d98243d6471730befd86f9bb9c0d953ae2330b4e8ef2aed7ad89",
+ "karar_tarihi": "2026-02-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Belirtilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nAnkara Garı önünde 10/10/2015 tarihinde düzenlenen canlı bomba saldırısı sonucu meydana gelen yaralanma ve bu olaydan doğan zararların tazmin edilmesi talebiyle açılan tam yargı davasında, yeterli araştırma yapılmadan eksik manevi tazminata hükmedilmesi nedeniyle yaşam hakkının ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\n* Yaşam hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3]\n* Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının maddi ve usul boyutlarının **ihlal edilmediğine** oybirliğiyle karar verilmiştir. [3]\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesi. [3]\n\n### Bölüm/Genel Kurul\n* İkinci Bölüm. [1]\n\n### Başvuru No\n* 2021/32091. [1]\n\n### Karar Tarihi\n* 18/2/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2024/69796",
+ "karar_dosyasi": "kararlar/2026/2024-69796.md",
+ "kaynak_sha256": "e00c974cad06c11c0c065f8fd7055f3bec6dfed9c7564d6a6053111058e0e43f",
+ "karar_tarihi": "2026-09-24",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; başvurucuların sahibi oldukları internet sitesi ve sosyal medya hesaplarındaki bazı içerikler hakkında sulh ceza hâkimliklerince verilen erişimin engellenmesi ve/veya içeriğin çıkarılması kararlarına karşı yaptıkları bireysel başvuruda, Anayasa Mahkemesinin ihlal kararına (Abdullah Kaya ve diğerleri kararı) dayanarak yaptıkları yeniden yargılama taleplerinin yerel mahkemelerce reddedilmesi; bu doğrultuda ihlal kararının gereklerinin yerine getirilmemesi nedeniyle ifade özgürlüğü, etkili başvuru hakkı ve bireysel başvuru hakkının ihlal edildiği iddialarına ilişkindir. [1, 7, 4]\n\n### Sonuç\n* **Kabul Edilebilirlik Yönünden:** Başvurunun kabul edilebilir olduğuna karar verilmiştir (Üyeler Ömer Çınar ve Metin Kıratlı ifade özgürlüğü ile etkili başvuru hakkı yönünden bu sonuca katılmamıştır). [4]\n* **Esas Yönünden:** Anayasa'nın 26., 40. ve 148. maddelerinde güvence altına alınan ifade özgürlüğü, etkili başvuru hakkı ile bireysel başvuru hakkının ihlal edildiğine karar verilmiştir (Üyeler Ömer Çınar ve Metin Kıratlı ifade özgürlüğü ile etkili başvuru hakkı yönünden bu sonuca katılmamıştır). [9]\n* **Giderim Yönünden:** \n  * Hak ihlallerinin ortadan kaldırılmasına yönelik olarak öncelikle yeniden yargılama işlemlerine başlanmasına, bu kapsamda erişimin engellenmesi ve/veya içeriğin çıkarılması kararlarının ortadan kaldırılmasına ve tüm sonuçlarının mümkün olduğunca ortadan kaldırılması için yeni bir karar verilmesi amacıyla kararın İstanbul Anadolu 4. Sulh Ceza Hâkimliğine ve Pazarcık Sulh Ceza Hâkimliğine gönderilmesine karar verilmiştir. [9]\n  * Başvuruculara manevi zararları karşılığında ayrı ayrı net 50.000 TL manevi tazminat ödenmesine karar verilmiştir. [9]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 11. maddesi, 26. maddesi (ifade özgürlüğü), 40. maddesi (etkili başvuru hakkı), 138. maddesi, 148. maddesi (bireysel başvuru hakkı), 152. maddesi ve 153. maddesi. [6, 2, 9, 7, 3, 5]\n* **Kanun Maddeleri:** \n  * 4/5/2007 tarihli ve 5651 sayılı Kanun'un 9. maddesi.\n  * 30/3/2011 tarihli ve 6216 sayılı Kanun'un 46., 48. ve 50. maddeleri. [1, 6, 7, 2, 3, 8, 10]\n\n### Bölüm/Genel Kurul\nKarar metninde bu kararı veren merciye ilişkin doğrudan bir \"Genel Kurul\" veya \"Bölüm\" ibaresi açıkça belirtilmemekle birlikte, metin içeriğinde karşı oy kullanan üyelerin (Ömer Çınar ve Metin Kıratlı) görüşlerine yer verilmiştir. [2, 4, 9]\n\n### Başvuru No\n* **Ana Başvuru No:** 2024/69796\n* **Birleştirilen Başvuru No:** 2025/16018 (Aralarında bağlantı bulunması nedeniyle 2024/69796 numaralı başvuru ile birleştirilmesine karar verilmiştir). [1, 4]\n\n### Karar Tarihi\nVerilen karar metninde bu kararın nihai veriliş tarihi açıkça yer almamaktadır. (Metinde yalnızca atıf yapılan diğer kararların tarihleri ile yerel mahkemelerin 27/3/2024 ve 23/10/2024 tarihli kararları yer almaktadır). [1]",
+ "kaynak_parcalar": [
+  "c2",
+  "c14",
+  "c13",
+  "c4",
+  "c10",
+  "c8",
+  "c9",
+  "c7",
+  "c11",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

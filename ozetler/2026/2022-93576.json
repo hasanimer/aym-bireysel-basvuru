@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/93576",
+ "karar_dosyasi": "kararlar/2026/2022-93576.md",
+ "kaynak_sha256": "44c4d07ae3353efa3d50434d74f9cf82b4a7484bbd428cf75a5423b68568a83b",
+ "karar_tarihi": "2026-01-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru; gözaltı tedbirinin gerekçesiz şekilde uzatılması, uzatma kararının tebliğ edilmemesi, kişinin gözaltı süresi içinde farklı emniyet müdürlüklerine götürülmesi, yasal gözaltı süresinin dolmasından sonra sulh ceza hâkimliğine çıkarılması, tutuklama kararından sonra ceza infaz kurumu yerine emniyet müdürlüğüne götürülmesi ve tutuklamaya itirazının incelenmemesi iddialarıyla açılan tazminat davasının reddedilmesi nedeniyle kişi hürriyeti ve güvenliği hakkı, adil yargılanma hakkı ile eşitlik ilkesinin ihlal edildiği iddialarına ilişkindir. [2]\n\n### Sonuç\n* Tutuklama kararına yönelik itirazın incelenmemesi şikâyetine ilişkin olarak kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Gözaltı uzatma kararının tebliğ edilmemesi ve süresi içinde hâkim önüne çıkarılmama yönünden kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması sebebiyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Tutuklama kararına yönelik itirazın incelenmemesine ilişkin olarak kişi hürriyeti ve güvenliği hakkının **İHLAL EDİLDİĞİNE**,\n* Tutuklama kararından sonra emniyete götürülmeye ve gözaltı süresinde farklı emniyet müdürlüklerinde tutulmaya yönelik tazminat talebinin reddine ilişkin olarak kişi hürriyeti ve güvenliği hakkı yönünden **İNCELEME YAPILMASINA GEREK OLMADIĞINA**,\n* Başvurucuya net **85.000 TL manevi tazminat ÖDENMESİNE**, tazminata ilişkin diğer taleplerin **REDDİNE**,\n* Toplam **43.518,70 TL yargılama giderinin** başvurucuya **ÖDENMESİNE**,\n* Kararın bir örneğinin bilgi için ilgili mahkemelere ve Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [6]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 19. maddesi (özellikle 19. maddesinin sekizinci ve dokuzuncu fıkraları). [3, 5, 6, 8]\n* **Kanun Maddeleri:** 5271 sayılı Ceza Muhakemesi Kanunu'nun 91. maddesi, 141. maddesi (özellikle 141. maddesinin birinci fıkrasının a, b ve k bentleri) ve 268. maddesinin (2) numaralı fıkrası; 3713 sayılı Terörle Mücadele Kanunu'nun geçici 19. maddesi. [7, 10, 4, 5, 8, 3, 9]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/93576. [1]\n\n### Karar Tarihi\n6/1/2026. [1, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c8",
+  "c4",
+  "c5",
+  "c10",
+  "c7",
+  "c9",
+  "c3",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

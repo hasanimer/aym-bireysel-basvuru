@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/46198",
+ "karar_dosyasi": "kararlar/2026/2021-46198.md",
+ "kaynak_sha256": "4bbb29ee4f2a8185be2d0bf6c7f137490f25e017dbb556912dad9aa32760720b",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Başvurunun Konusu ve İhlal İddiaları\nBaşvuru; kamu makamları tarafından öngörülebilir ve önlenebilir nitelikteki canlı bomba saldırısı sonucu meydana gelen yaralanma ve bu olaydan doğan zararların tazmini talebiyle açılan davanın kısmen reddedilmesi nedeniyle hakkaniyete uygun yargılanma hakkının, silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiği iddialarına ilişkindir. [1] \n\nBaşvurucu;\n* Yeterli araştırma yapılmadan maddi tazminat talebinin tamamen reddedildiğini, belirlenen manevi tazminat miktarının yetersiz olduğunu, mülkiye müfettişinin raporunun değerlendirilmediğini ve gerekli deliller toplanmadan karar verildiğini belirterek adil yargılanma hakkının (hakkaniyete uygun yargılanma hakkının) ihlal edildiğini,\n* Yargısal süreçte alınan sağlık raporunun kendisine tebliğ edilmediğini, bu nedenle itiraz hakkını kullanamadığını belirterek adil yargılanma hakkı kapsamındaki silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğini ileri sürmüştür. [10, 5]\n\n### Hüküm ve Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle:\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** karar verilmiştir. [3]\n\n### Dayanılan Anayasa ve Kanun Maddeleri\n* **Anayasa'nın 36. Maddesi** (Adil yargılanma hakkı, silahların eşitliği ve çelişmeli yargılama ilkeleri bağlamında),\n* **Anayasa'nın 148. [5] Maddesi** (Bireysel başvuru sınırları ve kanun yolu şikâyetleri bağlamında),\n* **5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun**. [10, 4, 6]\n\n### Genel Kurul veya Bölüm\nİkinci Bölüm. [2]\n\n### Başvuru Numarası\n2021/46198. [2]\n\n### Karar Tarihi\n18/6/2026. [2, 3]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c13",
+  "c6",
+  "c12",
+  "c5",
+  "c10",
+  "c11",
+  "c7",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

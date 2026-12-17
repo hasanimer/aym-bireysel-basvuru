@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2023/9237",
+ "karar_dosyasi": "kararlar/2026/2023-9237.md",
+ "kaynak_sha256": "8d290d680145e8cdf8fd327f293a297dd28bc4c5434726799df8cad811c72947",
+ "karar_tarihi": "2026-05-20",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru, kamu görevinden çıkarılan başvurucunun ruhsatı iptal edilen silahının, üçüncü bir kişiye devrine fırsat verilmeden mülkiyetinin kamuya geçirilmesi nedeniyle mülkiyet hakkının ve masumiyet karinesinin ihlal edildiği iddialarına ilişkindir. [1, 3]\n\n### Sonuç\nBaşvurunun, bireysel başvuru tarihinden sonra başvurucuya silahın devri için imkân verilmesi ve silahın devredilmesi suretiyle ihlalin ve sonuçlarının ortadan kalkmış olması nedeniyle **DÜŞMESİNE**; adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan maddeler\n*   **Anayasa ve Kanun Maddeleri:** 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 48. maddesinin (5) numaralı fıkrası. [3]\n*   **İçtüzük Maddeleri:** Anayasa Mahkemesi İçtüzüğü'nün 80. maddesinin (1) numaralı fıkrasının (c) bendi ile (2) numaralı fıkrası. [2, 3]\n*   **Diğer Kanun Maddeleri:** 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası. [2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru no\n**2023/9237**. [1]\n\n### Karar tarihi\n**20/5/2026**. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

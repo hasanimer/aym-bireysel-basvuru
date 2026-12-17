@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2022/44541",
+ "karar_dosyasi": "kararlar/2026/2022-44541.md",
+ "kaynak_sha256": "87a8928bd5e4809bce7d3f8994be94e0941a885629f8679b4d45349b7dbf6420",
+ "karar_tarihi": "2026-02-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan bilgiler aşağıda sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvuru; yurt dışına çıkış yasağı ve imza karşılığı belirlenen yerlere başvurma öngören adli kontrol tedbirleri nedeniyle özel hayata ve aile hayatına saygı hakkının, kişi hürriyeti ve güvenliği hakkı ile seyahat hürriyetinin ihlal edildiği iddialarına ilişkindir. [1, 2]\n\n**Sonuç**\n* Başvurunun başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** ve yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 109. maddesinin (3) numaralı fıkrasının (a) ve (b) bentleri. [1]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2022/44541. [1]\n\n**Karar Tarihi**\n* 17/2/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

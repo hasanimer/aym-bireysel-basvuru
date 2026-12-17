@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/63186",
+ "karar_dosyasi": "kararlar/2026/2021-63186.md",
+ "kaynak_sha256": "224d7a1ef048f65ad33ff6b03f8a084b8e39835b8ccd9d0686b075f51aeec407",
+ "karar_tarihi": "2026-04-30",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler başlıklar halinde aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kesinlik sınırının altında kaldığı gerekçesiyle istinaf başvurusunun incelenmeksizin reddine karar verilmesi nedeniyle mahkemeye erişim hakkının, davanın reddedilmesi sonucu talep edilen alacakların elde edilememesi nedeniyle de mülkiyet hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın konu bakımından yetkisizlik nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **ihlal edilmediğine** oy çokluğuyla karar verilmiştir. [2]\n* Yargılama giderlerinin başvurucular üzerinde **bırakılmasına** karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın **13. maddesi** (Temel hak ve hürriyetlerin sınırlanması ve ölçülülük ilkesi). [4]\n* Anayasa'nın **35. maddesi** (Mülkiyet hakkı). [5]\n* Anayasa'nın **36. maddesi** (Hak arama hürriyeti ve adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkı).\n* 2577 sayılı İdari Yargılama Usulü Kanunu'nun **16. ve 45. maddeleri**.\n* 6216 sayılı Kanun'un **47. maddesi**. [2, 4, 7, 9]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **Genel Kurulu** tarafından verilmiştir. [1]\n\n### Başvuru No\nBaşvuru numarası **2021/63186**'dır. [1]\n\n### Karar Tarihi\nKarar tarihi **30/4/2026**'dır. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c15",
+  "c6",
+  "c11",
+  "c14",
+  "c7",
+  "c9",
+  "c13",
+  "c8",
+  "c17"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

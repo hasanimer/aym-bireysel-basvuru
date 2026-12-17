@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/2900",
+ "karar_dosyasi": "kararlar/2026/2023-2900.md",
+ "kaynak_sha256": "f11ac60387b7bf1df9ecae0b13c7dfddc2c81c0b932889145af9ae75a0ed008d",
+ "karar_tarihi": "2026-03-12",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; disiplin cezasına karşı infaz hâkimliğince yapılan incelemede, şikâyette bulunan başvurucuların duruşmada bizzat hazır bulunma taleplerinin reddedilerek Ses ve Görüntü Bilişim Sistemi (SEGBİS) vasıtasıyla duruşmaya katılımlarının sağlanmaya çalışılması nedeniyle duruşmada hazır bulunma hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından;\n* Başvuruların **birleştirilmesine**,\n* Başvurunun açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Adli yardım talebi kabul edilen başvurucuların yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\nKarar metninde atıfta bulunulan ve dayanılan anayasal ile kanuni maddeler şunlardır:\n* **Anayasa'nın 141. Maddesi**\n* **5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun** (Özellikle 47. maddesi)\n* **4675 sayılı İnfaz Hâkimliği Kanunu** (Özellikle 3. ve 6. maddeleri)\n* **5271 sayılı Ceza Muhakemesi Kanunu** (Özellikle 196. maddesi)\n* **6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. [4, 5, 2, 7, 10, 8, 6] Maddesinin (2) Numaralı Fıkrası** [3]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **İkinci Bölüm** tarafından verilmiştir. [1]\n\n### Başvuru No\nBaşvuru numarası **2023/2900**'dür (2023/5036 ve 2023/5609 numaralı bireysel başvurular bu dosya ile birleştirilmiştir). [1, 4, 5, 9]\n\n### Karar Tarihi\nKarar tarihi **12/3/2026**'dır. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c13",
+  "c6",
+  "c9",
+  "c11",
+  "c8",
+  "c4",
+  "c10",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

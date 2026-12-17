@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2022/63157",
+ "karar_dosyasi": "kararlar/2026/2022-63157.md",
+ "kaynak_sha256": "4dc2f2ce42847a7ac37766598bd327f591aa5b07d3561c1e5e780c06ab8f04d7",
+ "karar_tarihi": "2026-04-09",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucu hakkında yasa dışı bahis oynadığı gerekçesiyle uygulanan idari para cezasına karşı yaptığı itirazda, idari para cezasına konu şans oyununun kim tarafından, nerede, hangi IP-PORT ve hangi şans oyunu sitesi üzerinden oynandığına dair bilirkişi raporu alınması talebinin karşılanmaması ve bu durumun silahların eşitliği ile çelişmeli yargılama ilkelerini ihlal ettiği iddiasıdır. [3, 4]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki silahların eşitliği ve çelişmeli yargılama ilkelerinin **ihlal edildiğine**,\n* Diğer ihlal iddialarının **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **İzmir 2. [2, 4, 5] Sulh Ceza Hâkimliğine (2022/1378 D. İş) gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine**,\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri\n* 29/4/1959 tarihli ve 7258 sayılı Futbol ve Diğer Spor Müsabakalarında Bahis ve Şans Oyunları Düzenlenmesi Hakkında Kanun'un 5. maddesi [2, 5, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/63157. [1]\n\n### Karar Tarihi\n9/4/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

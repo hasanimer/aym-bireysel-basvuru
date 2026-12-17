@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2022/28813",
+ "karar_dosyasi": "kararlar/2026/2022-28813.md",
+ "kaynak_sha256": "4c767a2fdebd09259c755cd77ccd32d8455a9b5cddeeaec6f5151ca55d750a65",
+ "karar_tarihi": "2026-09-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; terör örgütüne üye olma suçundan verilen mahkûmiyet kararlarında, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların (özellikle ByLock programının örgütsel iletişimi sağlamak amacıyla kullanıldığına dair delillere ve değerlendirmelere karşı yapılan itirazların) karşılanmaması nedeniyle gerekçeli karar hakkının ve Anayasa'da güvence altına alınan diğer hak ve özgürlüklerin ihlal edildiği iddialarına ilişkindir. [1, 3]\n\n### Sonuç\n*   Adli yardım ve kamuya açık belgelerde kimliklerin gizlenmesi taleplerinin **kabulüne**,\n*   Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** ve Anayasa'nın 36. maddesinde düzenlenen adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine**,\n*   Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n*   Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n*   Suçta ve cezada kanunilik ilkesi ile adil yargılanma hakkı kapsamındaki silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddiaların **incelenmesine gerek bulunmadığına**,\n*   Kararın bir örneğinin, gerekçeli karar hakkı ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mahkemelere **gönderilmesine**,\n*   Başvurucuların tazminat taleplerinin **reddine**,\n*   Belirlenen harç ve vekâlet ücretlerinin başvuruculara **ödenmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n*   Anayasa'nın 36. maddesi (Adil yargılanma hakkı kapsamındaki gerekçeli karar hakkı, silahların eşitliği ve çelişmeli yargılama ilkeleri). [2, 3]\n*   Anayasa'nın 38. maddesi (Suçta ve cezada kanunilik ilkesi). [3]\n*   Anayasa'nın 148. ve 153. maddeleri.\n*   30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/28813. [1]\n\n### Karar Tarihi\n22/9/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c3",
+  "c4",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

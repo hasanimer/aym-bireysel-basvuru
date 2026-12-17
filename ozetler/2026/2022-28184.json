@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/28184",
+ "karar_dosyasi": "kararlar/2026/2022-28184.md",
+ "kaynak_sha256": "ea682cadd6da85e1f3022efa2ef5e21ace20bf1cddf54343f4b1f48274919a9a",
+ "karar_tarihi": "2026-10-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "### Başvurunun Konusu\nBaşvuru; terör örgütü üyeliği suçuyla ilgili olarak yapılan yargısal yorumların öngörülebilir olmaması ve mahkûmiyet kararında esas olarak suç oluşturmayan bazı eylemlere de dayanılması nedenleriyle suçta ve cezada kanunilik ilkesinin ihlal edildiği iddiasına ilişkindir. [2] Ayrıca başvurucunun soruşturma ve kovuşturma evrelerinde gerçekleştirilen işlemler nedeniyle başka temel haklarının ihlal edildiğine dair şikâyetleri de bulunmaktadır. [2]\n\n### İhlal İddiaları\nBaşvurucu tarafından aşağıdaki hakların ihlal edildiği iddia edilmiştir:\n* Suçta ve cezada kanunilik ilkesi,\n* Tanık sorgulama hakkı,\n* Makul sürede yargılanma hakkı,\n* Müdafi yardımından yararlanma hakkı,\n* Gerekçeli karar hakkı,\n* Özel hayata saygı hakkı (arama ve dijital materyal incelemeleri nedeniyle),\n* Mülkiyet hakkı (el konulan dijital materyallerin iade edilmemesi nedeniyle),\n* Bağımsız ve tarafsız mahkemede yargılanma hakkı,\n* Özel hayata ve aile hayatına saygı hakkı (bilgilerin delil havuzunda toplanması nedeniyle),\n* Adil yargılanma hakkı ile bağlantılı olarak ayrımcılık yasağı. [2, 4, 3]\n\n### Hüküm ve Sonuç\nAnayasa Mahkemesi tarafından verilen hüküm ve sonuçlar şu şekildedir:\n* Kamuya açık belgelerde başvurucunun kimliğinin gizli tutulması talebinin **kabulüne**,\n* Suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 38. maddesinde güvence altına alınan suçta ve cezada kanunilik ilkesinin **ihlal edilmediğine**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Anayasa ve Kanun Maddeleri\n* **Anayasa'nın 38. Maddesi** (Suçta ve cezada kanunilik ilkesi / Suç ve cezalara ilişkin esaslar),\n* **5237 sayılı Türk Ceza Kanunu'nun 2. [3, 4] Maddesi**,\n* **5237 sayılı Türk Ceza Kanunu'nun 314. [4] Maddesi**,\n* **6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. [7] Maddesinin (2) Numaralı Fıkrası**. [3]\n\n### Genel Kurul veya Bölüm\nBaşvuru, Anayasa Mahkemesi **Birinci Bölüm** tarafından karara bağlanmıştır. [1]\n\n### Başvuru Numarası\nBaşvuru Numarası: **2022/28184**. [1]\n\n### Karar Tarihi\nKarar Tarihi: **14/10/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c11",
+  "c6",
+  "c9",
+  "c7",
+  "c8",
+  "c5",
+  "c10",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/17439",
+ "karar_dosyasi": "kararlar/2026/2023-17439.md",
+ "kaynak_sha256": "b39fb6993fcd1e67cc8b371034ad4cf1919c3d99c316be68e5bc92cd1255be0d",
+ "karar_tarihi": "2026-09-24",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Başvurunun Konusu ve İhlal İddiaları\nBaşvuru, müddetnameye yapılan itirazın reddedilmesi nedeniyle suçta ve cezada kanunilik ilkesinin, hakkaniyete uygun yargılanma hakkının ve gerekçeli karar hakkının ihlal edildiği iddialarına ilişkindir. [3, 4]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirmeler neticesinde:\n* Suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 38. maddesinde güvence altına alınan suçta ve cezada kanunilik ilkesinin **ihlal edildiğine**,\n* Başvurucuya net **85.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine,\n* Kararın bir örneğinin bilgi için Van İnfaz Hâkimliğine ve Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2, 9, 10]\n\n### Dayanılan Maddeler\n* Anayasa'nın 38. maddesi.\n* 3713 sayılı Terörle Mücadele Kanunu'nun 3., 4., 5. ve 17. maddeleri.\n* 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 107. ve 108. maddeleri.\n* 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'un 13. maddesi.\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 280. ve 283. maddeleri.\n* 5237 sayılı Türk Ceza Kanunu'un 52., 53. ve 58. maddeleri. [2, 9, 10, 5, 6, 7, 8]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/17439. [1]\n\n### Karar Tarihi\n24/9/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c14",
+  "c2",
+  "c10",
+  "c5",
+  "c7",
+  "c8",
+  "c12",
+  "c11",
+  "c13"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

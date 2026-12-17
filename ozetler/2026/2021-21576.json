@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2021/21576",
+ "karar_dosyasi": "kararlar/2026/2021-21576.md",
+ "kaynak_sha256": "6bbef03e53fa0ef148ab55473f3a40fe255711188d2b37c432a56dda892a50c3",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu, Bodrum Geriş Rüzgâr Elektrik Santrali Revizyon Projesi için verilen çevresel etki değerlendirmesi (ÇED) gerekli değildir kararının iptali talebiyle açılan davanın reddedilmesi ve bu süreçte alınan bilirkişi raporuna yönelik itirazların dikkate alınmaması nedeniyle sağlıklı bir çevrede yaşama, maddi ve manevi varlığın korunması ve geliştirilmesi ile adil yargılanma haklarının (özel hayata saygı hakkı kapsamında) ihlal edildiği iddialarıdır. [3, 5]\n\n### Sonuç\nMahkeme tarafından oy birliğiyle aşağıdaki hüküm kurulmuştur:\n* Özel hayata saygı hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 20. maddesinde güvence altına alınan özel hayata saygı hakkının **ihlal edilmediğine**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [6]\n\n### Dayanılan Maddeler\n* Anayasa'nın 20. maddesi. [6]\n\n### Bölüm/Genel Kurul\n* İkinci Bölüm. [1]\n\n### Başvuru No\n* 2021/21576. [1]\n\n### Karar Tarihi\n* 10/2/2026. [1, 6]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2024/9710",
+ "karar_dosyasi": "kararlar/2026/2024-9710.md",
+ "kaynak_sha256": "b34bc42cf92eef9dc2cc64fad284203c94f855e500189427d81164e016ba3e3e",
+ "karar_tarihi": "2026-09-15",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nYeniden yargılama sonucunda beraat yerine düşme kararı verilmesinin, Anayasa Mahkemesinin daha önce verdiği ihlal kararının gerekliliklerini karşılamadığı gerekçesiyle ifade özgürlüğü, toplantı ve gösteri yürüyüşü düzenleme hakkı ile bireysel başvuru hakkının ihlal edildiği iddialarıdır. [1, 4, 5]\n\n### Sonuç\nAnayasa'nın 26., 34. ve 148. maddelerinde güvence altına alınan ifade özgürlüğü, toplantı ve gösteri yürüyüşü düzenleme hakkı ile bireysel başvuru hakkının **ihlal edilmediğine** karar verilmiştir. [8] (Üye Yıldız Seferinoğlu ve Üye Kenan Yaşar bu karara karşıoy gerekçesiyle katılmamışlardır). [4, 7, 8]\n\n### Dayanılan Maddeler\n*   **Anayasa Maddeleri:** Anayasa'nın 26., 34. ve 148. maddeleri. [4, 8]\n*   **Kanun Maddeleri:** \n    *   6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 46. maddesi, 50. maddesi ve 50. maddesinin (2) numaralı fıkrası.\n    *   5271 sayılı Ceza Muhakemesi Kanunu'nun (CMK) 223. maddesi, 223. maddesinin (2), (8) ve (9) numaralı fıkraları ile 231/10. maddesi.\n    *   5237 sayılı Türk Ceza Kanunu. [5, 9, 10, 2, 3]\n\n### Bölüm/Genel Kurul\nKarar metninde başvurunun kabul edilebilirlik ve esas incelemesinin **Bölüm** tarafından yapılmasına karar verildiği belirtilmiştir. [3]\n\n### Başvuru No\nBaşvuru numarası **2024/9710**'dur (Bu başvuru, aralarındaki bağlantı nedeniyle **2025/11233** numaralı başvuru ile birleştirilmiştir). [1, 5]\n\n### Karar Tarihi\nVerilen metinde Anayasa Mahkemesinin bu kararına ait nihai bir karar tarihi **açıkça belirtilmemiştir**. (Metinde yalnızca atıf yapılan eski kararların tarihleri ile derece mahkemelerinin ve Yargıtay dairesinin karar tarihleri yer almaktadır). [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c2",
+  "c3",
+  "c4",
+  "c13",
+  "c5",
+  "c14",
+  "c16",
+  "c10",
+  "c6",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

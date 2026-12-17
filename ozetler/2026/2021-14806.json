@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2021/14806",
+ "karar_dosyasi": "kararlar/2026/2021-14806.md",
+ "kaynak_sha256": "4cc3b203785692dbb4c33257d1a6a825f39ab118e1b8b169fdff67190c26f7ce",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru; işe iade talebiyle açılan davanın, ara buluculuk görüşmelerine asıl işveren ile alt işverenin birlikte katılmadıkları gerekçesiyle dava şartı yokluğundan reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **İHLAL EDİLDİĞİNE** oybirliğiyle karar verilmiştir. [2]\n* Adli yardım taleplerinin kabulüne, başvuruların birleştirilmesine ve mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna karar verilmiştir. [2]\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın, başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna karar verilmiştir. [2]\n* Kararın bir örneğinin, mahkemeye erişim hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mahkemelere gönderilmesine karar verilmiştir. [2]\n* Başvurucuların tazminat taleplerinin reddine karar verilmiştir. [2]\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13. maddesi\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 7036 sayılı İş Mahkemeleri Kanunu'nun 3. maddesi (özellikle 15 numaralı fıkrası)\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 124. maddesi\n* 6384 sayılı Kanun'un geçici 2. maddesi [4, 8, 2, 3, 1, 7]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/14806. [1]\n\n**Karar Tarihi**\n* 6/5/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c7",
+  "c4",
+  "c3",
+  "c2",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

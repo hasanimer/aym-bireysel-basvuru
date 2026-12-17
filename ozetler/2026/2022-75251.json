@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/75251",
+ "karar_dosyasi": "kararlar/2026/2022-75251.md",
+ "kaynak_sha256": "c7ea38625c9d7f2c58e2268962d5b810aad9fe42d6527ee0cb7f592acfeadd6a",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; basit yargılama usulüne göre yapılan yargılama sonrasında genel hükümlere göre yürütülen ceza yargılamasında, başvurucunun Talimat Mahkemesinde savunma yapmak üzere hazır bulunmasına karşın, Mahkeme tarafından başvurucunun savunması alınmaksızın yokluğunda mahkûmiyet kararı verilmesinin, adil yargılanma hakkı kapsamındaki savunma için gerekli zaman ve kolaylıklara sahip olma hakkını ihlal edip etmediğine ilişkindir. [1, 3, 4]\n\n### Sonuç\n* Başvurucunun savunma için gerekli zaman ve kolaylıklara sahip olma hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki savunma için gerekli zaman ve kolaylıklara sahip olma hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Kulp Asliye Ceza Mahkemesine (E.2022/148, K.2022/212) **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n* Başvurucunun tazminat talebinin **reddine** oybirliğiyle karar verilmiştir. [2]\n* Toplam 40.664,10 TL yargılama giderinin (664,10 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya **ödenmesine** ve gecikme halinde yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36., 148. ve 153. maddeleri. [2, 3, 4]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/75251. [1]\n\n### Karar Tarihi\n7/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

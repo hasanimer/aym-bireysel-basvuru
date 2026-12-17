@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/51310",
+ "karar_dosyasi": "kararlar/2026/2022-51310.md",
+ "kaynak_sha256": "58e0cd78fb37a84cf510dc8ea64df08ff0a7354ef847963ba93422e7cdd42940",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvurunun konusu, başvurucu adına kayıtlı taşınmaz hakkında verilen ihtiyati tedbirin uzun sürmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [2] Başvurucu, dava konusu taşınmaz üzerindeki ihtiyati tedbirin hukuka aykırı olduğunu ve uzun süredir devam ettiğini belirterek mülkiyet hakkının ihlal edildiğini ileri sürmüştür. [3]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde oybirliğiyle şu kararlar verilmiştir:\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine,\n* Başvurucuya net 90.000 TL manevi tazminat ödenmesine, tazminata ilişkin diğer taleplerin (maddi tazminat) reddine,\n* 664,10 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 40.664,10 TL yargılama giderinin başvurucuya ödenmesine,\n* Ödemelerin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, ödemede gecikme olması hâlinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin bilgi için Adana 2. [1, 3] Asliye Ticaret Mahkemesi ve Adalet Bakanlığına gönderilmesine karar verilmiştir. [1]\n\n### Dayanılan maddeler\n* Anayasa'nın 35. maddesi (Mülkiyet hakkı). [1, 3]\n\n### Bölüm/Genel Kurul\n* İkinci Bölüm. [2]\n\n### Başvuru no\n* 2022/51310. [1, 2]\n\n### Karar tarihi\n* 7/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c3",
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

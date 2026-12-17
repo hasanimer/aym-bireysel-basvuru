@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/75461",
+ "karar_dosyasi": "kararlar/2026/2022-75461.md",
+ "kaynak_sha256": "639e118cc6c0e82ed9c46fc600fcb6d8ea6f57e704d184c60ec728838fe831d5",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvuru No\n* 2022/75461. [1]\n\n### Karar Tarihi\n* 10/2/2026. [1, 3]\n\n### Bölüm/Genel Kurul\n* İkinci Bölüm. [1]\n\n### Uyuşmazlık Konusu\n* Başvuru, başvurucu derneğe ait olduğu iddia edilen bir adreste izinsiz barınma hizmeti verildiği gerekçesiyle uygulanan idari para cezasına karşı yapılan itirazın reddedilmesi üzerine; yargılamaya ilişkin esaslı taleplerin karşılanmaması ve idari para cezasına konu adresin dernekle ilgisi olmadığı yönündeki iddiaların araştırılmaması nedenleriyle gerekçeli karar hakkının (adil yargılanma hakkının) ihlal edildiği iddiasına ilişkindir. [1, 2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi.\n* 24/3/1950 tarihli ve 5661 sayılı Yüksek Öğrenim Öğrencileri Yurtları ve Aşevleri Hakkındaki Kanuna Ek Kanun'un 1. maddesinin dördüncü fıkrası.\n* 5326 sayılı Kabahatler Kanunu'nun 28/8-a maddesi. [2, 3, 1]\n\n### Sonuç\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **İHLAL EDİLMEDİĞİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

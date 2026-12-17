@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2022/18011",
+ "karar_dosyasi": "kararlar/2026/2022-18011.md",
+ "kaynak_sha256": "33043e80e14d703640b2decf14e2a67151d280757b352e83759c12b9ee35d6da",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru, başvurucunun aynı olaydan (başka bir hükümlü ile kavga etmesi) dolayı hem tedbir amaçlı tekli koğuşa alınması hem de hücre cezası verilmesi nedeniyle aynı olaydan dolayı iki kez hücre cezası uygulandığı iddiasına ve bu doğrultuda hakkaniyete uygun yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [3, 4, 5]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [4, 5]\n\n### Dayanılan Maddeler\n* **Anayasa'nın** 148. maddesinin dördüncü fıkrası.\n* **5275 sayılı** Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 44. maddesinin (2) numaralı fıkrasının (e) bendi ve 49. maddesinin (2) numaralı fıkrası.\n* **6216 sayılı** Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 48. maddesinin (2) numaralı fıkrası.\n* **6100 sayılı** Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [4, 3, 5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/18011**. [1]\n\n### Karar Tarihi\n**17/6/2026**. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/46821",
+ "karar_dosyasi": "kararlar/2026/2022-46821.md",
+ "kaynak_sha256": "d0916cf0badcc24ffdcc67f904b8f84c991c1f7c848a411268095dc9de4c0887",
+ "karar_tarihi": "2026-01-28",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; başvurucunun safra kesesi ameliyatı sırasında gerekli dikkat ve özen gösterilmeyerek safra kesesine, safra yollarına ve çevre dokulara zarar verildiği, bu tıbbi ihmal sonucu zarara uğranıldığı iddialarıyla açılan tam yargı davasının reddedilmesi ve bu doğrultuda maddi ve manevi varlığın korunması ve geliştirilmesi hakkı ile adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1, 2]\n\n### Sonuç\n* Maddi ve manevi varlığın korunması ve geliştirilmesi hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3]\n* Anayasa'nın 17. maddesinde güvence altına alınan maddi ve manevi varlığın korunması ve geliştirilmesi hakkının **ihlal edilmediğine** oybirliğiyle karar verilmiştir. [3]\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesi (birinci fıkrası)\n* Anayasa'nın 56. maddesi [2, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/46821. [1]\n\n### Karar Tarihi\n28/1/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

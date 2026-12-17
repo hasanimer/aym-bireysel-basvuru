@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/1352",
+ "karar_dosyasi": "kararlar/2026/2021-1352.md",
+ "kaynak_sha256": "24c0ad2c0d3bf957c32d108554811284c59af3a2896eb9c5966391a4c5262536",
+ "karar_tarihi": "2026-09-15",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan bilgiler aşağıda sunulmuştur:\n\n**Uyuşmazlık konusu**\n* Başvuru, başvurucunun mal varlığı hakkında uygulanan elkoyma tedbiri nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu; elkoyma tedbirinin yasal koşullar oluşmadan uygulandığını, tedbirin kaldırılması taleplerinin gerekçesiz reddedildiğini, kararın geç verildiğini, benzer soruşturmalarda tedbir kaldırılmasına rağmen kendi taşınmazlarındaki tedbirin devam etmesinin ayrımcılık yasağını ihlal ettiğini, ayrıca bu durumun sosyal çevresindeki itibarını zedeleyip ailevi yükümlülüklerini engellediğini ileri sürmüştür. [3]\n\n**Sonuç**\n* Başvurunun başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan maddeler**\n* Türkiye Cumhuriyeti Anayasası'nın 35. maddesi,\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 128. ve 141. maddeleri,\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası,\n* 7/2/2013 tarihli ve 6415 sayılı Terörizmin Finansmanının Önlenmesi Hakkında Kanun. [3, 1, 2]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru no**\n* 2021/1352. [1]\n\n**Karar tarihi**\n* 15/9/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

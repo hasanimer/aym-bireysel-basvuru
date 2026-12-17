@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2025/51535",
+ "karar_dosyasi": "kararlar/2026/2025-51535.md",
+ "kaynak_sha256": "2dbd36566420940800ce145a2004578c740bd5aff812709e09d1de7150c7c33d",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; tutukluluğun makul süreyi ve kanunda öngörülen azami süreyi aşması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu, tutukluluk süresinin kanuni sınırları aştığını, matbu ve yetersiz gerekçelerle hürriyetinden yoksun bırakılmaya devam edildiğini, bu durumun masumiyet karinesi ile ölçülülük ilkesine aykırı olduğunu ve adli kontrol tedbirleri yeterli olacakken tutukluluğun sürdürüldüğünü ileri sürmüştür. [2]\n\n### Sonuç\nAnayasa Mahkemesi, başvurucunun bireysel başvuruya konu ettiği tutuklama ile ilgili olarak 16/1/2026 tarihinde tahliye kararı verildiğini tespit etmiştir. [2] Bu doğrultuda:\n* Başvurunun başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar vermiştir. [2]\n\n### Dayanılan Maddeler\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 141. maddesi. [2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2025/51535. [1]\n\n### Karar Tarihi\n21/7/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

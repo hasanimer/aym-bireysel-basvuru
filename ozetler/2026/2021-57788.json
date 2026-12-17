@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/57788",
+ "karar_dosyasi": "kararlar/2026/2021-57788.md",
+ "kaynak_sha256": "808b86e8824b8249fbbccce53a01d8090a1c495b8750d2ab306ae9b333287d71",
+ "karar_tarihi": "2026-02-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvurunun konusu; Avrupa İnsan Hakları Mahkemesinin (AİHM) ihlal kararına dayanılarak yeniden yapılan yargılamada önceki hükmün onaylanması nedeniyle adil yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde oybirliğiyle şu kararlar verilmiştir:\n* Müdafi yardımından faydalanma hakkıyla bağlantılı olarak hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki müdafi yardımından faydalanma hakkıyla bağlantılı olarak hakkaniyete uygun yargılanma hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Hatay 2. [3] Ağır Ceza Mahkemesine (E.2019/214, K.2021/180) **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine** karar verilmiştir. [3]\n\n### Dayanılan Maddeler\nKararda dayanılan Anayasa ve kanun maddeleri şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 36. [3, 8], 38. [8], 148. ve 153. maddeleri. [3, 8]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n### Bölüm/Genel Kurul\nBaşvuru, Anayasa Mahkemesi **Birinci Bölüm** tarafından incelenmiş ve karara bağlanmıştır. [1, 2]\n\n### Başvuru No\nBaşvuru numarası **2021/57788**'dir (2021/59861 numaralı başvuru dosyası bu dosya ile birleştirilmiştir). [1]\n\n### Karar Tarihi\nKarar tarihi **11/2/2026**'dır. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c18",
+  "c23",
+  "c20",
+  "c7",
+  "c21",
+  "c6",
+  "c19",
+  "c16",
+  "c22"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

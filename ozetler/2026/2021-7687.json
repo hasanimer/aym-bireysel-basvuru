@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/7687",
+ "karar_dosyasi": "kararlar/2026/2021-7687.md",
+ "kaynak_sha256": "a83b25319e49e007588ffc5b7719c781650051a7e12f9d4345752b7151c5cbc0",
+ "karar_tarihi": "2026-03-05",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun anayasal düzeni ortadan kaldırmaya teşebbüs etme suçuna yardım etme suçundan mahkûm edilmesinde, Kara Kuvvetleri Komutanlığına mensup üç kişiden oluşan heyet tarafından hazırlanan bilirkişi raporuna neden itibar edilmediğine dair yeterli gerekçe sunulmaması ve davanın sonucunu doğrudan etkileyecek nitelikteki iddiaların karşılanmaması nedeniyle **gerekçeli karar hakkının** ihlal edildiği iddiasıdır. [3, 4, 7, 8] Ayrıca, başvurucu hakkında verilen beraat kararını bozan Yargıtay dairesinin başkanı ile mahkûmiyet kararını onayan daire başkanvekilinin, itirazı inceleyen kurulda da yer alması nedeniyle **tarafsız mahkemede yargılanma hakkının** ihlal edildiği iddiası da uyuşmazlığın diğer bir boyutunu oluşturmaktadır. [4]\n\n### Sonuç\nAnayasa Mahkemesi çoğunluğu tarafından;\n* Başvurucunun gerekçeli karar hakkının ihlal edilmediğine karar verilmiştir. [6]\n* Bağımsız ve tarafsız mahkemede yargılanma hakkının ihlal edildiğine ilişkin iddianın ise açıkça dayanaktan yoksun olması nedeniyle kabul edilemez olduğuna karar verilmiştir. [6] \n\n*(Not: Karşıoy gerekçelerinde üyeler Yusuf Şevki Hakyemez, Engin Yıldırım ve Kenan Yaşar, başvurucunun gerekçeli karar hakkının ihlal edildiği ve tarafsız mahkemede yargılanma hakkının ihlal edildiği iddiasının kabul edilebilir bulunması gerektiği yönünde görüş bildirmişlerdir). [4, 6, 7, 8]*\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. (Adil yargılanma hakkı, tarafsız mahkemede yargılanma hakkı ve gerekçeli karar hakkı kapsamında), 138., 139., 140. [2, 3, 6, 8, 10] (Yargı bağımsızlığı ve tarafsızlık ilkeleri kapsamında) ve 141. maddeleri (Kararların gerekçeli yazılması kapsamında). [2, 10, 3, 5, 6]\n* **Kanun Maddeleri:** 5271 sayılı Ceza Muhakemesi Kanunu'nun 308. maddesi. [5, 7, 8]\n\n### Bölüm/Genel Kurul\nGenel Kurul. [1]\n\n### Başvuru No\n2021/7687. [1]\n\n### Karar Tarihi\n5/3/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c19",
+  "c11",
+  "c32",
+  "c28",
+  "c30",
+  "c22",
+  "c29",
+  "c36",
+  "c35"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

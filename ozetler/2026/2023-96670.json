@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2023/96670",
+ "karar_dosyasi": "kararlar/2026/2023-96670.md",
+ "kaynak_sha256": "41ed470158836f88731a796532d051983760c55b31f69eb1634b8073a77a05f2",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, ceza infaz kurumunda verilen yemeği toplu olarak almama eylemine katılmaktan dolayı başvurucuya disiplin cezası (bir ay haberleşme veya iletişim araçlarından yoksun bırakma veya kısıtlama) verilmesinin, başvurucunun ifade özgürlüğü başta olmak üzere temel hak ve özgürlüklerini ihlal ettiği iddiasıdır. [4, 5, 6]\n\n### Sonuç\n* İfade özgürlüğünün ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **ihlal edilmediğine** oybirliğiyle karar verilmiştir. [2]\n* Adli yardım talebi kabul edilen başvurucunun, yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 26. Maddesi** (İfade özgürlüğü / Düşünceyi açıklama ve yayma hürriyeti).\n* **12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası** (Yargılama giderlerinden muafiyet).\n* **13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 37. maddesi, 42. maddesinin (2) numaralı fıkrasının (a) bendi ve 116. maddesi**. [2, 5, 6, 7, 4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/96670**. [1]\n\n### Karar Tarihi\n**6/5/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c3",
+  "c2",
+  "c4",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

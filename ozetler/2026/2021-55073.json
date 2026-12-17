@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/55073",
+ "karar_dosyasi": "kararlar/2026/2021-55073.md",
+ "kaynak_sha256": "3c021d34d73fda2a94c75f7b9ed09a692fb89d6df48146adf1adecf393fb3802",
+ "karar_tarihi": "2026-09-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun PKK terör örgütüne üye olduğu gerekçesiyle yargılandığı davada, tanığın duruşmada sorgulanamaması nedeniyle tanık sorgulama hakkının ihlal edildiği iddiasına ilişkindir. [3] Başvurucu ayrıca, mahkûmiyet kararına dayanak yapılan eylemlerinin ifade özgürlüğü, toplantı ve gösteri yürüyüşü düzenleme hakkı ile örgütlenme özgürlüğü kapsamında kaldığını belirterek bu haklarının da ihlal edildiğini ileri sürmüştür. [6]\n\n### Sonuç\n* Tanık sorgulama hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [4]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki tanık sorgulama hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [4]\n* Toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiğine ilişkin iddianın **incelenmesine gerek olmadığına** oybirliğiyle karar verilmiştir. [4]\n* Kararın bir örneğinin, tanık sorgulama hakkının ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere Bitlis Ağır Ceza Mahkemesine** (E.2014/95, K.2015/150) gönderilmesine oybirliğiyle karar verilmiştir. [4]\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (adil yargılanma hakkı kapsamındaki tanık sorgulama hakkı), Anayasa'nın 148. ve 153. maddeleri. [4]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/55073**. [1]\n\n### Karar Tarihi\n**3/9/2026**. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c10",
+  "c7",
+  "c6",
+  "c4",
+  "c9",
+  "c3",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

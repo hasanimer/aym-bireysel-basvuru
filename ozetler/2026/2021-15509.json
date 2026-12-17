@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2021/15509",
+ "karar_dosyasi": "kararlar/2026/2021-15509.md",
+ "kaynak_sha256": "95139087db456838169c4515e8c3bdbe0e4deb869effeecbf13fab69955d83db",
+ "karar_tarihi": "2026-03-12",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Sağlık sorunları olan hükümlünün infazın ertelenmesi talebinin reddedilmesi ve kalabalık odada/koğuşta tutulması nedenleriyle kötü muamele yasağının ihlal edildiği iddialarıdır. [2, 6, 5]\n\n**Sonuç**\n* Başvurucuların adli yardım talebinin kabulüne,\n* Kamuya açık belgelerde başvurucuların kimliklerinin gizli tutulması talebinin kabulüne,\n* Ceza infaz kurumunda tutulma şartlarından dolayı kötü muamele yasağının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna,\n* Cezanın infazının ertelenmesi talebinin reddedilmiş olmasından dolayı kötü muamele yasağının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle kabul edilemez olduğuna,\n* Başvurucuların yakını N.M.nin ölümü nedeniyle 16/4/2021 tarihinde verilen tedbir kararıyla ilgili olarak değerlendirme yapılmasına gerek olmadığına,\n* Başvurucunun yargılama giderlerini ödemekten tamamen muaf tutulmasına oybirliğiyle karar verilmiştir. [7]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 17. maddesinin üçüncü fıkrası (kötü muamele yasağı),\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası,\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 16. maddesi. [5, 6, 7, 4]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/15509. [1]\n\n**Karar Tarihi**\n* 12/3/2026. [1, 7]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c3",
+  "c6",
+  "c5",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

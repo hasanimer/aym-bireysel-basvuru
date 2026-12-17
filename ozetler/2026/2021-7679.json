@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/7679",
+ "karar_dosyasi": "kararlar/2026/2021-7679.md",
+ "kaynak_sha256": "5288b6dbc5fa15cd1006144321ba541a4ed49d59b9f5fdc768adf39bebafd92a",
+ "karar_tarihi": "2026-05-20",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Sunulan karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde belirtilmiştir:\n\n### Uyuşmazlık Konusu\nBaşvurucunun, anayasal düzeni ortadan kaldırmaya teşebbüs etme suçuna yardım etme suçundan mahkûm edilmesine ilişkin yargılama sürecinde;\n* Bozma kararı öncesinde düzenlenen idari tahkikat raporu ile bilirkişi raporuna neden itibar edilmediğine dair yeterli gerekçe sunulmadan cezalandırıldığını belirterek gerekçeli karar hakkının ihlal edildiği iddiası,\n* Hakkında verilen beraat kararını bozan Yargıtay dairesinin başkanı ile mahkûmiyet kararını onayan dairenin başkan vekilinin, Yargıtay Cumhuriyet Başsavcılığının itirazını inceleyen Kurulda da yer alması nedeniyle bağımsız ve tarafsız mahkemede yargılanma hakkının ihlal edildiği iddiası,\n* Somut delile dayanılmadan mahkûm edilmesi, tutukluluğunun devam etmesi, müdafi yardımından yararlanamaması, yargılamanın uzun sürmesi, ceza infaz kurumunda eğitim hakkının engellenmesi, suç olmayan eylemlerden cezalandırılması, eşitlik ilkesi ve mülkiyet hakkının ihlal edildiği yönündeki diğer iddialarıdır. [2, 3, 6, 4, 5]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde oybirliği ve oy çokluğuyla aşağıdaki hüküm kurulmuştur:\n* Başvuruların birleştirilmesine,\n* Adli yardım talebinin kabulüne,\n* Kamuya açık belgelerde başvurucunun kimliğinin gizli tutulması talebinin kabulüne,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir** olduğuna oybirliğiyle,\n* Bağımsız ve tarafsız mahkemede yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez** olduğuna oy çokluğuyla,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **kabul edilemez** olduğuna oybirliğiyle,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edilmediğine** oy çokluğuyla,\n* Başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (Adil yargılanma hakkı, gerekçeli karar hakkı, bağımsız ve tarafsız mahkemede yargılanma hakkı) ve Anayasa'nın 141. maddesi. [2, 10] Ayrıca tarafsızlık değerlendirmesinde göz önünde bulundurulan Anayasa'nın 138., 139. ve 140. maddeleri. [10]\n* **Kanun Maddeleri:** 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası. [2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/7679. [1]\n\n### Karar Tarihi\n20/5/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c15",
+  "c10",
+  "c13",
+  "c14",
+  "c11",
+  "c17",
+  "c22",
+  "c12",
+  "c20"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

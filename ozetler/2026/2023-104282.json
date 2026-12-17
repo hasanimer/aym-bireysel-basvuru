@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2023/104282",
+ "karar_dosyasi": "kararlar/2026/2023-104282.md",
+ "kaynak_sha256": "f58171d2fa1cf2aa94d5d91aa565f0e01859ec6e4be15bd0c32e3e71b919d2fe",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru, haksız fiilden kaynaklanan tazminat davalarında ihtiyati haciz kararı verilmesi ve ihtiyati haczin uzun süredir devam etmesi nedenleriyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n**Sonuç**\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna oybirliğiyle karar verilmiştir. [5]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edilmediğine oybirliğiyle karar verilmiştir. [5]\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına ve kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [5]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 35. maddesi.\n* 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanunu'nun 257., 259. ve 264. maddeleri.\n* 12/4/1991 tarihli ve 3713 sayılı Terörle Mücadele Kanunu'nun 20/A maddesi. [5, 2, 4]\n\n**Bölüm/Genel Kurul**\nBirinci Bölüm. [1]\n\n**Başvuru No**\n2023/104282. [1]\n\n**Karar Tarihi**\n22/7/2026. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

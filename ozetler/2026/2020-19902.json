@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/19902",
+ "karar_dosyasi": "kararlar/2026/2020-19902.md",
+ "kaynak_sha256": "0c225fe9d8e5de7bf84881f0618e7d3041cb4c4d0a08fed46b93d6f0712febc4",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvurucunun emekli aylığının geç bağlanması nedeniyle mülkiyet hakkının ihlal edildiği iddiası ve bu geç bağlanma sebebiyle oluşan hak kaybının ödenmesi talebiyle açtığı davanın reddedilmesidir. [1, 5]\n\n**Sonuç**\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 14. İdare Mahkemesine gönderilmesine oybirliğiyle karar verilmiştir. [2]\n* Başvurucunun tazminat talebinin reddine oybirliğiyle karar verilmiştir. [2]\n* Toplam 40.446,90 TL yargılama giderinin (446,90 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13. maddesi. [8, 10]\n* Anayasa'nın 35. maddesi. [2, 4, 7, 10]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri.\n* 3071 sayılı Kanun'un 5. maddesi.\n* 5434 sayılı Kanun'un 91. maddesi.\n* 5510 sayılı Kanun'un 48. maddesi ve geçici 4. maddesi.\n* 673 sayılı KHK'nın 6. maddesi. [7, 5, 8, 9, 3]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2020/19902. [1]\n\n**Karar Tarihi**\n* 7/1/2026. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c18",
+  "c10",
+  "c11",
+  "c16",
+  "c12",
+  "c17",
+  "c15",
+  "c6",
+  "c14"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

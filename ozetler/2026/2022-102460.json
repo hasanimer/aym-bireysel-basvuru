@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/102460",
+ "karar_dosyasi": "kararlar/2026/2022-102460.md",
+ "kaynak_sha256": "97448df72e725c442b40a0c896fef7a849c8d6db5f3553979f7881804873be00",
+ "karar_tarihi": "2026-09-15",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru; Avrupa İnsan Hakları Mahkemesi (AİHM) tarafından verilen tek taraflı deklarasyon uyarınca kayıttan düşürme kararı sonrasında gerçekleştirilen yargılamanın yenilenmesi sürecinde, önceki mahkûmiyet hükmünün bağımsız ve yeterli bir değerlendirme yapılmaksızın yeniden onaylanması nedeniyle adil yargılanma hakkının (gerekçeli karar hakkı, müdafi yardımından yararlanma hakkı, çelişmeli yargılama ilkesi ve makul sürede yargılanma hakkı) ihlal edildiği iddialarına ilişkindir. [2, 3, 4, 10]\n\n### Sonuç\n* **Gerekçeli karar hakkının** ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle, ancak Anayasa'nın 36. maddesinde güvence altına alınan bu hakkın **İHLAL EDİLMEDİĞİNE** oy çokluğuyla,\n* **Müdafi yardımından yararlanma hakkının** ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle, ancak Anayasa'nın 36. maddesinde güvence altına alınan bu hakkın **İHLAL EDİLMEDİĞİNE** oy çokluğuyla,\n* **Makul sürede yargılanma hakkının** ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [3, 6, 10]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 36. Maddesi** (Adil yargılanma hakkı, gerekçeli karar hakkı ve müdafi yardımından yararlanma hakkı kapsamında).\n* **5271 sayılı Ceza Muhakemesi Kanunu'nun 311. maddesi** (Hükümlü lehine yargılamanın yenilenmesi nedenleri) ve **323. maddesinin (1) numaralı fıkrası**.\n* **6384 sayılı Kanun'un 5/A maddesi ve geçici 3. maddesi** (Tazminat Komisyonuna başvuru yolu kapsamında). [2, 3, 5, 6, 9, 10, 8, 7]\n* **Avrupa İnsan Hakları Sözleşmesi'nin 6. maddesi** (1) numaralı fıkrası ve (3) numaralı fıkrasının (c) bendi. [8]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2022/102460**. [1]\n\n### Karar Tarihi\n**15/9/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c16",
+  "c13",
+  "c14",
+  "c10",
+  "c8",
+  "c4",
+  "c9",
+  "c7",
+  "c12"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2021/63996",
+ "karar_dosyasi": "kararlar/2026/2021-63996.md",
+ "kaynak_sha256": "0bdb0fe359293bac8f6f287c52320f0d195b4241290432d2d611f5eb7f39c660",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru, kamu makamları tarafından öngörülebilir ve önlenebilir nitelikteki canlı bomba saldırısı sonucu meydana gelen yaralanma ve bu olaydan doğan zararların tazmini talebiyle açılan davanın kısmen reddedilmesi nedeniyle yaşam hakkı ve mahkemeye erişim hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n**Sonuç**\n* Adli yardım talebinin kabulüne,\n* Yaşam hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın anayasal ve kişisel önemden yoksun olması nedeniyle kabul edilemez olduğuna,\n* Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının maddi ve usul boyutlarının ihlal edilmediğine,\n* Kötü muamele yasağı ile toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiğine ilişkin iddianın incelenmesine gerek olmadığına,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten tamamen muaf tutulmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2, 6, 5, 4]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 17. maddesi,\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası,\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 48. maddesinin (2) numaralı fıkrası. [2, 4, 5]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/63996. [1]\n\n**Karar Tarihi**\n* 18/6/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c3",
+  "c4",
+  "c5",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

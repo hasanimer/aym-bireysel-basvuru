@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/4972",
+ "karar_dosyasi": "kararlar/2025/2022-4972.md",
+ "kaynak_sha256": "a8383e03c60fdb516aed3bdb780ee8910754fbff1c1e6f3a4ea197988c35eb8c",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan bilgiler aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; başvurucu adına kayıtlı taşınmazlar üzerine konulan ihtiyati tedbirin uzun sürmesi nedeniyle mülkiyet hakkının, ayrıca hukuk kurallarının açık bir biçimde hatalı uygulanması ve delillerin değerlendirilmesinde bariz takdir hatası yapılması nedeniyle de adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [2, 3]\n\n### Sonuç\nAnayasa Mahkemesi oybirliğiyle şu kararları vermiştir:\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın süre aşımı nedeniyle **kabul edilemez olduğuna**,\n* Adil yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** karar vermiştir. [3]\n\n### Dayanılan Maddeler\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 47. maddesinin (3) ve (5) numaralı fıkraları ile 48. maddesinin (1) ve (2) numaralı fıkraları. [3]\n* Anayasa Mahkemesi İçtüzüğü'nün 64. maddesinin (1) numaralı fıkrası. [3]\n\n*(Not: Sunulan metinde doğrudan Anayasa maddelerine atıf bulunmamakta, yalnızca ilgili Kanun ve İçtüzük maddelerine dayanılmaktadır.)*\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1, 2]\n\n### Başvuru No\n2022/4972. [1]\n\n### Karar Tarihi\n24/12/2025. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

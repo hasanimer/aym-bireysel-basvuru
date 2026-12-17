@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2021/6506",
+ "karar_dosyasi": "kararlar/2026/2021-6506.md",
+ "kaynak_sha256": "c4d078e66e326b8f39c76c33b8527e1f1285c22e169dea290ff3d6caeef8ca9b",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru; işçilik alacağının ödenmesine ilişkin kesinleşmiş yargı kararının icra edilmemesi nedeniyle kararın icrası hakkının, yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Başvuruların konu yönünden hukuki irtibat nedeniyle birleştirilmesine,\n* Adli yardım talebinin kabulüne,\n* Kararın icrası hakkı ve makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddiaların başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna,\n* Adli yardım talebi kabul edilen başvurucuların yargılama giderlerini ödemekten tamamen muaf tutulmasına oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan maddeler\n* 9/1/2013 tarihli ve 6384 sayılı Avrupa İnsan Hakları Mahkemesine Yapılmış Bazı Başvuruların Tazminat Ödenmek Suretiyle Çözümüne Dair Kanun'un geçici 2. maddesi (7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik kapsamında),\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2021/6506. [1]\n\n### Karar tarihi\n10/2/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

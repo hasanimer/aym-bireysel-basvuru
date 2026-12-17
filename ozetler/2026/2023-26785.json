@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2023/26785",
+ "karar_dosyasi": "kararlar/2026/2023-26785.md",
+ "kaynak_sha256": "96b9def554a85893501b81bc7fc2801b2e8128775d3311bdbe5635f916bcc7db",
+ "karar_tarihi": "2026-03-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/26785. [1]\n\n### Karar Tarihi\n11/3/2026. [1]\n\n### Uyuşmazlık Konusu\nBaşvuru, başvurucunun adli yardım talebinin reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13. maddesi, 36. maddesi, 148. ve 153. maddeleri.\n* 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. ila 340. maddeleri.\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4, 5, 3, 2]\n\n### Sonuç\n* Başvurucunun mahkemeye erişim hakkının ihlal edildiğine ilişkin iddiasının **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki mahkemeye erişim hakkının **İHLAL EDİLDİĞİNE**,\n* Kararın bir örneğinin, mahkemeye erişim hakkının ihlalinin sonuçlarının ortadan kaldırılması için adli yardım talebinin reddi kararları yönünden yeniden yargılama yapılmak üzere Kayseri 2. [3] Asliye Ticaret Mahkemesine (E.2023/246, K.2023/727) **GÖNDERİLMESİNE**,\n* 1.480,40 TL harçtan oluşan yargılama giderinin başvurucuya **ÖDENMESİNE**,\n* Ödemenin kararın tebliğini takiben başvurucunun Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, ödemede gecikme olması hâlinde yasal **FAİZ UYGULANMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE**,\n* 11/3/2026 tarihinde **OYBİRLİĞİYLE** karar verilmiştir. [3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c6",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

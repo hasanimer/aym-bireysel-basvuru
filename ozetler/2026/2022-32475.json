@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/32475",
+ "karar_dosyasi": "kararlar/2026/2022-32475.md",
+ "kaynak_sha256": "40a9676dd08d827b4ba3db4b982516e35b8ff1f386b1cf5afda3e21844800358",
+ "karar_tarihi": "2026-04-21",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu, başvurucuların oğlunun iş kazası sonucu meydana gelen ölüm olayı üzerine başlatılan ceza soruşturmasının etkili olmaması nedeniyle yaşam hakkının ihlal edildiği iddiasına ilişkindir. [3]\n\n### Sonuç\nYaşam hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** ve yargılama giderlerinin başvurucular üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesi.\n* 691 sayılı KHK'nın 11. maddesi delaletiyle 5722 Sayılı Olağanüstü Hal Kapsamında Alınması Gereken Tedbirler ile Bazı Kurum ve Kuruluşlara Dair Düzenleme Yapılması Hakkında KHK ile Değiştirilerek Kabul Edilmesine Dair Kanun'un 37. maddesi. [8, 7]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/32475. [1]\n\n### Karar Tarihi\n21/4/2026. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c3",
+  "c8",
+  "c6",
+  "c4",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

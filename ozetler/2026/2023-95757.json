@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/95757",
+ "karar_dosyasi": "kararlar/2026/2023-95757.md",
+ "kaynak_sha256": "6365b99865677258c145db038a81b04301ece7cf92e7629b7c1c4fffdc68b2c0",
+ "karar_tarihi": "2026-09-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Haksız fiilden kaynaklanan tazminat davalarında ihtiyati haciz kararı verilmesi ve bu ihtiyati haczin uzun süredir devam etmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiası. [1]\n* Yargılamanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddiası. [1]\n* Kesinleşmiş bir ceza mahkûmiyeti olmamasına rağmen tazminata konu fiillerden sorumlu tutulma nedeniyle masumiyet karinesinin ihlal edildiği iddiası. [3]\n\n**Sonuç**\n* Başvuruların birleştirilmesine,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* 2023/103979 numaralı bireysel başvuru yönünden makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın, başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edilmediğine,\n* Adli yardım talebi kabul edilen başvurucuların yargılama giderlerini ödemekten tamamen muaf tutulmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Türkiye Cumhuriyeti Anayasası'nın 5. maddesi ve 35. maddesi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası.\n* 2004 sayılı İcra ve İflas Kanunu'nun 259. maddesi.\n* 9/1/2013 tarihli ve 6384 sayılı Kanun'un 5/A maddesi ve geçici 3. maddesi. [6, 2, 7, 3, 10]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2023/95757 (2023/97331, 2023/98687, 2023/99809, 2023/103979 ve 2023/105646 numaralı bireysel başvurular bu dosya ile birleştirilmiştir). [1]\n\n**Karar Tarihi**\n* 3/9/2026. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c24",
+  "c17",
+  "c2",
+  "c5",
+  "c20",
+  "c19",
+  "c11",
+  "c22",
+  "c23"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

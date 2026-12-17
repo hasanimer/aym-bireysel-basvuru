@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/94194",
+ "karar_dosyasi": "kararlar/2026/2023-94194.md",
+ "kaynak_sha256": "69ea914796dd4d7a9da43129a00e9d0616fffea831c8d5a6c5a1e4b5a3e3f3c2",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucu sendikanın üye sayısının yanlış tespit edilmesi sonucu yetkili sendika olamaması nedeniyle sendika hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu, 4688 sayılı Kanun'un 14. maddesinde düzenlenen \"çalışılan işyeri\" kavramının çalışanın kadrosunun ve buna bağlı olarak özlük haklarının düzenlendiği yer olarak anlaşılması gerektiğini, Yargıtayın \"fiilen çalışılan yer\" yönündeki yorumunun hukuka aykırı olduğunu ileri sürmüştür. [2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde oybirliğiyle şu hüküm kurulmuştur:\n* Sendika hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 51. maddesinde güvence altına alınan sendika hakkının **ihlal edilmediğine**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [8]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan anayasal ve yasal düzenlemeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 11. maddesi, 13. maddesi, 51. maddesi ve 138. maddesi. [7, 5, 8]\n* **Kanun Maddeleri:** 4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 3. maddesi, 5. maddesi, 14. maddesi, 28 ila 32. maddeleri ve 30. maddesi. [6, 10, 2, 4]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **İkinci Bölüm** tarafından verilmiştir. [1]\n\n### Başvuru No\nBaşvuru numarası **2023/94194**'tür. [1]\n\n### Karar Tarihi\nKarar tarihi **21/7/2026**'dır. [1, 2, 8]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c10",
+  "c4",
+  "c8",
+  "c2",
+  "c11",
+  "c12",
+  "c9",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

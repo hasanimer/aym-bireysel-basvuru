@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/64455",
+ "karar_dosyasi": "kararlar/2026/2021-64455.md",
+ "kaynak_sha256": "ae80e84fa5bc71de204abe2144e7f87f1cb29ae199e2dd033c4671e4a0aa2748",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Başvuru No**\n* 2021/64455. [1]\n\n**Karar Tarihi**\n* 7/1/2026. [1, 7]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Uyuşmazlık Konusu**\n* Başvuru, tıbbi muayene sırasında kelepçenin çıkarılmaması sebebiyle mahkûmun tedaviye erişememesi ve bu olay hakkında etkili bir ceza soruşturması yürütülmemesi nedeniyle insan haysiyetiyle bağdaşmayan muamele yasağının ihlal edildiği iddiasına ilişkindir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 17. maddesi (insan haysiyetiyle bağdaşmayan muamele yasağı / kötü muamele yasağı). [6, 7, 8]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n**Sonuç**\n* Başvurucunun adli yardım talebinin **kabulüne** oybirliğiyle karar verilmiştir. [7]\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [7]\n* Anayasa'nın 17. maddesinde güvence altına alınan insan haysiyetiyle bağdaşmayan muamele yasağının maddi boyutunun **ihlal edildiğine** oy çokluğuyla karar verilmiştir. [7]\n* Anayasa'nın 17. maddesinde güvence altına alınan insan haysiyetiyle bağdaşmayan muamele yasağının usul boyutunun **ihlal edildiğine** oy çokluğuyla karar verilmiştir. [7]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden soruşturma yapılmak üzere Tekirdağ Cumhuriyet Başsavcılığına (İhbar Dosya No: 2021/904) **gönderilmesine** karar verilmiştir. [7]\n* Başvurucunun tazminat talebinin **reddine** karar verilmiştir. [7]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [7]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c7",
+  "c3",
+  "c10",
+  "c4",
+  "c8",
+  "c6",
+  "c9",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

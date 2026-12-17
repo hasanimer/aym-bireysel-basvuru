@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2024/50618",
+ "karar_dosyasi": "kararlar/2026/2024-50618.md",
+ "kaynak_sha256": "e9b62a2872ef5d830f273292dd87e6519bcaee60eff0e090d4ac5f6437200247",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık konusu\nBaşvuru; kamulaştırma bedelinin düşük belirlenmesi, bu bedelin enflasyon karşısında değer kaybına uğratılması ve yargılamanın uzun sürmesi nedenleriyle mülkiyet hakkı ile makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Başvurunun süre aşımı nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [1]\n* Yargılama giderlerinin başvurucular üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan maddeler\nSunulan karar metninde, başvurunun süre aşımı nedeniyle kabul edilemez bulunması gerekçelendirilirken atıfta bulunulan veya dayanılan herhangi bir Anayasa ya da kanun maddesine yer verilmemiştir. [1]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2024/50618. [1]\n\n### Karar tarihi\n10/2/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

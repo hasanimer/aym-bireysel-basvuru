@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2023/58135",
+ "karar_dosyasi": "kararlar/2026/2023-58135.md",
+ "kaynak_sha256": "ef7b8baf3b4b665ccd2d39cf00ae272ca7eaf7a2dc304e5c2c63f3374ab1690b",
+ "karar_tarihi": "2026-09-02",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu, başvurucunun sosyal medyada kullandığı ifadeler sebebiyle idarecilik (müdürlük) görevinden alınarak naklen öğretmen olarak atanmasının ifade özgürlüğünü ihlal ettiği iddiasına ilişkindir. [3, 5]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle alınan kararda:\n* İfade özgürlüğünün ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **ihlal edilmediğine**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [7]\n\n### Dayanılan Maddeler\n* Anayasa'nın 26. maddesi\n* 14/7/1965 tarihli ve 657 sayılı Devlet Memurları Kanunu'nun 7., 8. ve 125. maddeleri\n* 10/6/1949 tarihli ve 5442 sayılı İl İdaresi Kanunu’nun 8. maddesinin birinci fıkrasının (C) bendi [5, 7, 3, 4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/58135**. [1]\n\n### Karar Tarihi\n**2/9/2026**. [1, 7]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3",
+  "c5",
+  "c6",
+  "c8",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

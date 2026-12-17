@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2021/7792",
+ "karar_dosyasi": "kararlar/2026/2021-7792.md",
+ "kaynak_sha256": "72b741d64179b55803901728f4b3320a04641ca6d65c729da8b3dd2a93febf40",
+ "karar_tarihi": "2026-09-15",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Uyuşmazlık konusu**\n* Ceza infaz kurumunda hükümlü olarak bulunan başvurucunun, posta yolu ile göndermek istediği öykü ve karikatürlerden oluşan dokümanın (mektubun) bazı kısımlarının sakıncalı bulunarak gönderilmemesi nedeniyle ifade özgürlüğü ve haberleşme hürriyetinin ihlal edildiği iddiasıdır. [1, 3, 5]\n\n**Sonuç**\n* İfade özgürlüğünün ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle,\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **İHLAL EDİLMEDİĞİNE** Kenan YAŞAR'ın karşıoyu ve oy çokluğuyla,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** karar verilmiştir. [3]\n\n**Dayanılan maddeler**\n* Anayasa'nın 13. maddesi\n* Anayasa'nın 26. maddesi\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 68. maddesi [5, 2, 3, 6]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm [1]\n\n**Başvuru no**\n* 2021/7792 [1]\n\n**Karar tarihi**\n* 15/9/2026 [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c5",
+  "c3",
+  "c2",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

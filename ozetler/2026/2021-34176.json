@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/34176",
+ "karar_dosyasi": "kararlar/2026/2021-34176.md",
+ "kaynak_sha256": "065eeef558f1adbbe88445696e6003c545d11b31b938e27ed4dc4bebc8c7b366",
+ "karar_tarihi": "2026-02-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan bilgiler aşağıdadır:\n\n### Uyuşmazlık Konusu\nHükümlü olan başvurucunun göndermek istediği ve kendisine gönderilen mektupların Ulusal Yargı Ağı Bilişim Sistemi'ne (UYAP) kaydedilmesi uygulamasıdır. [1] Başvurucu, bu uygulamanın mevzuata aykırı olduğunu belirterek kaldırılmasını ve kaydedilenlerin silinmesini talep etmiş; bu durumun özel hayata saygı hakkı ve haberleşme hürriyetini ihlal ettiğini ileri sürmüştür. [1, 3]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [2, 3]\n* Özel hayata saygı hakkı ile haberleşme hürriyetinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** karar verilmiştir. [2]\n* Anayasa'nın 20. ve 22. maddelerinde güvence altına alınan özel hayata saygı hakkı ile haberleşme hürriyetinin **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2, 3]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere Elâzığ İnfaz Hâkimliğine (E.2021/1010, K.2021/2047) **gönderilmesine** karar verilmiştir. [2, 3]\n* Başvurucunun tazminat talebinin **reddine** karar verilmiştir. [2, 3]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 20., 22., 148. ve 153. maddeleri. [2, 3]\n* **Kanun Maddeleri:** \n  * 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 68. maddesi.\n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 7328 sayılı Kanun. [1, 3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/34176. [1]\n\n### Karar Tarihi\n18/2/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

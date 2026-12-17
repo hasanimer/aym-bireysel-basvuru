@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2024/19895",
+ "karar_dosyasi": "kararlar/2026/2024-19895.md",
+ "kaynak_sha256": "62431ee50ceb1b776ce29639728f810d6385dbc3b550c0c282d723852895135c",
+ "karar_tarihi": "2026-01-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; başvurucu hakkında uygulanan konutu terk etmeme şeklindeki adli kontrol tedbirinin hukuka aykırı olması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu ayrıca bu tedbir nedeniyle adil yargılanma hakkının, özel hayata ve aile hayatına saygı hakkının, mülkiyet hakkının ve çalışma hürriyetinin de ihlal edildiğini ileri sürmüştür. [3]\n\n### Sonuç\n* Konutu terk etmeme şeklindeki adli kontrol tedbirinin hukuka aykırı olması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 19. maddesinin üçüncü fıkrasında güvence altına alınan kişi hürriyeti ve güvenliği hakkının **İHLAL EDİLDİĞİNE** oybirliğiyle karar verilmiştir. [2]\n* Diğer ihlal iddialarının (özel hayata ve aile hayatına saygı hakkı, mülkiyet hakkı ve çalışma hürriyeti) **İNCELENMESİNE GEREK OLMADIĞINA** karar verilmiştir. [2]\n* Başvurucuya net **125.000 TL manevi tazminat ÖDENMESİNE**, maddi tazminat talebi dâhil diğer tazminat taleplerinin reddine karar verilmiştir. [2]\n* Toplam **43.518,70 TL yargılama giderinin** başvurucuya ödenmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 19. maddesinin üçüncü fıkrası.\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun (CMK) 109. maddesi (özellikle 109/1, 109/3 ve 109/3-j maddeleri). [2, 3, 1]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2024/19895**. [1]\n\n### Karar Tarihi\n**6/1/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

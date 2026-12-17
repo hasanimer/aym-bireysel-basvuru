@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2024/26189",
+ "karar_dosyasi": "kararlar/2026/2024-26189.md",
+ "kaynak_sha256": "afe5c4504c1131e3e2de39ffea25044a6fb810aa04045754471970033b5bc8aa",
+ "karar_tarihi": "2026-03-03",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvuru; başvurucu hakkında sınır dışı etme kararı verilmesi nedeniyle kötü muamele yasağının, bu karara karşı açılan davanın haksız gerekçelerle reddedilmesi nedeniyle de adil yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1] Başvurucu ayrıca, ülkesinde Taliban öncesinde askerlik yapması sebebiyle ülkesine gönderilmesi halinde öldürülme riski olduğunu ve kötü muameleye maruz kalacağını belirterek yaşam hakkının da ihlal edildiğini ileri sürmüştür. [2]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [2]\n* Başvurunun feragat nedeniyle **düşmesine** karar verilmiştir. [2]\n* Sınır dışı etme işlemine ilişkin verilen tedbir kararının **sonlandırılmasına** karar verilmiştir. [2]\n* Başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar verilmiştir. [2]\n* Karar **oybirliğiyle** alınmıştır. [2]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan kanun, anayasa ve içtüzük maddeleri şunlardır:\n* **Anayasa** (Genel atıf yapılmıştır).\n* **6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu:** 52. madde, 54. maddenin (1) numaralı fıkrasının (g) bendi ve 57. madde.\n* **6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun:** 50. maddesinin (5) numaralı fıkrası. [2, 1]\n* **Anayasa Mahkemesi İçtüzüğü:** 73. madde ve 80. maddenin (1) ve (2) numaralı fıkraları.\n* **6100 sayılı Hukuk Muhakemeleri Kanunu:** 339. maddesinin (2) numaralı fıkrası. [1, 2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2024/26189. [1]\n\n### Karar Tarihi\n3/3/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

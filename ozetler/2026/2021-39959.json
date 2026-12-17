@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/39959",
+ "karar_dosyasi": "kararlar/2026/2021-39959.md",
+ "kaynak_sha256": "c0fe4596957333ddcccd99779e49500d81a8088cfc59c472f4cf463ea7aa8711",
+ "karar_tarihi": "2026-03-12",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvuru, ceza infaz kurumunda kalabalık odada tutulma ve tutulmanın diğer koşulları (hijyen, gürültü, oksijensizlik, sosyal ve kültürel faaliyetlerden yararlandırılmama) nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [2, 4]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oy birliğiyle aşağıdaki hüküm kurulmuştur:\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Başvurucunun 3 m²den daha az kişisel yaşam alanına sahip olduğu dönem yönünden Anayasa'nın 17. maddesinin üçüncü fıkrasında güvence altına alınan kötü muamele yasağının **ihlal edildiğine**,\n* Başvurucunun 3 m² ile 4 m² arasında kişisel yaşam alanına sahip olduğu dönem yönünden Anayasa'nın 17. maddesinin üçüncü fıkrasında güvence altına alınan kötü muamele yasağının **ihlal edilmediğine**,\n* Başvurucuya net 300.000 TL manevi tazminat **ödenmesine**, tazminata ilişkin diğer taleplerin **reddine** karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* Anayasa'nın 15. maddesi\n* Anayasa'nın 17. maddesi (özellikle birinci ve üçüncü fıkraları) [4, 3, 5, 9, 10]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/39959. [1]\n\n### Karar Tarihi\n12/3/2026. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c8",
+  "c5",
+  "c10",
+  "c4",
+  "c6",
+  "c3",
+  "c7",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

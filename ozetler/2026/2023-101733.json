@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2023/101733",
+ "karar_dosyasi": "kararlar/2026/2023-101733.md",
+ "kaynak_sha256": "a52e245c6be1f620da4bea5a37a09d2249afd2a95fe90038a9029cf7629a426e",
+ "karar_tarihi": "2026-09-15",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Başvurunun Konusu ve İhlal İddiaları\nBaşvuru; 6284 sayılı Kanun uyarınca verilen tedbir kararına yönelik esaslı iddiaların itiraz merci tarafından karşılanmaması nedeniyle **gerekçeli karar hakkının**, ayrıca itiraz merci kararının içeriğinde başvurucudan \"şüpheli\" olarak bahsedilmesi nedeniyle de **masumiyet karinesinin** ihlal edildiği iddialarına ilişkindir. [3, 7]\n\n### Sonuç (Hüküm ve Sonuç)\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Masumiyet karinesinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **İHLAL EDİLDİĞİNE**,\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** ilgili mahkemeye gönderilmesine,\n* Başvurucunun tazminat talebinin **REDDİNE**,\n* Belirlenen yargılama giderlerinin başvurucuya ödenmesine oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 36. Maddesi** (Adil yargılanma hakkı kapsamındaki gerekçeli karar hakkı). [4, 6]\n* **Anayasa'nın 148. ve 153. Maddeleri**.\n* **6216 sayılı Kanun'un 50. ve 66. [4] Maddeleri**.\n* **6284 sayılı Kanun** (Özellikle 2., 4., 5. ve 8. maddeleri). [4, 3, 6]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1, 2]\n\n### Başvuru No\n2023/101733. [1]\n\n### Karar Tarihi\n15/9/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c7",
+  "c4",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

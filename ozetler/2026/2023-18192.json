@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/18192",
+ "karar_dosyasi": "kararlar/2026/2023-18192.md",
+ "kaynak_sha256": "fe44286a5cd30f97a1937ef5ea3519da1da1554b4452d11ee3d425146b92529a",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvurunun Konusu\nBaşvuru; beyanları belirleyici ölçüde hükme esas alınan tanıkların başvurucu tarafından sorgulanmasına imkân verilmemesi nedeniyle tanık sorgulama hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n### İhlal İddiaları\n*   Adil yargılanma hakkı kapsamındaki tanık sorgulama hakkının ihlal edildiği iddiası. [3, 8, 9]\n*   Başvurucu ayrıca adil yargılanma hakkı kapsamındaki tanık dinletme ve sorgulama hakkı, gerekçeli karar hakkı, hakkaniyete uygun yargılanma hakkı ile silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğini ileri sürmüştür. [7]\n\n### Hüküm ve Sonuç\n*   Tanık sorgulama hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle karar verilmiştir. [3]\n*   Anayasa'nın 36. mülkünde güvence altına alınan adil yargılanma hakkı kapsamındaki tanık sorgulama hakkının **İHLAL EDİLDİĞİNE** Ömer ÇINAR'ın karşıoyu ve oy çokluğuyla karar verilmiştir. [3]\n*   Diğer ihlal iddialarının **İNCELENMESİNE GEREK OLMADIĞINA** oybirliğiyle karar verilmiştir. [3]\n*   Kararın bir örneğinin, tanık sorgulama hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 24. Ağır Ceza Mahkemesine (E.2017/115, K.2019/306) **GÖNDERİLMESİNE** karar verilmiştir. [3]\n*   Başvurucunun tazminat talebinin **REDDİNE** karar verilmiştir. [3]\n*   Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** 7/1/2026 tarihinde karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n*   **Anayasa Maddeleri:** Anayasa'nın 36. maddesi, Anayasa'nın 148. ve 153. maddeleri. [3, 8]\n*   **Kanun Maddeleri:** 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [8]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi İkinci Bölüm. [1]\n\n### Başvuru No\n2023/18192. [1]\n\n### Karar Tarihi\n7/1/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c10",
+  "c11",
+  "c12",
+  "c4",
+  "c5",
+  "c9",
+  "c6",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

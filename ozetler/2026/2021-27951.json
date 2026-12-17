@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/27951",
+ "karar_dosyasi": "kararlar/2026/2021-27951.md",
+ "kaynak_sha256": "e15d56dcee4e65d1ae29586a5d234e02eefc2e8823fc316d023fde2f8526f829",
+ "karar_tarihi": "2026-09-24",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Sunulan karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; düzeltme beyannamesiyle istenen katma değer vergisi iadesi talebinin süresinde olmadığı gerekçesiyle reddedilmesi nedeniyle mülkiyet hakkının, yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edilmediğine**,\n* Yargılama giderlerinin başvurucular üzerinde **bırakılmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [10]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13. maddesi,\n* Anayasa'nın 35. maddesi,\n* Anayasa'nın 73. maddesi,\n* 3065 sayılı Katma Değer Vergisi Kanunu'nun 29. maddesi,\n* 213 sayılı Vergi Usul Kanunu'nun 114. maddesi,\n* 6384 sayılı Kanun'un 5/A maddesi ve geçici 3. maddesi. [8, 6, 3, 5, 9, 2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/27951. [1]\n\n### Karar Tarihi\n24/9/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c10",
+  "c13",
+  "c6",
+  "c14",
+  "c11",
+  "c16",
+  "c12",
+  "c15",
+  "c17"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

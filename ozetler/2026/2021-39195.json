@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2021/39195",
+ "karar_dosyasi": "kararlar/2026/2021-39195.md",
+ "kaynak_sha256": "fede84c46fc3ea19ab842feacc049301ccf99d18c31ef476631c95f9fb8438cf",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvuru; ceza infaz kurumunda bulunan başvuruculara verilen disiplin cezasına ilişkin infaz hâkimliğince yapılan inceleme sırasında duruşmada hazır bulunma talebinde bulunulmasına rağmen yalnızca ses ve görüntü aktarımı yoluyla duruşmaya katılma imkânı verilmesi nedeniyle duruşmada hazır bulunma hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n### Sonuç\n* Başvurucuların adli yardım taleplerinin **KABULÜNE**,\n* Duruşmada hazır bulunma hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki duruşmada hazır bulunma hakkının **İHLAL EDİLMEDİĞİNE**,\n* Adli yardım talebi kabul edilen başvurucuların yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası.\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 42. maddesinin (2) numaralı fıkrasının (e) bendi. [4, 5, 2]\n* Ceza Muhakemesi Kanunu'nun (CMK) 196/4 maddesi. [2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n2021/39195. [1]\n\n### Karar Tarihi\n17/6/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c6",
+  "c5",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

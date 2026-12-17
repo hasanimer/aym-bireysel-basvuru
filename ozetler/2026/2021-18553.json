@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2021/18553",
+ "karar_dosyasi": "kararlar/2026/2021-18553.md",
+ "kaynak_sha256": "e7a6f695f658b0944b83e909a31b4ab476d749c723ec9f297e51c59deb9dc12d",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak başvurunun detayları aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, başvurucu hakkında yürütülen bir soruşturma kapsamında evinde yapılan arama sırasında elde edilen belgelerin/fotoğrafların, bilgisi ve rızası olmaksızın basına ve sosyal medyaya sızdırılmasına (soruşturma dosyasındaki bilgilerin ele geçirilmesine) yönelik şikâyet hakkında etkili bir ceza soruşturması yürütülmemesidir. [2, 4, 6] Başvurucu, bu durumun soruşturmanın gizliliğini ihlal ettiğini, kendisinin basında hedef gösterilmesine yol açtığını ve lekelenmeme hakkı ile özel hayata saygı hakkını ihlal ettiğini ileri sürmüştür. [2, 4, 5]\n\n### Sonuç\n* Başvurucunun özel hayata saygı hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3, 5]\n* Anayasa'nın 20. maddesinde güvence altına alınan **özel hayata saygı hakkının ihlal edildiğine** oybirliğiyle karar verilmiştir. [3, 6]\n* Kararın bir örneğinin, özel hayata saygı hakkına yönelik ihlalin sonuçlarının ortadan kaldırılması amacıyla **yeniden soruşturma yapılmak üzere Siirt Cumhuriyet Başsavcılığına** (Sor. No: 2020/2275) gönderilmesine karar verilmiştir. [3]\n* Başvurucunun tazminat talebinin **reddine** karar verilmiştir. [3]\n* Toplam 40.487,60 TL yargılama giderinin (487,60 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya ödenmesine ve gecikme halinde yasal faiz uygulanmasına karar verilmiştir. [3]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 20. maddesi, 148. maddesi ve 153. maddesi. [3, 5]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/18553**. [1]\n\n### Karar Tarihi\n**6/5/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c7",
+  "c2",
+  "c4",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

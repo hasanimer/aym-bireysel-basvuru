@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2021/12083",
+ "karar_dosyasi": "kararlar/2026/2021-12083.md",
+ "kaynak_sha256": "1e80789bcd0b169ef01d1b7065ef494b297dcfab5b5136ee221df32e3768a71b",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru, denetim süresi sonunda sanıklar hakkındaki hüküm ortadan kaldırılarak kamu davasının düşürülmesine karar verildiği hâlde, suçta kullanıldığı belirtilen çekici ve römork üzerindeki müsadere kararının kaldırılmaması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n### Sonuç\n* Başvurunun, ihlalin ve sonuçlarının ortadan kaldırılmış olması nedeniyle **DÜŞMESİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 48. maddesinin (5) numaralı fıkrası. [4]\n* Anayasa Mahkemesi İçtüzüğü'nün 80. maddesinin (1) numaralı fıkrasının (c) bendi ve (2) numaralı fıkrası.\n* 21/3/2007 tarihli ve 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 13. maddesi.\n* 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanunu'nun 54. maddesi.\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi. [4, 2]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/12083. [1]\n\n### Karar Tarihi\n17/6/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/41572",
+ "karar_dosyasi": "kararlar/2026/2021-41572.md",
+ "kaynak_sha256": "2612b07612ed459825d938af95eb484922f1605744b481b38d6d183b28e64747",
+ "karar_tarihi": "2026-02-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru, mahkûmiyet kararı veren hâkimin bu karara yönelik itirazı incelemeye yetkili olan yüksek görevli mahkemenin heyetinde de görev alması nedeniyle tarafsız mahkemede yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvuruda ayrıca adil yargılanma hakkının farklı güvencelerinin ihlal edildiği ve hukuka aykırı müsadere kararı verilmesine bağlı olarak mülkiyet hakkının ihlal edildiği iddiaları da yer almaktadır. [1, 2]\n\n**Sonuç**\n* Tarafsız mahkemede yargılanma hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki tarafsız mahkemede yargılanma hakkının **ihlal edildiğine**,\n* Diğer ihlal iddialarının kabul edilemez olduğuna ve adil yargılanma hakkına ilişkin diğer ihlal iddialarının incelenmesine gerek olmadığına,\n* Kararın bir örneğinin, tarafsız mahkemede yargılanma hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılması amacıyla Oltu Ağır Ceza Mahkemesine iletilmek üzere Oltu Asliye Ceza Mahkemesine **gönderilmesine**,\n* Başvurucunun tazminat taleplerinin **reddine**,\n* Toplam 40.487,60 TL yargılama giderinin başvurucuya **ödenmesine** oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* **Anayasa Maddeleri:** Anayasa'nın 36., 138., 139., 140., 148. ve 153. maddeleri. [2, 4, 6]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri; 5271 sayılı Ceza Muhakemesi Kanunu'ki 23., 250. ve 268. maddeler; 6136 sayılı Kanun'un 13. maddesi. [2, 4, 10, 8]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/41572. [1]\n\n**Karar Tarihi**\n* 11/2/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c12",
+  "c7",
+  "c8",
+  "c10",
+  "c11",
+  "c6",
+  "c2",
+  "c9",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

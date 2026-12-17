@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2022/23363",
+ "karar_dosyasi": "kararlar/2026/2022-23363.md",
+ "kaynak_sha256": "289481b28af86dddfed40ac8c1ddb7260c96bfa20f6a64fd7a6af6e6a5437ec4",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu, bir yer altı maden ocağında meydana gelen faciada yakınlarını kaybeden başvurucuların açtığı manevi tazminat davasında, yargılamanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddiasıdır. [1]\n\n### Sonuç\n* Başvurucuların adli yardım talebinin kabulüne karar verilmiştir. [1, 2]\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın, başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [1, 2]\n* Adli yardım talebi kabul edilen başvurucuların, yargılama giderlerini ödemekten tamamen muaf tutulmasına oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 9/1/2013 tarihli ve 6384 sayılı Avrupa İnsan Hakları Mahkemesine Yapılmış Bazı Başvuruların Tazminat Ödenmek Suretiyle Çözümüne Dair Kanun'un geçici 2. maddesi, geçici 3. maddesi ve eklenen 5/A maddesi.\n* 28/3/2023 tarihli ve 7445 sayılı Kanun'un 40. maddesi.\n* 2/3/2024 tarihli ve 7499 sayılı Kanun.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [1, 2]\n\n*(Not: Metinde Anayasa'nın belirli bir maddesine doğrudan atıf yapılmamış, yalnızca \"Anayasa Mahkemesi\" ve \"bireysel başvurunun ikincil niteliği\" ifadelerine yer verilmiştir). [1]*\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/23363. [1]\n\n### Karar Tarihi\n10/2/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

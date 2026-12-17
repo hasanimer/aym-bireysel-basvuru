@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/97007",
+ "karar_dosyasi": "kararlar/2026/2023-97007.md",
+ "kaynak_sha256": "14d59eadcf1faec316d7b469473319055308fc3cd3f42b0956bc1309997bf22e",
+ "karar_tarihi": "2026-10-07",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru, devletin millî güvenliğine karşı faaliyette bulunduğuna karar verilen Fetullahçı Terör Örgütü ve/veya Paralel Devlet Yapılanması (FETÖ/PDY) ile irtibatlı ve iltisaklı olduğu değerlendirilen başvurucunun, olağanüstü hâl kanun hükmünde kararnamesinin eki listede ismine yer verilmek suretiyle kamu görevinden çıkarılması nedeniyle özel hayata saygı hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Özel hayata saygı hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle karar verilmiştir. [3]\n* Anayasa’nın 15. maddesiyle birlikte değerlendirildiğinde, Anayasa'nın 20. maddesinde güvence altına alınan özel hayata saygı hakkının **İHLAL EDİLMEDİĞİNE** oybirliğiyle karar verilmiştir. [3]\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [3]\n* Kararın bir örneğinin bilgi için Ankara 21. İdare Mahkemesine, Ankara Bölge İdare Mahkemesi 13. İdari Dava Dairesine, Danıştay Beşinci Dairesine ve Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 15. maddesi. [3, 5]\n* Anayasa'nın 20. maddesi. [3]\n* Anayasa'nın 129. maddesinin birinci fıkrası. [6]\n\n**Bölüm/Genel Kurul**\nAnayasa Mahkemesi **Birinci Bölüm**. [2]\n\n**Başvuru No**\n2023/97007. [2]\n\n**Karar Tarihi**\n7/10/2026. [2, 3]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c27",
+  "c14",
+  "c15",
+  "c17",
+  "c25",
+  "c16",
+  "c19",
+  "c21"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

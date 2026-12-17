@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/106789",
+ "karar_dosyasi": "kararlar/2026/2022-106789.md",
+ "kaynak_sha256": "65e5adef423255f616a760d69184ac7d86c76309ac1cb50f6fa89d52d3b5aed6",
+ "karar_tarihi": "2026-07-01",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; ceza infaz kurumunda bulunan başvurucuya slogan atma eylemi nedeniyle disiplin cezası (1 ay süreyle haberleşme ve iletişim araçlarından yoksun bırakma veya kısıtlama) verilmesinin, başvurucunun ifade özgürlüğünü ihlal ettiği iddiasına ilişkindir. [3, 4, 6] Başvurucu olay günü slogan atma eylemine katılmadığını ve bu durumun idare ile yargı makamlarınca ilgili ve yeterli bir gerekçeyle ortaya konulamadığını ileri sürmektedir. [3, 5]\n\n### Sonuç\n* Başvurucunun ifade özgürlüğünün ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Başvurucunun tahliye edilmiş olması sebebiyle yeniden yargılama yapılmasında hukuki yarar ve zorunluluk bulunmadığına karar verilmiştir. [5]\n* Başvurucuya net **20.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine karar verilmiştir. [2]\n* 664,10 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam **40.664,10 TL yargılama giderinin başvurucuya ödenmesine** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 26. maddesi** (İfade özgürlüğü güvencesi ve sınırlandırılması kapsamında).\n* **5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 37. maddesi**.\n* **5275 sayılı Kanun'un 42. maddesinin (2) numaralı fıkrasının (e) bendi**. [2, 5, 7, 6]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/106789**. [1]\n\n### Karar Tarihi\n**1/7/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c2",
+  "c4",
+  "c6",
+  "c3",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

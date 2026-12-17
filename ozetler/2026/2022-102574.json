@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/102574",
+ "karar_dosyasi": "kararlar/2026/2022-102574.md",
+ "kaynak_sha256": "c9c65ec824c5ca81617cf8bfc6ef043509a0db4a6c88b6062c2da68d5fd26592",
+ "karar_tarihi": "2026-02-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru, alacağın tahsili amacıyla borçlu aleyhine başlatılan icra takibi sırasında tahsil edilen alacağın enflasyon karşısında değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Başvuruların birleştirilmesine,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddia yönünden başvurunun düşmesine,\n* Yargılama giderlerinin başvurucular üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [4]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13. ve 35. maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 48. maddesinin (5) numaralı fıkrası,\n* Anayasa Mahkemesi İçtüzüğü'nin 80. maddesinin (1) numaralı fıkrasının (c) bendi ve (2) numaralı fıkrası,\n* 2/7/1964 tarihli ve 492 sayılı Harçlar Kanunu'nun 36. maddesinin birinci fıkrası. [2, 3, 4]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2022/102574 (2022/102577 numaralı başvuru ile birleştirilmiştir). [1, 2]\n\n**Karar Tarihi**\n* 17/2/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

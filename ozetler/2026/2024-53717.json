@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2024/53717",
+ "karar_dosyasi": "kararlar/2026/2024-53717.md",
+ "kaynak_sha256": "a6c29c6955793db12dc293de4ee8da2e490658454836facc9921febd97f22eb9",
+ "karar_tarihi": "2026-10-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru; ceza davasında bağlantılı suçlara ilişkin temyiz isteminde suçlardan biri yönünden kararın temyizinin mümkün olmadığı gerekçesiyle usulden ret kararı verilip diğer suç yönünden temyiz incelemesi yapılması, gerekçeli kararda çelişki oluşturduğu belirtilen hususlara ilişkin itirazların karşılanmaması nedenleriyle adil yargılanma hakkının ve farklı anayasal güvencelerin ihlal edildiği iddiasına ilişkindir. [2]\n\n**Sonuç**\n* Başvurunun başvuru hakkının kötüye kullanılması nedeniyle **REDDİNE**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [4]\n\n**Dayanılan Maddeler**\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 51. maddesi,\n* Anayasa Mahkemesi İçtüzüğü'nün 59. maddesinin (5) numaralı fıkrası ve 83. maddesi,\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası,\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 308/A maddesi. [3, 4, 5]\n\n**Bölüm/Genel Kurul**\nBirinci Bölüm. [1]\n\n**Başvuru No**\n2024/53717. [1]\n\n**Karar Tarihi**\n14/10/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c5",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

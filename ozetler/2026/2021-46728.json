@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2021/46728",
+ "karar_dosyasi": "kararlar/2026/2021-46728.md",
+ "kaynak_sha256": "a089157ca4ce71553f766fc66aaa978a90a34cc511307e0653a981c99f533397",
+ "karar_tarihi": "2026-02-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun annesi ve yasal temsilcisi tarafından, başvurucuya karşı babası tarafından gerçekleştirildiği iddia edilen cinsel istismar eylemleri hakkında yürütülen ceza soruşturmasının etkili şekilde yürütülmemesi ve bu kapsamda usulüne uygun ifade alınmaması, sosyal inceleme ile psikiyatrik sevk işlemlerinin gerçekleştirilmemesi gibi nedenlerle kötü muamele yasağının ihlal edildiği iddialarına ilişkindir. [2, 4, 5]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki hüküm kurulmuştur:\n* Kamuya açık belgelerde başvurucunun ve temsilcisinin kimliğinin gizli tutulması talebinin **kabulüne**,\n* Adli yardım talebinin **kabulüne**,\n* Kötü muamele yasağının usul boyutunun ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar verilmiştir. [7]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 5. maddesi, Anayasa'nın 15. maddesi ve Anayasa'nın 17. maddesi (özellikle üçüncü fıkrası). [4, 5, 7]\n* **Kanun Maddeleri:** 3/7/2005 tarihli ve 5395 sayılı Çocuk Koruma Kanunu ile 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [5, 7]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/46728**. [1]\n\n### Karar Tarihi\n**17/2/2026**. [1, 7]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c6",
+  "c5",
+  "c3",
+  "c8",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

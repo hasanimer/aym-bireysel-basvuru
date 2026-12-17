@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/26300",
+ "karar_dosyasi": "kararlar/2025/2020-26300.md",
+ "kaynak_sha256": "6526b7a1b6f536be7d342d8ac4b4edbe2c8a3ae86e0dfc18a6d79e724376a225",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan bilgiler aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; güvenlik güçleri ile terör örgütü mensupları arasında çıkan çatışma sırasında sivil bir vatandaşın yaralanması, yaralanan kişinin acil sağlık hizmetlerinin gereği gibi sağlanmaması nedeniyle ölmesi ve olaya ilişkin etkili bir soruşturma yürütülmemesi nedeniyle yaşam hakkının ihlal edildiği iddialarına ilişkindir. [1, 2]\n\n### Sonuç\n*   **Adli Yardım:** Başvurucuların adli yardım talebinin kabulüne karar verilmiştir. [2]\n*   **Güç Kullanımı Nedeniyle Yaşam Hakkı İhlali İddiası:** Kabul edilebilir olduğuna (Muhterem İnce'nin karşıoyu ve oyçokluğuyla) karar verilmiştir. [2]\n*   **Acil Sağlık Hizmetinin Geç Sağlanması Nedeniyle Yaşam Hakkı İhlali İddiası:** Başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna oybirliğiyle karar verilmiştir. [2, 4]\n*   **Yaşam Hakkının Usul Boyutu:** Anayasa’nın 17. maddesinde güvence altına alınan yaşam hakkının usul boyutunun ihlal edildiğine (Muhterem İnce'nin karşıoyu ve oyçokluğuyla) karar verilmiştir. [2]\n*   **İhlalin Giderilmesi:** Kararın bir örneğinin yaşam hakkının usul boyutunun ihlalinin sonuçlarının ortadan kaldırılması için Hozat Cumhuriyet Başsavcılığına (Sor. No: 2024/194) gönderilmesine karar verilmiştir. [2]\n*   **Tazminat ve Giderler:** Başvuruculara net 225.000 TL manevi tazminatın ve 40.000 TL vekâlet ücretinden oluşan yargılama giderinin müştereken ödenmesine; ödemelerin Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme halinde yasal faiz uygulanmasına karar verilmiştir. [2]\n*   **Bildirim:** Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n*   **Anayasa Maddeleri:** Anayasa'nın 5. maddesi (\"Devletin temel amaç ve görevleri\"), 13. maddesi (\"Temel hak ve hürriyetlerin sınırlanması\"), 17. maddesi (\"Kişinin dokunulmazlığı, maddi ve manevi varlığı\" / \"Yaşam hakkı\"), 56. maddesi (Sağlık hizmetleri ve çevre hakkı), 148. ve 153. maddeleri. [5, 2, 9, 4]\n*   **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2020/26300**. [1]\n\n### Karar Tarihi\n**24/12/2025**. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c22",
+  "c12",
+  "c21",
+  "c14",
+  "c23",
+  "c18",
+  "c13",
+  "c19",
+  "c20"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

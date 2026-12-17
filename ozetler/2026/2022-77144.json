@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/77144",
+ "karar_dosyasi": "kararlar/2026/2022-77144.md",
+ "kaynak_sha256": "4a8e8df85882e9fcdb61c5ca48e68faab1c3c61c8c323850f5f9c84c8bcca85e",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun güven ilişkisinin bozulduğu gerekçesiyle iş akdine son verilmesi nedeniyle özel hayata saygı hakkının ihlal edildiği iddiasına ilişkindir. [3]\n\n### Sonuç\n* Başvurucunun özel hayata saygı hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa’nın 20. maddesinde güvence altına alınan özel hayata saygı hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, özel hayata saygı hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Gaziantep Bölge Adliye Mahkemesi 14. Hukuk Dairesine iletilmesi için Diyarbakır 6. İş Mahkemesine **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n* Başvurucunun tazminat talebinin **reddine** oybirliğiyle karar verilmiştir. [2]\n* Toplam 40.664,10 TL yargılama giderinin (664,10 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya **ödenmesine** ve ödemede gecikme olması halinde yasal **faiz uygulanmasına** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 15. maddesi, Anayasa'nın 20. maddesi, Anayasa'nın 148. ve 153. maddeleri. [5, 6, 2]\n* **Kanun ve KHK Maddeleri:** 667 sayılı Olağanüstü Hal Kapsamında Alınan Tedbirlere İlişkin Kanun Hükmünde Kararname (667 sayılı KHK) ve 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [3, 8, 5]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/77144. [1]\n\n### Karar Tarihi\n17/6/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c2",
+  "c3",
+  "c7",
+  "c5",
+  "c4",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

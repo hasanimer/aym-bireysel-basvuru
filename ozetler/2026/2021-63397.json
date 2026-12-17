@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/63397",
+ "karar_dosyasi": "kararlar/2026/2021-63397.md",
+ "kaynak_sha256": "34ec848c856f6fe1d8436347bc21bb1ad125d38e9194e3f973e85a032904651d",
+ "karar_tarihi": "2026-06-30",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru, kalp rahatsızlığı olan kişinin askere alınıp yaşamının korunması için gerekli önlemlerin askerî yetkililerce alınmaması sonucu meydana gelen ölüm nedeniyle yaşam hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Yaşam hakkının ihlal edildiğine ilişkin iddianın KABUL EDİLEBİLİR OLDUĞUNA,\n* Anayasa'nın 17. maddesinde güvence altına alınan yaşam hakkının usul boyutunun İHLAL EDİLDİĞİNE,\n* Kararın bir örneğinin yaşam hakkının usul boyutunun ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Konya Bölge İdare Mahkemesi 4. [4] İdari Dava Dairesine iletilmek üzere Isparta İdare Mahkemesine GÖNDERİLMESİNE,\n* Başvurucuların tazminat talebinin REDDİNE,\n* Toplam 40.487,60 TL yargılama giderinin başvuruculara MÜŞTEREKEN ÖDENMESİNE,\n* Ödemede gecikme olması hâlinde yasal FAİZ UYGULANMASINA,\n* Kararın bir örneğinin Adalet Bakanlığına GÖNDERİLMESİNE oy birliğiyle karar verilmiştir. [4]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 17. maddesi.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 47., 50., 66. maddeleri ile geçici 21. maddesi. [2, 4, 9]\n* Anayasa Mahkemesi İçtüzüğü'nün 64. maddesi. [2]\n* Anayasa'nın 148. ve 153. maddeleri. [4]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/63397. [1]\n\n**Karar Tarihi**\n* 30/6/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c17",
+  "c2",
+  "c21",
+  "c9",
+  "c16",
+  "c20",
+  "c14",
+  "c11",
+  "c13"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

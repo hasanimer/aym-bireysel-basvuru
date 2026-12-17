@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2023/53415",
+ "karar_dosyasi": "kararlar/2026/2023-53415.md",
+ "kaynak_sha256": "f241c579522d007278edcd50f63a08e09d503110b16e0c25a12723a696988cde",
+ "karar_tarihi": "2026-03-11",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; başvurucunun tutuklama tedbirinin hukuki olmaması, soruşturma dosyasına erişiminin kısıtlanması ve sulh ceza hâkimliğinin bağımsız ve tarafsız olmaması nedenleriyle kişi hürriyeti ve güvenliği hakkının; ayrıca yasal faaliyetlerinin tutuklamaya konu edilmesi nedeniyle ifade ve örgütlenme özgürlüklerinin ihlal edildiği iddialarıdır. [3]\n\n### Sonuç\n* Soruşturma dosyasına erişimin kısıtlanması nedeniyle Anayasa’nın 19. maddesinin sekizinci fıkrası bağlamında kişi hürriyeti ve güvenliği hakkının **İHLAL EDİLDİĞİNE** oybirliğiyle karar verilmiştir. [5]\n* Tutuklamanın hukuki olmaması ile ifade ve örgütlenme özgürlüklerinin ihlal edildiğine ilişkin iddiaların başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** karar verilmiştir. [5]\n* Sulh Ceza Hâkimliğinin bağımsız ve tarafsız olmaması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** karar verilmiştir. [5]\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** karar verilmiştir. [5]\n* Başvurucuya net **40.000 TL manevi tazminat** ile **40.000 TL vekâlet ücretinden oluşan yargılama giderinin ödenmesine**, maddi tazminat dahil diğer taleplerin reddine karar verilmiştir. [5, 7]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 19. maddesinin sekizinci fıkrası. [5, 8]\n* **Kanun Maddeleri:** 5271 sayılı Ceza Muhakemesi Kanunu'nun 100. maddesi, 141. maddesi, 141. maddesinin (1) numaralı fıkrasının (a) bendi ve 153. maddesinin (2) ve (4) numaralı fıkraları. [4, 6, 7, 9]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/53415**. [1]\n\n### Karar Tarihi\n**11/3/2026**. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3",
+  "c9",
+  "c5",
+  "c8",
+  "c6",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

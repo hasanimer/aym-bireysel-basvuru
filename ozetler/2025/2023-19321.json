@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2023/19321",
+ "karar_dosyasi": "kararlar/2025/2023-19321.md",
+ "kaynak_sha256": "66e6beed41af0c21877a60108989fe04949991bff25e1c219f7446a3b56685b3",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru, kamulaştırma bedelinin değer kaybına uğratılması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nMülkiyet hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** ve yargılama giderlerinin başvurucular üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\nKarar metninde, başvurucuların iddialarını dayandırdığı veya mahkemenin değerlendirmesinde atıfta bulunulan somut bir Anayasa ya da kanun madde numarası (örneğin Anayasa Madde 35 veya 46 gibi) açıkça belirtilmemiştir. Yalnızca genel olarak \"mülkiyet hakkı\", \"Anayasa ve ilgili mevzuat hükümleri\" ve \"makul sürede yargılanma hakkı\" ifadelerine yer verilmiştir. [1, 2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/19321. [1]\n\n### Karar Tarihi\n23/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

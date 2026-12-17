@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/102023",
+ "karar_dosyasi": "kararlar/2026/2022-102023.md",
+ "kaynak_sha256": "98c34930be502708c0ad0772b23f7b2f4a6d865c4365086d42d8aff7954a6344",
+ "karar_tarihi": "2026-09-02",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvurucunun, Rize Polis Meslek Yüksekokulundan mezun olduktan sonra katıldığı sözlü sınavda başarısız sayılmasına ilişkin idari işlemin iptali talebiyle açtığı davanın reddedilmesi üzerine; karar sonucunu değiştirebilecek nitelikteki esaslı iddialarının karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasıdır. [1, 2, 7]\n\n**Sonuç**\nGerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** Selahaddin Menteş'in karşıoyu ve oyçokluğuyla karar verilmiş; yargılama giderleri başvurucu üzerinde bırakılmıştır. [2]\n\n**Dayanılan Maddeler**\n*   Türkiye Cumhuriyeti Anayasası'nın 36. maddesi.\n*   4/6/1937 tarihli ve 3201 sayılı Emniyet Teşkilatı Kanunu (6638 sayılı Kanun'un 23. maddesi ile eklenen ek 1. maddesi). [4, 10]\n*   Emniyet Genel Müdürlüğü Kadrolarına Polis Memuru ve Komiser Yardımcısı Rütbelerine Aday Memur Olarak Atanacaklarda Uygulanacak Sınav Yönetmeliği (Özellikle 8. maddesi). [7, 10]\n\n**Bölüm/Genel Kurul**\nAnayasa Mahkemesi Birinci Bölüm. [1]\n\n**Başvuru No**\n2022/102023. [1]\n\n**Karar Tarihi**\n2/9/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c9",
+  "c6",
+  "c7",
+  "c8",
+  "c3",
+  "c2",
+  "c11",
+  "c10",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

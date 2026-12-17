@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2020/33928",
+ "karar_dosyasi": "kararlar/2026/2020-33928.md",
+ "kaynak_sha256": "615b56adc96075d7fd7756c3c07470815d2539e9acc3fbb31da228103fe59200",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; somut suç şüphesi ve somut deliller bulunmadan, delilleri karartma ve kaçma şüphesi olmadığı hâlde başvurucu hakkında hukuka aykırı bir şekilde tutuklama kararı verilmesi ve bu nedenle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasıdır. [1, 2]\n\n### Sonuç\n* Kamuya açık belgelerde başvurucunun kimliğinin gizli tutulması talebinin **kabulüne** karar verilmiştir. [2]\n* Tutuklamanın hukuki olmaması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın, başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [2]\n* Adli yardım talebi kabul edilen başvurucunun, yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 141. maddesi (özellikle 141. maddesinin 1 numaralı fıkrasının a bendi).\n* 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası. [2]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2020/33928**. [1]\n\n### Karar Tarihi\n**22/7/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

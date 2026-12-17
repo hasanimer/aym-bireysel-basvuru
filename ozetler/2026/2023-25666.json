@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/25666",
+ "karar_dosyasi": "kararlar/2026/2023-25666.md",
+ "kaynak_sha256": "2c51bb9f3639a0e274a1ca813a99bcd494d0dc21f9a17d866356310f6e866caa",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru; terör örgütü üyeliği suçuyla ilgili olarak yapılan yargısal yorumların öngörülebilir olmaması ve suç oluşturmayan eylemlerin mahkûmiyete esas alınması nedeniyle suçta ve cezada kanunilik ilkesinin ihlal edildiği iddiasına ilişkindir. [1] Ayrıca başvuruda, kişi özgürlüğü ve güvenliği hakkı, kötü muamele yasağı, özel hayata saygı hakkı kapsamındaki kişisel verilerin korunmasını isteme hakkı, haberleşme hürriyeti, ayrımcılık yasağı, hakkaniyete uygun yargılanma hakkı ile gerekçeli karar hakkının ihlal edildiği iddiaları da yer almaktadır. [1, 3]\n\n**Sonuç**\n* Suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Anayasa'nın 38. maddesinde güvence altına alınan suçta ve cezada kanunilik ilkesinin **İHLAL EDİLMEDİĞİNE**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Türkiye Cumhuriyeti Anayasası'nın 38. maddesi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası.\n* 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanunu'nun 2. maddesi ve 314. maddesi. [3, 4, 5]\n\n**Bölüm/Genel Kurul**\nBirinci Bölüm. [1]\n\n**Başvuru No**\n2023/25666. [1]\n\n**Karar Tarihi**\n17/6/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c15",
+  "c8",
+  "c7",
+  "c13",
+  "c12",
+  "c11",
+  "c14",
+  "c10"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2021/44218",
+ "karar_dosyasi": "kararlar/2025/2021-44218.md",
+ "kaynak_sha256": "ecaa06e6213afbdd23a032d942a9d5755f309e580757b06fd12be57409f757b4",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucu hakkında İzmir Adliyesinde görev yaptığı döneme ilişkin başlatılan disiplin soruşturması kapsamında, kendisine zorunlu müdafi atanması talebiyle yaptığı başvurunun Hâkimler ve Savcılar Kurulu (HSK) Genel Sekreterliği tarafından reddedilmesi üzerine açılan iptal davasının, idare mahkemesince incelenmeksizin reddedilmesidir. [1] Başvurucu, bu işlemin esasının incelenmemesi nedeniyle adil yargılanma hakkının ihlal edildiğini ileri sürmüştür. [1, 2]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [3]\n* Başvurunun konu bakımından yetkisizlik nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [3]\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi ve 148. maddesinin üçüncü fıkrası.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 45. maddesinin (1) numaralı fıkrası.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası. [2, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/44218**. [1]\n\n### Karar Tarihi\n**24/12/2025**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

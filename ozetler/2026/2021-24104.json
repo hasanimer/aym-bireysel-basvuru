@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/24104",
+ "karar_dosyasi": "kararlar/2026/2021-24104.md",
+ "kaynak_sha256": "08d4ed31f73c77121e389dfe75c46f31acf41285e2f9988c76de194dec010c12",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru; arsa sahibi tarafından yüklenici aleyhine açılan sözleşmenin feshi davasında, yükleniciden temlik alınan kişisel hakka dayalı olarak ferî müdahil sıfatıyla yüklenici yanında davaya katılan başvurucunun, dayandığı sözleşmenin geriye etkili şekilde feshedilmesi nedeniyle adil yargılanma ve mülkiyet haklarının ihlal edildiği iddialarına ilişkindir. [2]\n\n**Sonuç**\nAnayasa Mahkemesi tarafından oybirliğiyle şu kararlar verilmiştir:\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Eksik harç tamamlanmadan karar verilmesi nedeniyle adil yargılanma hakkının ihlal edildiği iddiasının başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** karar verilmiştir. [9]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 148. maddesinin üçüncü ve dördüncü fıkraları\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 45. maddesinin (2) numaralı fıkrası [8, 3, 4]\n\n**Bölüm/Genel Kurul**\nBirinci Bölüm. [1]\n\n**Başvuru No**\n2021/24104. [1]\n\n**Karar Tarihi**\n6/5/2026. [1, 9]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c15",
+  "c11",
+  "c14",
+  "c12",
+  "c5",
+  "c13",
+  "c16",
+  "c10"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

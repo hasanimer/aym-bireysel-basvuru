@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2021/38147",
+ "karar_dosyasi": "kararlar/2026/2021-38147.md",
+ "kaynak_sha256": "756ba41d9dc61ba55a1df02e5ca1890e2206fd29e7e9f7872846789edd9cbdec",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; başvurucuların muvazaa iddiasına dayalı olarak açtıkları gece zammı ödemesi, ilave tediye alacağı, ücret farkı (fazla mesai, hafta sonu ve hafta içi, genel tatil dâhil), sendikal ikramiye ve sosyal yardım ücretlerine ilişkin işçilik alacakları davasının reddedilmesi nedeniyle hakkaniyete uygun yargılanma haklarının ihlal edildiği iddiasına ilişkindir. [2]\n\n### Sonuç\n* Başvuruların **birleştirilmesine**,\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucular üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 36. Maddesi** (Adil yargılanma hakkı kapsamında). [6]\n* **Anayasa'nın 148. Maddesi** (Bireysel başvuru sınırları kapsamında). [4]\n\n*(Not: Metinde başvurucuların iddiaları kapsamında 5393 sayılı Belediye Kanunu'nun 67. maddesi, 5216 sayılı Büyükşehir Belediyesi Kanunu'nun 26. maddesi ve 696 sayılı KHK'nın 83. maddesi geçmektedir.) [2, 5, 6]*\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/38147** (Ayrıca bu başvuru ile birleştirilen 2021/38154, 2021/38167, 2021/38294 ve 2021/39577 numaralı başvurular mevcuttur). [1, 6]\n\n### Karar Tarihi\n**7/1/2026**. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c7",
+  "c5",
+  "c3",
+  "c4",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

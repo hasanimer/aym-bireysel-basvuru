@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2020/4479",
+ "karar_dosyasi": "kararlar/2026/2020-4479.md",
+ "kaynak_sha256": "8a3c6bcadd8d9cc0b04e488eb80aa197c0139b13a1a31495d352ea08f1afe18f",
+ "karar_tarihi": "2026-02-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; başvurucunun meslekten çıkarma kararı verilmesi ile yeniden inceleme talebinin reddedilmesine ilişkin dönem arasındaki maaşının ödenmemesi nedeniyle mülkiyet hakkının ihlal edildiği iddiası ile yargılamanın uzun sürmesi nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oybirliğiyle aşağıdaki hüküm kurulmuştur:\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın konu bakımından yetkisizlik nedeniyle **kabul edilemez olduğuna**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna**,\n* Başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar verilmiştir. [2, 3]\n\n### Dayanılan Maddeler\nKarar metninde başvurucunun iddiaları ve mahkemenin değerlendirmeleri kapsamında dayandığı anayasal ve kanuni maddeler şunlardır:\n* **Anayasa'nın 35. Maddesi** (Mülkiyet hakkı kapsamında),\n* **667 sayılı KHK'nın 3. [3] Maddesinin (1) Numaralı Fıkrası**,\n* **6087 sayılı Hâkimler ve Savcılar Kurulu Kanunu'nun 33. [1, 3] Maddesi**,\n* **2802 sayılı Hâkimler ve Savcılar Kanunu**,\n* **6384 sayılı Kanun'un Geçici 2. [1, 3] Maddesi** (7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik uyarınca),\n* **6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. [2] Maddesinin (2) Numaralı Fıkrası**,\n* **685 sayılı KHK'nın 11. [2] Maddesi**. [3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2020/4479. [1]\n\n### Karar Tarihi\n17/2/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

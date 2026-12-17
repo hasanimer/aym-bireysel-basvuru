@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2024/10173",
+ "karar_dosyasi": "kararlar/2026/2024-10173.md",
+ "kaynak_sha256": "184777a17ca44bf45bd9f4f2430adc2898a64b8dc5eb085f9396d7fdbfd66efc",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; KHK ile kamu görevinden çıkarılan başvurucunun el konulan zatî demirbaş tabancasının rayiç bedelinin araştırılarak bu bedelin kendisine ödenmesi talebinin yargı makamlarınca değerlendirilmemesi ve bu doğrultudaki iddia ile itirazlarının cevapsız bırakılmasıdır. [3, 5] Başvuru, mülkiyet hakkıyla bağlantılı olarak etkili başvuru hakkının ihlal edildiği iddiasına ilişkindir. [3, 5]\n\n### Sonuç\n* Mülkiyet hakkıyla bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkı ile bağlantılı olarak Anayasa'nın 40. maddesinde düzenlenen etkili başvuru hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, mülkiyet hakkıyla bağlantılı etkili başvuru hakkının ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılması amacıyla** Ankara Bölge İdare Mahkemesi 10. İdari Dava Dairesine iletilmek üzere Ankara 4. İdare Mahkemesine gönderilmesine oybirliğiyle karar verilmiştir. [2]\n* Başvurucunun tazminat talebinin **reddine** oybirliğiyle karar verilmiştir. [2]\n* Toplam 43.518,70 TL yargılama giderinin başvurucuya **ödenmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi (Mülkiyet hakkı)\n* Anayasa'nın 40. maddesi (Etkili başvuru hakkı)\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun’un 50. ve 66. maddeleri [2, 4]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2024/10173. [1]\n\n### Karar Tarihi\n17/6/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

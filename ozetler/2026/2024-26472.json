@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2024/26472",
+ "karar_dosyasi": "kararlar/2026/2024-26472.md",
+ "kaynak_sha256": "7cb955d3ca0f121244cbd0fe8c4f76230c3a4efc02ad533390c9cac96a03427e",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvurunun konusu; ceza infaz kurumunda Akıllı Teknolojilerin Ceza İnfaz Kurumlarına Entegrasyonu Projesi (ACEP) kapsamında ses ve görüntü bilişim sistemi üzerinden yapılan telefon görüşmeleri ile görüntülerin dinlenmesi ve kaydedilmesi nedeniyle başvurucunun özel hayata ve aile hayatına saygı hakkı ile haberleşme hürriyetinin ihlal edildiği iddialarına ilişkindir. [1, 3]\n\n**Sonuç**\n* Özel hayata ve aile hayatına saygı hakkı ile haberleşme hürriyetinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 20. ve 22. maddelerinde güvence altına alınan özel hayata ve aile hayatına saygı hakkı ile haberleşme hürriyetinin **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere **Tarsus İnfaz Hâkimliğine** (E.2024/726, K.2024/1870) gönderilmesine karar verilmiştir. [2]\n* Başvurucuya net **50.000 TL manevi tazminat** ödenmesine, tazminata ilişkin diğer taleplerin reddine karar verilmiştir. [2]\n* **40.000 TL vekâlet ücretinden** oluşan yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [2]\n* Kararın bir örneğinin **Adalet Bakanlığına** gönderilmesine karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, \"Özel hayatın gizliliği\" başlıklı 20. maddesi ve \"Haberleşme hürriyeti\" başlıklı 22. maddesi. [4, 2, 7]\n* **Kanun ve Yönetmelik Maddeleri:** \n  * 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 66. maddesinin (1) numaralı fıkrası ve 68. maddesinin (1) numaralı fıkrası.\n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [6, 1, 5]\n  * Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik'in (İnfaz Yönetmeliği) \"Telefonla görüşme hakkı\" başlıklı 74. maddesinin (2) numaralı fıkrasının (g) bendi ile (3) numaralı fıkrası. [1, 6]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2024/26472. [1]\n\n**Karar Tarihi**\n* 5/5/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c9",
+  "c3",
+  "c5",
+  "c8",
+  "c2",
+  "c4",
+  "c6",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

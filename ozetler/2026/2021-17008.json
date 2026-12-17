@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/17008",
+ "karar_dosyasi": "kararlar/2026/2021-17008.md",
+ "kaynak_sha256": "5857fbbcea6ddfce0b9ecf70f6cf3e6be08b920dc8c5648aa8465b39364874d9",
+ "karar_tarihi": "2026-05-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; başvurucuya ait işyerinden on sekiz yaşını doldurmamış kişilere alkollü içecek satışı yapıldığı gerekçesiyle idari para cezası verilmesi ve bu süreçte başvurucunun sunduğu delillerin (kamera kayıtları, tanık dinletme talebi vb.) yargılama makamlarınca değerlendirilmemesi nedeniyle silahların eşitliği ilkesinin, savunma hakkının ve hukuk devleti ilkesinin ihlal edildiği iddialarına ilişkindir. [3, 4]\n\n### Sonuç\n* Silahların eşitliği ilkesinin ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki silahların eşitliği ilkesinin **İHLAL EDİLMEDİĞİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi.\n* 8/6/1942 tarihli ve 4250 sayılı İspirto ve İspirtolu İçkiler İnhisarı Kanunu'nun 6. maddesinin üçüncü fıkrası. [4, 5, 3]\n* Tütün Mamulleri ve Alkollü İçkilerin Satışına ve Sunumuna İlişkin Usul ve Esaslar Hakkında Yönetmelik'in 6. maddesinin (1) numaralı fıkrasının (f) bendi. [5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi İkinci Bölüm. [2]\n\n### Başvuru No\n2021/17008. [2]\n\n### Karar Tarihi\n18/5/2026. [2, 5]",
+ "kaynak_parcalar": [
+  "c3",
+  "c1",
+  "c2",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

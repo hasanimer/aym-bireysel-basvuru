@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2021/53040",
+ "karar_dosyasi": "kararlar/2026/2021-53040.md",
+ "kaynak_sha256": "087fadc49f9ea667612dcf27ce366cfa658ac1507ca55542222ec301b76be4e2",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; koronavirüs (COVID-19) salgınına yönelik tedbirler kapsamında ceza infaz kurumundaki açık görüşlerin kısıtlanması, kapalı görüşteki kişi sayısının sınırlandırılması ve ziyaret gününün öğrenim gören çocukla görüşmeyi sağlayacak şekilde belirlenmesi talebinin reddedilmesi nedeniyle aile hayatına saygı hakkının ihlal edildiği iddiasına ilişkindir. [1, 3]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **KABULÜNE**,\n* Aile hayatına saygı hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa’nın 20. maddesinde güvence altına alınan aile hayatına saygı hakkının **İHLAL EDİLDİĞİNE**,\n* Başvurucuya net **30.000 TL manevi tazminat ÖDENMESİNE**, maddi tazminat dahil diğer tazminat taleplerinin **REDDİNE**,\n* Kararın bir örneğinin bilgi için Osmaniye 1. [2] İnfaz Hâkimliğine, Osmaniye 1. Ağır Ceza Mahkemesine ve Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13. maddesi\n* Anayasa'nın 20. maddesi\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun (Özellikle 83. maddesi) [4, 2, 3, 1]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2021/53040**. [1]\n\n### Karar Tarihi\n**17/6/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2022/98096",
+ "karar_dosyasi": "kararlar/2026/2022-98096.md",
+ "kaynak_sha256": "e56e2f6a65704d5005db928df05c411675b458ceed986b5a7faa4f304b72de6f",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nBaşvuru, devletin millî güvenliğine karşı faaliyette bulunduğuna karar verilen Fetullahçı Terör Örgütü/Paralel Devlet Yapılanması (FETÖ/PDY) ile irtibatlı ve iltisaklı olduğu değerlendirilen başvurucunun, olağanüstü hal kanun hükmünde kararnamesi (677 sayılı KHK) ile kamu görevinden çıkarılması nedeniyle özel hayata saygı hakkının; kesinleşmiş bir ceza mahkemesi kararı olmadan meslekten çıkarılması nedeniyle de masumiyet karinesinin ihlal edildiği iddialarına ilişkindir. [2, 3]\n\n### Sonuç\nAnayasa Mahkemesi tarafından oy birliğiyle aşağıdaki hüküm kurulmuştur:\n* Başvurucunun özel hayata saygı hakkının ihlal edildiğine ilişkin iddiasının açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Başvurucunun masumiyet karinesinin ihlal edildiğine ilişkin iddiasının açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Adli yardım talebi kabul edilen başvurucunun, yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 15. maddesi (Olağanüstü hallerde temel hak ve özgürlüklerin kullanılmasının durdurulması ve sınırlandırılması),\n* Anayasa'nın 20. maddesi (Özel hayata saygı hakkı),\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [5, 3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/98096. [1]\n\n### Karar Tarihi\n5/5/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c9",
+  "c3",
+  "c5",
+  "c4",
+  "c7",
+  "c8",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

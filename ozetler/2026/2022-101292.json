@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/101292",
+ "karar_dosyasi": "kararlar/2026/2022-101292.md",
+ "kaynak_sha256": "a6defe792e74a239eb0aeef16b23125d98b7c4a69469286bf986989fa82d619a",
+ "karar_tarihi": "2026-09-02",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Belirtilen karar metnine dayanarak hazırlanan bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; ceza infaz kurumunda bulunan başvurucunun slogan atması ve kapıya vurması nedeniyle kendisine disiplin cezası (3 ay ziyaretçi kabulünden yoksun bırakma) verilmesinin ifade özgürlüğünü ihlal ettiği iddiası ile bu süreçteki yargılamalarda duruşmada hazır bulunma, savunma, silahların eşitliği ve çelişmeli yargılama ilkeleri gibi adil yargılanma hakkı güvencelerinin ihlal edildiği iddialarına ilişkindir. [2, 3, 4, 9]\n\n### Sonuç\n* **İfade özgürlüğünün ihlal edildiğine ilişkin iddianın** kabul edilebilir olduğuna, ancak Anayasa'nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **ihlal edilmediğine** oybirliğiyle karar verilmiştir. [2]\n* **Duruşmada hazır bulunma hakkının ihlal edildiğine ilişkin iddianın** açıkça dayanaktan yoksun olması nedeniyle kabul edilemez olduğuna oybirliğiyle karar verilmiştir. [2]\n* **Savunma hakkının ihlal edildiğine ilişkin iddianın** açıkça dayanaktan yoksun olması nedeniyle kabul edilemez olduğuna oybirliğiyle karar verilmiştir. [2]\n* **Silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddianın** anayasal ve kişisel önemden yoksun olması nedeniyle kabul edilemez olduğuna oybirliğiyle karar verilmiştir. [2]\n* Başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin **Adalet Bakanlığına gönderilmesine** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddesi:** Anayasa'nın 26. maddesi. [2, 7]\n* **Kanun Maddeleri:** \n  * 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası.\n  * 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 37. maddesi, 42. maddesinin (2) numaralı fıkrasının (e) bendi ve 48. maddesinin (2) numaralı fıkrası. [2, 3, 5, 8, 10]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2022/101292**. [1]\n\n### Karar Tarihi\n**2/9/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c10",
+  "c2",
+  "c8",
+  "c6",
+  "c4",
+  "c7",
+  "c3",
+  "c9",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

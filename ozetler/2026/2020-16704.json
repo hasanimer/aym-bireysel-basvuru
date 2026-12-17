@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/16704",
+ "karar_dosyasi": "kararlar/2026/2020-16704.md",
+ "kaynak_sha256": "dd4f452e983472ce8a2c6a49ccd387e08fcc5a3907ca4aa904e94b9ca40e9f16",
+ "karar_tarihi": "2026-09-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2020/16704. [1]\n\n### Karar Tarihi\n22/9/2026. [1, 2]\n\n### Uyuşmazlık Konusu\nBaşvuru; başvurucunun terör örgütüne üye olma suçundan kurulan mahkûmiyet hükmünde, karar sonucunu değiştirebilecek nitelikteki esaslı iddialarının (ByLock tespitine ve veri inceleme raporundaki kodlamaya ilişkin itirazlarının) derece mahkemelerince karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiası ile görevi ihmal suçu yönünden savunma hakkının kısıtlandığı ve yargılamanın adil olmadığı iddialarına ilişkindir. [2, 6, 8, 9]\n\n### Sonuç\n* **Terör örgütüne üye olma suçu yönünden;** gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle, Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine** oy çokluğuyla karar verilmiştir. [2]\n* **Görevi ihmal suçu yönünden;** savunma için gerekli zaman ve kolaylıklara sahip olma hakkı ile yargılamanın sonucu itibarıyla adil olmadığına ilişkin iddiaların açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Diğer ihlal iddialarının incelenmesine gerek olmadığına oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 2. Ağır Ceza Mahkemesine gönderilmesine karar verilmiştir. [2]\n* Başvurucunun tazminat talebinin reddine, 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi (Adil yargılanma hakkı ve gerekçeli karar hakkı). [2, 8, 9]\n* Anayasa'nın 38. maddesi (Masumiyet karinesi). [9]\n* Anayasa'nın 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c12",
+  "c14",
+  "c11",
+  "c9",
+  "c2",
+  "c13",
+  "c7",
+  "c10",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

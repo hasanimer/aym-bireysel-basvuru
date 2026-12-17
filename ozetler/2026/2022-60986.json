@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/60986",
+ "karar_dosyasi": "kararlar/2026/2022-60986.md",
+ "kaynak_sha256": "68f6ac00b7e936aa51e23d787daf6816eee72d84ee0b1b1ff5c4b3cae9434b7c",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan bilgiler aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; kamu kurumlarından olan alacağın değer kaybına uğratılması veya uğratılarak ödenmesi nedeniyle mülkiyet hakkının, yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n*   Başvuruların birleştirilmesine karar verilmiştir. [2, 4]\n*   Başvurucular Ahmet Doğan Özhan, Döne Küçükaslan ve Nigar Can yönünden başvurunun işlemden kaldırılmasına karar verilmiştir. [2, 4]\n*   Diğer başvurucular yönünden mülkiyet hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiğine karar verilmiştir.\n*   2022/87242 numaralı bireysel başvuru dışında kalan makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın, başvuru yollarının tüketilmemesi nedeniyle kabul edilemez olduğuna karar verilmiştir. [2, 3]\n*   Kararın bir örneğinin, mülkiyet hakkı ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere ilgili mahkemelere gönderilmesine karar verilmiştir. [2]\n*   Başvurucuların tazminat talebinin reddine karar verilmiştir. [2, 3]\n*   Belirlenen başvuru harçlarının ve vekâlet ücretinin başvuruculara ödenmesine, ödemede gecikme olması halinde yasal faiz uygulanmasına karar verilmiştir. [2]\n*   Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n*   Anayasa'nın 35. maddesi, 148. maddesi ve 153. maddesi.\n*   6216 sayılı Kanun'un 49. maddesinin (7) numaralı fıkrası, 50. maddesi ve 66. maddesi. [2, 3, 4]\n*   Anayasa Mahkemesi İçtüzüğü'nün 84. maddesi.\n*   2577 sayılı İdari Yargılama Usulü Kanunu'nun 26. maddesi.\n*   6384 sayılı Kanun (7499 sayılı Kanun ile değişiklik yapılan hali). [4, 3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/60986. [1]\n\n### Karar Tarihi\n10/2/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/21406",
+ "karar_dosyasi": "kararlar/2026/2023-21406.md",
+ "kaynak_sha256": "db42eb77cfef27c724232536087970f80790d8bacde1a3e7f5a6a4ffb4cd6944",
+ "karar_tarihi": "2026-09-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu, ceza infaz kurumunda hükümlü olarak bulunan başvurucunun müzik aleti (bağlama) kullanımına getirilen gün ve saat sınırlaması nedeniyle maddi ve manevi varlığının korunması ve geliştirilmesi hakkının ihlal edildiği iddiasına ilişkindir. [2, 4]\n\n### Sonuç\n* Başvurucunun maddi ve manevi varlığının korunması ve geliştirilmesi hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [5]\n* Anayasa’nın 17. maddesinde güvence altına alınan maddi ve manevi varlığın korunması ve geliştirilmesi hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [5]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere Kayseri 1. Ağır Ceza Mahkemesine gönderilmek üzere Kayseri 1. İnfaz Hâkimliğine **gönderilmesine** karar verilmiştir. [5]\n* Başvurucuya net **20.000 TL manevi tazminat ödenmesine**, maddi tazminat talebi de dahil olmak üzere diğer tazminat taleplerinin **reddine** karar verilmiştir. [3, 5]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** 13. madde, 17. madde, 26. madde, 148. ve 153. maddeler. [4, 5, 7, 10, 8, 9, 3]\n* **Kanun ve Yönetmelik Maddeleri:** \n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 35. maddesinin (1) numaralı fıkrası. [3, 5, 7]\n  * Ceza İnfaz Kurumlarında Bulundurulabilecek Eşya ve Maddeler Hakkında Yönetmelik'in 10. maddesi. [2, 5, 6, 7]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/21406**. [1]\n\n### Karar Tarihi\n**22/9/2026**. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c7",
+  "c4",
+  "c8",
+  "c3",
+  "c5",
+  "c9",
+  "c10",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

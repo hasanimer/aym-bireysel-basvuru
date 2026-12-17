@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2019/14262",
+ "karar_dosyasi": "kararlar/2026/2019-14262.md",
+ "kaynak_sha256": "897bce09ff19ef3d784e620d04c0c0bbbfb6eab016fb7516eb7f87a45ed2ed19",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; terör örgütüne üye olma suçundan verilen mahkûmiyet kararında, karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların (özellikle ByLock programının örgütsel iletişimi sağlamak amacıyla kullanıldığına dair delillere ve değerlendirmelere karşı yapılan itirazların) karşılanmaması nedeniyle gerekçeli karar hakkının ihlal edildiği iddiasıdır. [1, 2] Ayrıca başvuruda makul sürede yargılanma hakkı ile başkaca temel hak ve özgürlüklerin ihlal edildiği iddiaları da uyuşmazlık konusunu oluşturmaktadır. [1, 2, 4]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde:\n* Başvuruların birleştirilmesine,\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın oybirliğiyle **kabul edilebilir olduğuna**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **ihlal edildiğine** oy çokluğuyla,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle oybirliğiyle **kabul edilemez olduğuna**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle oybirliğiyle **kabul edilemez olduğuna**,\n* Suçta ve cezada kanunilik ilkesi ile adil yargılanma hakkı kapsamındaki silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddianın incelenmesine gerek olmadığına oybirliğiyle,\n* Kararın bir örneğinin, gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere ilgili mahkemelere gönderilmesine,\n* Başvurucuların tazminat taleplerinin reddine,\n* Vekille temsil edilen başvuruculara vekâlet ücreti ve harçların ödenmesine karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi (Adil yargılanma hakkı ve gerekçeli karar hakkı kapsamında)\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri [2, 3, 4]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2019/14262. [1]\n\n### Karar Tarihi\n5/5/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

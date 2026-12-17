@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/2955",
+ "karar_dosyasi": "kararlar/2026/2020-2955.md",
+ "kaynak_sha256": "5d32c14e6426ac972133b4c85e596426a48d53ad632c98f769426904b6a77000",
+ "karar_tarihi": "2026-10-07",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; görevine iade edilen polis memuru olan başvurucuya, kamu görevinden çıkarıldığı dönem için sonradan ödenen aylıklarına faiz tahakkuk ettirilmemesi, fazla çalışma ücretinin ödenmemesi ve istinaf aşamasında lehe hükmedilen vekâlet ücretinin kaldırılması nedenleriyle mülkiyet hakkının ihlal edildiği iddialarına ilişkindir. [1, 3, 9]\n\n### Sonuç\n* Fazla çalışma ücreti ve yasal faiz ödenmemesi yönünden mülkiyet hakkının ihlal edildiğine ilişkin iddiaların **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle karar verilmiştir. [5]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının fazla çalışma ücreti ve yasal faiz ödenmemesi yönünden **İHLAL EDİLDİĞİNE** oybirliğiyle karar verilmiştir. [5]\n* Mülkiyet hakkının vekâlet ücreti yönünden ihlal edildiğine ilişkin iddianın **İNCELENMESİNE GEREK OLMADIĞINA** oybirliğiyle karar verilmiştir. [5]\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Edirne İdare Mahkemesine gönderilmesine** oybirliğiyle karar verilmiştir. [5]\n* Toplam **40.446,90 TL yargılama giderinin başvurucuya ödenmesine** ve ödemede gecikme olması durumunda yasal faiz uygulanmasına oybirliğiyle karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, Anayasa'nın 35. maddesi, Anayasa'nın 125. maddesi, Anayasa'nın 148. ve 153. maddeleri. [10, 5, 6, 9]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri, 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu, 4/6/1937 tarihli ve 3201 sayılı Emniyet Teşkilatı Kanunu. [5, 7, 9]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2020/2955. [1]\n\n### Karar Tarihi\n7/10/2026. [1, 3, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c9",
+  "c14",
+  "c15",
+  "c10",
+  "c6",
+  "c11",
+  "c4",
+  "c13"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

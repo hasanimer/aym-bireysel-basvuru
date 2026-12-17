@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2019/18263",
+ "karar_dosyasi": "kararlar/2026/2019-18263.md",
+ "kaynak_sha256": "4c95277608891f5e2310f19cadbde0d093bedb4f1d6bcc9b32f68d10a7db52a1",
+ "karar_tarihi": "2026-06-11",
+ "birim": "Genel Kurul",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun soruşturma sürecinde düzenlenen 10/8/2016 tarihli ifade tutanağını talep etmesine rağmen kendisine verilmemesi nedeniyle kişisel verilerin korunmasını isteme hakkı, hak arama hürriyeti, adil yargılanma hakkı, bilgi edinme hakkı ve eşitlik ilkesinin ihlal edildiği iddialarına ilişkindir. [2, 4, 5]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **KABULÜNE**,\n* Başvurunun başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 148. maddesinin üçüncü fıkrası.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 45. maddesinin (2) numaralı fıkrası.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [5, 4]\n\n### Bölüm/Genel Kurul\nGenel Kurul. [1]\n\n### Başvuru No\n2019/18263. [1]\n\n### Karar Tarihi\n11/6/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c6",
+  "c3",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

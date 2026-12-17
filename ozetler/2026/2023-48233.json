@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2023/48233",
+ "karar_dosyasi": "kararlar/2026/2023-48233.md",
+ "kaynak_sha256": "018b916a9a06151786ba4dcbb32ac407b42d71488ed8b5d9856c835cf3e0d3c5",
+ "karar_tarihi": "2026-04-09",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine göre talep edilen bilgiler aşağıda sunulmuştur:\n\n### Uyuşmazlık konusu\nBaşvuru; taşınmaza kamulaştırma yapılmaksızın el atılması, kamulaştırmasız el atma tazminatının düşük belirlenmesi ve ilk derece mahkemesince kesin olarak karar verilmesi nedeniyle mülkiyet ve adil yargılanma haklarının ihlal edildiği iddialarına ilişkindir. [1]\n\n### Sonuç\n* Başvurunun süre aşımı nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan maddeler\nSunulan karar metninde, başvurucunun mülkiyet ve adil yargılanma haklarının ihlal edildiği iddiaları dışında, Anayasa Mahkemesinin kararını dayandırdığı spesifik bir Anayasa veya kanun madde numarasına yer verilmemiştir. [1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2023/48233. [1]\n\n### Karar tarihi\n9/4/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

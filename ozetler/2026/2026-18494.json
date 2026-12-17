@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2026/18494",
+ "karar_dosyasi": "kararlar/2026/2026-18494.md",
+ "kaynak_sha256": "84c24108b22087babf34c8c3df2891364eb01d10c3124f12484723aab8d759e4",
+ "karar_tarihi": "2026-06-30",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; yabancının kötü muamele riskiyle karşılaşacağı ülkeye gönderilmesine karşı koruyan etkili usul güvencelerinin kendisine sağlanmaması nedeniyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu, şartlı mülteci statüsüne sahip olmasına rağmen, menşe ülkesine sınır dışı edilmesi kararına karşı açtığı iptal davasının, bu statüsü değerlendirilmeden ve eksik incelemeyle reddedilmesinden şikayetçidir. [1, 3, 4]\n\n### Sonuç\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 17. maddesinde güvence altına alınan kötü muamele yasağının **ihlal edildiğine**,\n* Sınır dışı etme işlemlerindeki usul güvenceleri kapsamında yerleşme hürriyetiyle bağlantılı olarak etkili başvuru hakkının ihlal edildiğine ilişkin iddianın **incelenmesine gerek olmadığına**,\n* Kararın bir örneğinin, kötü muamele yasağının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere **Yalova İdare Mahkemesine gönderilmesine**,\n* Sınır dışı etme kararıyla ilgili yargılama sonuçlanıncaya kadar başvurucunun **sınır dışı edilmemesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine**,\n* Kararın bir örneğinin İçişleri Bakanlığı Göç İdaresi Başkanlığı ve Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 17. maddesi (kötü muamele yasağı güvencesi), Anayasa'nın 148. ve 153. maddeleri. [2, 4]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri, 4/4/2013 tarihli ve 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu'nun 62. maddesi. [2, 4]\n* **Anayasa Mahkemesi İçtüzüğü:** İçtüzük'ün 71. maddesinin (2) numaralı fıkrası ve 73. maddesi. [3, 1]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2026/18494. [1]\n\n### Karar Tarihi\n30/6/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2020/21792",
+ "karar_dosyasi": "kararlar/2026/2020-21792.md",
+ "kaynak_sha256": "6b2eb7d560b236917873677dd4639d4cc57cf7c422a16514193d70978636b94b",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık; başvurucu şirketin, davalı elektrik şirketi ile imzaladığı endeks okuma hizmet alım sözleşmeleri kapsamında verdiği hizmet nedeniyle eksik ödenen iş bedelleri ve kaçak ihbar bedellerinin tahsil edilmesi talebiyle açtığı alacak davasına ilişkindir. [3] Başvurucu, gerekçesiz ve yerleşik içtihada aykırı karar verilmesi sonucunda alacağını tahsil edemediğini ileri sürmüştür. [3]\n\n### Sonuç\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın *açıkça dayanaktan yoksun olması* nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle karar verilmiştir. [7]\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın *konu bakımından yetkisizlik* nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle karar verilmiştir. [7]\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [7]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi (Mülkiyet hakkı kapsamında). [7]\n* Hizmet İşleri Genel Şartnamesi'nin 42. maddesi. [2, 4, 5]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2020/21792**. [1]\n\n### Karar Tarihi\n**10/2/2026**. [1, 7]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2",
+  "c4",
+  "c6",
+  "c5",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2022/69350",
+ "karar_dosyasi": "kararlar/2026/2022-69350.md",
+ "kaynak_sha256": "de5289f6d027766b70d6f287075db666bfee774fac5affd338be80431f00a3a1",
+ "karar_tarihi": "2026-02-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık; başvurucunun disiplin cezasına yaptığı itirazın reddine ilişkin işleme karşı açtığı davada, tanığın disiplin soruşturması sırasında dinlenilmemesi ve savunmasının gereği gibi alınmadan disiplin cezası verilmesi nedenleriyle adil yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n### Sonuç\n* Başvurunun konu bakımından yetkisizlik nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** Basri BAĞCI ve Kenan YAŞAR'ın karşıoyu ve OYÇOKLUĞUYLA,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** karar verilmiştir. [3, 5]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi\n* 14/7/1965 tarihli ve 657 sayılı Devlet Memurları Kanunu'nun 125. maddesinin birinci fıkrasının (B) bendinin (c) alt bendi, aynı maddenin üçüncü fıkrası ve 130. maddesi\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 15. maddesinin birinci fıkrasının (d) bendi\n* Avrupa İnsan Hakları Sözleşmesi'nin 6. maddesi [5, 2, 3, 4]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2022/69350. [1]\n\n### Karar Tarihi\n18/2/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c5",
+  "c3",
+  "c4",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

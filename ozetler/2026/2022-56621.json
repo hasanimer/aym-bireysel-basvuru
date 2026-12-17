@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2022/56621",
+ "karar_dosyasi": "kararlar/2026/2022-56621.md",
+ "kaynak_sha256": "df359c2e861504b348fa5d0c5de7f6390725a74eb53df6ece36b02c1ed43b9ec",
+ "karar_tarihi": "2026-01-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; sanığın yokluğunda açıklanan esas hakkındaki mütalaaya karşı mahkeme huzurunda savunma yapma imkânı sağlanmadan mahkûmiyet kararı verilmesi nedeniyle savunma için gerekli zaman ve kolaylıklara sahip olma hakkının (adil yargılanma hakkının) ihlal edildiği iddiasına ilişkindir. [3, 4]\n\n### Sonuç\nAnayasa Mahkemesi, savunma için gerekli zaman ve kolaylıklara sahip olma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** ve yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar vermiştir. [7]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan maddeler şunlardır:\n* **Anayasa'nın 36. Maddesi** (Adil yargılanma, iddia ve savunma hakkı kapsamında). [4]\n* **Anayasa'nın 141. Maddesi** (Davaların mümkün olan süratle sonuçlandırılması kapsamında). [5]\n* **Avrupa İnsan Hakları Sözleşmesi'nin (Sözleşme) 6. Maddesinin (3) Numaralı Fıkrasının (b) Bendi** (Savunma için gerekli zaman ve kolaylıklara sahip olma hakkı kapsamında). [4]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2022/56621. [1]\n\n### Karar Tarihi\n14/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c5",
+  "c6",
+  "c3",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

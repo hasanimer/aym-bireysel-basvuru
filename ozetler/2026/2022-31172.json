@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2022/31172",
+ "karar_dosyasi": "kararlar/2026/2022-31172.md",
+ "kaynak_sha256": "042aab4e1432602849cc465d8a751ddb86322cf8e0d5f4224e2ea2b951324bca",
+ "karar_tarihi": "2026-02-10",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru, soruşturma neticesinde kovuşturmaya yer olmadığına dair karar verilmiş olan aynı eylem hakkında ikinci kez yargılama yapılmasına bağlı olarak aynı fiil nedeniyle yeniden yargılanmama veya cezalandırılmama ilkesinin ihlal edildiği iddiasına ilişkindir. [2] Başvuruda ayrıca adil yargılanma hakkının farklı güvencelerinin (ek savunma hakkı verilmemesi, son söz hakkı tanınmaması, delillerin toplanmaması, Adli Tıp Kurumundan yeni rapor alınmaması, adli istinabe cevabının beklenmemesi, yerleşik içtihatlara aykırı karar verilmesi, şüphenin giderilememesi, delillerin yanlış nitelendirilmesi ve haksız yere ceza verilmesi) ihlal edildiği iddiaları da uyuşmazlık konusunu oluşturmaktadır. [2, 3]\n\n**Sonuç**\n* Aynı fiil nedeniyle yeniden yargılanmama veya cezalandırılmama ilkesinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Diğer ihlal iddialarının kabul edilebilirlik kriterlerini karşılamaması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36. maddesi\n* Anayasa'nın 38. maddesi\n* Avrupa İnsan Hakları Sözleşmesi'ne ek (7) No.lu Protokol'ün 4. maddesi [5]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm [1]\n\n**Başvuru No**\n* 2022/31172 [1]\n\n**Karar Tarihi**\n* 10/2/2026 [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c9",
+  "c5",
+  "c6",
+  "c4",
+  "c7",
+  "c3",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

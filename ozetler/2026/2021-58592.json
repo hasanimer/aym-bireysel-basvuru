@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/58592",
+ "karar_dosyasi": "kararlar/2026/2021-58592.md",
+ "kaynak_sha256": "bc81ef6d835f1a438371ebd509d0856407785668374cdbff6560a65060fe9c10",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun mahkûmiyetine esas alınan belgeler hakkında yeterince bilgi sahibi olma ve yorum yapma imkânının sağlanmaması nedeniyle silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiği iddiasına ilişkindir. [1, 2, 6]\n\n### Sonuç\n* Silahların eşitliği ve çelişmeli yargılama ilkelerinin ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki silahların eşitliği ve çelişmeli yargılama ilkelerinin **İHLAL EDİLDİĞİNE** oyçokluğuyla karar verilmiştir. [2]\n* Diğer ihlal iddialarının **İNCELENMESİNE GEREK OLMADIĞINA** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 25. Ağır Ceza Mahkemesine (E.2017/399, K.2019/181) **GÖNDERİLMESİNE** karar verilmiştir. [2]\n* Başvurucunun tazminat talebinin **REDDİNE** karar verilmiştir. [2]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ÖDENMESİNE** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [2, 3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/58592. [1]\n\n### Karar Tarihi\n7/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c13",
+  "c12",
+  "c6",
+  "c9",
+  "c2",
+  "c14",
+  "c8",
+  "c7",
+  "c11"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

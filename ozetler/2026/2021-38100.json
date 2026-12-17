@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2021/38100",
+ "karar_dosyasi": "kararlar/2026/2021-38100.md",
+ "kaynak_sha256": "162e999312e70c37e2da912effb31e9958ac635b2e82011760a34490715f3a10",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\nUyuşmazlık konusu, başvurucunun ara bulucular siciline kayıt talebinin, hakkında Fetullahçı Terör Örgütü/Paralel Devlet Yapılanmasına üye olma suçundan kovuşturma bulunması gerekçe gösterilerek reddedilmesi nedeniyle özel hayata saygı hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Başvurucunun özel hayata saygı hakkının ihlal edildiğine ilişkin iddiasının **KABUL EDİLEBİLİR OLDUĞUNA** oybirliğiyle karar verilmiştir. [4]\n* Anayasa'nın 20. maddesinde güvence altına alınan özel hayata saygı hakkının **İHLAL EDİLDİĞİNE** oy çokluğuyla karar verilmiştir. [4]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 13. İdare Mahkemesine **GÖNDERİLMESİNE** karar verilmiştir. [4]\n* Başvurucunun tazminat talebinin **REDDİNE** karar verilmiştir. [4]\n* Belirlenen yargılama giderinin başvurucuya **ÖDENMESİNE** karar verilmiştir. [4]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13. maddesi\n* Anayasa'nın 20. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 20. ve 21. maddeleri\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri [2, 8, 4, 6, 7, 3, 1]\n\n**Bölüm/Genel Kurul**\nİkinci Bölüm. [1]\n\n**Başvuru No**\n2021/38100. [1]\n\n**Karar Tarihi**\n21/7/2026. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c5",
+  "c8",
+  "c3",
+  "c6",
+  "c7"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

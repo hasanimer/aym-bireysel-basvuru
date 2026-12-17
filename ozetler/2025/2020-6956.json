@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2020/6956",
+ "karar_dosyasi": "kararlar/2025/2020-6956.md",
+ "kaynak_sha256": "b3822cb87dfe9760012a1954704bf02791d2581d09f933579746b63850b1903e",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak talep edilen bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucunun hastaneye sevki esnasında kendisine kelepçe takılması, temel ihtiyaçlarının (yiyecek/yemek) karşılanmaması, elleri kelepçeli hâlde Adli Tıp Kurumu önünde bekletilmesi ve bu olay hakkında yürütülen ceza soruşturmasının etkisiz olması nedenleriyle kötü muamele yasağının ihlal edildiği iddiasına ilişkindir. [3]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Kötü muamele yasağının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'nın 17. maddesinde güvence altına alınan kötü muamele yasağının usul boyutunun **ihlal edildiğine**,\n* Kararın bir örneğinin, kötü muamele yasağının usul boyutunun ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden soruşturma yapılmak üzere Ereğli (Konya) Cumhuriyet Başsavcılığına **gönderilmesine**,\n* Başvurucuya net **115.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin ise **reddine** oybirliğiyle karar verilmiştir. [4, 5, 7]\n\n### Dayanılan Maddeler\n* Anayasa'nın 17. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri [4, 5, 7]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1, 2]\n\n### Başvuru No\n2020/6956. [1, 2]\n\n### Karar Tarihi\n23/12/2025. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c7",
+  "c5",
+  "c3",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

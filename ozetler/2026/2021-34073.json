@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/34073",
+ "karar_dosyasi": "kararlar/2026/2021-34073.md",
+ "kaynak_sha256": "fc44702ec55d9d0147d9fe2ccead24d0c75851f26180ac3a7f05b09d9105e158",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu, başvurucunun isim ve soy ismi değişikliği (adının \"Soso\", soyadının ise \"Tsitladze\" olarak değiştirilmesi) talebinin yargı mercilerince reddedilmesi nedeniyle özel hayata saygı hakkının ihlal edildiği iddiasına ilişkindir. [1, 2]\n\n### Sonuç\nAnayasa Mahkemesi tarafından:\n* Başvurucunun özel hayata saygı hakkının ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna**,\n* Anayasa'nın 20. maddesinde güvence altına alınan özel hayata saygı hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Şavşat Asliye Hukuk Mahkemesine **gönderilmesine**,\n* Başvurucunun tazminat talebinin **reddine**,\n* Belirlenen yargılama giderinin başvurucuya **ödenmesine** oybirliğiyle karar verilmiştir. [3]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 20. maddesi (özel hayata saygı hakkı), Anayasa'nın 148. ve 153. maddeleri. [3]\n* **Kanun Maddeleri:** 22/11/2001 tarihli ve 4721 sayılı Türk Medeni Kanunu'nun 27. maddesinin birinci fıkrası; 21/6/1934 tarihli ve 2525 sayılı Soyadı Kanunu'nun 3. maddesi; 24/12/1934 tarihli ve 2891 sayılı Soyadı Nizamnamesi'nin 5. ve 7. maddeleri; 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri. [1, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/34073. [1]\n\n### Karar Tarihi\n22/7/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c5",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

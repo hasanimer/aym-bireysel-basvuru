@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2021/26568",
+ "karar_dosyasi": "kararlar/2026/2021-26568.md",
+ "kaynak_sha256": "1df7071cc844242724fc1ae065fa75b05537e486e89c727bde92951e1b76635b",
+ "karar_tarihi": "2026-05-05",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık konusu; %35 gelir vergisi oranına tabi serbest meslek kazancına, vergilendirme dönemi devam ederken yürürlüğe giren kanunla %40 oranı uygulanması nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde oybirliğiyle:\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa'sının 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edilmediğine**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** karar verilmiştir. [8]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 35. maddesi ve 73. maddesi. [6, 3, 7]\n* **Kanun Maddeleri:** 31/12/1960 tarihli ve 193 sayılı Gelir Vergisi Kanunu'nun 92. maddesi ve 103. maddesi; 5/12/2019 tarihli ve 7194 sayılı Kanun'un 17. maddesi. [1, 5]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/26568. [1]\n\n### Karar Tarihi\n5/5/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c4",
+  "c6",
+  "c2",
+  "c5",
+  "c7",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

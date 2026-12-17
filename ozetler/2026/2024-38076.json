@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2024/38076",
+ "karar_dosyasi": "kararlar/2026/2024-38076.md",
+ "kaynak_sha256": "6b41124e40f7bacc797b47f17591f173175025a148fffc27ad2215e453995b28",
+ "karar_tarihi": "2026-01-29",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvurunun konusu, kamu kurumlarından olan alacağın değer kaybına uğratılması veya uğratılarak ödenmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Yalova 1. Asliye Hukuk Mahkemesinin E.2017/363, K.2019/70 sayılı dosyası yönünden mülkiyet hakkının ihlal edildiği iddiasının süre aşımı nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [1, 2]\n* Yalova 1. Asliye Hukuk Mahkemesinin E.2022/76, K.2023/102 sayılı dosyası yönünden mülkiyet hakkının ihlal edildiği iddiasının **kabul edilebilir olduğuna** ve Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [1, 2]\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Yalova 1. Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir. [2]\n* Başvurucuların tazminat talebinin **reddine** karar verilmiştir. [2]\n* Toplam 43.518,70 TL yargılama giderinin başvuruculara müştereken ödenmesine karar verilmiştir. [2]\n\n### Dayanılan maddeler\n* Anayasa'nın 35. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 47. maddesinin (5) numaralı fıkrası, 50. ve 66. maddeleri [1, 2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2024/38076. [1]\n\n### Karar tarihi\n29/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

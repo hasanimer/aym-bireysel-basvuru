@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2023/99604",
+ "karar_dosyasi": "kararlar/2026/2023-99604.md",
+ "kaynak_sha256": "139628051f5e8d3281e2772cc1b3a5f4fe6f7a72e34605aeeca39e13a62f858a",
+ "karar_tarihi": "2026-01-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru, ceza infaz kurumu disiplin kurulu kararına karşı yapılan şikâyetin hukuka aykırı şekilde reddedildiği gerekçesiyle hakkaniyete uygun yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [1] Başvurucu, ceza infaz kurumunda topluca yemek almama eylemine katıldığı gerekçesiyle verilen disiplin cezasına karşı yaptığı şikâyet ve itirazların reddedilmesi üzerine adil yargılanma hakkının ihlal edildiğini ileri sürmüştür. [1, 2]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [2]\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın, başvuru yollarının usulünce tüketilmemiş olması nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [2]\n* Başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa'nın** 148. maddesinin üçüncü fıkrası.\n* **5275 sayılı** Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 42. maddesinin (2) numaralı fıkrasının (a) bendi ve 47. maddesi.\n* **6216 sayılı** Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 45. maddesinin (2) numaralı fıkrası.\n* **6100 sayılı** Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [2, 1]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2023/99604. [1]\n\n### Karar Tarihi\n14/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

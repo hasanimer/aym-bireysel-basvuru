@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2023/70494",
+ "karar_dosyasi": "kararlar/2026/2023-70494.md",
+ "kaynak_sha256": "9a4c7c4c652294aa17c99eab7a1f025600cab6918d7e2b35a9ecac980a8b69f8",
+ "karar_tarihi": "2026-01-28",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucuların tutuklanmasının hukuki olmaması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n### Sonuç\n* Kamuya açık belgelerde başvurucuların kimliğinin gizli tutulması talebinin **kabulüne**,\n* Tutuklamanın hukuki olmaması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Tutuklamanın hukuki olmaması nedeniyle Anayasa’nın 19. maddesinde güvence altına alınan kişi hürriyeti ve güvenliği hakkının **ihlal edildiğine**,\n* Başvuruculara net 250.000 TL manevi tazminatın **ayrı ayrı ödenmesine**, tazminata ilişkin diğer taleplerin **reddine**,\n* Toplam 42.220,60 TL yargılama giderinin başvuruculara **müştereken ödenmesine**,\n* Ödemelerin Hazine ve Maliye Bakanlığına başvuru tarihinden itibaren dört ay içinde yapılmasına, gecikme olması hâlinde yasal **faiz uygulanmasına**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [5]\n\n### Dayanılan Maddeler\n* Anayasa'nın 13. maddesi\n* Anayasa'nın 19. maddesi\n* Anayasa'nın 19. maddesinin üçüncü fıkrası\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 100. maddesi\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 100. maddesinin (2) numaralı fıkrasının (a) bendi\n* 5271 sayılı Ceza Muhakemesi Kanunu'nun 101. maddesinin (2) numaralı fıkrasının (b) bendi [4, 5, 3, 7]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2023/70494**. [1]\n\n### Karar Tarihi\n**28/1/2026**. [1, 5]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c5",
+  "c7",
+  "c4",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

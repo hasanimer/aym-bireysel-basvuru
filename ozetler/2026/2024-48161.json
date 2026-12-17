@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2024/48161",
+ "karar_dosyasi": "kararlar/2026/2024-48161.md",
+ "kaynak_sha256": "0f15469e94fa0b50f291b48b0c5ee9761d59e96000830fb6762e206b84941ae5",
+ "karar_tarihi": "2026-02-19",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık, rahim ağzı kanserine karşı koruyucu etkisi bilimsel olarak kabul edilen HPV aşı bedelinin ödenmesi için Sosyal Güvenlik Kurumu aleyhine açılan alacak davasının reddedilmesi ve bu koruyucu sağlık hizmetinin kamu finansmanı kapsamı dışında bırakılmasının anayasal sınırlarının belirlenmesi sorunudur. [1, 2]\n\n### Sonuç\n* Maddi ve manevi varlığın korunması ve geliştirilmesi hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna oybirliğiyle** karar verilmiştir. [2]\n* Anayasa'nın 17. maddesinde güvence altına alınan maddi ve manevi varlığın korunması ve geliştirilmesi hakkının **ihlal edilmediğine oy çokluğuyla** karar verilmiştir. [2, 7]\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına karar verilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan Anayasa maddeleri şunlardır:\n* Anayasa'nın 2. maddesi (Sosyal hukuk devleti ilkesi)\n* Anayasa'nın 5. maddesi (Devletin temel amaç ve görevleri)\n* Anayasa'nın 17. maddesi (Kişinin dokunulmazlığı, maddi ve manevi varlığı)\n* Anayasa'nın 56. maddesi (Sağlık hizmetleri ve çevrenin korunması)\n* Anayasa'nın 65. maddesi (Devletin iktisadi ve sosyal ödevlerinin sınırları) [4, 10, 8, 2, 7, 9]\n\n### Bölüm/Genel Kurul\nGenel Kurul. [1]\n\n### Başvuru No\n2024/48161. [1]\n\n### Karar Tarihi\n19/2/2026. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c11",
+  "c7",
+  "c15",
+  "c5",
+  "c14",
+  "c10",
+  "c8",
+  "c9",
+  "c12"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

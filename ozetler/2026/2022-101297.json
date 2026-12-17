@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/101297",
+ "karar_dosyasi": "kararlar/2026/2022-101297.md",
+ "kaynak_sha256": "14922bd5ebe236026b9b9344a90059d614d4a1951ad7b0e0cd9f806ccbeb7d51",
+ "karar_tarihi": "2026-06-30",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n**Uyuşmazlık Konusu**\n* Sokağa çıkma yasağı uygulaması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiası,\n* Sokağa çıkma yasağı sırasında düzenlenen güvenlik operasyonlarında orantısız güç kullanımı nedeniyle yaşam hakkının ihlal edildiği iddiası,\n* Sokağa çıkma yasağı sırasında temel ihtiyaçların karşılanamaması ve sağlık hizmetlerine erişim bulunmaması nedeniyle kötü muamele yasağının ihlal edildiği iddiası. [2, 4]\n\n**Sonuç**\n* Başvurunun başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA**,\n* Kararın **OYBİRLİĞİYLE** verildiğine hükmedilmiştir. [3, 4]\n\n**Dayanılan Maddeler**\n* Anayasa Mahkemesi İçtüzüğü'nün 73. maddesi (geçici tedbir talebi kapsamında değinilmiştir). [2] \n*(Not: Karar metninde başvurunun esası yönünden dayanılan başka bir Anayasa veya kanun maddesine yer verilmemiştir.)*\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [1]\n\n**Başvuru No**\n* 2022/101297. [1, 2]\n\n**Karar Tarihi**\n* 30/6/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

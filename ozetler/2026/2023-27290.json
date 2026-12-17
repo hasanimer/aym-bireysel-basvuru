@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2023/27290",
+ "karar_dosyasi": "kararlar/2026/2023-27290.md",
+ "kaynak_sha256": "4b932fb9f877562b84006ab3bd61b8396c5bdc49ade18813f25e05b10ac9cd73",
+ "karar_tarihi": "2026-05-06",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n**Başvuru No**\n* 2023/27290. [1]\n\n**Karar Tarihi**\n* 6/5/2026. [1, 3]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Uyuşmazlık Konusu**\n* İş sözleşmesi feshedilen başvurucuların sendikal tazminat taleplerinin reddedilmesi nedeniyle sendika hakkının ihlal edildiği iddiası ile yargılamaların makul sürede sonuçlandırılmaması nedeniyle makul sürede yargılanma hakkının ihlal edildiği iddiasıdır. [1, 2]\n\n**Dayanılan Maddeler**\n* **Anayasa Maddeleri:** Anayasa'nın 51. maddesi, 148. maddesi ve 153. maddesi. [3, 6]\n* **Kanun Maddeleri:** \n  * 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun’un 50. ve 66. maddeleri.\n  * 18/10/2012 tarihli ve 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu’nun 25. maddesi.\n  * 4857 sayılı İş Kanunu'nun 20. ve 21. maddeleri.\n  * 9/1/2013 tarihli ve 6384 sayılı Kanun'un geçici 2. maddesi (28/3/2023 tarihli ve 7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik). [3, 7, 2]\n\n**Sonuç**\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** oybirliğiyle karar verilmiştir. [2, 3]\n* Sendika hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [3, 7]\n* Anayasa’nın 51. maddesinde güvence altına alınan sendika hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [3, 6]\n* Sendika hakkı ihlalinin sonuçlarının ortadan kaldırılması için kararın bir örneğinin **yeniden yargılama yapılmak üzere** ilgili mahkemelere gönderilmesine karar verilmiştir. [3]\n* Başvuruculara ayrı ayrı 50.000 TL **manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine karar verilmiştir. [3]\n* Belirlenen harç ve vekâlet ücretinin başvuruculara ödenmesine karar verilmiştir. [3]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c8",
+  "c6",
+  "c4",
+  "c7",
+  "c3",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

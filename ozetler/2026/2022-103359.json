@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2022/103359",
+ "karar_dosyasi": "kararlar/2026/2022-103359.md",
+ "kaynak_sha256": "85390ea6db2d672f6a6f2100ec7941c4178fbe9b037c4316f78164abd7912958",
+ "karar_tarihi": "2026-04-30",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Başvurunun Konusu\nBaşvuru, kanuni gözaltı süresinin aşılması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Uyuşmazlık Konusu\nBaşvurucunun, kanuni gözaltı süresi dolduğu hâlde 6 saat 45 dakika haksız olarak tutulduğunu belirterek kişi hürriyeti ve güvenliği hakkının ihlal edildiğini ileri sürmesi; ayrıca aynı olaydaki diğer şüphelilerin tazminat talepleri kabul edilmesine rağmen kendisinin tazminat talebinin haksız olarak reddedildiğini belirterek adil yargılanma hakkı ile eşitlik ilkesinin ihlal edildiğini iddia etmesidir. [2]\n\n### Sonuç\nAnayasa Mahkemesi çoğunluğu, başvurucunun Anayasa'nın 19. maddesinin beşinci fıkrasıyla bağlantılı olarak dokuzuncu fıkrası bağlamındaki kişi hürriyeti ve güvenliği hakkının ihlal edilmediğine karar vermiştir. [4] (Üyeler Engin Yıldırım, Kenan Yaşar ve Yusuf Şevki Hakyemez bu karara katılmayarak karşıoy kullanmışlardır). [3, 4]\n\n### Dayanılan Maddeler\n* **Anayasa:** 16. madde, 19. madde (özellikle 19. maddenin beşinci ve dokuzuncu fıkraları) ve 20. madde. [10, 3, 4, 5, 6, 9]\n* **Kanun:** 5271 sayılı Ceza Muhakemesi Kanunu'nun 91. maddesi ve 141. maddesi. [5, 4, 6]\n\n### Bölüm/Genel Kurul\nGenel Kurul. [1] (İkinci Bölüm, konunun ilkesel nitelik taşıması sebebiyle başvurunun Genel Kurul tarafından incelenmesine karar vermiştir). [1]\n\n### Başvuru No\n2022/103359. [1]\n\n### Karar Tarihi\n30/4/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c22",
+  "c16",
+  "c17",
+  "c7",
+  "c20",
+  "c21",
+  "c9",
+  "c19"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/12170",
+ "karar_dosyasi": "kararlar/2026/2022-12170.md",
+ "kaynak_sha256": "81c6f1c676cf490325a7bd77c6bc9ca50a99589efefff4cfd39b4d2848d3a1ef",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru, sınır dışı etme kararı nedeniyle kötü muamele yasağı ile aile hayatına saygı hakkının ihlal edildiği iddialarına ilişkindir. [1] Başvurucu ayrıca yaşam hakkı, kişi özgürlüğü ve güvenliği hakkı, ayrımcılık yasağı ile din özgürlüğünün de ihlal edildiğini ileri sürmüştür. [2]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne**,\n* Başvurunun incelenmesinin sürdürülmesini haklı kılan bir neden görülmemesi nedeniyle **düşmesine**,\n* Başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [2, 3]\n\n### Dayanılan maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 17. maddesinin üçüncü fıkrası (kötü muamele yasağı) ve Anayasa'nın 20. maddesi (aile hayatına saygı hakkı). [2]\n* **Kanun Maddeleri:** 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu'nun 54. maddesinin (1) numaralı fıkrasının (e) ve (h) bentleri; 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası. [1, 3]\n* **Anayasa Mahkemesi İçtüzüğü:** İçtüzük'ün 59. maddesinin (5) numaralı fıkrası ile 80. maddesinin (1) ve (2) numaralı fıkraları. [2, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2022/12170. [1]\n\n### Karar tarihi\n17/6/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "basvuru_no": "2020/2555",
+ "karar_dosyasi": "kararlar/2025/2020-2555.md",
+ "kaynak_sha256": "39b3168c337b7e4a4a76d581fe700f274af396f3589e63c450eca5ffcbf9b025",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvuru, üyesi olduğu sendikanın rehberlik öğretmenlerine ilişkin aldığı karar doğrultusunda nöbet görevini yerine getirmeyen kamu görevlisinin (başvurucunun) disiplin cezası ile cezalandırılması nedeniyle sendika hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\nBaşvurucunun bireysel başvuru tarihinden sonra vefat etmesi ve vekiline gönderilen müzekkereye rağmen mirasçıların başvuruyu devam ettirme yönünde bir bildirimde bulunmaması gerekçesiyle başvurunun **işlemden kaldırılmasına** ve yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [1, 2]\n\n### Dayanılan maddeler\n* 14/7/1965 tarihli ve 657 sayılı Devlet Memurları Kanunu'nun 125. maddesinin birinci fıkrasının (C) bendinin (a) alt bendi.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası. [1, 2]\n* Anayasa Mahkemesi İçtüzüğü'nün 84. maddesi.\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 26. maddesi. [2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru no\n2020/2555. [1]\n\n### Karar tarihi\n23/12/2025. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

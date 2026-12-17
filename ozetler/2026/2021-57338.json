@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2021/57338",
+ "karar_dosyasi": "kararlar/2026/2021-57338.md",
+ "kaynak_sha256": "270d4dbf3650279dd581c84e8ad1422818b19019158cb00be6548c6d7d74855a",
+ "karar_tarihi": "2026-11-04",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Sunulan karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvuru, emeklilikten sonra bir işte çalışmaya başlanıldığının tespiti üzerine emekliliğe bağlı olarak ödenmiş yaşlılık aylıklarının iadesinin istenmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [4]\n\n**Sonuç**\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının **İHLAL EDİLMEDİĞİNE**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13. ve 35. maddeleri,\n* 5335 sayılı Kanun'un 30. maddesi,\n* 5510 sayılı Kanun'un 4., 96. ve 105. maddeleri. [3, 5, 2, 4, 7, 6]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2021/57338. [1]\n\n**Karar Tarihi**\n* 4/11/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c7",
+  "c2",
+  "c4",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

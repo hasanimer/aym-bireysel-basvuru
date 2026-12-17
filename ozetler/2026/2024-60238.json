@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2024/60238",
+ "karar_dosyasi": "kararlar/2026/2024-60238.md",
+ "kaynak_sha256": "ccc9ab5b61b694f2693e23379366d02c066151b2fe6b63feded21d2dfffedfd5",
+ "karar_tarihi": "2026-07-21",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; başvurucunun tutuklanmasının hukuka aykırı olması, soruşturma dosyasına erişiminin kısıtlanması, tutuklama kararına yaptığı itirazın incelenmemesi nedenleriyle kişi hürriyeti ve güvenliği hakkının; ayrıca ifade ve toplantı özgürlüğü kapsamındaki eylemlerinin tutuklamaya konu edilmesi nedeniyle ifade özgürlüğü ile toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiği iddialarıdır. [3]\n\n### Sonuç\nAnayasa Mahkemesi tarafından yapılan değerlendirme neticesinde:\n* Tutuklamanın hukuki olmaması, tutuklama kararına itirazın incelenmemesi, ifade özgürlüğü ile toplantı ve gösteri yürüyüşü düzenleme hakkının ihlal edildiğine ilişkin iddiaların başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna oybirliğiyle** karar verilmiştir. [6]\n* Soruşturma dosyasına erişimin kısıtlanması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna oy çokluğuyla** karar verilmiştir. [6]\n* Soruşturma dosyasına erişimin kısıtlanması nedeniyle Anayasa'nın 19. maddesinin sekizinci fıkrası bağlamında kişi hürriyeti ve güvenliği hakkının **ihlal edildiğine oy çokluğuyla** karar verilmiştir. [6]\n* Başvurucuya net **40.000 TL manevi tazminat ödenmesine**, tazminata ilişkin diğer taleplerin reddine karar verilmiştir. [6]\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [6]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan anayasal ve yasal maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 19. maddesi (özellikle sekizinci fıkrası) ve Anayasa'nın 36. maddesi. [5, 6, 7, 4]\n* **Kanun Maddeleri:** \n  * 5271 sayılı Ceza Muhakemesi Kanunu'nun 141. maddesi, 141. maddesinin (1) numaralı fıkrasının (e) ve (k) bentleri, 142. maddesi ve bu maddenin (2) numaralı fıkrası ile 153. maddesi (özellikle 2 numaralı fıkrası).\n  * 6384 sayılı Kanun, bu kanunun 2. maddesinin (3) numaralı fıkrası ve geçici 3. maddesinin (4) numaralı fıkrası.\n  * 7499 sayılı Kanun. [6, 7, 9, 10, 8, 4, 5, 3]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi **İkinci Bölüm** tarafından verilmiştir. [2]\n\n### Başvuru No\nBaşvuru numarası **2024/60238**'dir. [2]\n\n### Karar Tarihi\nKarar tarihi **21/7/2026**'dır. [2, 6]",
+ "kaynak_parcalar": [
+  "c3",
+  "c1",
+  "c2",
+  "c5",
+  "c6",
+  "c9",
+  "c7",
+  "c8",
+  "c10",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/91467",
+ "karar_dosyasi": "kararlar/2026/2023-91467.md",
+ "kaynak_sha256": "b54e647eff7a2ec660678d245ce5936c533531d5bbaf507a8a6b96ce680baeb8",
+ "karar_tarihi": "2026-06-30",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; tutuklamanın hukuki olmaması, tutukluluk incelemelerinin hâkim/mahkeme önüne çıkarılmadan yapılması ve gözaltı tedbirinin kanunda düzenlenen süreyi aşması nedenleriyle kişi hürriyeti ve güvenliği hakkının; mal varlığına tedbir konulması (araç ve banka hesaplarına elkoyma tedbiri uygulanması) nedeniyle mülkiyet hakkının; yargılamanın makul süre içinde tamamlanmaması nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [4, 5, 6]\n\n### Sonuç\nAnayasa Mahkemesi İkinci Bölümü tarafından oybirliğiyle aşağıdaki hüküm kurulmuştur:\n* Kanuni gözaltı süresinin aşılması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Tutuklamanın hukuki olmaması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Tutukluluk incelemelerinin hâkim/mahkeme önüne çıkarılmaksızın yapılmasından dolayı kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** karar verilmiştir. [2]\n\n### Dayanılan Maddeler\nKararda dayanılan ve atıfta bulunulan anayasal ve kanuni maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 19. maddesi (özellikle birinci, ikinci ve üçüncü fıkraları) ve 35. maddesi (birinci fıkrası). [9, 10, 5, 6]\n* **Kanun Maddeleri:** \n  * 5271 sayılı Ceza Muhakemesi Kanunu'nun 100. maddesi (özellikle 100. maddesinin 3 numaralı fıkrası) ve 141. maddesi.\n  * 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası.\n  * 9/1/2013 tarihli ve 6384 sayılı Kanun'un 5/A maddesi ve geçici 3. maddesi. [9, 8, 5, 6, 2]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2023/91467. [1]\n\n### Karar Tarihi\n30/6/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c14",
+  "c10",
+  "c2",
+  "c7",
+  "c13",
+  "c9",
+  "c11",
+  "c8",
+  "c12"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "basvuru_no": "2021/32727",
+ "karar_dosyasi": "kararlar/2026/2021-32727.md",
+ "kaynak_sha256": "774bf6bfcec2c7de47c7bc4c97177900ce68e2ed0c11fb0ee1dbfbd8699cb7d0",
+ "karar_tarihi": "2026-09-16",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metni doğrultusunda talep edilen bilgiler şu şekildedir:\n\n### Uyuşmazlık Konusu\nBaşvuru, başvurucu hakkında yürütülen soruşturma neticesinde kovuşturmaya yer olmadığı kararı verilmesine rağmen, ele geçirilen tablonun (Picasso Tablo) müzeye teslim edilmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### Sonuç\n* Başvurunun **İŞLEMDEN KALDIRILMASINA**,\n* Yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [1]\n\n### Dayanılan Maddeler\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 49. maddesinin (7) numaralı fıkrası,\n* Anayasa Mahkemesi İçtüzüğü'nün 84. maddesi,\n* 6/1/1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun 26. maddesi,\n* 21/7/1983 tarihli ve 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu. [1]\n\n*(Not: Metinde başvurucunun mülkiyet hakkı ihlali iddiası belirtilmiş olmakla birlikte, doğrudan Anayasa'nın belirli bir madde numarasına atıf yapılmamıştır.) [1]*\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/32727. [1]\n\n### Karar Tarihi\n16/9/2026. [1]",
+ "kaynak_parcalar": [
+  "c1"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

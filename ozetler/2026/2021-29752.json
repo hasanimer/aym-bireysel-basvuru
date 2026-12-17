@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/29752",
+ "karar_dosyasi": "kararlar/2026/2021-29752.md",
+ "kaynak_sha256": "b15495b79e894c1e3f28018842e292492775d372b3bed68b063ce5c59ef1df39",
+ "karar_tarihi": "2026-07-02",
+ "birim": "Genel Kurul",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Güvenlik görevlisi olarak çalışan başvurucunun, güvenlik kartının iptal edilmesi nedeniyle iş sözleşmesinin feshedilmesi üzerine açtığı işe iade davasında hakkaniyete uygun yargılanma hakkının ve masumiyet karinesinin ihlal edildiği iddialarıdır. [1]\n\n**Sonuç**\n* Başvurucunun hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddiasının, bariz bir takdir hatası veya açık bir keyfîlik içermemesi ve kanun yolu şikâyeti niteliğinde olması nedeniyle **açıkça dayanaktan yoksun olması sebebiyle kabul edilemez olduğuna** karar verilmiştir. [7] \n\n**Dayanılan Maddeler**\n* Türkiye Cumhuriyeti Anayasası'nın 36. maddesi (\"Hak arama hürriyeti\" ve adil yargılanma hakkı) ve 148. maddesinin dördüncü fıkrası. [7, 9]\n\n**Bölüm/Genel Kurul**\n* Anayasa Mahkemesi Genel Kurulu. [1]\n\n**Başvuru No**\n* 2021/29752. [1]\n\n**Karar Tarihi**\n* 2/7/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c15",
+  "c29",
+  "c24",
+  "c27",
+  "c28",
+  "c19",
+  "c14",
+  "c16",
+  "c17"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

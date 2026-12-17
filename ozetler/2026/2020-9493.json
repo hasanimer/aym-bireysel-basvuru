@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2020/9493",
+ "karar_dosyasi": "kararlar/2026/2020-9493.md",
+ "kaynak_sha256": "1e40049d53a9cfb8bde872348a36c1915d4c21fb2df61f8e8c6973bcf84defeb",
+ "karar_tarihi": "2026-07-01",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; hükümlü olarak ceza infaz kurumunda bulunan başvurucunun, ziyaret gününün öğrenim gören çocuklarıyla görüşmesini sağlayacak şekilde (hafta sonuna) düzenlenmemesi, İnfaz Hâkimliği kararının geç uygulanması ve 2016-2017 yılları arasında ziyaret gününün hafta sonuna alınması yönündeki taleplerine cevap verilmemesi nedenleriyle aile hayatına saygı, eğitim ve dilekçe haklarının ihlal edildiği iddialarıdır. [1, 3, 4]\n\n### Sonuç\n* Başvurucunun adli yardım talebinin **kabulüne** karar verilmiştir. [4]\n* İnfaz Hâkimliği kararının geç uygulanması nedeniyle aile hayatına saygı hakkının ihlal edildiğine ilişkin iddianın, açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [4]\n* Ziyaret gününün hafta sonuna alınması taleplerine cevap verilmemesi nedeniyle aile hayatına saygı hakkının ihlal edildiğine ilişkin iddianın, başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez olduğuna** karar verilmiştir. [4]\n* Başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 20. ve 41. maddeleri.\n* 16/5/2001 tarihli ve 4675 sayılı İnfaz Hâkimliği Kanunu'nun 5. maddesi.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası. [3, 4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1]\n\n### Başvuru No\n**2020/9493**. [1]\n\n### Karar Tarihi\n**1/7/2026**. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c5",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

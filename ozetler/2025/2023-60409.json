@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/60409",
+ "karar_dosyasi": "kararlar/2025/2023-60409.md",
+ "kaynak_sha256": "88d365e946c9d0044c38dea7116871a90c1b56e37c225f3a404dda722139c073",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Sunulan karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvuru No\nBaşvuru numarası 2023/60409'dur. [1]\n\n### Karar Tarihi\nKarar tarihi 23/12/2025'tir. [1, 2]\n\n### Bölüm/Genel Kurul\nKarar, Anayasa Mahkemesi İkinci Bölüm tarafından verilmiştir. [1]\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; tutuklama tedbirinin hukuki olmaması ve soruşturma dosyasına erişimin kısıtlanması nedenleriyle kişi hürriyeti ve güvenliği hakkının ihlal edildiği iddialarına ilişkindir. [1] \n\nBaşvurucu ayrıca; tutuklama tedbiri nedeniyle örgütlenme hürriyeti, seçme ve seçilme hakkı, maddi ve manevi varlığın korunması ve geliştirilmesi hakkı ile adil yargılanma hakkının ihlal edildiğini de ileri sürmüştür. [5, 6]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi, 19. maddesinin üçüncü fıkrası ve 19. maddesinin sekizinci fıkrası. [5, 6, 3, 8]\n* **Kanun Maddeleri:** 5271 sayılı Ceza Muhakemesi Kanunu'nun 100. maddesi ve 153. maddesinin (2) ve (4) numaralı fıkraları. [4, 5, 6, 9]\n\n### Sonuç\nAnayasa Mahkemesi İkinci Bölümü tarafından yapılan inceleme neticesinde oybirliğiyle aşağıdaki hüküm kurulmuştur:\n* **Kabul Edilemezlik Kararı:** Tutuklamanın hukuki olmaması dolayısıyla kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle kabul edilemez olduğuna karar verilmiştir. [3, 5]\n* **Kabul Edilebilirlik Kararı:** Soruşturma dosyasına erişimin kısıtlanması nedeniyle kişi hürriyeti ve güvenliği hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna karar verilmiştir. [3, 8]\n* **İhlal Kararı:** Soruşturma dosyasına erişimin kısıtlanması nedeniyle Anayasa'nın 19. maddesinin sekizinci fıkrası bağlamında kişi hürriyeti ve güvenliği hakkının ihlal edildiğine karar verilmiştir. [3, 9]\n* **Diğer İddialar:** Diğer ihlal iddialarının incelenmesine gerek olmadığına karar verilmiştir. [3] (Tutuklama tedbiri nedeniyle örgütlenme hürriyeti ile seçme ve seçilme hakkının ihlal edildiği iddiaları ayrıca incelenmemiştir). [5]\n* **Tazminat ve Giderim:** Başvurucuya net 30.000 TL manevi tazminat ödenmesine, maddi tazminat talebi dâhil olmak üzere tazminata ilişkin diğer taleplerin reddine karar verilmiştir. [3]\n* **Yargılama Giderleri:** 3.518,70 TL harç ve 40.000 TL vekâlet ücretinden oluşan toplam 43.518,70 TL yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c8",
+  "c13",
+  "c2",
+  "c10",
+  "c9",
+  "c7",
+  "c11",
+  "c12",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

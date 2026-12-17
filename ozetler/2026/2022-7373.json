@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/7373",
+ "karar_dosyasi": "kararlar/2026/2022-7373.md",
+ "kaynak_sha256": "13f47686382cb60f32a78dbd184134ed771581aeb00e1cdee5e8fa2e16d1b0a6",
+ "karar_tarihi": "2026-06-30",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvurunun konusu; subay sözleşmesinin feshedilmesi ve ilişiğin kesilmesi sebebiyle tazminat ödenmesi talebiyle açılan davanın reddedilmesi nedeniyle masumiyet karinesinin ihlal edildiği iddiası ile yargılama sonucunda etkili ve yeterli sonuç alınamadığı ve kararın hukuka aykırı olduğu ileri sürülerek etkili başvuru hakkının ihlal edildiği iddialarıdır. [1, 2]\n\n### Sonuç\n* Masumiyet karinesinin ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Diğer ihlal iddiasının (etkili başvuru hakkı) açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [2, 3]\n\n### Dayanılan Maddeler\n* Anayasa'nın 148. maddesinin dördüncü fıkrası\n* 13/6/2001 tarihli ve 4678 sayılı Türk Silahlı Kuvvetlerinde İstihdam Edilecek Sözleşmeli Subay ve Astsubaylar Hakkında Kanun'un 18. maddesinin birinci fıkrasının (a) bendi\n* 27/6/1989 tarihli ve 375 sayılı Kanun Hükmünde Kararname'nin geçici 35/D maddesi [2, 1]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2022/7373**. [1]\n\n### Karar Tarihi\n**30/6/2026**. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

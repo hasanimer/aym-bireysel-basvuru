@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2022/106121",
+ "karar_dosyasi": "kararlar/2026/2022-106121.md",
+ "kaynak_sha256": "fa0aee8524f213ffcb2f7dffb48edf527ca472b6093953608d8fdedf210e2a44",
+ "karar_tarihi": "2026-07-22",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal Olmadığı)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru, ceza infaz kurumunda hükümlü olarak bulunan başvurucunun, posta yoluyla kardeşine göndermek istediği ve kitaplaştırılmak üzere hazırlanan 143 sayfalık dokümanın (kitap taslağının) içeriğinin sakıncalı bulunarak gönderilmemesinin ifade özgürlüğünü ihlal ettiği iddiasına ilişkindir. [3, 4]\n\n### Sonuç\n* Başvurucunun ifade özgürlüğünün ihlal edildiğine ilişkin iddiasının **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [8]\n* Anayasa’nın 26. maddesinde güvence altına alınan ifade özgürlüğünün **ihlal edilmediğine** oybirliğiyle karar verilmiştir. [8]\n* Başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** karar verilmiştir. [8]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [8]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 13. maddesi (temel hak ve hürriyetlerin sınırlandırılması) ve Anayasa'nın 26. maddesi (ifade özgürlüğü). [4, 8]\n* **Kanun Maddeleri:** 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 68. maddesi ile 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası. [4, 8]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **Birinci Bölüm**. [1, 6]\n\n### Başvuru No\n**2022/106121**. [1]\n\n### Karar Tarihi\n**22/7/2026**. [1, 8]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c2",
+  "c5",
+  "c3",
+  "c4",
+  "c6",
+  "c8"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

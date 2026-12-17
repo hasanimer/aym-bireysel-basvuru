@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2019/25785",
+ "karar_dosyasi": "kararlar/2025/2019-25785.md",
+ "kaynak_sha256": "d0485f6be50f4b16602df4f562715853473b11af25f40b81436cb5eee65c2efc",
+ "karar_tarihi": "2025-12-23",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n**Başvuru No**\n* 2019/25785 [1]\n\n**Karar Tarihi**\n* 23/12/2025 [1, 3]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm [1]\n\n**Uyuşmazlık Konusu**\n* Başvuru; kamulaştırma bedelinin ödenmemesi nedeniyle mülkiyet hakkının, yargılamanın uzun sürmesi nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri\n* 2942 sayılı Kamulaştırma Kanunu'nun geçici 6. maddesi\n* 9/1/2013 tarihli ve 6384 sayılı Tazminat Komisyonunun Görevleri ile Çalışma Usul ve Esasları Hakkında Kanun'un 5/A maddesi ve geçici 3. maddesi [3, 7, 8, 4]\n\n**Sonuç**\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir** olduğuna,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **kabul edilemez** olduğuna,\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Tekirdağ 2. [3] Asliye Hukuk Mahkemesine **gönderilmesine**,\n* Başvurucuların tazminat talebinin **reddine**,\n* 364,60 TL harçtan oluşan yargılama giderinin başvuruculara müştereken ödenmesine, ödemede gecikme olması halinde yasal faiz uygulanmasına,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c9",
+  "c4",
+  "c5",
+  "c3",
+  "c8",
+  "c7",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-18"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2021/18795",
+ "karar_dosyasi": "kararlar/2026/2021-18795.md",
+ "kaynak_sha256": "813875a58efd0f911b67b921629a0b0e1aa2ef17d5e9ae4707e4ce3c6aa248bb",
+ "karar_tarihi": "2026-06-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\n* Başvuru, görevden uzaklaştırma tedbirinin kaldırılması sonrasında başvurucunun önceki yöneticilik görevine atamasının yapılmaması nedeniyle özel hayata saygı hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n**Sonuç**\n* Özel hayata saygı hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 20. maddesinde güvence altına alınan özel hayata saygı hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Kararın bir örneğinin, özel hayata saygı hakkının ihlalinin sonuçlarının ortadan kaldırılması için **yeniden yargılama yapılmak üzere** Konya 2. İdare Mahkemesine (E.2019/907, K.2019/1559) gönderilmesine oybirliğiyle karar verilmiştir. [2]\n* Başvurucunun tazminat talebinin **reddine** oybirliğiyle karar verilmiştir. [2]\n* 487,60 TL harçtan oluşan yargılama giderinin başvurucuya ödenmesine oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 13. maddesi\n* Anayasa'nın 15. maddesi\n* Anayasa'nın 20. maddesi\n* Anayasa'nın 148. ve 153. maddeleri\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri\n* 14/7/1965 tarihli ve 657 sayılı Devlet Memurları Kanunu'nun 137. maddesi\n* 15/8/2016 tarihli ve 673 sayılı KHK'nın 8. maddesi\n* 6/2/2018 tarihli ve 7081 sayılı Kanun'un 8. maddesi [4, 2, 1, 5]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm [1]\n\n**Başvuru No**\n* 2021/18795 [1]\n\n**Karar Tarihi**\n* 18/6/2026 [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c4",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

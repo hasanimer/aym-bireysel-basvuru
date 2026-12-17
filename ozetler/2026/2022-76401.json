@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/76401",
+ "karar_dosyasi": "kararlar/2026/2022-76401.md",
+ "kaynak_sha256": "455c19d2d9786850775448a8fccb4c040ad3a5c78e7bceec0d18939c3b9501c5",
+ "karar_tarihi": "2026-04-08",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nUyuşmazlık konusu; avukat olan başvurucunun, noterlikteki bir vekâletnameyi inceleme talebini vekâletname sunmadığı gerekçesiyle reddeden noter hakkındaki şikâyeti üzerine Türkiye Noterler Birliği tarafından disiplin soruşturması açılmaması (noterin disiplin kuruluna gönderilmemesi) kararına karşı açılan iptal davasının reddedilmesi ve bu süreçte adil yargılanma hakkının ihlal edildiği iddiasıdır. [1, 2, 4]\n\n### Sonuç\nAnayasa Mahkemesi oybirliğiyle şu kararları vermiştir:\n* Başvurunun konu bakımından yetkisizlik nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına**. [4]\n\n### Dayanılan maddeler\nKararda atıfta bulunulan ve dayanılan anayasa ile kanun maddeleri şunlardır:\n* **Anayasa'nın** 36. maddesi ve 148. maddesinin üçüncü fıkrası.\n* **6216 sayılı Kanun'un** 45. maddesinin (1) numaralı fıkrası.\n* **1136 sayılı Avukatlık Kanunu'num** 2. maddesi.\n* **1512 sayılı Noterlik Kanunu'nun** 94. maddesi. [2, 3, 4, 1]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru no\n**2022/76401**. [1]\n\n### Karar tarihi\n**8/4/2026**. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

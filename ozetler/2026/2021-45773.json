@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2021/45773",
+ "karar_dosyasi": "kararlar/2026/2021-45773.md",
+ "kaynak_sha256": "662e727e3c4dd7af733cf0d2c4c915033092a9fa14d3a2ba57703636788546f1",
+ "karar_tarihi": "2026-04-22",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; kamu makamlarının mahpusun sağlık hizmetlerine erişimi için yeterli önlem almaması, ayrıca teşhis ve tedavi sürecinde yaşanan ihmaller sonucu meydana gelen ölüm nedeniyle yaşam hakkının ihlal edildiği iddiasına ilişkindir. [3] Başvurucular, yakınlarının İnfaz Kurumundayken mide kanseri hastalığına yakalandığını, ısrarlı taleplerine rağmen teşhis ve tedavi hususunda gerekli özenin gösterilmediğini, sağlık kuruluşlarının tedavide geciktiğini ve soruşturmanın etkili şekilde yürütülmediğini ileri sürmüşlerdir. [9]\n\n### Sonuç\n* Başvurucuların adli yardım talebinin **KABULÜNE**,\n* İnfaz kurumunda sağlık hizmetine erişimde ihmal gösterildiği yönünden yaşam hakkının ihlal edildiğine ilişkin iddianın *açıkça dayanaktan yoksun olması* nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Tıbbi uygulamalarda ihmal gösterildiği yönünden yaşam hakkının ihlal edildiğine ilişkin iddianın *başvuru yollarının tüketilmemesi* nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Başvurucuların yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* **Anayasa'nın 17. Maddesi** (Yaşam hakkı pozitif ve usul yükümlülükleri kapsamında).\n* **6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası** (Yargılama giderlerinden muafiyet yönünden). [2, 4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi **İkinci Bölüm**. [1]\n\n### Başvuru No\n**2021/45773**. [1]\n\n### Karar Tarihi\n**22/4/2026**. [1, 4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c2",
+  "c9",
+  "c8",
+  "c3",
+  "c4",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

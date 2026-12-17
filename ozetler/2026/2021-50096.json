@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2021/50096",
+ "karar_dosyasi": "kararlar/2026/2021-50096.md",
+ "kaynak_sha256": "85b2fd819bf65d7eefc891671af45c8edc7ded7cb86c5606dcb8432e4448c3c4",
+ "karar_tarihi": "2026-09-02",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Yalnızca verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvurucunun el konulan dijital materyallerinin (beş hard disk, bir cep telefonu, bir SIM kart ve bir hafıza kartı) iade edilmeyerek müsadere edilmesi nedeniyle mülkiyet hakkının ve gerekçeli karar hakkının ihlal edildiği iddiasıdır. [1, 3]\n\n### Sonuç\n* Kamuya açık belgelerde başvurucunun kimliğinin gizli tutulması talebinin **kabulüne**,\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine**,\n* Kararın bir örneğinin mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Ankara 29. [2] Ağır Ceza Mahkemesine **gönderilmesine**,\n* Başvurucunun tazminat taleplerinin **reddine**,\n* 40.000 TL vekâlet ücretinden oluşan yargılama giderinin başvurucuya **ödenmesine**,\n* Kararın bir örneğinin Adalet Bakanlığına **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan maddeler\n* Anayasa'nın 35., 148. ve 153. maddeleri.\n* 30/3/2011 tarihli ve 6216 sayılı Kanun'un 50. ve 66. maddeleri.\n* 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanunu'nun 54. maddesi.\n* 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 134. maddesi. [2, 3]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi Birinci Bölüm. [1]\n\n### Başvuru no\n2021/50096. [1]\n\n### Karar tarihi\n2/9/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c4",
+  "c2",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "basvuru_no": "2023/32474",
+ "karar_dosyasi": "kararlar/2026/2023-32474.md",
+ "kaynak_sha256": "1207235acfa9a807c6f19bd4f9eaa344f7b7a0d8719d284fdca0a2ac9128e6d8",
+ "karar_tarihi": "2026-06-17",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvurunun Konusu\nBaşvuru, kamulaştırma bedelinin tespiti için açılan davanın dört ay içinde sonuçlandırılamaması hâlinde tespit edilen bedele bu sürenin bitiminden itibaren kanuni faiz işletilmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [1]\n\n### İhlal İddiaları\nBaşvurucu, kamulaştırma bedeline yönelik faizin davanın açıldığı tarihin dört ay sonrasından başlatılmasının kamulaştırmada gerçek karşılığın peşin ödenmesi güvencesine aykırı olduğunu ve mülkiyet hakkının özüne dokunan bir müdahale niteliği taşıdığını belirterek mülkiyet hakkının ihlal edildiğini ileri sürmüştür. [3]\n\n### Hüküm ve Sonuç\nAnayasa Mahkemesi tarafından yapılan inceleme neticesinde oybirliğiyle şu hüküm ve sonuçlara varılmıştır:\n* Mülkiyet hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** karar verilmiştir. [2]\n* Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının **ihlal edildiğine** karar verilmiştir. [2]\n* Kararın bir örneğinin, mülkiyet hakkının ihlalinin sonuçlarının ortadan kaldırılması amacıyla yeniden yargılama yapılmak üzere Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesine iletilmesi için Ankara 19. Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir. [2]\n* Başvurucuya 1.480,40 TL harç ve 40.000 TL vekâlet ücreti olmak üzere toplam 41.480,40 TL yargılama giderinin ödenmesine hükmedilmiştir. [2]\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine karar verilmiştir. [2]\n\n### Dayanılan Anayasa ve Kanun Maddeleri\nKararda ve gerekçesinde dayanılan maddeler şunlardır:\n* **Anayasa Maddeleri:** Anayasa'nın 13., 35., 46., 148. ve 153. maddeleri. [2, 6, 8, 9]\n* **Kanun Maddeleri:** \n  * 2942 sayılı Kamulaştırma Kanunu'nun 10. maddesinin dokuzuncu fıkrası.\n  * 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n  * 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun'un 1. maddesi. [4, 6, 8]\n\n### Genel Kurul veya Bölüm\nBaşvuru, Anayasa Mahkemesi **Birinci Bölüm** tarafından incelenerek karara bağlanmıştır. [1]\n\n### Başvuru Numarası\nBaşvuru numarası **2023/32474**'tür. [1]\n\n### Karar Tarihi\nKarar tarihi **17/6/2026**'dır. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c9",
+  "c5",
+  "c2",
+  "c3",
+  "c8",
+  "c7",
+  "c4",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

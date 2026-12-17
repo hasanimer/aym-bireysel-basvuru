@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/21721",
+ "karar_dosyasi": "kararlar/2025/2022-21721.md",
+ "kaynak_sha256": "2f5be7129ed67dc4fc43d365291633eb0eeee833e6e40498bba00a6ad28ed9fa",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru, yargı kararının icra edilmemesi nedeniyle kararın icrası ve makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [1] Başvurucu, Hendek olayları döneminde oluşan zararları nedeniyle yaptığı başvurunun zımnen reddedilmesi üzerine açtığı davada verilen iptal kararının, Komisyon tarafından uzun süredir yerine getirilmediğini ileri sürmüştür. [1, 3]\n\n**Sonuç**\n* Kararın icrası hakkının ve makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle karar verilmiştir. [2]\n* Adli yardım talebi kabul edilen başvurucunun, yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** oybirliğiyle karar verilmiştir. [2]\n\n**Dayanılan Maddeler**\n* 17/7/2004 tarihli ve 5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun.\n* 9/1/2013 tarihli ve 6384 sayılı Avrupa İnsan Hakları Mahkemesine Yapılmış Bazı Başvuruların Tazminat Ödenmek Suretiyle Çözümüne Dair Kanun'un geçici 2. maddesi (28/3/2023 tarihli ve 7445 sayılı Kanun'un 40. maddesi ile yapılan değişiklik).\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [1, 2]\n\n**Bölüm/Genel Kurul**\nAnayasa Mahkemesi Birinci Bölüm. [1]\n\n**Başvuru No**\n2022/21721. [1]\n\n**Karar Tarihi**\n24/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

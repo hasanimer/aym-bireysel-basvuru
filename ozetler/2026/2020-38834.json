@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2020/38834",
+ "karar_dosyasi": "kararlar/2026/2020-38834.md",
+ "kaynak_sha256": "ae5d723aa730aef725750cc8b21970bab3ea060b9d94e3aaa65359b689be079a",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "### Uyuşmazlık Konusu\nUyuşmazlık; başvurucu ile bayilik veren şirket arasındaki akaryakıt bayilik sözleşmesinin feshedilmesine ilişkin davanın reddine ve açılan karşı davanın kabulüyle kâr mahrumiyeti ödenmesine hükmedilmesi nedeniyle mülkiyet hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n### Sonuç\nMülkiyet hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna** ve yargılama giderlerinin başvurucu üzerinde bırakılmasına oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 35. maddesi. [3]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2020/38834. [1]\n\n### Karar Tarihi\n7/1/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "basvuru_no": "2022/70724",
+ "karar_dosyasi": "kararlar/2026/2022-70724.md",
+ "kaynak_sha256": "ba0932efa0b6af59368949406959561a932cb48c1bfa133ceaa4f92d2be14356",
+ "karar_tarihi": "2026-02-18",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Başvuru No\nBaşvuru numarası 2022/70724'tür. [1]\n\n### Karar Tarihi\nKarar tarihi 18/2/2026'dır. [1, 4]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi İkinci Bölümüdür. [1]\n\n### Uyuşmazlık Konusu\nBaşvuru, başvurucu adına tahakkuk ettirilen kamu alacağının tahsili amacıyla düzenlenen ödeme emrinin iptali talebiyle açılan davanın, süre aşımı gerekçesiyle reddedilmesi nedeniyle mahkemeye erişim hakkının ihlal edildiği iddiasına ilişkindir. [2]\n\n### Dayanılan Maddeler\n* 21/7/1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun (özellikle 58. maddesi). [2]\n* Anayasa'nın 13. maddesi.\n* 4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanunu'nun 94. maddesi. [3, 4]\n\n### Sonuç\nBaşvurunun açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** ve yargılama giderlerinin başvurucu üzerinde **BIRAKILMASINA** oybirliğiyle karar verilmiştir. [4]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "basvuru_no": "2022/95596",
+ "karar_dosyasi": "kararlar/2026/2022-95596.md",
+ "kaynak_sha256": "38737518392ccdf698d358232490309980ef6d9d1e9fb4247c59b106f08cca76",
+ "karar_tarihi": "2026-01-14",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıdadır:\n\n**Uyuşmazlık Konusu**\n* Başvurucunun, bölge adliye mahkemesinin verdiği karara karşı temyiz kanun yolunun kapalı olması nedeniyle hükmün denetlenmesini talep etme hakkının (mahkemeye erişim hakkının) ihlal edildiği iddiası;\n* Üzerine atılı suçun unsurlarının oluşmaması ve haksız yere ceza verilmesi nedeniyle hakkaniyete uygun yargılanma hakkının ihlal edildiği iddiası;\n* Yargılamanın başından itibaren suçlu kabul edilmesi nedeniyle masumiyet karinesinin ihlal edildiği iddiasıdır. [1, 3, 5]\n\n**Sonuç**\n* Hükmün denetlenmesini talep etme hakkının ihlal edildiğine ilişkin iddianın konu bakımından yetkisizlik nedeniyle **kabul edilemez olduğuna**,\n* Diğer ihlal iddialarının (hakkaniyete uygun yargılanma hakkı ve masumiyet karinesi) kabul edilebilirlik kriterlerini karşılamaması (açıkça dayanaktan yoksun olması) nedeniyle **kabul edilemez olduğuna**,\n* Yargılama giderlerinin başvurucu üzerinde **bırakılmasına** oybirliğiyle karar verilmiştir. [2, 5]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 36. maddesi (Hak arama hürriyeti) ve 38. maddesi,\n* Avrupa İnsan Hakları Sözleşmesi'nin (Sözleşme) 6. ve 7. maddeleri,\n* Avrupa İnsan Hakları Sözleşmesi'ne Ek 7 No.lu Protokol'ün 2. maddesi,\n* Uluslararası Medeni ve Siyasi Haklar Sözleşmesi’nin 14. maddesinin (5) numaralı fıkrasıdır. [3, 4, 5]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2022/95596. [1]\n\n**Karar Tarihi**\n* 14/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c5",
+  "c2",
+  "c3",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

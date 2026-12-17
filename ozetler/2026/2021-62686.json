@@ -1,0 +1,25 @@
+{
+ "basvuru_no": "2021/62686",
+ "karar_dosyasi": "kararlar/2026/2021-62686.md",
+ "kaynak_sha256": "dd03e53a09e848f58c4b13c87e33de8a9a9866e7f11a9df0c13a1f17dd5c464c",
+ "karar_tarihi": "2026-01-07",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıtlar aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvurucunun, kamu makamları tarafından öngörülebilir ve önlenebilir nitelikte olduğu ileri sürülen bir canlı bomba saldırısı (Suruç'taki bombalı saldırı) sonucu yaralanması ve bu olay nedeniyle açtığı tam yargı davasında maddi tazminat talebinin reddedilmesi ile hükmedilen manevi tazminat miktarının yetersiz bulunmasıdır. [1, 3, 4]\n\n**Sonuç**\n* Adli yardım talebinin **kabulüne**,\n* Yaşam hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **kabul edilemez olduğuna**,\n* Başvurucunun yargılama giderlerini ödemekten **tamamen muaf tutulmasına** oybirliğiyle karar verilmiştir. [4, 7]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 148. maddesinin dördüncü fıkrası,\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 339. maddesinin (2) numaralı fıkrası. [4]\n\n**Bölüm/Genel Kurul**\n* İkinci Bölüm. [2]\n\n**Başvuru No**\n* 2021/62686. [2]\n\n**Karar Tarihi**\n* 7/1/2026. [2, 4]",
+ "kaynak_parcalar": [
+  "c2",
+  "c1",
+  "c3",
+  "c8",
+  "c6",
+  "c7",
+  "c5",
+  "c4"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

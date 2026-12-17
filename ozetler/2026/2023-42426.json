@@ -1,0 +1,23 @@
+{
+ "basvuru_no": "2023/42426",
+ "karar_dosyasi": "kararlar/2026/2023-42426.md",
+ "kaynak_sha256": "171d7dff550f309e6e3ca5e9afd7eb78a214ef25eade2e4d94e9fb61e2c5b44b",
+ "karar_tarihi": "2026-09-16",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n**Uyuşmazlık Konusu**\n* Başvuru, kapalı ceza infaz kurumunda tutuklu bulunan başvurucunun, öğrencisi olduğu üniversite bölümüne ait ders videolarını internet erişimli bilgisayar kullanarak izleme talebinin reddedilmesinin eğitim hakkını ihlal ettiği iddiasına ilişkindir. [2]\n\n**Sonuç**\n* Eğitim hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA** oybirliğiyle karar verilmiştir. [3]\n* Adli yardım talebi kabul edilen başvurucunun yargılama giderlerini ödemekten **TAMAMEN MUAF TUTULMASINA** karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* Anayasa'nın 42. maddesi (Eğitim hakkı).\n* 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 76. maddesinin (1) numaralı fıkrası. [6, 2]\n* Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik'in 75. maddesinin (3), (4) ve (5) fıkraları.\n* 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 339. maddesinin (2) numaralı fıkrası.\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun’un 48. maddesinin (2) numaralı fıkrası.\n* 27/7/2007 tarihli ve 46/1 sayılı \"Genç ve Yetişkin Hükümlü ve Tutukluların Eğitim ve İyileştirilme İşlemleri ve Diğer Hükümler\" konulu Genelge. [2, 3, 6]\n\n**Bölüm/Genel Kurul**\n* Birinci Bölüm. [1]\n\n**Başvuru No**\n* 2023/42426. [1]\n\n**Karar Tarihi**\n* 16/9/2026. [1, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c2",
+  "c6",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

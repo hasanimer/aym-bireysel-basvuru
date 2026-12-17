@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2023/38568",
+ "karar_dosyasi": "kararlar/2026/2023-38568.md",
+ "kaynak_sha256": "f6302a4e0c2324ba3e9f94fda4a9da54f682259e6387aaee33a6d24f5b4984da",
+ "karar_tarihi": "2026-09-24",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Kabul Edilemezlik vd.",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nBaşvuru; isnadın niteliğinin değiştiğinin sanığa (başvurucuya) bildirilmemesi nedeniyle isnadı (suçlamayı) öğrenme hakkının, ceza davasında karar sonucunu değiştirebilecek nitelikteki esaslı iddiaların karşılanmaması nedeniyle de gerekçeli karar hakkının ihlal edildiği iddialarına ilişkindir. [3] Başvuruda ayrıca başkaca hakların (savunma için gerekli zaman ve kolaylıklara sahip olma hakkı, suçta ve cezada kanunilik ilkesi ile hakkaniyete uygun yargılanma hakkı) ihlal edildiği iddiaları da bulunmaktadır. [3, 7]\n\n### Sonuç\n* Başvurucu Çetin Esmeroğlu yönünden isnadı (suçlamayı) öğrenme hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Başvurucu Anıl Esmeroğlu yönünden gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Başvurucuların diğer ihlal iddialarının açıkça dayanaktan yoksun olması nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Yargılama giderlerinin başvurucular üzerinde **BIRAKILMASINA**,\n* Kararın **OYBİRLİĞİYLE** verilmesine karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36. maddesi.\n* 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanunu'nun 125. maddesinin (1), (3) ve (4) numaralı fıkraları ile 265. maddesinin (1), (3) ve (4) numaralı fıkraları. [5, 3, 8]\n\n### Bölüm/Genel Kurul\nAnayasa Mahkemesi İkinci Bölüm. [1]\n\n### Başvuru No\n2023/38568. [1]\n\n### Karar Tarihi\n24/9/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c10",
+  "c2",
+  "c6",
+  "c8",
+  "c5",
+  "c9",
+  "c4",
+  "c7",
+  "c3"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

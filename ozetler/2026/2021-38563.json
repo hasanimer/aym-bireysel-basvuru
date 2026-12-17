@@ -1,0 +1,24 @@
+{
+ "basvuru_no": "2021/38563",
+ "karar_dosyasi": "kararlar/2026/2021-38563.md",
+ "kaynak_sha256": "eeeef7b08c99768797a56cb815b12300149e9173e394aadbfc328e043bb1a490",
+ "karar_tarihi": "2026-01-28",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık Konusu\nUyuşmazlık konusu; başvurucu hakkında başlatılan icra takibi kapsamında, icra tehdidi altında ödenen bedelin iadesi istemiyle açılan istirdat davasında, hakkaniyete uygun yargılanma hakkının ihlal edildiği iddiasına ilişkindir. [3, 6]\n\n### Sonuç\n* Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna** oybirliğiyle karar verilmiştir. [2]\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki hakkaniyete uygun yargılanma hakkının **ihlal edildiğine** oybirliğiyle karar verilmiştir. [2]\n* Diğer ihlal iddiasının (mülkiyet hakkı) **incelenmesine gerek olmadığına** oybirliğiyle karar verilmiştir. [2, 7]\n* Kararın bir örneğinin, ihlalin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Gaziantep Bölge Adliye Mahkemesi 11. Hukuk Dairesine iletilmek üzere Kahramanmaraş 3. Asliye Hukuk Mahkemesine **gönderilmesine** oybirliğiyle karar verilmiştir. [2]\n* Başvurucunun tazminat talebinin **reddine** oybirliğiyle karar verilmiştir. [2]\n* Toplam 40.487,60 TL yargılama giderinin (487,60 TL harç ve 40.000 TL vekâlet ücreti) başvurucuya **ödenmesine** oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan Maddeler\n* **Anayasa Maddeleri:** Anayasa'nın 36. maddesi (adil yargılanma hakkı / hakkaniyete uygun yargılanma hakkı) ve Anayasa'nın 148. maddesi. [2, 7, 5]\n* **Kanun Maddeleri:** 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 48., 50. ve 66. maddeleri. [5, 7]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru No\n2021/38563. [1]\n\n### Karar Tarihi\n28/1/2026. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c2",
+  "c3",
+  "c4",
+  "c5",
+  "c6"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

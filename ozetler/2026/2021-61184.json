@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2021/61184",
+ "karar_dosyasi": "kararlar/2026/2021-61184.md",
+ "kaynak_sha256": "960e565a7c15f9d3bba0c5f89d3974609d22545c6c73b5ec3264f526f239b718",
+ "karar_tarihi": "2026-06-30",
+ "birim": "İkinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak uyuşmazlığa ilişkin bilgiler aşağıda başlıklar halinde sunulmuştur:\n\n### Uyuşmazlık Konusu\nUyuşmazlık; menfi tespit davasında uyuşmazlığın esasına etkili iddiaların (senet altındaki imzaların sahte olup olmadığı ve taraflar arasında gerçek bir borç ilişkisinin bulunup bulunmadığı gibi hususların) değerlendirilmemesi nedeniyle gerekçeli karar hakkının, yargılamanın makul sürede tamamlanmaması nedeniyle de makul sürede yargılanma hakkının ihlal edildiği iddialarına ilişkindir. [3, 8, 10]\n\n### Sonuç\n* Gerekçeli karar hakkının ihlal edildiğine ilişkin iddianın **KABUL EDİLEBİLİR OLDUĞUNA**,\n* Makul sürede yargılanma hakkının ihlal edildiğine ilişkin iddianın başvuru yollarının tüketilmemesi nedeniyle **KABUL EDİLEMEZ OLDUĞUNA**,\n* Anayasa'nın 36. maddesinde güvence altına alınan adil yargılanma hakkı kapsamındaki gerekçeli karar hakkının **İHLAL EDİLDİĞİNE**,\n* Kararın bir örneğinin gerekçeli karar hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İstanbul 8. [4] Asliye Ticaret Mahkemesine (E.2016/993, K.2017/280) **GÖNDERİLMESİNE**,\n* Başvurucuların tazminat talebinin **REDDİNE**,\n* Toplam 40.487,60 TL yargılama giderinin başvuruculara **MÜŞTEREKEN ÖDENMESİNE**,\n* Ödemede gecikme olması hâlinde yasal **FAİZ UYGULANMASINA**,\n* Kararın bir örneğinin Adalet Bakanlığına **GÖNDERİLMESİNE** oybirliğiyle karar verilmiştir. [4]\n\n### Dayanılan Maddeler\n* Anayasa'nın 36., 148. ve 153. maddeleri.\n* 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri.\n* 6384 sayılı Kanun'un 5/A maddesi ve geçici 3. maddesi. [4, 10]\n\n### Bölüm/Genel Kurul\nİkinci Bölüm. [1]\n\n### Başvuru No\n2021/61184. [1]\n\n### Karar Tarihi\n30/6/2026. [1]",
+ "kaynak_parcalar": [
+  "c1",
+  "c6",
+  "c2",
+  "c10",
+  "c3",
+  "c5",
+  "c7",
+  "c8",
+  "c4",
+  "c9"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

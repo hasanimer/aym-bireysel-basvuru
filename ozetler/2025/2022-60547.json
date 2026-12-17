@@ -1,0 +1,20 @@
+{
+ "basvuru_no": "2022/60547",
+ "karar_dosyasi": "kararlar/2025/2022-60547.md",
+ "kaynak_sha256": "c5acd102413bee8f489a4380c17f73f854dbfa66246d80c273ac9983628fc27a",
+ "karar_tarihi": "2025-12-24",
+ "birim": "Birinci Bölüm",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "Verilen karar metnine dayanarak hazırlanan yanıt aşağıdadır:\n\n### Uyuşmazlık konusu\nBaşvurucuların, alt işveren-asıl işveren arasında muvazaa ilişkisi tespit edilmesine karşın, asıl işverene sendika üyeliğinin bildirilmesi koşulunun gerçekleşmediği gerekçesiyle toplu iş sözleşmesinden (TİS) yararlandırılmaması ve buna bağlı alacak taleplerinin reddedilmesi nedeniyle sendika hakkının ihlal edildiği iddiasıdır. [1, 3]\n\n### Sonuç\n* Başvuruların birleştirilmesine,\n* Sendika hakkının ihlal edildiğine ilişkin iddianın kabul edilebilir olduğuna,\n* Anayasa’nın 51. maddesinde güvence altına alınan sendika hakkının ihlal edildiğine,\n* Kararın bir örneğinin, sendika hakkının ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere Tavşanlı 1. [2, 3] İş Mahkemesine gönderilmesine,\n* Başvuruculara ayrı ayrı net 34.000 TL manevi tazminat ödenmesine, maddi tazminat dahil diğer tazminat taleplerinin reddine,\n* Başvurucu Ersin Can'a 1.480,40 TL harç bedeli, başvurucu Muharrem Dağıstan'a 664,10 TL harç bedeli ile başvuruculara müştereken 40.000 TL vekâlet ücretinin ödenmesine,\n* Kararın bir örneğinin Adalet Bakanlığına gönderilmesine oybirliğiyle karar verilmiştir. [2]\n\n### Dayanılan maddeler\n* Anayasa'nın 51., 148. ve 153. maddeleri,\n* 30/3/2011 tarihli ve 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun'un 50. ve 66. maddeleri,\n* 22/5/2003 tarihli ve 4857 sayılı İş Kanunu'nun 2. maddesi,\n* 18/10/2012 tarihli ve 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu'nun 39. maddesi. [2, 3]\n\n### Bölüm/Genel Kurul\nBirinci Bölüm. [1]\n\n### Başvuru no\n2022/60547 (2023/53254 numaralı başvuru ile birleştirilmiştir). [1, 3]\n\n### Karar tarihi\n24/12/2025. [1, 2]",
+ "kaynak_parcalar": [
+  "c1",
+  "c3",
+  "c2"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}

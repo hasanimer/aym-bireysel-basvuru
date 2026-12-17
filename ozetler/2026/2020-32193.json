@@ -1,0 +1,27 @@
+{
+ "basvuru_no": "2020/32193",
+ "karar_dosyasi": "kararlar/2026/2020-32193.md",
+ "kaynak_sha256": "b4379b21070e4ab4c8e115d97cfbbeeefae819fd8bc3a3e907da575c51a37cc1",
+ "karar_tarihi": "2026-01-27",
+ "birim": "Genel Kurul",
+ "sonuc": "Esas (İhlal)",
+ "ozet": "**Uyuşmazlık Konusu**\nBaşvuru, başvurucu şirket hakkında uygulanan idari para cezası nedeniyle suçta ve cezada kanunilik ilkesinin ihlal edildiği iddiasına ilişkindir. [1] Uyuşmazlığın özü; şikâyetçinin \"hizmetburada.com\" adlı internet sitesinde yer alan ve alenileştiği değerlendirilen kişisel verilerinin (ad, soyadı ve telefon numarası), başvurucu şirket tarafından aranarak paylaşılma amacına aykırı şekilde kullanıldığı gerekçesiyle başvurucuya idari para cezası uygulanmasıdır. [2, 5, 6, 8] Başvurucu, mevzuatta \"alenileştirme amacı\" diye bir kavramın ve bu amaca aykırı kullanımın yaptırıma bağlanacağına dair açık bir düzenlemenin bulunmadığını, bu nedenle verilen idari para cezasının öngörülebilirlik ve hukuki güvenlik ilkelerine aykırı olduğunu ileri sürmüştür. [2, 8]\n\n**Sonuç**\nAnayasa Mahkemesi tarafından oybirliğiyle şu kararlar verilmiştir:\n* Suçta ve cezada kanunilik ilkesinin ihlal edildiğine ilişkin iddianın **kabul edilebilir olduğuna**,\n* Anayasa’nın 38. maddesinde güvence altına alınan suçta ve cezada kanunilik ilkesinin **ihlal edildiğine**,\n* Diğer ihlal iddialarının incelenmesine gerek bulunmadığına,\n* Kararın bir örneğinin, suçta ve cezada kanunilik ilkesinin ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere İstanbul Anadolu 5. [3] Sulh Ceza Hâkimliğine (2020/784 D. İş sayılı kararı) gönderilmesine,\n* Belirlenen yargılama giderinin başvurucuya ödenmesine karar verilmiştir. [3]\n\n**Dayanılan Maddeler**\n* **Anayasa:** 13. madde, 38. madde, 148. ve 153. maddeler. [7, 3, 4, 8, 5]\n* **6698 Sayılı Kişisel Verilerin Korunması Kanunu:** 1. madde, 3. madde, 5. madde, 12. maddedinin (1) numaralı fıkrasının (a) bendi, 15. madde, 18. maddesinin (1) numaralı fıkrasının (b) bendi. [10, 5, 8, 2, 6]\n* **6216 Sayılı Kanun:** 50. ve 66. maddeler. [5]\n* **Uluslararası Hukuk:** Avrupa İnsan Hakları Sözleşmesi'nin 7. maddesi. [9]\n\n**Bölüm/Genel Kurul**\nGenel Kurul. [1]\n\n**Başvuru No**\n2020/32193. [1]\n\n**Karar Tarihi**\n27/1/2026. [1, 2, 3]",
+ "kaynak_parcalar": [
+  "c1",
+  "c7",
+  "c12",
+  "c8",
+  "c11",
+  "c2",
+  "c9",
+  "c10",
+  "c6",
+  "c5"
+ ],
+ "aciklama": "Özetteki [n] işaretleri kaynak_parcalar listesindeki n. parçayı (1 tabanlı) gösterir; parça metinleri parcalar/ altındadır.",
+ "uretim": {
+  "arac": "Google Vertex AI Search",
+  "not": "Google Vertex AI Search ile üretildi, yapay zekâ çıktısıdır",
+  "tarih": "2026-12-17"
+ }
+}
